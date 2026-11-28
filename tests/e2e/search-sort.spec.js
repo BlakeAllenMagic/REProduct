@@ -151,6 +151,8 @@ test.describe('parts sheet status', () => {
     await serveStatus(page, { ok: true, problems: [], warnings: [], importedAt: '2026-11-24T10:00:00Z' });
     await page.goto('#/settings');
     await expect(page.locator('.sheet-ok')).toContainText('Up to date. Last change imported');
+    // How much of the line card has a datasheet (parts, not files).
+    await expect(page.locator('.datasheet-coverage')).toHaveText('Parts with a datasheet: 5 of 11 (45%)');
     // No link in the status file: no button.
     await expect(page.getByRole('link', { name: 'Open the Google Sheet' })).toHaveCount(0);
   });

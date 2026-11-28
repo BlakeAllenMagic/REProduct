@@ -118,7 +118,10 @@ class SettingsScreen {
     const totalBytes = [...unique.values()].reduce((sum, i) => sum + (i.bytes ?? 0), 0);
     const allSaved = savedItems.length === unique.size;
     const lastSynced = getLastSynced();
-    const noDatasheet = this.ctx.linecard.parts.length - all.length;
+    // Parts, not files: some parts share one datasheet.
+    const parts = this.ctx.linecard.parts;
+    const withDatasheet = parts.filter((p) => p.datasheet?.sha256).length;
+    const percent = parts.length ? Math.round((withDatasheet / parts.length) * 100) : 0;
 
     this.sections.datasheets.replaceChildren(
       el('h2', { id: 'h-datasheets' }, 'Datasheets on this device'),
@@ -130,11 +133,21 @@ class SettingsScreen {
       ),
       el(
         'p',
+        { class: 'datasheet-coverage' },
+        'Parts with a datasheet: ',
+        el(
+          'span',
+          { class: 'nowrap' },
+          el('strong', {}, `${withDatasheet.toLocaleString()} of ${parts.length.toLocaleString()}`),
+          ` (${percent}%)`,
+        ),
+      ),
+      el(
+        'p',
         { class: 'muted' },
         lastSynced
           ? `Last synced ${lastSynced.toLocaleString()}.`
           : 'Not fully synced yet on this device.',
-        noDatasheet ? ` ${noDatasheet} parts have no datasheet in the app yet.` : '',
       ),
       button(unique.size === 0 ? 'No datasheets to download' : allSaved ? 'All datasheets saved' : 'Download all', () => downloadParts(this.ctx.linecard.parts), {
         primary: true,

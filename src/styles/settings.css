@@ -46,6 +46,15 @@
   color: var(--text-muted);
 }
 
+.datasheet-coverage {
+  margin: 4px 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.datasheet-coverage .nowrap {
+  white-space: nowrap;
+}
+
 .card > .btn-primary {
   margin: 12px 0 4px;
   min-width: 200px;
