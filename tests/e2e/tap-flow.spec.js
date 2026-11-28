@@ -301,6 +301,11 @@ test('By Product Type: chips filter the grid by group, and the choice is remembe
   const type = (name) => page.locator('.product-type-grid').getByRole('link', { name: new RegExp(name) });
   await expect(chip('All')).toHaveAttribute('aria-pressed', 'true');
   await expect(type('Filters')).toBeVisible();
+  // A to Z within each group.
+  for (const list of await page.locator('.product-type-grid').all()) {
+    const names = await list.locator('.product-type-name').allTextContents();
+    expect(names).toEqual([...names].sort((a, b) => a.localeCompare(b, undefined, { sensitivity: 'base', numeric: true })));
+  }
   await expect(type('Mixers')).toBeVisible();
 
   await press(page, chip('Power'));

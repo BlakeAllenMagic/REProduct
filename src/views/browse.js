@@ -131,10 +131,13 @@ function chipFilter(blocks, key) {
 }
 
 /** Buttons with a name and a part count; a type without parts isn't a link. */
+/** Product types A to Z (within each group or manufacturer). */
+const byName = (a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: 'base', numeric: true });
+
 function grid(items) {
   const list = document.createElement('ul');
   list.className = 'product-type-grid';
-  for (const { name, count, href } of items) {
+  for (const { name, count, href } of [...items].sort(byName)) {
     const li = document.createElement('li');
     const label = document.createElement('span');
     label.className = 'product-type-name';
