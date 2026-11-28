@@ -125,20 +125,32 @@ test('table text size: A+ / A−, remembered, rows stay tappable', async ({ page
   await expect(value).toHaveText('100%');
 });
 
-test('phone width: table rows may shrink to 32 pt; iPad width keeps 44 pt', async ({ page }) => {
-  const rowHeightAt60 = async (width) => {
-    await page.setViewportSize({ width, height: 800 });
-    await page.goto('#/category/filter');
-    for (let i = 0; i < 4; i++) await page.getByRole('button', { name: 'Smaller table text' }).click();
-    await expect(page.getByRole('button', { name: 'Reset table text size' })).toHaveText('60%');
-    const height = (await page.locator('.part-row').first().boundingBox()).height;
-    await page.getByRole('button', { name: 'Reset table text size' }).click();
-    return height;
-  };
-  const phone = await rowHeightAt60(390);
-  expect(phone).toBeGreaterThanOrEqual(32);
-  expect(phone).toBeLessThan(44);
-  expect(await rowHeightAt60(820)).toBeGreaterThanOrEqual(44);
+test('phone width: its own text scale (the bigger screens\' 60% is its 100%); rows may shrink to 32 pt, iPad keeps 44 pt', async ({ page }) => {
+  const value = page.getByRole('button', { name: 'Reset table text size' });
+  const cell = page.locator('.part-row').first().locator('td').nth(1);
+  const fontSize = async () => parseFloat(await cell.evaluate((td) => getComputedStyle(td).fontSize));
+
+  // Phone: 100% is 9.6 px text; 70% to 130% around it.
+  await page.setViewportSize({ width: 390, height: 800 });
+  await page.goto('#/category/filter');
+  await expect(value).toHaveText('100%');
+  expect(await fontSize()).toBeCloseTo(9.6, 0);
+  const phoneRow = (await page.locator('.part-row').first().boundingBox()).height;
+  expect(phoneRow).toBeGreaterThanOrEqual(32);
+  expect(phoneRow).toBeLessThan(44);
+  for (let i = 0; i < 3; i++) await page.getByRole('button', { name: 'Smaller table text' }).click();
+  await expect(value).toHaveText('70%');
+  await expect(page.getByRole('button', { name: 'Smaller table text' })).toBeDisabled();
+  for (let i = 0; i < 6; i++) await page.getByRole('button', { name: 'Bigger table text' }).click();
+  await expect(value).toHaveText('130%');
+  await expect(page.getByRole('button', { name: 'Bigger table text' })).toBeDisabled();
+  await value.click();
+  await expect(value).toHaveText('100%');
+
+  // iPad width: the same text (saved as one size) reads 60% there, rows 44 pt.
+  await page.setViewportSize({ width: 820, height: 800 });
+  await expect(value).toHaveText('60%');
+  expect((await page.locator('.part-row').first().boundingBox()).height).toBeGreaterThanOrEqual(44);
 });
 
 test('top bar on a phone: shorter, and nothing overlaps or gets cut off', async ({ page }) => {
@@ -447,9 +459,12 @@ test('pinching a table does nothing: A− / A+ are the only way to resize it', a
 });
 
 test('table: count, Filter, A− / A+ and the header row stay at the top, the download button at the bottom', async ({ page }) => {
-  await page.setViewportSize({ width: 390, height: 360 }); // short, so the table scrolls
+  await page.setViewportSize({ width: 390, height: 320 }); // short, so the table scrolls
   await page.goto('#/category/filter');
   await expect(page.locator('.part-row').first()).toBeVisible();
+  // Biggest phone text, so the short sample table is taller than the screen.
+  for (let i = 0; i < 3; i++) await page.getByRole('button', { name: 'Bigger table text' }).click();
+  await expect(page.getByRole('button', { name: 'Reset table text size' })).toHaveText('130%');
   // Under the top bar and the banners (Safari's install hint), not hidden behind them.
   const belowBars = () =>
     page.evaluate(() => {
@@ -480,7 +495,7 @@ test('table: count, Filter, A− / A+ and the header row stay at the top, the do
   const download = page.locator('.table-footer .btn');
   await expect(download).toBeInViewport();
   const footer = await page.locator('.table-footer').boundingBox();
-  expect(Math.round(footer.y + footer.height)).toBeLessThanOrEqual(360 + 1);
+  expect(Math.round(footer.y + footer.height)).toBeLessThanOrEqual(320 + 1);
 });
 
 test('table: the header row stays put on an iPad too, and a short table keeps the button at the bottom', async ({ page }) => {

@@ -15,7 +15,7 @@ import { button, el } from '../ui/dom.js';
 import { createFilterPanel } from '../ui/filter-panel.js';
 import { showError } from '../ui/errors.js';
 import { isPageZoomed, watchPageZoom } from '../ui/page-zoom.js';
-import { applyTextSize, readTextSize, setTextSize, TEXT_SIZE } from '../ui/text-size.js';
+import { applyTextSize, PHONE_QUERY, readTextSize, setTextSize, sizeLabel, textSizeProfile } from '../ui/text-size.js';
 
 // Sort order per category, kept while the app is open, so opening a
 // datasheet and coming back keeps the table as it was.
@@ -177,6 +177,7 @@ export function renderPartsTable(container, ctx, route) {
       stopWatchingStars();
       detachPinch();
       stopWatchingZoom();
+      sizer.destroy();
       for (const type of ['saved', 'finished', 'progress']) downloads.removeEventListener(type, update);
     },
   };
@@ -184,27 +185,40 @@ export function renderPartsTable(container, ctx, route) {
 
 /** A− / 100% / A+ buttons: the only way to change the table text size. */
 function textSizeControls() {
-  let size = readTextSize();
+  let profile = textSizeProfile();
+  let size = readTextSize(undefined, profile);
   applyTextSize(size);
-  const value = button('', () => commit(TEXT_SIZE.default), {
+  const value = button('', () => commit(profile.default), {
     class: 'btn text-size-value',
     'aria-label': 'Reset table text size',
   });
-  const smaller = button('A−', () => commit(size - TEXT_SIZE.step), { 'aria-label': 'Smaller table text' });
-  const bigger = button('A+', () => commit(size + TEXT_SIZE.step), { 'aria-label': 'Bigger table text' });
+  const smaller = button('A−', () => commit(size - profile.step), { 'aria-label': 'Smaller table text' });
+  const bigger = button('A+', () => commit(size + profile.step), { 'aria-label': 'Bigger table text' });
   const show = () => {
-    value.textContent = `${Math.round(size * 100)}%`;
-    smaller.disabled = size <= TEXT_SIZE.min;
-    bigger.disabled = size >= TEXT_SIZE.max;
+    value.textContent = sizeLabel(size, profile);
+    smaller.disabled = size <= profile.min + 1e-9;
+    bigger.disabled = size >= profile.max - 1e-9;
   };
   const commit = (next) => {
-    size = setTextSize(next);
+    size = setTextSize(next, undefined, profile);
     show();
   };
   show();
 
+  // Phone <-> bigger screen (a window resized on a Mac): switch scales and
+  // reread the saved size within the new limits.
+  const media = globalThis.matchMedia?.(PHONE_QUERY);
+  const onChange = () => {
+    profile = textSizeProfile();
+    size = readTextSize(undefined, profile);
+    applyTextSize(size);
+    show();
+  };
+  media?.addEventListener('change', onChange);
+
   return {
     element: el('div', { class: 'text-size', role: 'group', 'aria-label': 'Table text size' }, smaller, value, bigger),
+    destroy: () => media?.removeEventListener('change', onChange),
   };
 }
 
