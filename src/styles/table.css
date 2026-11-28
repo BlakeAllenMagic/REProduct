@@ -1,7 +1,6 @@
 /* Parts table. */
 
 .table-count {
-  max-width: 1400px;
   margin: 0 auto 8px;
   color: var(--text-muted);
 }
@@ -12,7 +11,6 @@
    scrolling to the page). */
 .table-scroll {
   width: 100%;
-  max-width: 1400px;
   margin: 0 auto;
   overflow: auto;
   overscroll-behavior: contain;
@@ -199,7 +197,6 @@
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
   gap: 12px 24px;
-  max-width: 1400px;
   margin: 0 auto 12px;
   padding: 14px 16px;
   background: var(--surface);
@@ -273,7 +270,6 @@
 
 /* "pSemi only. Show all manufacturers (83)" */
 .table-scope {
-  max-width: 1400px;
   margin: 0 auto 8px;
   color: var(--text-muted);
 }
@@ -292,7 +288,6 @@
 }
 
 .filter-empty {
-  max-width: 1400px;
   margin: 0 auto 12px;
   color: var(--text-muted);
 }
