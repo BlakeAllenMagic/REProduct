@@ -685,6 +685,16 @@ test('intro: the animated logo shows when the app opens, then leaves on its own 
   await intro.click();
   await expect(intro).toHaveCount(0, { timeout: 1000 });
 });
+test('intro: a late start still plays to the end (the 5 s safety net is cancelled)', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('linecard.intro', 'show'));
+  await page.goto('#/');
+  const intro = page.locator('#intro');
+  await expect(intro.locator('svg.intro-logo')).toBeVisible();
+  // Once the code runs, only the code removes the intro.
+  expect(await intro.evaluate((el) => getComputedStyle(el).animationName)).toBe('none');
+  await expect(intro).toHaveCount(0, { timeout: 5000 });
+});
+
 
 test('part page: key specs as chips above the datasheet; a tap opens the full list', async ({ page }) => {
   await page.goto('#/settings');

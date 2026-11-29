@@ -13,6 +13,7 @@ import logoSvg from '../brand/logo-animated.svg?raw';
 const PLAY_MS = 2500; // the animation is done by about 2.1 s
 const QUICK_MS = 900; // Reduce Motion: just show the logo briefly
 const FADE_MS = 350;
+const LATE_MS = 4000; // later than this after the page started loading: skip
 
 export function playIntro() {
   const box = document.getElementById('intro');
@@ -21,6 +22,15 @@ export function playIntro() {
     box.remove();
     return;
   }
+  // The CSS safety net hides the intro 5 s after the page starts loading.
+  // On a slow connection this code can arrive late: if most of that time is
+  // gone, skip the intro (the app is about to show anyway); otherwise cancel
+  // the safety net so the animation always plays to the end.
+  if (performance.now() > LATE_MS) {
+    box.remove();
+    return;
+  }
+  box.style.animation = 'none';
   const plate = document.createElement('div');
   plate.className = 'intro-plate';
   plate.innerHTML = logoSvg; // our own file, shipped with the app
@@ -30,6 +40,7 @@ export function playIntro() {
   const leave = () => {
     if (done) return;
     done = true;
+    box.style.animation = ''; // let .is-leaving's fade run
     box.classList.add('is-leaving');
     setTimeout(() => box.remove(), FADE_MS);
   };
