@@ -39,6 +39,7 @@ categories:
       - { key: voltage, label: "Supply (V)", type: text }
       - { key: current, label: "Current (mA)", type: text }
       - { key: case, label: "Case", type: text }
+      - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
   - id: attenuator
@@ -228,6 +229,8 @@ categories:
       - { key: rf_lo_max_ghz, label: "RF/LO Max", unit: "GHz", type: number }
       - { key: if_min_ghz, label: "IF Min", unit: "GHz", type: number }
       - { key: if_max_ghz, label: "IF Max", unit: "GHz", type: number }
+      - { key: conv_gain_db, label: "Conv Gain", unit: "dB", type: number, sort: desc }
+      - { key: nf_db, label: "NF", unit: "dB", type: number, sort: asc }
       - { key: conv_loss_db, label: "Conv Loss", unit: "dB", type: number, sort: asc }
       - { key: iip3_dbm, label: "IIP3", unit: "dBm", type: number, sort: desc }
       - { key: lo_drive_dbm, label: "LO Drive", unit: "dBm", type: number }
@@ -271,6 +274,8 @@ categories:
       - { key: pn_10k_dbc_hz, label: "PN @ 10 kHz", unit: "dBc/Hz", type: number, sort: asc }
       - { key: pn_100k_dbc_hz, label: "PN @ 100 kHz", unit: "dBc/Hz", type: number, sort: asc }
       - { key: pn_1m_dbc_hz, label: "PN @ 1 MHz", unit: "dBc/Hz", type: number, sort: asc }
+      - { key: tuning_bw_ghz, label: "Tuning BW", unit: "GHz", type: number, sort: desc }
+      - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
   - id: power_divider
@@ -786,8 +791,26 @@ categories:
       - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
       - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
       - { key: tx_gain_db, label: "TX Gain", unit: "dB", type: number, sort: desc }
+      - { key: rx_gain_db, label: "RX Gain", unit: "dB", type: number, sort: desc }
+      - { key: tx_pout_dbm, label: "TX Pout", unit: "dBm", type: number, sort: desc }
       - { key: rx_nf_db, label: "RX NF", unit: "dB", type: number, sort: asc }
       - { key: bypass_loss_db, label: "Bypass Loss", unit: "dB", type: number, sort: asc }
       - { key: case, label: "Case", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
+
+  - id: rf_transistor
+    name: "RF Transistors"
+    group: RF
+    blocks: [tx_pa]
+    specs:
+      - { key: family, label: "Family", type: text }
+      - { key: package, label: "Package", type: text }
+      - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
+      - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
+      - { key: power_w, label: "Power", unit: "W", type: number, sort: desc }
+      - { key: gain_db, label: "Gain", unit: "dB", type: number, sort: desc }
+      - { key: pae_pct, label: "PAE", unit: "%", type: number, sort: desc }
+      - { key: nf_db, label: "NF", unit: "dB", type: number, sort: asc }
+      - { key: bias_v, label: "Bias", type: text }
+      - { key: notes, label: "Notes", type: text }
