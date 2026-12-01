@@ -23,6 +23,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import math
 import os
 import re
 import sys
@@ -424,6 +425,7 @@ def _build_part(
 
     if not ok:
         return None
+    fill_power_pairs(values, specs, where, report)
     return {
         "id": make_part_id(cells["manufacturer"], cells["mpn"]),
         "category": category_id,
@@ -434,6 +436,36 @@ def _build_part(
         "productUrl": product_url or None,
         "datasheet": {"sourceUrl": url or None},
     }
+
+
+# The same power given in dBm and in watts (Amplifiers: Psat). Whichever one a
+# part has, the build fills in the other, so both columns are always complete,
+# including for parts added to the Sheet later. When the Sheet has both and
+# they disagree, it's a warning (shown under Settings > Parts sheet), not a
+# guess at which one is right.
+POWER_PAIRS: list[tuple[str, str]] = [("psat_dbm", "psat_w")]
+POWER_TOLERANCE_DB = 0.2
+
+
+def _tidy(value: float) -> float | int:
+    return int(value) if float(value).is_integer() else value
+
+
+def fill_power_pairs(values: dict[str, Any], specs: dict[str, Any], where: str, report: Report) -> None:
+    for dbm_key, w_key in POWER_PAIRS:
+        if dbm_key not in specs or w_key not in specs:
+            continue
+        dbm, w = values.get(dbm_key), values.get(w_key)
+        if dbm is not None and w is None:
+            values[w_key] = _tidy(float(f"{10 ** (dbm / 10) / 1000:.3g}"))
+        elif w is not None and dbm is None:
+            if w > 0:
+                values[dbm_key] = _tidy(round(10 * math.log10(w * 1000), 1))
+            else:
+                report.warn(where, f"{w_key}: {w} W can't be given in dBm")
+        elif dbm is not None and w is not None:
+            if w <= 0 or abs(10 * math.log10(w * 1000) - dbm) > POWER_TOLERANCE_DB:
+                report.warn(where, f"{dbm_key} {dbm} dBm and {w_key} {w} W don't match")
 
 
 # ---------------------------------------------------------------------------

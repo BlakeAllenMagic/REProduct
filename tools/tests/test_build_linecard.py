@@ -391,3 +391,47 @@ class DiagramBlocksTest(unittest.TestCase):
         mapped = {b for c in cats for b in c.get("blocks", [])}
         self.assertEqual(sorted(mapped - set(drawn)), [], "blocks in categories.yaml with no drawing")
         self.assertEqual(sorted(set(drawn) - mapped - self.UNMAPPED_OK), [], "drawn blocks with no product type")
+
+
+class PowerPairTests(unittest.TestCase):
+    """Psat in dBm and in W: whichever a part has, the build fills in the other."""
+
+    SPECS = {"psat_dbm": {}, "psat_w": {}}
+
+    def fill(self, values: dict) -> tuple[dict, list[str]]:
+        report = build_linecard.Report()
+        build_linecard.fill_power_pairs(values, self.SPECS, "amplifier.csv:2", report)
+        return values, report.warnings
+
+    def test_watts_from_dbm(self) -> None:
+        self.assertEqual(self.fill({"psat_dbm": 31})[0]["psat_w"], 1.26)
+        self.assertEqual(self.fill({"psat_dbm": 47})[0]["psat_w"], 50.1)
+        self.assertEqual(self.fill({"psat_dbm": 70})[0]["psat_w"], 10000)
+
+    def test_dbm_from_watts(self) -> None:
+        self.assertEqual(self.fill({"psat_w": 50})[0]["psat_dbm"], 47)
+        self.assertEqual(self.fill({"psat_w": 0.025})[0]["psat_dbm"], 14)
+        self.assertEqual(self.fill({"psat_w": 150})[0]["psat_dbm"], 51.8)
+
+    def test_neither_stays_empty(self) -> None:
+        self.assertEqual(self.fill({"gain_db": 20}), ({"gain_db": 20}, []))
+
+    def test_disagreeing_values_are_a_warning_and_kept(self) -> None:
+        values, warnings = self.fill({"psat_dbm": 40, "psat_w": 50})
+        self.assertEqual(values, {"psat_dbm": 40, "psat_w": 50})
+        self.assertIn("don't match", warnings[0])
+        self.assertEqual(self.fill({"psat_dbm": 47, "psat_w": 50})[1], [])  # 46.99 dBm: close enough
+
+    def test_category_without_both_columns_is_left_alone(self) -> None:
+        report = build_linecard.Report()
+        values = {"psat_dbm": 30}
+        build_linecard.fill_power_pairs(values, {"psat_dbm": {}}, "x", report)
+        self.assertEqual(values, {"psat_dbm": 30})
+
+    def test_every_real_amplifier_has_both_or_neither(self) -> None:
+        linecard, report = build_linecard.build(REPO / "data", VERSION)
+        self.assertIsNotNone(linecard, report.errors)
+        amps = [p["specs"] for p in linecard["parts"] if p["category"] == "amplifier"]
+        self.assertTrue(any("psat_w" in s for s in amps))
+        for s in amps:
+            self.assertEqual("psat_dbm" in s, "psat_w" in s, s)

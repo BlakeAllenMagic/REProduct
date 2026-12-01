@@ -35,6 +35,7 @@ categories:
       - { key: nf_db, label: "NF", unit: "dB", type: number, sort: asc }
       - { key: op1db_dbm, label: "OP1dB", unit: "dBm", type: number, sort: desc }
       - { key: psat_dbm, label: "Psat", unit: "dBm", type: number, sort: desc }
+      - { key: psat_w, label: "Psat", unit: "W", type: number, sort: desc }
       - { key: oip3_dbm, label: "OIP3", unit: "dBm", type: number, sort: desc }
       - { key: voltage, label: "Supply (V)", type: text }
       - { key: current, label: "Current (mA)", type: text }
@@ -813,4 +814,19 @@ categories:
       - { key: pae_pct, label: "PAE", unit: "%", type: number, sort: desc }
       - { key: nf_db, label: "NF", unit: "dB", type: number, sort: asc }
       - { key: bias_v, label: "Bias", type: text }
+      - { key: notes, label: "Notes", type: text }
+
+  # Solid-state microwave generators (eliteRF): no place in the RF chain.
+  - id: microwave_generator
+    name: "Microwave Generators"
+    group: RF
+    blocks: []
+    specs:
+      - { key: family, label: "Family", type: text }
+      - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
+      - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
+      - { key: power_w, label: "Power", unit: "W", type: number, sort: desc }
+      - { key: efficiency_pct, label: "Efficiency", unit: "%", type: number, sort: desc }
+      - { key: mode, label: "Mode", type: text }
+      - { key: supply, label: "Supply", type: text }
       - { key: notes, label: "Notes", type: text }
