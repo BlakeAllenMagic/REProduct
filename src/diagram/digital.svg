@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 276" class="diagram-svg" style="--diagram-w: 0.68" role="group" aria-label="Digital block diagram">
+  <!--
+    Digital block diagram. Each tappable block is a g element with a
+    data-block attribute (its block id).
+    Which category a block opens is decided by categories.yaml (blocks list),
+    never here. Part-count badges, disabled states and accessibility
+    attributes are added by src/views/diagram.js.
+    Layout: 7 columns at x = 72 + 128*col, rows at y = 56 + 128*row, blocks 92 x 72.
+  -->
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" class="diagram-arrowhead" />
+    </marker>
+  </defs>
+
+  <text x="20" y="36" class="diagram-title">Digital</text>
+  <g class="diagram-host"><rect x="328" y="56" width="92" height="72" rx="10" /><text x="374" y="88" class="block-label">FPGA</text><text x="374" y="106" class="block-label">/ DSP</text></g>
+  <g class="diagram-wires">
+    <path d="M20 92 H70" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+    <path d="M166 92 H198" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+    <path d="M294 92 H326" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+    <path d="M422 92 H454" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+    <path d="M550 92 H600" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+    <path d="M118 184 V130" marker-end="url(#arrow)" />
+  </g>
+  <text x="20" y="78" class="diagram-note" text-anchor="start">RF</text>
+  <text x="606" y="97" class="diagram-note" text-anchor="start">Host</text>
+  <text x="176" y="225" class="diagram-note" text-anchor="start">Sample clock</text>
+
+  <g data-block="dg_converter" class="block">
+    <rect x="72" y="56" width="92" height="72" rx="10" class="block-bg" />
+    <path class="block-symbol" d="M98 68 H138 V98 H98 Z M98 98 L138 68" />
+    <path class="block-symbol" d="M101 77 q3 -6 6 0 t6 0 M121 94 h4 v-4 h4 v-4 h4" />
+    <text x="118" y="119" class="block-label">ADC / DAC</text>
+  </g>
+  <g data-block="dg_dmux" class="block">
+    <rect x="200" y="56" width="92" height="72" rx="10" class="block-bg" />
+    <path class="block-symbol" d="M226 83 H236 M236 69 V97 L252 91 V75 Z M252 78 H264 M252 83 H264 M252 88 H264" />
+    <text x="246" y="119" class="block-label">DMUX</text>
+  </g>
+  <g data-block="dg_fiber" class="block">
+    <rect x="456" y="56" width="92" height="72" rx="10" class="block-bg" />
+    <path class="block-symbol" d="M482 83 H522 M482 89 H522 M490 73 l6 6 M498 73 l6 6 M506 73 l6 6" />
+    <text x="502" y="119" class="block-label">Fiber Optic</text>
+  </g>
+  <g data-block="dg_clock" class="block">
+    <rect x="72" y="184" width="92" height="72" rx="10" class="block-bg" />
+    <circle class="block-symbol" cx="118" cy="211" r="14" />
+    <path class="block-symbol" d="M109 211 q4.5 -9 9 0 t9 0" />
+    <text x="118" y="247" class="block-label">Clock</text>
+  </g>
+</svg>

@@ -28,37 +28,97 @@ test('diagram shows part counts and disables empty blocks', async ({ page }) => 
   await expect(badge('lna')).toHaveText('4');
   await expect(badge('mixer')).toHaveText('3');
   await expect(badge('rf_filter')).toHaveText('4');
-  await expect(badge('if_filter')).toHaveText('4');
-  // Fixture categories only map lna, mixer and the filters; every other receiver block is empty.
-  for (const block of ['lo_osc', 'lo_pll', 'lo_prescaler', 'lo_mult', 'rx_limiter', 'rx_atten', 'if_amp', 'adc']) {
+  await expect(badge('tx_mixer')).toHaveText('3'); // transmit is on the same RF drawing
+  // Fixture categories only map lna, mixer and the filters; every other RF block is empty.
+  for (const block of ['lo_synth', 'lo_split', 'fe_switch', 'rx_limiter', 'rx_atten', 'if_amp', 'rf_converter', 'tx_pa', 'tx_isolator', 'tx_coupler']) {
     await expect(page.locator(`[data-block="${block}"]`)).toHaveClass(/is-disabled/);
     await expect(badge(block)).toHaveCount(0);
   }
 });
 
-test('Receiver/Transmitter tabs: switch, open a TX block, come back to the same tab', async ({ page }) => {
+test('RF / Digital / Power tabs: switch, open a block, come back to the same tab', async ({ page }) => {
   await page.goto('#/');
   const tab = (name) => page.getByRole('tab', { name });
-  await expect(tab('Receiver')).toHaveAttribute('aria-selected', 'true');
-  await expect(page.locator('[data-block="tx_mixer"]')).toHaveCount(0);
+  await expect(page.getByRole('tablist', { name: 'Diagram' }).getByRole('tab')).toHaveText(['RF', 'Digital', 'Power']);
+  await expect(tab('RF')).toHaveAttribute('aria-selected', 'true');
 
-  await press(page, tab('Transmitter'));
-  await expect(page).toHaveURL(/#\/transmitter$/);
-  await expect(tab('Transmitter')).toHaveAttribute('aria-selected', 'true');
-  await expect(page.locator('[data-block="tx_mixer"] .block-badge text')).toHaveText('3');
-  await expect(page.locator('[data-block="dac"]')).toHaveClass(/is-disabled/);
-  const box = await tab('Transmitter').boundingBox();
+  await press(page, tab('Digital'));
+  await expect(page).toHaveURL(/#\/digital$/);
+  await expect(tab('Digital')).toHaveAttribute('aria-selected', 'true');
+  // The fixture has no digital parts: every Digital block is greyed out.
+  for (const block of ['dg_converter', 'dg_dmux', 'dg_fiber', 'dg_clock']) {
+    await expect(page.locator(`[data-block="${block}"]`)).toHaveClass(/is-disabled/);
+  }
+  await expect(page.locator('.diagram-host')).toContainText('FPGA'); // drawn, not a block
+  const box = await tab('Digital').boundingBox();
   expect(box.height).toBeGreaterThanOrEqual(44);
+  await page.reload();
+  await expect(tab('Digital')).toHaveAttribute('aria-selected', 'true');
 
+  await press(page, tab('RF'));
   await press(page, page.locator('[data-block="tx_mixer"]'));
   await expect(page).toHaveURL(/#\/category\/mixer$/);
   await press(page, page.locator('#back')); // "‹ Diagram" goes to #/, which shows the last tab
-  await expect(tab('Transmitter')).toHaveAttribute('aria-selected', 'true');
-  await page.reload();
-  await expect(tab('Transmitter')).toHaveAttribute('aria-selected', 'true');
-
-  await press(page, tab('Receiver'));
+  await expect(tab('RF')).toHaveAttribute('aria-selected', 'true');
   await expect(page.locator('[data-block="lna"]')).toBeVisible();
+});
+
+test('old Receiver / Transmitter links and a remembered old tab open RF', async ({ page }) => {
+  const tab = (name) => page.getByRole('tab', { name });
+  for (const hash of ['#/receiver', '#/transmitter']) {
+    await page.goto(hash);
+    await expect(tab('RF')).toHaveAttribute('aria-selected', 'true');
+    await expect(page.locator('[data-block="lna"]')).toBeVisible();
+  }
+  await page.evaluate(() => localStorage.setItem('linecard.diagram', 'transmitter'));
+  await page.goto('#/');
+  await expect(tab('RF')).toHaveAttribute('aria-selected', 'true');
+});
+
+test('a block with several product types: total badge, then a chooser that opens the right table', async ({ page }) => {
+  // The fixture maps one type per block; here "Limiter / Bias Tee" stands for
+  // Low Noise Amplifiers and Mixers, and "Switch / Diplexer" for LNAs only.
+  await page.route('**/linecard.json', async (route) => {
+    const card = await (await route.fetch()).json();
+    for (const c of card.categories) {
+      if (c.id === 'lna') c.blocks.push('rx_limiter', 'fe_switch');
+      if (c.id === 'mixer') c.blocks.push('rx_limiter');
+    }
+    await route.fulfill({ json: card });
+  });
+  await page.goto('#/rf');
+  const shared = page.locator('[data-block="rx_limiter"]');
+  await expect(shared.locator('.block-badge text')).toHaveText('7'); // 4 LNAs + 3 mixers
+  await expect(shared).toHaveAttribute('aria-label', /Limiter \/ Bias Tee: 4 Low Noise Amplifiers, 3 Mixers/);
+
+  const chooser = page.getByRole('dialog');
+  await press(page, shared);
+  await expect(chooser).toBeVisible();
+  await expect(chooser.locator('.block-chooser-title')).toHaveText('Limiter / Bias Tee');
+  await expect(chooser.locator('.block-chooser-name')).toHaveText(['Low Noise Amplifiers', 'Mixers']);
+  await expect(chooser.locator('.block-chooser-count')).toHaveText(['4', '3']);
+  const option = (await chooser.locator('.block-chooser-option').first().boundingBox()).height;
+  expect(option).toBeGreaterThanOrEqual(44);
+
+  // Cancel, and Escape, close it without going anywhere.
+  await press(page, chooser.getByRole('button', { name: 'Cancel' }));
+  await expect(chooser).toHaveCount(0);
+  await press(page, shared);
+  await page.keyboard.press('Escape');
+  await expect(chooser).toHaveCount(0);
+  await expect(page).toHaveURL(/#\/rf$/);
+
+  // Choosing one opens its table, and the chooser is gone.
+  await press(page, shared);
+  await press(page, chooser.getByRole('link', { name: /Mixers/ }));
+  await expect(page).toHaveURL(/#\/category\/mixer$/);
+  await expect(page.locator('.part-row')).toHaveCount(3);
+  await expect(page.locator('dialog')).toHaveCount(0);
+
+  // Only one of its types has parts: no chooser, straight to the table.
+  await page.goto('#/rf');
+  await press(page, page.locator('[data-block="fe_switch"]'));
+  await expect(page).toHaveURL(/#\/category\/lna$/);
 });
 
 test('"By Product Type" lists every category with its count', async ({ page }) => {
@@ -181,11 +241,11 @@ test('top bar on a phone: shorter, and nothing overlaps or gets cut off', async 
   expect(await check(1024, '#/category/lna')).toBeGreaterThanOrEqual(56); // iPad: unchanged
 });
 
-test('Receiver/Transmitter tabs: 32 pt on a phone, 44 pt on an iPad', async ({ page }) => {
+test('RF / Digital / Power tabs: 32 pt on a phone, 44 pt on an iPad', async ({ page }) => {
   const tabHeight = async (width, height) => {
     await page.setViewportSize({ width, height });
     await page.goto('#/');
-    return (await page.getByRole('tab', { name: 'Transmitter' }).boundingBox()).height;
+    return (await page.getByRole('tab', { name: 'Digital' }).boundingBox()).height;
   };
   const phone = await tabHeight(390, 844);
   expect(phone).toBeGreaterThanOrEqual(32);
@@ -201,8 +261,8 @@ test('the diagram fits the screen: no scrolling to see it all, and its blocks st
       const box = card.getBoundingClientRect();
       return card.scrollWidth <= card.clientWidth + 1 && box.bottom <= window.innerHeight + 1;
     });
-  // Phone (portrait), iPad landscape, and a phone held sideways (the tallest drawing).
-  for (const [width, height, diagram] of [[390, 844, 'receiver'], [1180, 820, 'transmitter'], [844, 390, 'transmitter']]) {
+  // Phone (portrait), iPad landscape and portrait, and a phone held sideways.
+  for (const [width, height, diagram] of [[390, 844, 'rf'], [1180, 820, 'rf'], [820, 1180, 'digital'], [844, 390, 'rf'], [844, 390, 'digital']]) {
     await page.setViewportSize({ width, height });
     await page.goto(`#/${diagram}`);
     await expect(page.locator('[data-block]').first()).toBeVisible();
@@ -211,7 +271,7 @@ test('the diagram fits the screen: no scrolling to see it all, and its blocks st
   }
   // Small on a phone, but a tap still opens the table (pinch to enlarge first if needed).
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto('#/receiver');
+  await page.goto('#/rf');
   await page.locator('[data-block="mixer"]').click();
   await expect(page).toHaveURL(/#\/category\/mixer$/);
 });
@@ -308,7 +368,7 @@ test('By Product Type: chips filter the grid by group, and the choice is remembe
     for (const c of card.categories) c.group = c.id === 'filter' ? 'Power' : 'RF';
     await route.fulfill({ json: card });
   });
-  await page.goto('#/receiver');
+  await page.goto('#/rf');
   const chip = (name) => page.locator('.product-group-filter').getByRole('button', { name, exact: true });
   const type = (name) => page.locator('.product-type-grid').getByRole('link', { name: new RegExp(name) });
   await expect(chip('All')).toHaveAttribute('aria-pressed', 'true');
@@ -400,7 +460,7 @@ test('phone, crowded bar (Email link + Send datasheet): the part number gets its
 test('pinching the diagram zooms the drawing in its card; the page and top bar stay put', async ({ page, browserName, context }) => {
   test.skip(browserName !== 'chromium', 'multi-touch simulation is Chromium-only');
   await page.setViewportSize({ width: 820, height: 1180 });
-  await page.goto('#/receiver');
+  await page.goto('#/rf');
   const svg = page.locator('.diagram-svg');
   const reset = page.getByRole('button', { name: 'Reset zoom' });
   await expect(reset).toBeHidden();
@@ -668,7 +728,7 @@ test('two-finger pinch zooms the datasheet', async ({ page, browserName, context
 test('intro: the animated logo shows when the app opens, then leaves on its own or on a tap', async ({ page }) => {
   // Automated tests normally skip the intro; this one asks for it.
   await page.addInitScript(() => localStorage.setItem('linecard.intro', 'show'));
-  await page.goto('#/receiver');
+  await page.goto('#/rf');
   const intro = page.locator('#intro');
   await expect(intro.locator('svg.intro-logo')).toBeVisible();
   for (const part of ['lg-frame', 'lg-dish', 'lg-two', 'lg-wave-outer', 'lg-m', 'lg-i']) {
@@ -679,7 +739,7 @@ test('intro: the animated logo shows when the app opens, then leaves on its own 
   await expect(page).toHaveURL(/#\/category\/lna$/);
 
   // A tap skips it.
-  await page.goto('#/receiver');
+  await page.goto('#/rf');
   await page.reload();
   await expect(intro.locator('svg.intro-logo')).toBeVisible();
   await intro.click();
@@ -726,7 +786,7 @@ test('screen transitions: forward into a table, back out of it (Reduce Motion of
       };
     }
   });
-  await page.goto('#/receiver');
+  await page.goto('#/rf');
   test.skip(!(await page.evaluate(() => typeof document.startViewTransition === 'function')), 'no View Transitions here');
   await press(page, page.locator('[data-block="lna"]'));
   await expect(page).toHaveURL(/#\/category\/lna$/);

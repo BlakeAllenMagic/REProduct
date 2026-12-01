@@ -1,11 +1,19 @@
-// Hash-based routing: #/  #/shortlist  #/receiver  #/transmitter  #/power  #/category/<id>
+// Hash-based routing: #/  #/shortlist  #/rf  #/digital  #/power  #/category/<id>
 // #/category/<id>/<manufacturer> (one manufacturer's parts)  #/part/<id>
 //
 // Why the hash: the part after # never goes to a server, so a static host
 // needs no rewrite rules, reloads keep your place, and the browser's Back
 // button and Safari's swipe-back gesture work for free.
 
-export const DIAGRAMS = ['receiver', 'transmitter', 'power'];
+export const DIAGRAMS = ['rf', 'digital', 'power'];
+/** Tabs that were merged into RF; their old links (and remembered tab) open RF. */
+const OLD_DIAGRAMS = { receiver: 'rf', transmitter: 'rf' };
+
+/** A diagram's current name, from a current or old one; null if it isn't one. */
+export function diagramName(name) {
+  if (DIAGRAMS.includes(name)) return name;
+  return Object.hasOwn(OLD_DIAGRAMS, name) ? OLD_DIAGRAMS[name] : null;
+}
 
 /** Turn a location hash into a route object. Unknown hashes go home. */
 export function parseHash(hash) {
@@ -14,7 +22,7 @@ export function parseHash(hash) {
   if (kind === 'settings' && !rawId) return { name: 'settings' };
   if (kind === 'shortlist' && !rawId) return { name: 'shortlist' };
   // The home screen with a chosen diagram. Plain #/ shows the last one used.
-  if (DIAGRAMS.includes(kind) && !rawId) return { name: 'home', diagram: kind };
+  if (diagramName(kind) && !rawId) return { name: 'home', diagram: diagramName(kind) };
   // One manufacturer's parts of a category ("By Manufacturer" on the home screen).
   if (kind === 'category' && rawId && rest.length === 1 && rest[0]) {
     return { name: 'category', id: decodeURIComponent(rawId), manufacturer: decodeURIComponent(rest[0]) };

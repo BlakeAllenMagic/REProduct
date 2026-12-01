@@ -124,8 +124,7 @@
       "id": "filter",
       "name": "Filters",
       "blocks": [
-        "rf_filter",
-        "if_filter"
+        "rf_filter"
       ],
       "specs": [
         {
@@ -194,7 +193,8 @@
         "file": "datasheets/6ca5121a9f73429fd633a98634bb3f28fffc785b601c3b2fc499eb0481f741d3.pdf",
         "sha256": "6ca5121a9f73429fd633a98634bb3f28fffc785b601c3b2fc499eb0481f741d3",
         "bytes": 6947,
-        "updated": "2026-10-02"
+        "updated": "2026-10-02",
+        "changed": null
       }
     },
     {
@@ -218,7 +218,8 @@
         "file": null,
         "sha256": null,
         "bytes": null,
-        "updated": null
+        "updated": null,
+        "changed": null
       }
     },
     {
@@ -241,7 +242,8 @@
         "file": null,
         "sha256": null,
         "bytes": null,
-        "updated": null
+        "updated": null,
+        "changed": null
       }
     },
     {
@@ -265,7 +267,8 @@
         "file": "datasheets/1d7b770c450832a132065d5990b52e11224aef12ddb4e30103738c9f8f8bc81c.pdf",
         "sha256": "1d7b770c450832a132065d5990b52e11224aef12ddb4e30103738c9f8f8bc81c",
         "bytes": 3848,
-        "updated": "2026-11-10"
+        "updated": "2026-11-10",
+        "changed": null
       }
     },
     {
@@ -291,7 +294,8 @@
         "file": "datasheets/45a3017a7e57c6e904b1ee3da45b31fed2d8a49b37b4da9b3455a7c80e528650.pdf",
         "sha256": "45a3017a7e57c6e904b1ee3da45b31fed2d8a49b37b4da9b3455a7c80e528650",
         "bytes": 4640,
-        "updated": "2025-06-18"
+        "updated": "2025-06-18",
+        "changed": null
       }
     },
     {
@@ -317,7 +321,8 @@
         "file": null,
         "sha256": null,
         "bytes": null,
-        "updated": null
+        "updated": null,
+        "changed": null
       }
     },
     {
@@ -343,7 +348,8 @@
         "file": null,
         "sha256": null,
         "bytes": null,
-        "updated": null
+        "updated": null,
+        "changed": null
       }
     },
     {
@@ -367,7 +373,8 @@
         "file": "datasheets/1e9ba73555c01a6fe6e1b341eac44990d5bd854042b50608826b101b2f03e7d6.pdf",
         "sha256": "1e9ba73555c01a6fe6e1b341eac44990d5bd854042b50608826b101b2f03e7d6",
         "bytes": 3809,
-        "updated": "2026-11-24"
+        "updated": "2026-11-24",
+        "changed": null
       }
     },
     {
@@ -391,7 +398,8 @@
         "file": null,
         "sha256": null,
         "bytes": null,
-        "updated": null
+        "updated": null,
+        "changed": null
       }
     },
     {
@@ -415,7 +423,8 @@
         "file": "datasheets/482ce1acdb0487bf59e8601da6b67bceef3d66092362507f5b441349b8f99089.pdf",
         "sha256": "482ce1acdb0487bf59e8601da6b67bceef3d66092362507f5b441349b8f99089",
         "bytes": 4640,
-        "updated": "2026-11-12"
+        "updated": "2026-11-12",
+        "changed": null
       }
     },
     {
@@ -439,7 +448,8 @@
         "file": null,
         "sha256": null,
         "bytes": null,
-        "updated": null
+        "updated": null,
+        "changed": null
       }
     }
   ]

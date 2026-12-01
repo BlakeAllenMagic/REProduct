@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-12-01T03:51:41Z",
+  "dataVersion": "2026-12-01T04:18:02Z",
   "groups": [
     "RF",
     "Power",
@@ -15,10 +15,7 @@
       "blocks": [
         "lna",
         "if_amp",
-        "lo_amp",
-        "tx_lo_amp",
         "tx_if_amp",
-        "tx_driver",
         "tx_pa"
       ],
       "specs": [
@@ -106,8 +103,7 @@
       "name": "Attenuators",
       "group": "RF",
       "blocks": [
-        "rx_atten",
-        "tx_atten"
+        "rx_atten"
       ],
       "specs": [
         {
@@ -242,8 +238,7 @@
       "name": "Baluns and Pulse Inverters",
       "group": "RF",
       "blocks": [
-        "rx_balun",
-        "tx_balun"
+        "rf_converter"
       ],
       "specs": [
         {
@@ -363,7 +358,7 @@
       "name": "Bias Tees and DC Blocks",
       "group": "RF",
       "blocks": [
-        "rx_bias_tee"
+        "rx_limiter"
       ],
       "specs": [
         {
@@ -587,7 +582,7 @@
       "name": "Diplexers and Multiplexers",
       "group": "RF",
       "blocks": [
-        "tx_diplexer"
+        "fe_switch"
       ],
       "specs": [
         {
@@ -718,10 +713,7 @@
       "name": "Filters",
       "group": "RF",
       "blocks": [
-        "rf_filter",
-        "if_filter",
-        "tx_if_filter",
-        "tx_rf_filter"
+        "rf_filter"
       ],
       "specs": [
         {
@@ -1037,8 +1029,7 @@
       "name": "Multipliers",
       "group": "RF",
       "blocks": [
-        "lo_mult",
-        "tx_lo_mult"
+        "lo_synth"
       ],
       "specs": [
         {
@@ -1135,8 +1126,8 @@
       "name": "Oscillators",
       "group": "RF",
       "blocks": [
-        "lo_osc",
-        "tx_lo_osc"
+        "lo_synth",
+        "dg_clock"
       ],
       "specs": [
         {
@@ -1202,8 +1193,7 @@
       "name": "Power Dividers",
       "group": "RF",
       "blocks": [
-        "lo_split",
-        "tx_lo_split"
+        "lo_split"
       ],
       "specs": [
         {
@@ -1300,8 +1290,7 @@
       "name": "Switches",
       "group": "RF",
       "blocks": [
-        "rx_switch",
-        "tx_switch"
+        "fe_switch"
       ],
       "specs": [
         {
@@ -1417,7 +1406,7 @@
       "name": "Detectors",
       "group": "RF",
       "blocks": [
-        "tx_detector"
+        "tx_coupler"
       ],
       "specs": [
         {
@@ -1544,7 +1533,7 @@
       "name": "Terminations",
       "group": "RF",
       "blocks": [
-        "tx_termination"
+        "tx_isolator"
       ],
       "specs": [
         {
@@ -2498,7 +2487,9 @@
       "id": "fiber_optic",
       "name": "Fiber-Optic Transceivers",
       "group": "Optical",
-      "blocks": [],
+      "blocks": [
+        "dg_fiber"
+      ],
       "specs": [
         {
           "key": "family",
@@ -2779,8 +2770,8 @@
       "name": "PLL Synthesizers",
       "group": "RF",
       "blocks": [
-        "lo_pll",
-        "tx_lo_pll"
+        "lo_synth",
+        "dg_clock"
       ],
       "specs": [
         {
@@ -2855,8 +2846,7 @@
       "name": "Prescalers",
       "group": "RF",
       "blocks": [
-        "lo_prescaler",
-        "tx_lo_prescaler"
+        "lo_synth"
       ],
       "specs": [
         {
@@ -2913,7 +2903,8 @@
       "name": "Digital-to-Analog Converters",
       "group": "Digital",
       "blocks": [
-        "dac"
+        "rf_converter",
+        "dg_converter"
       ],
       "specs": [
         {
@@ -2986,7 +2977,8 @@
       "name": "Analog-to-Digital Converters",
       "group": "Digital",
       "blocks": [
-        "adc"
+        "rf_converter",
+        "dg_converter"
       ],
       "specs": [
         {
@@ -3058,7 +3050,9 @@
       "id": "dmux",
       "name": "Demultiplexers (DMUX)",
       "group": "Digital",
-      "blocks": [],
+      "blocks": [
+        "dg_dmux"
+      ],
       "specs": [
         {
           "key": "resolution_bits",

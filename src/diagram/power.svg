@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 404" class="diagram-svg" style="--diagram-w: 0.84" role="group" aria-label="Power block diagram">
   <!--
-    Power chain. Each tappable block is a <g data-block="...">.
+    Power block diagram. Each tappable block is a g element with a
+    data-block attribute (its block id).
     Which category a block opens is decided by categories.yaml (blocks list),
     never here. Part-count badges, disabled states and accessibility
     attributes are added by src/views/diagram.js.

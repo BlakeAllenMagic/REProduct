@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 404" class="diagram-svg" role="group" aria-label="RF block diagram">
+  <!--
+    RF block diagram. Each tappable block is a g element with a
+    data-block attribute (its block id).
+    Which category a block opens is decided by categories.yaml (blocks list),
+    never here. Part-count badges, disabled states and accessibility
+    attributes are added by src/views/diagram.js.
+    Layout: 7 columns at x = 72 + 128*col, rows at y = 56 + 128*row, blocks 92 x 72.
+  -->
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" class="diagram-arrowhead" />
+    </marker>
+  </defs>
+
+  <text x="20" y="36" class="diagram-title">RF</text>
+  <g class="diagram-antenna">
+    <path d="M14 170 L42 170 L28 192 Z" />
+    <line x1="28" y1="192" x2="28" y2="220" />
+  </g>
+  <g class="diagram-wires">
+    <path d="M28 220 H70" />
+    <path d="M118 184 V92 H198" marker-end="url(#arrow)" />
+    <path d="M292 92 H326" marker-end="url(#arrow)" />
+    <path d="M420 92 H454" marker-end="url(#arrow)" />
+    <path d="M548 92 H582" marker-end="url(#arrow)" />
+    <path d="M676 92 H710" marker-end="url(#arrow)" />
+    <path d="M804 92 H838" marker-end="url(#arrow)" />
+    <path d="M886 128 V182" marker-end="url(#arrow)" />
+    <path d="M886 256 V310" marker-end="url(#arrow)" />
+    <path d="M840 348 H806" marker-end="url(#arrow)" />
+    <path d="M712 348 H678" marker-end="url(#arrow)" />
+    <path d="M584 348 H550" marker-end="url(#arrow)" />
+    <path d="M456 348 H422" marker-end="url(#arrow)" />
+    <path d="M328 348 H294" marker-end="url(#arrow)" />
+    <path d="M200 348 H118 V258" marker-end="url(#arrow)" />
+    <path d="M676 220 H710" marker-end="url(#arrow)" />
+    <path d="M758 184 V130" marker-end="url(#arrow)" />
+    <path d="M758 256 V310" marker-end="url(#arrow)" />
+    <path d="M934 220 H984" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+  </g>
+  <text x="165" y="82" class="diagram-note" text-anchor="middle">Receive</text>
+  <text x="165" y="370" class="diagram-note" text-anchor="middle">Transmit</text>
+  <text x="630" y="276" class="diagram-note" text-anchor="middle">Shared LO</text>
+  <text x="966" y="246" class="diagram-note" text-anchor="middle">Digital</text>
+
+  <g data-block="fe_switch" class="block">
+    <rect x="72" y="184" width="92" height="72" rx="10" class="block-bg" />
+    <path class="block-symbol" d="M98 206 H110 M110 206 L118 196 H122 M110 206 L118 216 H122 M124 196 q2.5 -4 5 0 t5 0 M124 216 q2.5 -4 5 0 t5 0" />
+    <text x="118" y="236" class="block-label block-label-2"><tspan x="118">Switch /</tspan><tspan x="118" dy="13">Diplexer</tspan></text>
+  </g>
+  <g data-block="rx_limiter" class="block">
+    <rect x="200" y="56" width="92" height="72" rx="10" class="block-bg" />
+    <path class="block-symbol" d="M228 68 H264 M246 68 V76 M239 76 H253 L246 86 Z M239 86 H253 M246 86 V92 M240 92 H252" />
+    <text x="246" y="108" class="block-label block-label-2"><tspan x="246">Limiter /</tspan><tspan x="246" dy="13">Bias Tee</tspan></text>
+  </g>
+  <g data-block="rf_filter" class="block">
+    <rect x="328" y="56" width="92" height="72" rx="10" class="block-bg" />
+    <path class="block-symbol" d="M356 75 q4.5 -7 9 0 t9 0 t9 0 t9 0" />
+    <path class="block-symbol" d="M356 85 q4.5 -7 9 0 t9 0 t9 0 t9 0" />
+    <path class="block-symbol" d="M356 95 q4.5 -7 9 0 t9 0 t9 0 t9 0" />
+    <text x="374" y="119" class="block-label">RF Filter</text>
+  </g>
+  <g data-block="lna" class="block">
+    <rect x="456" y="56" width="92" height="72" rx="10" class="block-bg" />
+    <path class="block-symbol" d="M489 68 L518 83 L489 98 Z" />
+    <text x="502" y="119" class="block-label">LNA</text>
+  </g>
+  <g data-block="rx_atten" class="block">
+    <rect x="584" y="56" width="92" height="72" rx="10" class="block-bg" />
+    <path class="block-symbol" d="M612 83 H618 l3 -7 l6 14 l6 -14 l6 14 l3 -7 H648" />
+    <text x="630" y="119" class="block-label">Attenuator</text>
+  </g>
+  <g data-block="mixer" class="block">
+    <rect x="712" y="56" width="92" height="72" rx="10" class="block-bg" />
+    <circle class="block-symbol" cx="758" cy="83" r="14" />
+    <path class="block-symbol" d="M748 73 L768 93 M768 73 L748 93" />
+    <text x="758" y="119" class="block-label">Mixer</text>
+  </g>
+  <g data-block="if_amp" class="block">
+    <rect x="840" y="56" width="92" height="72" rx="10" class="block-bg" />
+    <path class="block-symbol" d="M873 68 L902 83 L873 98 Z" />
+    <text x="886" y="119" class="block-label">IF Amp</text>
+  </g>
+  <g data-block="lo_synth" class="block">
+    <rect x="584" y="184" width="92" height="72" rx="10" class="block-bg" />
+    <text x="630" y="219" class="block-glyph">φ</text>
+    <text x="630" y="247" class="block-label">Synthesizer</text>
+  </g>
+  <g data-block="lo_split" class="block">
+    <rect x="712" y="184" width="92" height="72" rx="10" class="block-bg" />
+    <path class="block-symbol" d="M740 211 H754 L774 199 M754 211 L774 223" />
+    <text x="758" y="247" class="block-label">LO Divider</text>
+  </g>
+  <g data-block="rf_converter" class="block">
+    <rect x="840" y="184" width="92" height="72" rx="10" class="block-bg" />
+    <path class="block-symbol" d="M866 196 H906 V226 H866 Z M866 226 L906 196" />
+    <path class="block-symbol" d="M869 205 q3 -6 6 0 t6 0 M889 222 h4 v-4 h4 v-4 h4" />
+    <text x="886" y="247" class="block-label">ADC / DAC</text>
+  </g>
+  <g data-block="tx_if_amp" class="block">
+    <rect x="840" y="312" width="92" height="72" rx="10" class="block-bg" />
+    <path class="block-symbol" d="M899 324 L870 339 L899 354 Z" />
+    <text x="886" y="375" class="block-label">IF Amp</text>
+  </g>
+  <g data-block="tx_mixer" class="block">
+    <rect x="712" y="312" width="92" height="72" rx="10" class="block-bg" />
+    <circle class="block-symbol" cx="758" cy="339" r="14" />
+    <path class="block-symbol" d="M748 329 L768 349 M768 329 L748 349" />
+    <text x="758" y="375" class="block-label">Mixer</text>
+  </g>
+  <g data-block="tx_equalizer" class="block">
+    <rect x="584" y="312" width="92" height="72" rx="10" class="block-bg" />
+    <path class="block-symbol" d="M614 325 V351 H646 M618 346 L644 328" />
+    <text x="630" y="375" class="block-label">Equalizer</text>
+  </g>
+  <g data-block="tx_pa" class="block">
+    <rect x="456" y="312" width="92" height="72" rx="10" class="block-bg" />
+    <path class="block-symbol" d="M515 324 L486 339 L515 354 Z" />
+    <text x="502" y="375" class="block-label">PA</text>
+  </g>
+  <g data-block="tx_isolator" class="block">
+    <rect x="328" y="312" width="92" height="72" rx="10" class="block-bg" />
+    <circle class="block-symbol" cx="374" cy="334" r="14" />
+    <path class="block-symbol" d="M367 338 A8 8 0 1 1 381 338 M381 338 l-1 -6 M381 338 l-6 -1" />
+    <text x="374" y="364" class="block-label block-label-2"><tspan x="374">Isolator /</tspan><tspan x="374" dy="13">Load</tspan></text>
+  </g>
+  <g data-block="tx_coupler" class="block">
+    <rect x="200" y="312" width="92" height="72" rx="10" class="block-bg" />
+    <path class="block-symbol" d="M228 328 H264 M234 340 H258" />
+    <text x="246" y="364" class="block-label block-label-2"><tspan x="246">Coupler /</tspan><tspan x="246" dy="13">Detector</tspan></text>
+  </g>
+</svg>

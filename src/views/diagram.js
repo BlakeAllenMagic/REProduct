@@ -1,27 +1,30 @@
-// Home screen: the receiver or transmitter block diagram (tabs), then every product type.
+// Home screen: the RF, Digital or Power block diagram (tabs), then every product type.
 //
 // The SVG is inserted inline (not as an <img>) so CSS can style it and each
 // block can receive taps. For every block, categories.yaml (via linecard.json)
-// decides which category it opens; blocks without parts are disabled.
+// decides which category it opens; blocks without parts are disabled. A
+// block listed under several categories ("ADC / DAC") shows their total and,
+// when more than one has parts, offers a choice (src/ui/block-chooser.js).
 // Most product types have no block (couplers, attenuators...), so a grid of
 // buttons below the diagram lists them all.
 
-import receiverSvg from '../diagram/receiver.svg?raw';
-import transmitterSvg from '../diagram/transmitter.svg?raw';
+import rfSvg from '../diagram/rf.svg?raw';
+import digitalSvg from '../diagram/digital.svg?raw';
 import powerSvg from '../diagram/power.svg?raw';
-import { DIAGRAMS, hrefFor } from '../router.js';
+import { DIAGRAMS, diagramName, hrefFor } from '../router.js';
+import { openBlockChooser } from '../ui/block-chooser.js';
 import { attachDiagramZoom } from '../ui/diagram-zoom.js';
 import { browseSection } from './browse.js';
 import { blockPinch } from '../ui/block-pinch.js';
 
-const DRAWINGS = { receiver: receiverSvg, transmitter: transmitterSvg, power: powerSvg };
-const TAB_NAMES = { receiver: 'Receiver', transmitter: 'Transmitter', power: 'Power' };
+const DRAWINGS = { rf: rfSvg, digital: digitalSvg, power: powerSvg };
+const TAB_NAMES = { rf: 'RF', digital: 'Digital', power: 'Power' };
 const STORAGE_KEY = 'linecard.diagram';
 
 const SVG_NS = 'http://www.w3.org/2000/svg';
 
 export function renderDiagram(container, ctx, route = {}) {
-  // #/transmitter or #/receiver picks one; plain #/ (e.g. "‹ Diagram" from a
+  // #/rf, #/digital or #/power picks one; plain #/ (e.g. "‹ Diagram" from a
   // parts table) shows the one used last on this device.
   const which = DIAGRAMS.includes(route.diagram) ? route.diagram : lastDiagram();
   rememberDiagram(which);
@@ -63,7 +66,7 @@ export function renderDiagram(container, ctx, route = {}) {
   };
 }
 
-/** Receiver | Transmitter switch. Links, so Back and swipe-back move between them. */
+/** RF | Digital | Power switch. Links, so Back and swipe-back move between them. */
 function diagramTabs(current) {
   const tabs = document.createElement('div');
   tabs.className = 'diagram-tabs';
@@ -90,12 +93,12 @@ function diagramTabs(current) {
 
 /**
  * The last diagram shown, kept in this device's localStorage. A convenience
- * only: if storage is blocked (private mode), it just starts on Receiver.
+ * only: if storage is blocked (private mode), it just starts on RF. A device
+ * that last showed the old Receiver or Transmitter tab gets RF.
  */
 function lastDiagram() {
   try {
-    const saved = localStorage.getItem(STORAGE_KEY);
-    return DIAGRAMS.includes(saved) ? saved : DIAGRAMS[0];
+    return diagramName(localStorage.getItem(STORAGE_KEY)) ?? DIAGRAMS[0];
   } catch {
     return DIAGRAMS[0];
   }
@@ -110,24 +113,30 @@ function rememberDiagram(name) {
 }
 
 function setUpBlock(block, ctx) {
-  const label = block.querySelector('.block-label')?.textContent ?? block.dataset.block;
-  const category = ctx.categoryForBlock.get(block.dataset.block);
-  const count = category ? ctx.partsByCategory.get(category.id).length : 0;
+  const label = blockLabel(block);
+  // Only the categories that have parts are offered.
+  const choices = (ctx.categoriesForBlock.get(block.dataset.block) ?? [])
+    .map((category) => ({ category, count: ctx.partsByCategory.get(category.id).length }))
+    .filter((choice) => choice.count > 0)
+    .sort((a, b) => a.category.name.localeCompare(b.category.name));
+  const count = choices.reduce((sum, choice) => sum + choice.count, 0);
 
-  if (!category || count === 0) {
+  if (count === 0) {
     block.classList.add('is-disabled');
     block.setAttribute('aria-disabled', 'true');
     block.setAttribute('aria-label', `${label}: no parts on the line card`);
     return;
   }
 
-  block.setAttribute('role', 'link');
+  block.setAttribute('role', choices.length === 1 ? 'link' : 'button');
   block.setAttribute('tabindex', '0');
-  block.setAttribute('aria-label', `${label}: ${count} ${category.name}`);
+  block.setAttribute('aria-label', `${label}: ${choices.map((c) => `${c.count} ${c.category.name}`).join(', ')}`);
+  if (choices.length > 1) block.setAttribute('aria-haspopup', 'dialog');
   block.append(makeBadge(block, count));
 
   const open = () => {
-    location.hash = hrefFor('category', category.id);
+    if (choices.length === 1) location.hash = hrefFor('category', choices[0].category.id);
+    else openBlockChooser(label, choices);
   };
   // `click` fires for mouse, trackpad and touch, so nothing depends on hover.
   block.addEventListener('click', open);
@@ -137,6 +146,14 @@ function setUpBlock(block, ctx) {
       open();
     }
   });
+}
+
+/** The block's label as one line: "Limiter / Bias Tee" (two-line labels are two <tspan>s). */
+function blockLabel(block) {
+  const text = block.querySelector('.block-label');
+  if (!text) return block.dataset.block;
+  const lines = [...text.querySelectorAll('tspan')].map((t) => t.textContent.trim());
+  return (lines.length ? lines.join(' ') : text.textContent).replace(/\s+/g, ' ').trim();
 }
 
 /** A count bubble on the block's top-right corner. */

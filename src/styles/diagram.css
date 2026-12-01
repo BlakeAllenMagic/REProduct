@@ -123,6 +123,24 @@ html.no-page-zoom {
   text-anchor: middle;
 }
 
+/* Two names on two lines ("Limiter /" over "Bias Tee"): a little smaller. */
+.block-label-2 {
+  font-size: 12.5px;
+}
+
+/* A part of the drawing that isn't on the line card yet (Digital: "FPGA /
+   DSP"): a dashed outline, not tappable. */
+.diagram-host rect {
+  fill: none;
+  stroke: var(--text-muted);
+  stroke-width: 1.5;
+  stroke-dasharray: 6 4;
+}
+
+.diagram-host .block-label {
+  fill: var(--text-muted);
+}
+
 .block:active .block-bg {
   fill: var(--pressed);
 }
@@ -364,3 +382,75 @@ a.product-type:active {
   }
 }
 
+
+/* ---- Chooser for a block with several product types (src/ui/block-chooser.js) ---- */
+
+.block-chooser {
+  width: min(420px, calc(100vw - 32px));
+  max-height: calc(100dvh - 32px);
+  padding: 0; /* a tap on the dialog itself means "outside" (closes it) */
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+}
+
+.block-chooser::backdrop {
+  background: var(--overlay);
+}
+
+.block-chooser-body {
+  padding: 16px;
+}
+
+.block-chooser-title {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.block-chooser-list {
+  margin: 0 0 12px;
+  padding: 0;
+  list-style: none;
+}
+
+.block-chooser-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: var(--tap);
+  padding: 4px 4px 4px 8px;
+  border-bottom: 1px solid var(--border);
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+  touch-action: manipulation;
+}
+
+.block-chooser-list li:last-child .block-chooser-option {
+  border-bottom: 0;
+}
+
+.block-chooser-option:active {
+  background: var(--pressed);
+}
+
+.block-chooser-name {
+  flex: 1;
+}
+
+.block-chooser-count {
+  min-width: 2.2em;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 14px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.block-chooser-cancel {
+  width: 100%;
+}

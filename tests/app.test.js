@@ -5,7 +5,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
-import { parseHash, hrefFor } from '../src/router.js';
+import { diagramName, parseHash, hrefFor } from '../src/router.js';
 import { specHeader, specValue, formatBytes, MISSING } from '../src/format.js';
 import { indexLinecard } from '../src/data.js';
 import { directionFor } from '../src/ui/transitions.js';
@@ -27,15 +27,23 @@ test('parseHash: known routes', () => {
   assert.deepEqual(parseHash('#/part/acme-alm1234'), { name: 'part', id: 'acme-alm1234' });
   assert.deepEqual(parseHash('#/settings'), { name: 'settings' });
   assert.equal(hrefFor('settings'), '#/settings');
-  assert.deepEqual(parseHash('#/transmitter'), { name: 'home', diagram: 'transmitter' });
-  assert.deepEqual(parseHash('#/receiver'), { name: 'home', diagram: 'receiver' });
-  assert.equal(hrefFor('home', 'transmitter'), '#/transmitter');
+  assert.deepEqual(parseHash('#/rf'), { name: 'home', diagram: 'rf' });
+  assert.deepEqual(parseHash('#/digital'), { name: 'home', diagram: 'digital' });
+  assert.deepEqual(parseHash('#/power'), { name: 'home', diagram: 'power' });
+  assert.equal(hrefFor('home', 'digital'), '#/digital');
+  // Receiver and Transmitter were merged into RF: old links still work.
+  assert.deepEqual(parseHash('#/receiver'), { name: 'home', diagram: 'rf' });
+  assert.deepEqual(parseHash('#/transmitter'), { name: 'home', diagram: 'rf' });
+  assert.equal(diagramName('transmitter'), 'rf');
+  assert.equal(diagramName('toString'), null); // not fooled by built-in names
+  assert.equal(diagramName(null), null);
   assert.equal(hrefFor('home'), '#/');
 });
 
 test('parseHash: junk goes home', () => {
   assert.deepEqual(parseHash('#/category'), { name: 'home' });
-  assert.deepEqual(parseHash('#/transmitter/x'), { name: 'home' });
+  assert.deepEqual(parseHash('#/rf/x'), { name: 'home' });
+  assert.deepEqual(parseHash('#/toString'), { name: 'home' });
   assert.deepEqual(parseHash('#/nope/x'), { name: 'home' });
   assert.deepEqual(parseHash('#/part/a/b'), { name: 'home' });
 });
@@ -70,12 +78,29 @@ test('formatBytes', () => {
 
 test('indexLinecard maps blocks to categories from categories.yaml', () => {
   const ctx = indexLinecard(linecard);
-  assert.equal(ctx.categoryForBlock.get('lna').id, 'lna');
-  assert.equal(ctx.categoryForBlock.get('rf_filter').id, 'filter');
-  assert.equal(ctx.categoryForBlock.get('if_filter').id, 'filter');
-  assert.equal(ctx.categoryForBlock.get('adc'), undefined);
+  assert.deepEqual(ctx.categoriesForBlock.get('lna').map((c) => c.id), ['lna']);
+  assert.deepEqual(ctx.categoriesForBlock.get('rf_filter').map((c) => c.id), ['filter']);
+  assert.equal(ctx.categoriesForBlock.get('rf_converter'), undefined);
+  // A block listed under several categories ("ADC / DAC") stands for all of them.
+  const shared = indexLinecard({
+    ...linecard,
+    categories: linecard.categories.map((c) => (c.id === 'lna' || c.id === 'mixer' ? { ...c, blocks: [...c.blocks, 'both'] } : c)),
+  });
+  assert.deepEqual(shared.categoriesForBlock.get('both').map((c) => c.id), ['lna', 'mixer']);
   assert.equal(ctx.partsByCategory.get('lna').length, 4);
   assert.equal(ctx.parts.get('acme-alm1234').mpn, 'ALM-1234');
+});
+
+test('the drawings and categories.yaml agree: every block opens something, every listed block exists', () => {
+  const real = JSON.parse(readFileSync(new URL('../public/linecard.json', import.meta.url), 'utf8'));
+  const listed = new Set(real.categories.flatMap((c) => c.blocks));
+  const drawn = new Set();
+  for (const name of ['rf', 'digital', 'power']) {
+    const svg = readFileSync(new URL(`../src/diagram/${name}.svg`, import.meta.url), 'utf8');
+    for (const [, id] of svg.matchAll(/<g data-block="([^"]+)"/g)) drawn.add(id);
+  }
+  assert.deepEqual([...drawn].filter((id) => !listed.has(id)), [], 'blocks no category lists');
+  assert.deepEqual([...listed].filter((id) => !drawn.has(id)), [], 'listed blocks not in any drawing');
 });
 
 test('indexLinecard: groups for the product-type grid, empty when the data has none', () => {
@@ -130,9 +155,9 @@ test('diagram zoom: the point under the fingers stays put; zoom stays within 1×
 });
 
 test('diagram fit: fills the width unless that would be taller than the space below it', () => {
-  // Wide window: the receiver (1000 x 404) fills the 1000 px card.
+  // Wide window: RF (1000 x 404) fills the 1000 px card.
   assert.equal(fitWidth({ viewBoxWidth: 1000, viewBoxHeight: 404, innerWidth: 1000, availableHeight: 900 }), 1000);
-  // Short window: the transmitter (1000 x 532) gets 400 px of height -> 751 px wide.
+  // Short window: a 1000 x 532 drawing gets 400 px of height -> 751 px wide.
   assert.equal(fitWidth({ viewBoxWidth: 1000, viewBoxHeight: 532, innerWidth: 1000, availableHeight: 400 }), 751);
   // Power (840 units) keeps the same scale as the others: 840 px in a 1000 px card.
   assert.equal(fitWidth({ viewBoxWidth: 840, viewBoxHeight: 404, innerWidth: 1000, availableHeight: 900 }), 840);
@@ -145,7 +170,7 @@ test('screen transitions: deeper slides forward, shallower back, same level fade
   assert.equal(directionFor({ name: 'category' }, { name: 'part' }), 'forward');
   assert.equal(directionFor({ name: 'part' }, { name: 'category' }), 'back');
   assert.equal(directionFor({ name: 'shortlist' }, { name: 'home' }), 'back');
-  assert.equal(directionFor({ name: 'home' }, { name: 'home' }), 'fade'); // Receiver -> Transmitter
+  assert.equal(directionFor({ name: 'home' }, { name: 'home' }), 'fade'); // RF -> Digital
 });
 
 test('key specs: ranges joined, make-up specs left out, text labelled unless it reads alone', () => {

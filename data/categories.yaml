@@ -25,7 +25,7 @@ categories:
   - id: amplifier
     name: "Amplifiers"
     group: RF
-    blocks: [lna, if_amp, lo_amp, tx_lo_amp, tx_if_amp, tx_driver, tx_pa]
+    blocks: [lna, if_amp, tx_if_amp, tx_pa]
     specs:
       - { key: family, label: "Family", type: text }
       - { key: package, label: "Package", type: text }
@@ -44,7 +44,7 @@ categories:
   - id: attenuator
     name: "Attenuators"
     group: RF
-    blocks: [rx_atten, tx_atten]
+    blocks: [rx_atten]
     specs:
       - { key: family, label: "Family", type: text }
       - { key: impedance, label: "Impedance", type: text }
@@ -72,7 +72,7 @@ categories:
   - id: balun
     name: "Baluns and Pulse Inverters"
     group: RF
-    blocks: [rx_balun, tx_balun]
+    blocks: [rf_converter]
     specs:
       - { key: family, label: "Family", type: text }
       - { key: package, label: "Package", type: text }
@@ -96,7 +96,7 @@ categories:
   - id: bias_tee
     name: "Bias Tees and DC Blocks"
     group: RF
-    blocks: [rx_bias_tee]
+    blocks: [rx_limiter]
     specs:
       - { key: family, label: "Family", type: text }
       - { key: package, label: "Package", type: text }
@@ -142,7 +142,7 @@ categories:
   - id: diplexer
     name: "Diplexers and Multiplexers"
     group: RF
-    blocks: [tx_diplexer]
+    blocks: [fe_switch]
     specs:
       - { key: family, label: "Family", type: text }
       - { key: package, label: "Package", type: text }
@@ -174,7 +174,7 @@ categories:
   - id: filter
     name: "Filters"
     group: RF
-    blocks: [rf_filter, if_filter, tx_if_filter, tx_rf_filter]
+    blocks: [rf_filter]
     specs:
       - { key: family, label: "Family", type: text }
       - { key: package, label: "Package", type: text }
@@ -240,7 +240,7 @@ categories:
   - id: multiplier
     name: "Multipliers"
     group: RF
-    blocks: [lo_mult, tx_lo_mult]
+    blocks: [lo_synth]
     specs:
       - { key: family, label: "Family", type: text }
       - { key: package, label: "Package", type: text }
@@ -261,7 +261,7 @@ categories:
   - id: oscillator
     name: "Oscillators"
     group: RF
-    blocks: [lo_osc, tx_lo_osc]
+    blocks: [lo_synth, dg_clock]
     specs:
       - { key: family, label: "Family", type: text }
       - { key: package, label: "Package", type: text }
@@ -276,7 +276,7 @@ categories:
   - id: power_divider
     name: "Power Dividers"
     group: RF
-    blocks: [lo_split, tx_lo_split]
+    blocks: [lo_split]
     specs:
       - { key: family, label: "Family", type: text }
       - { key: package, label: "Package", type: text }
@@ -297,7 +297,7 @@ categories:
   - id: switch
     name: "Switches"
     group: RF
-    blocks: [rx_switch, tx_switch]
+    blocks: [fe_switch]
     specs:
       - { key: family, label: "Family", type: text }
       - { key: configuration, label: "Configuration", type: text }
@@ -321,7 +321,7 @@ categories:
   - id: detector
     name: "Detectors"
     group: RF
-    blocks: [tx_detector]
+    blocks: [tx_coupler]
     specs:
       - { key: family, label: "Family", type: text }
       - { key: package, label: "Package", type: text }
@@ -352,7 +352,7 @@ categories:
   - id: termination
     name: "Terminations"
     group: RF
-    blocks: [tx_termination]
+    blocks: [tx_isolator]
     specs:
       - { key: family, label: "Family", type: text }
       - { key: package, label: "Package", type: text }
@@ -586,7 +586,7 @@ categories:
   - id: fiber_optic
     name: "Fiber-Optic Transceivers"
     group: Optical
-    blocks: []
+    blocks: [dg_fiber]
     specs:
       - { key: family, label: "Family", type: text }
       - { key: package, label: "Package", type: text }
@@ -655,7 +655,7 @@ categories:
   - id: pll
     name: "PLL Synthesizers"
     group: RF
-    blocks: [lo_pll, tx_lo_pll]
+    blocks: [lo_synth, dg_clock]
     specs:
       - { key: family, label: "Family", type: text }
       - { key: package, label: "Package", type: text }
@@ -673,7 +673,7 @@ categories:
   - id: prescaler
     name: "Prescalers"
     group: RF
-    blocks: [lo_prescaler, tx_lo_prescaler]
+    blocks: [lo_synth]
     specs:
       - { key: family, label: "Family", type: text }
       - { key: package, label: "Package", type: text }
@@ -688,7 +688,7 @@ categories:
   - id: dac
     name: "Digital-to-Analog Converters"
     group: Digital
-    blocks: [dac]
+    blocks: [rf_converter, dg_converter]
     specs:
       - { key: resolution_bits, label: "Resolution", unit: "bit", type: number, sort: desc }
       - { key: rate_gsps, label: "Rate", unit: "GSps", type: number, sort: desc }
@@ -705,7 +705,7 @@ categories:
   - id: adc
     name: "Analog-to-Digital Converters"
     group: Digital
-    blocks: [adc]
+    blocks: [rf_converter, dg_converter]
     specs:
       - { key: resolution_bits, label: "Resolution", unit: "bit", type: number, sort: desc }
       - { key: rate_gsps, label: "Max Rate", unit: "GSps", type: number, sort: desc }
@@ -722,7 +722,7 @@ categories:
   - id: dmux
     name: "Demultiplexers (DMUX)"
     group: Digital
-    blocks: []
+    blocks: [dg_dmux]
     specs:
       - { key: resolution_bits, label: "Resolution", unit: "bit", type: number, sort: desc }
       - { key: rate_gsps, label: "Rate", unit: "GSps", type: number, sort: desc }

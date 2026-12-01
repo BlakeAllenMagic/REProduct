@@ -8,7 +8,7 @@
  *   groups: string[],
  *   parts: Map<string, object>,
  *   partsByCategory: Map<string, object[]>,
- *   categoryForBlock: Map<string, object>,
+ *   categoriesForBlock: Map<string, object[]>,
  *   manufacturerSites: Map<string, string>,
  * }}
  */
@@ -19,13 +19,16 @@ export function indexLinecard(linecard) {
 
   const categories = new Map();
   const partsByCategory = new Map();
-  const categoryForBlock = new Map();
+  const categoriesForBlock = new Map();
   for (const category of linecard.categories) {
     categories.set(category.id, category);
     partsByCategory.set(category.id, []);
-    // categories.yaml decides which diagram blocks open which category.
+    // categories.yaml decides which diagram blocks open which category. A
+    // block listed under several categories stands for all of them ("ADC /
+    // DAC"); tapping it offers a choice (src/ui/block-chooser.js).
     for (const block of category.blocks ?? []) {
-      categoryForBlock.set(block, category);
+      if (!categoriesForBlock.has(block)) categoriesForBlock.set(block, []);
+      categoriesForBlock.get(block).push(category);
     }
   }
 
@@ -42,7 +45,7 @@ export function indexLinecard(linecard) {
     groups: Array.isArray(linecard.groups) ? linecard.groups : [],
     parts,
     partsByCategory,
-    categoryForBlock,
+    categoriesForBlock,
     manufacturerSites: manufacturerSites(linecard.parts),
   };
 }

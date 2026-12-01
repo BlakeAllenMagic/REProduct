@@ -46,7 +46,7 @@ categories:
 
   - id: filter
     name: Filters
-    blocks: [rf_filter, if_filter]
+    blocks: [rf_filter]
     specs:
       - { key: filter_type,       label: Type,      type: text, required: true }
       - { key: pass_min_ghz,      label: Pass Min,  unit: GHz, type: number, required: true }
