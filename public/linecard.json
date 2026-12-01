@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-12-01T15:31:52Z",
+  "dataVersion": "2026-12-01T20:41:16Z",
   "groups": [
     "RF",
     "Power",
@@ -7688,10 +7688,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha1008-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA1008-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/a0dbc749452618bebdc80685c12675ac7d30a85729105b91d856a956ed175195.pdf",
+        "sha256": "a0dbc749452618bebdc80685c12675ac7d30a85729105b91d856a956ed175195",
+        "bytes": 309630,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -7716,10 +7716,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha1010-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA1010-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/f708c48ce8e0b01a517e1a34cdd3dc2765118fe3d90bd3be3826373fb1d52fed.pdf",
+        "sha256": "f708c48ce8e0b01a517e1a34cdd3dc2765118fe3d90bd3be3826373fb1d52fed",
+        "bytes": 902202,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -7744,10 +7744,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha1077a98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA1077a98F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/9d3282835f2f884cad571a2dbddbda8ffb761c3b4e12124522ed4954aa08af8c.pdf",
+        "sha256": "9d3282835f2f884cad571a2dbddbda8ffb761c3b4e12124522ed4954aa08af8c",
+        "bytes": 356951,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -7772,10 +7772,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha1252-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2025/05/CHA1252-QDG-Full-5311.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/7df5b9e3a5f3b1c7170545cf00d89f580f872250a56712164430350cdc4df764.pdf",
+        "sha256": "7df5b9e3a5f3b1c7170545cf00d89f580f872250a56712164430350cdc4df764",
+        "bytes": 2275893,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -7800,10 +7800,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha1351-qag/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2025/05/CHA1351-QAG-Full-5133.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/43a8b0e7c14c29dab8b991e7fd25652dea77096d4ff12535e5a039a705f71650.pdf",
+        "sha256": "43a8b0e7c14c29dab8b991e7fd25652dea77096d4ff12535e5a039a705f71650",
+        "bytes": 2205098,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -7827,10 +7827,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha1452-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA1452-QDG-Full-6258.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/73c24f93248e57e5b5cfbe126c1fe0c2746599b4bf1630a9382d493ab4d83c1f.pdf",
+        "sha256": "73c24f93248e57e5b5cfbe126c1fe0c2746599b4bf1630a9382d493ab4d83c1f",
+        "bytes": 843484,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -7855,10 +7855,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2050-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2024/12/CHA2050-QDG-Full-4351.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/ce645f004ff644c66723ca2319d5b5a7d19282ab6068ee6e51a717efcaa2e6f4.pdf",
+        "sha256": "ce645f004ff644c66723ca2319d5b5a7d19282ab6068ee6e51a717efcaa2e6f4",
+        "bytes": 1921139,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -7883,10 +7883,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2063a99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA2063a99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/7ec6e3f1abef765a8c04cca20879a333d4e9eaf119d9d47f3bce70611c34399f.pdf",
+        "sha256": "7ec6e3f1abef765a8c04cca20879a333d4e9eaf119d9d47f3bce70611c34399f",
+        "bytes": 452241,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -7911,10 +7911,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2066-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA2066-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/3ba6846a8e34b98650dfdecb7369cc1fdd5b455977355c31a994d4ad5a4cc8b6.pdf",
+        "sha256": "3ba6846a8e34b98650dfdecb7369cc1fdd5b455977355c31a994d4ad5a4cc8b6",
+        "bytes": 420812,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -7939,10 +7939,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2066-qag/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA2066-QAG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/ece0cd2c5bd4b8664daf0f71adfefd9670b0268fcc174ad68ae555c29bbf7d57.pdf",
+        "sha256": "ece0cd2c5bd4b8664daf0f71adfefd9670b0268fcc174ad68ae555c29bbf7d57",
+        "bytes": 407288,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -7967,10 +7967,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2069-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA2069-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/57edba260f8e94ed2f9ef52d3a08e393b614a936f1519a5b4f046760c20237a4.pdf",
+        "sha256": "57edba260f8e94ed2f9ef52d3a08e393b614a936f1519a5b4f046760c20237a4",
+        "bytes": 287644,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -7995,10 +7995,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2069-fab/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA2069-FAB-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/76af6f29e346dfbeab78c3ae3f7b6451e531f1192b2228ed89bd63c9f9e07822.pdf",
+        "sha256": "76af6f29e346dfbeab78c3ae3f7b6451e531f1192b2228ed89bd63c9f9e07822",
+        "bytes": 862512,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8023,10 +8023,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2069-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA2069-QDG-Full-6155.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/9b1ff6856e57042d07ee9bca0a298eee83126c446141253d1c7bbf6d12641c65.pdf",
+        "sha256": "9b1ff6856e57042d07ee9bca0a298eee83126c446141253d1c7bbf6d12641c65",
+        "bytes": 543609,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8051,10 +8051,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2080-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA2080-98F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/7e53e83f8949b777afd3777dc7f8eae888b7d7e13c9d3d84c12199fcac90440d.pdf",
+        "sha256": "7e53e83f8949b777afd3777dc7f8eae888b7d7e13c9d3d84c12199fcac90440d",
+        "bytes": 335793,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8079,10 +8079,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2090-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA2090-99F-Full-6084.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/04b68162ff7d15d15a7cc6efb9389ffb3f34c8086f82fb53355e57fc0692bcb7.pdf",
+        "sha256": "04b68162ff7d15d15a7cc6efb9389ffb3f34c8086f82fb53355e57fc0692bcb7",
+        "bytes": 843652,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8106,10 +8106,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2098b99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA2098b99F-Full-6084.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/b026804f903139a713f22cd5e4558fe3d5c939358b10031283dc1acf38e5b64a.pdf",
+        "sha256": "b026804f903139a713f22cd5e4558fe3d5c939358b10031283dc1acf38e5b64a",
+        "bytes": 598943,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8133,10 +8133,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2110-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA2110-98F-Full-4015.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/d4ab8741b4e4a29ccab971f61461459a8cc9e08d9175ab854e776f844de637bc.pdf",
+        "sha256": "d4ab8741b4e4a29ccab971f61461459a8cc9e08d9175ab854e776f844de637bc",
+        "bytes": 515654,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8160,10 +8160,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2110-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA2110-QDG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/3fe4b2012b93ff61c6488f80806c8c1574e6ba92aef2f9b49cc06c27e1f3aafc.pdf",
+        "sha256": "3fe4b2012b93ff61c6488f80806c8c1574e6ba92aef2f9b49cc06c27e1f3aafc",
+        "bytes": 687555,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8188,10 +8188,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2157-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA2157-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/6f9050fb0e190b04ac8716f1b308f6c3e062ff43134a94563d8f1c4dc1b4a64b.pdf",
+        "sha256": "6f9050fb0e190b04ac8716f1b308f6c3e062ff43134a94563d8f1c4dc1b4a64b",
+        "bytes": 402719,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8216,10 +8216,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2159-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA2159-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/075b520d7167a40cbf58c6c5ba630e87322a408a7f274afcad9da39b03d678b1.pdf",
+        "sha256": "075b520d7167a40cbf58c6c5ba630e87322a408a7f274afcad9da39b03d678b1",
+        "bytes": 266591,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8244,10 +8244,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2190-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA2190-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/46278ec5aaa2ca995b3168d83a83cba29ebbf7df16526fab6c1a15ffdec675a1.pdf",
+        "sha256": "46278ec5aaa2ca995b3168d83a83cba29ebbf7df16526fab6c1a15ffdec675a1",
+        "bytes": 315309,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8272,10 +8272,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2193-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA2193-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/9c7b4cc6e2825e8a3422b3d23ca7e3f57c0c4c21762627a59b181ea39ea7f74e.pdf",
+        "sha256": "9c7b4cc6e2825e8a3422b3d23ca7e3f57c0c4c21762627a59b181ea39ea7f74e",
+        "bytes": 248761,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8300,10 +8300,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2266-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA2266-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/8d4fef3812d113360e7f49087353ce331b19676e385981b8bd5216760d2afe56.pdf",
+        "sha256": "8d4fef3812d113360e7f49087353ce331b19676e385981b8bd5216760d2afe56",
+        "bytes": 306213,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8328,10 +8328,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2292-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA2292-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/74c80c4f391d5c798422d828a3c137e5a5873a7c8b6bd24ba9b7503ffe2d6892.pdf",
+        "sha256": "74c80c4f391d5c798422d828a3c137e5a5873a7c8b6bd24ba9b7503ffe2d6892",
+        "bytes": 326145,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8356,10 +8356,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2293-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA2293-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/9184370cb2e8729060d19a7b083cc1cff9fd33eeba48241e92dc6e29bd2fd523.pdf",
+        "sha256": "9184370cb2e8729060d19a7b083cc1cff9fd33eeba48241e92dc6e29bd2fd523",
+        "bytes": 275408,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8383,10 +8383,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2352-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/product_98_68dfbedce9e7d.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/c90c528b12e43cc67b9b655d766f8b8fc3288dadacdac1c68a877b642bfeeeea.pdf",
+        "sha256": "c90c528b12e43cc67b9b655d766f8b8fc3288dadacdac1c68a877b642bfeeeea",
+        "bytes": 941591,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8410,10 +8410,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2353-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA2353-99F-Full-6148.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/37e69f346fced416047afc8c07e2f711e230b46484d9831cb3f2b9602ed394bc.pdf",
+        "sha256": "37e69f346fced416047afc8c07e2f711e230b46484d9831cb3f2b9602ed394bc",
+        "bytes": 6498449,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8437,10 +8437,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2362-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA2362-98F-Full-6184.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/57e2f0919b74a867d57f5c19fd23b37a3cd1a1cc5c8bd70797bba12275d18a9d.pdf",
+        "sha256": "57e2f0919b74a867d57f5c19fd23b37a3cd1a1cc5c8bd70797bba12275d18a9d",
+        "bytes": 951727,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8465,10 +8465,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2362-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA2362-99F-Full-5344.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/f9bd3cbcd5c453b2afd10a0252c885fb50c29bb7ac6b3e628c3974eb468a509b.pdf",
+        "sha256": "f9bd3cbcd5c453b2afd10a0252c885fb50c29bb7ac6b3e628c3974eb468a509b",
+        "bytes": 598918,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8492,10 +8492,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2368-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA2368-98F-Full-3031.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/90de9fb75c86fddc1b716976fd6604bf6c05af31ec2a2dde951a64c797dba4c5.pdf",
+        "sha256": "90de9fb75c86fddc1b716976fd6604bf6c05af31ec2a2dde951a64c797dba4c5",
+        "bytes": 1028416,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8520,10 +8520,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2394-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA2394-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/7fe6e7911c558c53a11e7358774ee5a43d86481613036c612e3713ec3b638df4.pdf",
+        "sha256": "7fe6e7911c558c53a11e7358774ee5a43d86481613036c612e3713ec3b638df4",
+        "bytes": 208593,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8548,10 +8548,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2411-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA2411-QDG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/968e99aa798b0c4d1ab5b946b287d0019d616a3a2b4901d6248ef4f09ef1182f.pdf",
+        "sha256": "968e99aa798b0c4d1ab5b946b287d0019d616a3a2b4901d6248ef4f09ef1182f",
+        "bytes": 720615,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8576,10 +8576,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2441-qag/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA2441-QAG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/4e62dba5ef3679fac1a4a3a7f77b1d9e2520fa445d5bec919ace9ed418d32e0f.pdf",
+        "sha256": "4e62dba5ef3679fac1a4a3a7f77b1d9e2520fa445d5bec919ace9ed418d32e0f",
+        "bytes": 756957,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8603,10 +8603,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2452-qag/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA2452-QAG-Full-6302.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/374c16895a64331b6ff0230051ca728763e2dafae558c77c5ef4577a2314d391.pdf",
+        "sha256": "374c16895a64331b6ff0230051ca728763e2dafae558c77c5ef4577a2314d391",
+        "bytes": 955415,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8631,10 +8631,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2494-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA2494-98F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/3dfea7c378ca6a9f1eba2c063fb71d9f1288bb01cfe27a037c550616a4820c85.pdf",
+        "sha256": "3dfea7c378ca6a9f1eba2c063fb71d9f1288bb01cfe27a037c550616a4820c85",
+        "bytes": 358204,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8659,10 +8659,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2494-qeg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA2494-QEG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/3fd7e655b7746e91cbddc15aeb33784355cb404c36d4c88a1f1b81953479d92f.pdf",
+        "sha256": "3fd7e655b7746e91cbddc15aeb33784355cb404c36d4c88a1f1b81953479d92f",
+        "bytes": 705088,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8686,10 +8686,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2595-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2021/06/CHA2595-98F-FULL-1168.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/546d579246be50caab5f5985d4d252f67b088f0a8cfea9e89d6fcc7a28382046.pdf",
+        "sha256": "546d579246be50caab5f5985d4d252f67b088f0a8cfea9e89d6fcc7a28382046",
+        "bytes": 518340,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8713,10 +8713,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha2595-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2020/07/CHA2595-QDG-Full-1180.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/1ebd4e5bec62ca6c79b7d02725305f5c6b6f9214ab17401c258098fa1931495f.pdf",
+        "sha256": "1ebd4e5bec62ca6c79b7d02725305f5c6b6f9214ab17401c258098fa1931495f",
+        "bytes": 1075397,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8739,10 +8739,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3023-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA3023-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/00483ac85b5de17e93093a1a68811fac718c214e2e10f0d9bb8495fefc4084aa.pdf",
+        "sha256": "00483ac85b5de17e93093a1a68811fac718c214e2e10f0d9bb8495fefc4084aa",
+        "bytes": 681527,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8767,10 +8767,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3024-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA3024-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/101fdfdf33d558e239c482799c0278505cb779f52978bed5ba1d532c80d98c61.pdf",
+        "sha256": "101fdfdf33d558e239c482799c0278505cb779f52978bed5ba1d532c80d98c61",
+        "bytes": 393017,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8794,10 +8794,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3024-fdb/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2021/02/CHA3024-FDB-Full-0358.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e7acb656a050ee4cb706a58b61587f7f4bfa81fee9bff296f3e2232003fe1e2c.pdf",
+        "sha256": "e7acb656a050ee4cb706a58b61587f7f4bfa81fee9bff296f3e2232003fe1e2c",
+        "bytes": 452694,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8821,10 +8821,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3024-qgg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA3024-QGG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/ff5b8130017a8d600ad1f58e17d3cbc68c046037eab604015886d666f4fa530b.pdf",
+        "sha256": "ff5b8130017a8d600ad1f58e17d3cbc68c046037eab604015886d666f4fa530b",
+        "bytes": 596825,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8849,10 +8849,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3063-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA3063-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/148bdca4de3be827907efd493a3437c10eea02f80934d39e2e5df9cf5cc5ca38.pdf",
+        "sha256": "148bdca4de3be827907efd493a3437c10eea02f80934d39e2e5df9cf5cc5ca38",
+        "bytes": 348008,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8876,10 +8876,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3080-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA3080-98F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/8b088e519742670e12f0b55bb3e845ae2c6f102ff36a20e55907e14b53adb1b0.pdf",
+        "sha256": "8b088e519742670e12f0b55bb3e845ae2c6f102ff36a20e55907e14b53adb1b0",
+        "bytes": 516904,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8903,10 +8903,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3090-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA3090-98F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/234b1db77049e6877799675c072f40742e13ef1a384dac540fb43cfae28e7bf0.pdf",
+        "sha256": "234b1db77049e6877799675c072f40742e13ef1a384dac540fb43cfae28e7bf0",
+        "bytes": 561373,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8930,10 +8930,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3092-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA3092-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/dbcae5b8bb22f92884b8987ebba8f80a95135f108c145ceb23f658bafbfd09ab.pdf",
+        "sha256": "dbcae5b8bb22f92884b8987ebba8f80a95135f108c145ceb23f658bafbfd09ab",
+        "bytes": 323673,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8958,10 +8958,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3218-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA3218-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/896f9154a77468a837d957be047db61158c330289114f57bfa7f06415f9168e0.pdf",
+        "sha256": "896f9154a77468a837d957be047db61158c330289114f57bfa7f06415f9168e0",
+        "bytes": 661124,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -8986,10 +8986,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3395-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2021/06/CHA3395-98F-Full-1179-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/756dffe9bdca3cf18da719aaa0ea4cb7a862f746e11a3b6df47ffe7c74c31228.pdf",
+        "sha256": "756dffe9bdca3cf18da719aaa0ea4cb7a862f746e11a3b6df47ffe7c74c31228",
+        "bytes": 251305,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9014,10 +9014,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3395-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA3395-QDG-Full-1306.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/d05a6df1ed1d554d54ee6ce5ed517c98a521095c73ecd5d3446e1af8696eb27e.pdf",
+        "sha256": "d05a6df1ed1d554d54ee6ce5ed517c98a521095c73ecd5d3446e1af8696eb27e",
+        "bytes": 697405,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9042,10 +9042,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3396-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA3396-QDG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/f48f6fb1f7447e963b68eaaf82274a9f7c38d8a57dae7a7256c33a7101bebdc1.pdf",
+        "sha256": "f48f6fb1f7447e963b68eaaf82274a9f7c38d8a57dae7a7256c33a7101bebdc1",
+        "bytes": 660411,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9068,10 +9068,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3397-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2021/01/CHA3397-QDG-Full-1020.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/d8ac6f1cd05f70c71c1f3d49c00b10298ca8a69eaf1e62a3a85e183b8f4f4f79.pdf",
+        "sha256": "d8ac6f1cd05f70c71c1f3d49c00b10298ca8a69eaf1e62a3a85e183b8f4f4f79",
+        "bytes": 344436,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9096,10 +9096,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3398-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2019/10/CHA3398-98F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/72fc2be1f3345c73ac1ca2c6bdac81d118491541518cf51089fc83f5f1453e92.pdf",
+        "sha256": "72fc2be1f3345c73ac1ca2c6bdac81d118491541518cf51089fc83f5f1453e92",
+        "bytes": 998586,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9124,10 +9124,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3398-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2021/01/CHA3398-QDG-Full-1020.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/803126f52da2966703b36adfd43e41e894b8836e332c05ba6c18ca67ec241be4.pdf",
+        "sha256": "803126f52da2966703b36adfd43e41e894b8836e332c05ba6c18ca67ec241be4",
+        "bytes": 352114,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9151,10 +9151,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3409-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2021/01/CHA3409-98F-Full-1020.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e8564ddb2090705b8f5bd395be0d319636bf3635685b59412ec92e731626d848.pdf",
+        "sha256": "e8564ddb2090705b8f5bd395be0d319636bf3635685b59412ec92e731626d848",
+        "bytes": 720647,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9180,10 +9180,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3511-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA3511-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/7171d737320350244ad0e7dcac92f09ac8287f2088610c5ab79e9001e0e34ff7.pdf",
+        "sha256": "7171d737320350244ad0e7dcac92f09ac8287f2088610c5ab79e9001e0e34ff7",
+        "bytes": 670179,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9209,10 +9209,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3512-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA3512-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/1bc9180a4aafd2a41c57d0e2713b8b20ebe3161245009c76b9edf1236866b66a.pdf",
+        "sha256": "1bc9180a4aafd2a41c57d0e2713b8b20ebe3161245009c76b9edf1236866b66a",
+        "bytes": 523002,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9238,10 +9238,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3513-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA3513-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/548d3e98a0a076ce56cb3834a7aa26551facc89e26f6ee694eca322c2f6dc50c.pdf",
+        "sha256": "548d3e98a0a076ce56cb3834a7aa26551facc89e26f6ee694eca322c2f6dc50c",
+        "bytes": 295591,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9267,10 +9267,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3514-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA3514-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/908249ecd5731cd494b3a67a4cb36ae38c9b7b486bd1f1522a82642f2cc3b89c.pdf",
+        "sha256": "908249ecd5731cd494b3a67a4cb36ae38c9b7b486bd1f1522a82642f2cc3b89c",
+        "bytes": 430223,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9295,10 +9295,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3565-qag/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA3565-QAG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/7163a20410370b7e2e8c9186284c4f54bbce31bef750b6379854f2f263eac9a6.pdf",
+        "sha256": "7163a20410370b7e2e8c9186284c4f54bbce31bef750b6379854f2f263eac9a6",
+        "bytes": 635215,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9322,10 +9322,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3656-fab/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA3656-FAB-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/f4a5c6f154ea6f1d71c3a0b7bf750c5725d2c3b942d37a96d59abd08c06bbb0c.pdf",
+        "sha256": "f4a5c6f154ea6f1d71c3a0b7bf750c5725d2c3b942d37a96d59abd08c06bbb0c",
+        "bytes": 1085905,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9350,10 +9350,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3656-qag/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA3656-QAG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/4190837aa1799481174a58c0e2386fc757924bea41acba51c116b9ecd3d35e08.pdf",
+        "sha256": "4190837aa1799481174a58c0e2386fc757924bea41acba51c116b9ecd3d35e08",
+        "bytes": 810330,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9378,10 +9378,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3664-qag/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA3664-QAG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/394391c4c0129b7c17a5c181e72a9a53b15e490c49faff1d55378c0dadf9c6ec.pdf",
+        "sha256": "394391c4c0129b7c17a5c181e72a9a53b15e490c49faff1d55378c0dadf9c6ec",
+        "bytes": 909673,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9406,10 +9406,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3666-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA3666-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/9e5c13734c59f5adf3ddbcb2d6344d62f31f851f75675bd11bc71f6907906bac.pdf",
+        "sha256": "9e5c13734c59f5adf3ddbcb2d6344d62f31f851f75675bd11bc71f6907906bac",
+        "bytes": 500854,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9434,10 +9434,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3666-fab/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA3666-FAB-Full-6113.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/659a05063e648ee1ee643e44a07d08977f15a15d25f2107cabaf00c9daf5ce7b.pdf",
+        "sha256": "659a05063e648ee1ee643e44a07d08977f15a15d25f2107cabaf00c9daf5ce7b",
+        "bytes": 817932,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9462,10 +9462,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3666-qag/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA3666-QAG-Full-1020.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e667d578b3a423c093ab2ae0a05983700542b19eaf08bd0ca666044bfcf19a82.pdf",
+        "sha256": "e667d578b3a423c093ab2ae0a05983700542b19eaf08bd0ca666044bfcf19a82",
+        "bytes": 457370,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9490,10 +9490,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3688aqdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA3688aQDG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/edcc17bbcf230d70a6250e94f165ec08ee6ec5cdcb0c14a1e7359bca4a9bb82a.pdf",
+        "sha256": "edcc17bbcf230d70a6250e94f165ec08ee6ec5cdcb0c14a1e7359bca4a9bb82a",
+        "bytes": 1104538,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9518,10 +9518,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3689-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA3689-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/6c54a008229593401208ffb3a5cbba1a4f91972ca3fb05ebe44f7828bc41927c.pdf",
+        "sha256": "6c54a008229593401208ffb3a5cbba1a4f91972ca3fb05ebe44f7828bc41927c",
+        "bytes": 886394,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9546,10 +9546,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3801-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA3801-99F-Full-3066.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/785905dae55f84712aa85c6f2754ba6f087be33fbdea6533aa491fb17cb83e04.pdf",
+        "sha256": "785905dae55f84712aa85c6f2754ba6f087be33fbdea6533aa491fb17cb83e04",
+        "bytes": 544508,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9574,10 +9574,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3801-fab/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2025/04/CHA3801-FAB-Full_5108.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/1cb702bdf6e33d1a6c8b72fc37e938fd3628fd2ce9f69e3161d6aebc01675f5e.pdf",
+        "sha256": "1cb702bdf6e33d1a6c8b72fc37e938fd3628fd2ce9f69e3161d6aebc01675f5e",
+        "bytes": 1014195,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9602,10 +9602,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha3801-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA3801-QDG-Full-4234.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/b4054beb2e36e4858c8007bbe9426af2ba78850713e5d067f602bea4bdc92eb4.pdf",
+        "sha256": "b4054beb2e36e4858c8007bbe9426af2ba78850713e5d067f602bea4bdc92eb4",
+        "bytes": 632094,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9630,10 +9630,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha4102-qeg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA4102-QEG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/742bb8b7700658dc734d64255361e76590289af6961396f3f32a07b540af0307.pdf",
+        "sha256": "742bb8b7700658dc734d64255361e76590289af6961396f3f32a07b540af0307",
+        "bytes": 804533,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9657,10 +9657,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha4105-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA4105-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/4907fd9453d49c9ac066bc7ac8b93c61ee41dc4033e8227fbbbe5acb7138b827.pdf",
+        "sha256": "4907fd9453d49c9ac066bc7ac8b93c61ee41dc4033e8227fbbbe5acb7138b827",
+        "bytes": 792531,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9684,10 +9684,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha4105-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA4105-QDG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/b142ba5fd6bc067ac6340ddf75f58364ce59f1c121a38eebcbd4616803014524.pdf",
+        "sha256": "b142ba5fd6bc067ac6340ddf75f58364ce59f1c121a38eebcbd4616803014524",
+        "bytes": 598147,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9711,10 +9711,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha4107-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA4107-99F-Full-6154.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e53ed854d1126c5652325fed0546aa604d12a421a1629c45665fdf52b63735e2.pdf",
+        "sha256": "e53ed854d1126c5652325fed0546aa604d12a421a1629c45665fdf52b63735e2",
+        "bytes": 435689,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9738,10 +9738,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha4107-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA4107-QDG-Full-6154.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/5d055e76ab0d10c6612a2dd6d35aa0d30e3bdbb4eeea8671927f913d7bdc1cb8.pdf",
+        "sha256": "5d055e76ab0d10c6612a2dd6d35aa0d30e3bdbb4eeea8671927f913d7bdc1cb8",
+        "bytes": 509583,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9766,10 +9766,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha4220-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA4220-98F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/8065cd6eaa92b89e38cd2066ff630b2d9252f78a7d2f26d98a237312615a449b.pdf",
+        "sha256": "8065cd6eaa92b89e38cd2066ff630b2d9252f78a7d2f26d98a237312615a449b",
+        "bytes": 471088,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9794,10 +9794,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha4220-qgg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA4220-QGG-Full-6184.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/a84420e7846a9eb20aa89c98a859943c63ee53ac1fcf91e412ddb26843770a96.pdf",
+        "sha256": "a84420e7846a9eb20aa89c98a859943c63ee53ac1fcf91e412ddb26843770a96",
+        "bytes": 584967,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9821,10 +9821,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha4252-qkb/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA4252-QKB-Full-6090.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/718dfcf42e4977320616f363d5597c122d78b6b9011a724e82178cadfd1cb63b.pdf",
+        "sha256": "718dfcf42e4977320616f363d5597c122d78b6b9011a724e82178cadfd1cb63b",
+        "bytes": 1137499,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9847,10 +9847,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha4253-fab/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA4253-FAB-Full-6117.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/19b64678783a0526b6553fe243147cd663981526b326bcf7c84711e9aab0acc2.pdf",
+        "sha256": "19b64678783a0526b6553fe243147cd663981526b326bcf7c84711e9aab0acc2",
+        "bytes": 1275071,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9875,10 +9875,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha4253a98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA4253a98F-Full-6084.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/c151a6ec6a4dea14f154a4dcdf52184399da64b3c66adeaefd1b7093aae86480.pdf",
+        "sha256": "c151a6ec6a4dea14f154a4dcdf52184399da64b3c66adeaefd1b7093aae86480",
+        "bytes": 546947,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9903,10 +9903,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha4253aqqg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA4253aQQG-Full-6084.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/c49c20ae57baece679ff399ba462056b1e8ab5fa1da77635fdace3fb760430f4.pdf",
+        "sha256": "c49c20ae57baece679ff399ba462056b1e8ab5fa1da77635fdace3fb760430f4",
+        "bytes": 494460,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9932,10 +9932,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha4262-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2025/06/CHA4262-QDG-Full-5148.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/f0f511a043a1f2859be141a5d2f14bf3189d5f79d34ff826630fdfa284c17a66.pdf",
+        "sha256": "f0f511a043a1f2859be141a5d2f14bf3189d5f79d34ff826630fdfa284c17a66",
+        "bytes": 8521684,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9960,10 +9960,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha4314-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2020/08/CHA4314-98F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/13f03e1a07ba77266789d1a026e988240aa43553611d220ae6562a2a2e85988b.pdf",
+        "sha256": "13f03e1a07ba77266789d1a026e988240aa43553611d220ae6562a2a2e85988b",
+        "bytes": 1716493,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -9988,10 +9988,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha4350-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2021/01/CHA4350-QDG-Full-1020.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/40fed30391ea38c23eeb8cdaf441ea41ac3be4ad573bd9961f0f3a7a8f69415e.pdf",
+        "sha256": "40fed30391ea38c23eeb8cdaf441ea41ac3be4ad573bd9961f0f3a7a8f69415e",
+        "bytes": 461281,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10015,10 +10015,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha4395-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2024/12/CHA4395-QDG-Full-4355-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e892672dc6b4e8fdd0de1d67e39eb2e2b9297968a9091e034af0bdfb68fdc80e.pdf",
+        "sha256": "e892672dc6b4e8fdd0de1d67e39eb2e2b9297968a9091e034af0bdfb68fdc80e",
+        "bytes": 10093615,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10042,10 +10042,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha4396-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2024/12/CHA4396-QDG-Full-4355.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/05f6483d700341f0514c0e6487107fccaec9c1a42dc6f1d71050d4c50580e857.pdf",
+        "sha256": "05f6483d700341f0514c0e6487107fccaec9c1a42dc6f1d71050d4c50580e857",
+        "bytes": 7612247,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10068,10 +10068,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha5005-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/DSCHA5005-99F-Full-6061.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e3cba84fbb03b64a1784941822309901910929cd6903811b2edd60dd6ad8bb32.pdf",
+        "sha256": "e3cba84fbb03b64a1784941822309901910929cd6903811b2edd60dd6ad8bb32",
+        "bytes": 1292172,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10094,10 +10094,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha5005-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2022/12/CHA5005-QDG-Full-2334.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/b82b0a2045adde4fb3f7609324319f19336ae4314e54130a0022d635940f9e6f.pdf",
+        "sha256": "b82b0a2045adde4fb3f7609324319f19336ae4314e54130a0022d635940f9e6f",
+        "bytes": 2241905,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10121,10 +10121,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha5014-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2025/04/CHA5014-99F-Full-5107.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/a2b018138c7bd262106b625aa76061a3071e3d22ca981cd2d5dfab612c429a4a.pdf",
+        "sha256": "a2b018138c7bd262106b625aa76061a3071e3d22ca981cd2d5dfab612c429a4a",
+        "bytes": 1069084,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10148,10 +10148,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha5115-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA5115-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/282ef6ff1c7e94c3bcc28e53e3ecb31698ceb812a42adb4c52b8d0e4b26c6d43.pdf",
+        "sha256": "282ef6ff1c7e94c3bcc28e53e3ecb31698ceb812a42adb4c52b8d0e4b26c6d43",
+        "bytes": 319194,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10175,10 +10175,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha5115-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA5115-QDG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/1cfcebe49f87f503d4cc5fd245b55c83d11444367fae1c4ca651a1f990180980.pdf",
+        "sha256": "1cfcebe49f87f503d4cc5fd245b55c83d11444367fae1c4ca651a1f990180980",
+        "bytes": 858983,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10203,10 +10203,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha5266-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA5266-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/6890659d6b6bdf945c5be9ff0f168f8cf899344eed4548e8fc3069585fc8f4d4.pdf",
+        "sha256": "6890659d6b6bdf945c5be9ff0f168f8cf899344eed4548e8fc3069585fc8f4d4",
+        "bytes": 337996,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10231,10 +10231,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha5266-fab/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/12/CHA5266-FAB-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/62d6b7dd9f8f3e393e2fa3ee2ccf92a80c34a02968a7c16fde4930f6d31d4f42.pdf",
+        "sha256": "62d6b7dd9f8f3e393e2fa3ee2ccf92a80c34a02968a7c16fde4930f6d31d4f42",
+        "bytes": 1288020,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10259,10 +10259,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha5266-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2021/01/CHA5266-QDG-Full-1020.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/30386e46fed80856d78aefeea3df89ef7bc0f14e3c0173f26e4bc659973249f0.pdf",
+        "sha256": "30386e46fed80856d78aefeea3df89ef7bc0f14e3c0173f26e4bc659973249f0",
+        "bytes": 255603,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10284,10 +10284,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha5282-qag/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA5282-QAG-Full-5351.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/38a2d5465072bc9a0a375425c15f4b67cca7e329fc5f8796811a41144b1015b8.pdf",
+        "sha256": "38a2d5465072bc9a0a375425c15f4b67cca7e329fc5f8796811a41144b1015b8",
+        "bytes": 2982438,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10312,10 +10312,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha5350-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA5350-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/39690cf155a8a42ff7df21ba02993f948da9926cbb4f9381ecb82010b384f926.pdf",
+        "sha256": "39690cf155a8a42ff7df21ba02993f948da9926cbb4f9381ecb82010b384f926",
+        "bytes": 458162,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10339,10 +10339,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha5618-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2023/10/CHA5618-99F-Full-3270.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/3017b9bfb87a068bf60f7a451047deb8eba0031848d854f779045a8d75d18827.pdf",
+        "sha256": "3017b9bfb87a068bf60f7a451047deb8eba0031848d854f779045a8d75d18827",
+        "bytes": 624306,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10367,10 +10367,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha5659-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA5659-98F-Full-6173.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/08ed6efdbc566321841853668235178dab5b5675b166bbfa9ba60f0a2d22ef46.pdf",
+        "sha256": "08ed6efdbc566321841853668235178dab5b5675b166bbfa9ba60f0a2d22ef46",
+        "bytes": 845849,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10395,10 +10395,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha5659-qxg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2019/07/CHA5659-QXG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e9fc90d050ddd18671cc3d891c9f4387473f84cbaac2f6cf9a36ee3852dfc1fe.pdf",
+        "sha256": "e9fc90d050ddd18671cc3d891c9f4387473f84cbaac2f6cf9a36ee3852dfc1fe",
+        "bytes": 942131,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10422,10 +10422,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6005-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA6005-99F_CHA6005-99F-Full-1084-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/f4e714c288bcf07b91080bc09da6d727de17bedf57ed6301656eb6c5c4ec11d7.pdf",
+        "sha256": "f4e714c288bcf07b91080bc09da6d727de17bedf57ed6301656eb6c5c4ec11d7",
+        "bytes": 242177,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10449,10 +10449,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6005-qeg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/product_16_68dbde2e1db5e.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/bc435a5a98434818829f3e6b22ff0b32670bee58423e6e430776747b5a57458c.pdf",
+        "sha256": "bc435a5a98434818829f3e6b22ff0b32670bee58423e6e430776747b5a57458c",
+        "bytes": 774988,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10476,10 +10476,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6094-qkb/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2023/11/CHA6094-QKB-Full-4340.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/6cb04bf84b9cd48a8bde3c58f348ce2ae82d3a96b4161ca11c655ae48877aacd.pdf",
+        "sha256": "6cb04bf84b9cd48a8bde3c58f348ce2ae82d3a96b4161ca11c655ae48877aacd",
+        "bytes": 1050247,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10503,10 +10503,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6095-qkb/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2023/11/CHA6095-QKB-Full-4340.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/91cc8b9c95761735a8bfdabfedf713d1cafe9bf99b2865ba963eb392cb8e7a78.pdf",
+        "sha256": "91cc8b9c95761735a8bfdabfedf713d1cafe9bf99b2865ba963eb392cb8e7a78",
+        "bytes": 1103208,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10530,10 +10530,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6105-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA6105-99F_CHA6105-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/72c41cec7fa44bac8299996e2aec73e267ac986f8c8701a62faba4294d4c87b8.pdf",
+        "sha256": "72c41cec7fa44bac8299996e2aec73e267ac986f8c8701a62faba4294d4c87b8",
+        "bytes": 370569,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10557,10 +10557,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6154-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA6154-99F-Full-6090.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/68e342a21c0b7024a8e3f652de2f830aef1cb4e3dcc234940fd00b3df485ff2b.pdf",
+        "sha256": "68e342a21c0b7024a8e3f652de2f830aef1cb4e3dcc234940fd00b3df485ff2b",
+        "bytes": 1218761,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10584,10 +10584,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6161-qkb/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA6161-QKB-Full-5328.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/7c4836feb52838fdc20cc1bc54b8b8d0a88fb4c13e4a3383ae16ae298558189b.pdf",
+        "sha256": "7c4836feb52838fdc20cc1bc54b8b8d0a88fb4c13e4a3383ae16ae298558189b",
+        "bytes": 7284319,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10612,10 +10612,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6194-qxg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA6194-QXG-Full-6142.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/404ec861595b0b89d37be391b0bbac3cc47b7d659f179c9dc83ddb189a00db67.pdf",
+        "sha256": "404ec861595b0b89d37be391b0bbac3cc47b7d659f179c9dc83ddb189a00db67",
+        "bytes": 765039,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10663,10 +10663,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6224-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA6224-98F-Full-6201.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/1035ea975c4c27aa4962f5b3f37b8c15a57f98827e9b95eb54300e8c875e3d91.pdf",
+        "sha256": "1035ea975c4c27aa4962f5b3f37b8c15a57f98827e9b95eb54300e8c875e3d91",
+        "bytes": 4457673,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10687,10 +10687,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6224-qcb/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/AI25206328_CHA6224-QCB_Advanced-Information.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/f7f8a607043aef1ae0bda894fbc0a8edebf2ba1bad1346e20327802189d8a90d.pdf",
+        "sha256": "f7f8a607043aef1ae0bda894fbc0a8edebf2ba1bad1346e20327802189d8a90d",
+        "bytes": 3768428,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10714,10 +10714,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6251-qkb/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA6251-QKB_CHA6251-QKB-Full-4339-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/90c231fe549ab32fd099d5fd12806658620b4c362e441943bdf0795545141bb6.pdf",
+        "sha256": "90c231fe549ab32fd099d5fd12806658620b4c362e441943bdf0795545141bb6",
+        "bytes": 5706822,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10741,10 +10741,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6262-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA6262-99F_CHA6262-99F-Full-3132.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/3c3e1a944d55414bdaa44b00b996964a126f5b4bf3a07bbc7d8ae902e9848315.pdf",
+        "sha256": "3c3e1a944d55414bdaa44b00b996964a126f5b4bf3a07bbc7d8ae902e9848315",
+        "bytes": 1029619,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10767,10 +10767,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6282-qcb/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/product_40_68d398bc8f7a4.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/6abeef3ce0170f261a2b0cadd51da2b332d0c9adadd844bf023c5633701fdca7.pdf",
+        "sha256": "6abeef3ce0170f261a2b0cadd51da2b332d0c9adadd844bf023c5633701fdca7",
+        "bytes": 1263410,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10794,10 +10794,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6354-qqa/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2024/07/CHA6354-QQA-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/f96108b409ebb008cad37c8f8cb5e2dc06042de194b6324cdfa87edf7acb1cb9.pdf",
+        "sha256": "f96108b409ebb008cad37c8f8cb5e2dc06042de194b6324cdfa87edf7acb1cb9",
+        "bytes": 6911684,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10822,10 +10822,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6356-qxg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA6356-QXG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/87bddf4b290911d29ce6f61046b3df78f1bb441b21a32e265cee4eaab836e451.pdf",
+        "sha256": "87bddf4b290911d29ce6f61046b3df78f1bb441b21a32e265cee4eaab836e451",
+        "bytes": 835445,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10850,10 +10850,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6357-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2025/08/CHA6357-98F-Full-5239.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/7d02b17fd0a3536995a1dcf8c36a1507f5a298d164d3c0591109ddcd68d83f0a.pdf",
+        "sha256": "7d02b17fd0a3536995a1dcf8c36a1507f5a298d164d3c0591109ddcd68d83f0a",
+        "bytes": 9592975,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10876,10 +10876,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6357-qkb/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA6357-QKB-Full-6184.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/ad35ed71038f289e92ad9fe4b9a3187da8a7ace1210fab9f4cea09fa077d7017.pdf",
+        "sha256": "ad35ed71038f289e92ad9fe4b9a3187da8a7ace1210fab9f4cea09fa077d7017",
+        "bytes": 3262728,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10904,10 +10904,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6362-qxg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/product_41_68e8baf1d2f99.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/81125686f81096d605cead64e781212047496740c48ab81a66d064bd4a700dd2.pdf",
+        "sha256": "81125686f81096d605cead64e781212047496740c48ab81a66d064bd4a700dd2",
+        "bytes": 1107416,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10932,10 +10932,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6550-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/product_34_68dbd236796c3.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/bd29e5b9d30fedcbc6be0c62cad318fd2050e68bf4d89b72c9f2cce00944480b.pdf",
+        "sha256": "bd29e5b9d30fedcbc6be0c62cad318fd2050e68bf4d89b72c9f2cce00944480b",
+        "bytes": 993525,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10960,10 +10960,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6550-qxg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/product_35_68dbd0ad64d12.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/ad5043261239ca6ab90814064bb95a5f5f83a6d352db1235b75668c788ca9d6f.pdf",
+        "sha256": "ad5043261239ca6ab90814064bb95a5f5f83a6d352db1235b75668c788ca9d6f",
+        "bytes": 648333,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -10988,10 +10988,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6551-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/product_36_68e8ba3b5143d.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/3e6a097d930e9a6641cd5f53fe9264e75821e6618b486d975daad61dfbe5bf72.pdf",
+        "sha256": "3e6a097d930e9a6641cd5f53fe9264e75821e6618b486d975daad61dfbe5bf72",
+        "bytes": 1037053,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11015,10 +11015,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6652-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA6652-98F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/aab279e6c9650fb3249c2f3d1794b867780beb48919d3ab145e511128094f4d5.pdf",
+        "sha256": "aab279e6c9650fb3249c2f3d1794b867780beb48919d3ab145e511128094f4d5",
+        "bytes": 1285947,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11043,10 +11043,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6652-qxg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA6652-QXG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/f9cd53c83cc37702345feda19866b270c40c81e60905c50db183e2fb0b02f480.pdf",
+        "sha256": "f9cd53c83cc37702345feda19866b270c40c81e60905c50db183e2fb0b02f480",
+        "bytes": 813358,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11071,10 +11071,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6653-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA6653-98F_Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/ef8e809f144f7cef4ef0d474aa70e56b04a877a74d2729f08a814ba972d34751.pdf",
+        "sha256": "ef8e809f144f7cef4ef0d474aa70e56b04a877a74d2729f08a814ba972d34751",
+        "bytes": 1014084,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11099,10 +11099,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6653-qxg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHA6653-QXG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/cf74101cf6a97fd019c58f8dd1a14b3e110a28701cbfedf1a9bfd9c82c7bc7fc.pdf",
+        "sha256": "cf74101cf6a97fd019c58f8dd1a14b3e110a28701cbfedf1a9bfd9c82c7bc7fc",
+        "bytes": 542995,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11126,10 +11126,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6682-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2023/12/CHA6682-98F-FULL-3348.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/bdd6f478a55cda477c6ea03e43cc79ffd354008f74ff9fa98cb03e6cc87e1f44.pdf",
+        "sha256": "bdd6f478a55cda477c6ea03e43cc79ffd354008f74ff9fa98cb03e6cc87e1f44",
+        "bytes": 3547824,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11153,10 +11153,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6682-qkb/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2024/08/CHA6682-QKB-Full-4221.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/86289818a15c99c1136a914ec22aab95af25acac81636dbe2300da3a2f7617bf.pdf",
+        "sha256": "86289818a15c99c1136a914ec22aab95af25acac81636dbe2300da3a2f7617bf",
+        "bytes": 9175567,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11179,10 +11179,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6710-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA6710-99F_CHA6710-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/20ce50fda07195142af1a3b0e404293d669134d60c42b548d9338fe4c8ae82e7.pdf",
+        "sha256": "20ce50fda07195142af1a3b0e404293d669134d60c42b548d9338fe4c8ae82e7",
+        "bytes": 1793393,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11205,10 +11205,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha6710-fab/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/product_19_68dbdaba5f93a.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/888b7efbcbc2880c6f054a06ac1d6bc0c91a161b8bfcb73e87ab24cd73195746.pdf",
+        "sha256": "888b7efbcbc2880c6f054a06ac1d6bc0c91a161b8bfcb73e87ab24cd73195746",
+        "bytes": 1784256,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11231,10 +11231,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha7060-qab/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA7060-QAB_CHA7060-QAB-Full-5041.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/8dc94762fc439f3a492bd449dfb9a894626a25f847b0d1a8fa3fe4b53a9df12d.pdf",
+        "sha256": "8dc94762fc439f3a492bd449dfb9a894626a25f847b0d1a8fa3fe4b53a9df12d",
+        "bytes": 873030,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11258,10 +11258,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha7063-qcb/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/product_31_691706fa95af9.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/cf037bb043b7a19453aac125513766edba70c1f08ac1607674f64711a7c517bb.pdf",
+        "sha256": "cf037bb043b7a19453aac125513766edba70c1f08ac1607674f64711a7c517bb",
+        "bytes": 5968699,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11284,10 +11284,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha7114-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/product_24_68dbd766a2b6b.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/311ca812fac3f4b61fcf82e5540d8f85c7f462fda633e9ed4077608377fbb5b1.pdf",
+        "sha256": "311ca812fac3f4b61fcf82e5540d8f85c7f462fda633e9ed4077608377fbb5b1",
+        "bytes": 428395,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11310,10 +11310,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha7115-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/product_25_68dbd6e42b9ca.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/24bd077eccc690f0f8a2eeddb9742c6cdf284277b0a1c69f9763a874b71938c0.pdf",
+        "sha256": "24bd077eccc690f0f8a2eeddb9742c6cdf284277b0a1c69f9763a874b71938c0",
+        "bytes": 282673,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11336,10 +11336,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha7215-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA7215-99F_CHA7215-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/4d7d3530ec19cc3de2d1c8475ad386aae6f15cf37f7279bb9cb8e67a6d86da86.pdf",
+        "sha256": "4d7d3530ec19cc3de2d1c8475ad386aae6f15cf37f7279bb9cb8e67a6d86da86",
+        "bytes": 318480,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11362,10 +11362,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha7250-qab/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA7250-QAB-Full-6327.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/4e552da60dad58e7477f4435b1a0d0c8e9ba90ba637860e911f65919a5f761bb.pdf",
+        "sha256": "4e552da60dad58e7477f4435b1a0d0c8e9ba90ba637860e911f65919a5f761bb",
+        "bytes": 1142629,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11389,10 +11389,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha7362-qwa/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2024/12/CHA7362-QWA-Full-4355-2.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/452b233cb4d15544987c0396f023956f261eef62b6442277d3378d5c7da6e79c.pdf",
+        "sha256": "452b233cb4d15544987c0396f023956f261eef62b6442277d3378d5c7da6e79c",
+        "bytes": 3692721,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11415,10 +11415,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha7452-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2023/02/CHA7452-99F-Full-3027.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/10ae87fc7656643ef5f3a0a47cada717f8cfe6ae3a95e7be9d0b04d9da15d023.pdf",
+        "sha256": "10ae87fc7656643ef5f3a0a47cada717f8cfe6ae3a95e7be9d0b04d9da15d023",
+        "bytes": 1818271,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11442,10 +11442,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha7453-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2024/01/CHA7453-99F-Full-3354.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/ec66d0957438b77fea43b658ba3a98e0da813b6fa933fa0a0dfc347ff4b0fc57.pdf",
+        "sha256": "ec66d0957438b77fea43b658ba3a98e0da813b6fa933fa0a0dfc347ff4b0fc57",
+        "bytes": 2947668,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11468,10 +11468,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha7455-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2024/01/CHA7455-99F-Full-3354.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/89e711c8f81ca8563785a1c2fb6b2cf4b7d08c45f926fd28e11dcf9b63a824b3.pdf",
+        "sha256": "89e711c8f81ca8563785a1c2fb6b2cf4b7d08c45f926fd28e11dcf9b63a824b3",
+        "bytes": 2930043,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11494,10 +11494,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha7618-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA7618-99F_CHA7618-99F-Full-1330.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/85be6817c05321ef7f8abec6886924ea75c4bbd5854465b94f429bbfa22d7034.pdf",
+        "sha256": "85be6817c05321ef7f8abec6886924ea75c4bbd5854465b94f429bbfa22d7034",
+        "bytes": 1231922,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11520,10 +11520,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha8012-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA8012-99F_CHA8012-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/289e884656882c239664e1b8e7f1868daf2efe052d6541934c6d016e1fb42de2.pdf",
+        "sha256": "289e884656882c239664e1b8e7f1868daf2efe052d6541934c6d016e1fb42de2",
+        "bytes": 778530,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11546,10 +11546,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha8054-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/product_12_68dbdf43b571a.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/359000f801e431d73c68c8adaaef9a8baa30378723301ce033ade5bffd327ee3.pdf",
+        "sha256": "359000f801e431d73c68c8adaaef9a8baa30378723301ce033ade5bffd327ee3",
+        "bytes": 598961,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11572,10 +11572,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha8100-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA8100-99F_CHA8100-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/02d3a55681aba9555ac3183ff3d4c02983631a7cf800e402f09c1ed1989886c9.pdf",
+        "sha256": "02d3a55681aba9555ac3183ff3d4c02983631a7cf800e402f09c1ed1989886c9",
+        "bytes": 418381,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11599,10 +11599,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha8107-qcb/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/product_6_692816327d2fe.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e6159894861b91d01703aec755232f4b204f174c3a162c0f99aa70242c4753cf.pdf",
+        "sha256": "e6159894861b91d01703aec755232f4b204f174c3a162c0f99aa70242c4753cf",
+        "bytes": 5802471,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11626,10 +11626,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha8154-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2025/04/CHA8154-99F-Full-5112.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/a001ff269cf41198e13eff2c3900eb243775add4761e15677e82da3db27ff4b6.pdf",
+        "sha256": "a001ff269cf41198e13eff2c3900eb243775add4761e15677e82da3db27ff4b6",
+        "bytes": 1733282,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11652,10 +11652,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha8212-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA8212-99F_CHA8212-99F-Full-0358.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/084afb2bca7b3a94feb0c8e2b590562e950c5edba4dff55b5f83b91563ae604d.pdf",
+        "sha256": "084afb2bca7b3a94feb0c8e2b590562e950c5edba4dff55b5f83b91563ae604d",
+        "bytes": 776065,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11679,10 +11679,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha8252-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/product_37_68dbcb0244365.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/063aa04363a467f97eb04dff0462e8e200530b332762198fc82ead360f99f84f.pdf",
+        "sha256": "063aa04363a467f97eb04dff0462e8e200530b332762198fc82ead360f99f84f",
+        "bytes": 1109292,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11705,10 +11705,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha8254-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA8254-99F-Full-6090.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/3289a648deaeb5b0a65ea764c154850669253847c7281abeb7ab0ca6ae40f6b4.pdf",
+        "sha256": "3289a648deaeb5b0a65ea764c154850669253847c7281abeb7ab0ca6ae40f6b4",
+        "bytes": 1749392,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11731,10 +11731,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha8262-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA8262-99F-Full-3258.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e0e8de2e1a69e4080efc8771af3184986e500725e2b9bbb554b6f093ef76a6dd.pdf",
+        "sha256": "e0e8de2e1a69e4080efc8771af3184986e500725e2b9bbb554b6f093ef76a6dd",
+        "bytes": 1880999,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11757,10 +11757,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha8265-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA8265-98F-Full-6182.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/1901c2674dfd20ba7224452054c431cff9d0e43fb815a952c844ff242137cf89.pdf",
+        "sha256": "1901c2674dfd20ba7224452054c431cff9d0e43fb815a952c844ff242137cf89",
+        "bytes": 4150315,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11781,10 +11781,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha8267-qwa/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/AI26026330_CHA8267-QWA_Advanced-Information.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e1102df1c00a7710bbba00f3e8389a3b765653cc0da7f5fe9007a1a316577a69.pdf",
+        "sha256": "e1102df1c00a7710bbba00f3e8389a3b765653cc0da7f5fe9007a1a316577a69",
+        "bytes": 1684049,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11831,10 +11831,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha8282-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA8282-99F-Full-5350.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e3eb0e251dd625d3a52ed0c9819d4a4275da17d9df0931a3c6b6e0b8358a7e7a.pdf",
+        "sha256": "e3eb0e251dd625d3a52ed0c9819d4a4275da17d9df0931a3c6b6e0b8358a7e7a",
+        "bytes": 3869249,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11857,10 +11857,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha8312-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/product_17_68dbdc6dd47b0.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/f111a13f4a6bcd852787bcaa2edd5be0d043c63c99fc7c64fed46e1ea3337cf6.pdf",
+        "sha256": "f111a13f4a6bcd852787bcaa2edd5be0d043c63c99fc7c64fed46e1ea3337cf6",
+        "bytes": 531175,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11884,10 +11884,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha8315-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA8315-99F-Full-5345.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/3219bf311f633a2c18f9920e6738353ad859e0337b53216d24edecda6ae82a39.pdf",
+        "sha256": "3219bf311f633a2c18f9920e6738353ad859e0337b53216d24edecda6ae82a39",
+        "bytes": 1228380,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11910,10 +11910,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha8352-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA8352-99F_CHA8352-99F_Full-1330.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/dcbd102eb6ba17c8f65009f26164198856beb0d292f10f82b4cfd2b2d4631350.pdf",
+        "sha256": "dcbd102eb6ba17c8f65009f26164198856beb0d292f10f82b4cfd2b2d4631350",
+        "bytes": 1830886,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11935,10 +11935,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha8362-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA8362-99F-Full-4247.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/3783ea1656fd87c485dfcf66fecac81880a4e33de9449d6c7ca502c1ddfb64cb.pdf",
+        "sha256": "3783ea1656fd87c485dfcf66fecac81880a4e33de9449d6c7ca502c1ddfb64cb",
+        "bytes": 7143148,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11961,10 +11961,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha8362-ebb/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/AI25155330_CHA8362-EBB_Advanced-Information.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/95973c51f62c7758e36eb5d288dfb275fb7b0a625666db53ff55acb2f6e634dc.pdf",
+        "sha256": "95973c51f62c7758e36eb5d288dfb275fb7b0a625666db53ff55acb2f6e634dc",
+        "bytes": 8988912,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -11988,10 +11988,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha8454-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA8454-99F-Full-6153.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/d439b2acdb8f2a08ed55ca19c99f88f8973e8a552c0e08c77c2ca32422b865ab.pdf",
+        "sha256": "d439b2acdb8f2a08ed55ca19c99f88f8973e8a552c0e08c77c2ca32422b865ab",
+        "bytes": 1476281,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -12014,10 +12014,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha8610-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/product_22_68dbd87f176ce.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/709b2f69f907b7e6a373243c194a0797d2c0f913bd6c0a6235edfb04d69e0650.pdf",
+        "sha256": "709b2f69f907b7e6a373243c194a0797d2c0f913bd6c0a6235edfb04d69e0650",
+        "bytes": 551408,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -12040,10 +12040,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha8611-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/product_23_68dbd7b27d684.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e739c80d029e2bb6e5adc03ec8b291dca0f2dd3111590cc28648034dc79a557a.pdf",
+        "sha256": "e739c80d029e2bb6e5adc03ec8b291dca0f2dd3111590cc28648034dc79a557a",
+        "bytes": 1776169,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -12067,10 +12067,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha8612-qdb/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/product_13_68dbdee975862.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/1039256e1dcabfcea75ca634b53e4947d08929414f1e8eb829577d41e93398c2.pdf",
+        "sha256": "1039256e1dcabfcea75ca634b53e4947d08929414f1e8eb829577d41e93398c2",
+        "bytes": 2020710,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -12094,10 +12094,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha8618-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA8618-99F-Full-5338.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/a3843b7cd839ed44a3b71fe2f43bb8c4e3228304e3094f22790ab4da61cec949.pdf",
+        "sha256": "a3843b7cd839ed44a3b71fe2f43bb8c4e3228304e3094f22790ab4da61cec949",
+        "bytes": 1873462,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -12120,10 +12120,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha8682-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA8682-98F-Full-6300.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/d8608a8a482736b4b556887d48e3facc9360a52a171c2e82486cea0d2f6a76d2.pdf",
+        "sha256": "d8608a8a482736b4b556887d48e3facc9360a52a171c2e82486cea0d2f6a76d2",
+        "bytes": 3954519,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -12173,10 +12173,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha8710-qdb/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHA8710-QDB_CHA8710-QDB-Full-4093-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/a939e31a0d838ec04543dea2d830b5b27a0a5b11268fab7ef104aebe8abe5ae1.pdf",
+        "sha256": "a939e31a0d838ec04543dea2d830b5b27a0a5b11268fab7ef104aebe8abe5ae1",
+        "bytes": 1269807,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -12199,10 +12199,10 @@
       "productUrl": "https://www.ums-rf.com/products/cha8710a99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/product_20_68dbd937efbbc.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/2c27f612b261fd011a924aae224596011a2289f164bd031da26c951657f56d40.pdf",
+        "sha256": "2c27f612b261fd011a924aae224596011a2289f164bd031da26c951657f56d40",
+        "bytes": 1591261,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -24238,11 +24238,11 @@
       "productUrl": "https://psemi.com/products/rf-attenuators/glitch-less-rf-digital-step-attenuators/pe43713/",
       "datasheet": {
         "sourceUrl": "https://psemi.com/wp-content/uploads/pdf/datasheets/pe43713ds.pdf",
-        "file": "datasheets/dc83209046a4d403c02f2c2ecbce4d1ba714f223b216b4bf159b9c1a7b8a13ff.pdf",
-        "sha256": "dc83209046a4d403c02f2c2ecbce4d1ba714f223b216b4bf159b9c1a7b8a13ff",
-        "bytes": 4196312,
-        "updated": "2026-11-27",
-        "changed": null
+        "file": "datasheets/dc7e88baa0b6ff40a494c3cd71eee4159692bb298bcd2431f0f5262459b427bd.pdf",
+        "sha256": "dc7e88baa0b6ff40a494c3cd71eee4159692bb298bcd2431f0f5262459b427bd",
+        "bytes": 4483706,
+        "updated": "2026-12-01",
+        "changed": "2026-12-01"
       }
     },
     {
@@ -24290,10 +24290,10 @@
       "productUrl": "https://www.ums-rf.com/products/cht3029-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHT3029-99F-Full-6187.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/4ff35644ae931eba408bbd3918e03ede359a4f96839115c4076a3d8e9447dda7.pdf",
+        "sha256": "4ff35644ae931eba408bbd3918e03ede359a4f96839115c4076a3d8e9447dda7",
+        "bytes": 1190280,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -24318,10 +24318,10 @@
       "productUrl": "https://www.ums-rf.com/products/cht3029-qeg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHT3029-QEG-Full-4234.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/f49eb2c6c5e157549b366be159b410a64d0a80228fa81a8a6923c2b8915c1369.pdf",
+        "sha256": "f49eb2c6c5e157549b366be159b410a64d0a80228fa81a8a6923c2b8915c1369",
+        "bytes": 1106773,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -24343,10 +24343,10 @@
       "productUrl": "https://www.ums-rf.com/products/cht3091-fab/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/product_114_68df96d225222.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/751ed89ac9a87a55c531ce980cbaed11f6205beb2b215ef5ff619fc546962be6.pdf",
+        "sha256": "751ed89ac9a87a55c531ce980cbaed11f6205beb2b215ef5ff619fc546962be6",
+        "bytes": 1748049,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -24368,10 +24368,10 @@
       "productUrl": "https://www.ums-rf.com/products/cht3091a99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHT3091a99F-Full_0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/b2b96b2080e433c052e960ff84994ea55ae1c90c3d1cb1ea7b0edcf1dd638837.pdf",
+        "sha256": "b2b96b2080e433c052e960ff84994ea55ae1c90c3d1cb1ea7b0edcf1dd638837",
+        "bytes": 488913,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -24393,10 +24393,10 @@
       "productUrl": "https://www.ums-rf.com/products/cht3091aqag/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHT3091aQAG-Full-4234.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/bd1308b2b2842ba093b2bedd08e9afecdb9ad359d14b9c9ac1356265df26e569.pdf",
+        "sha256": "bd1308b2b2842ba093b2bedd08e9afecdb9ad359d14b9c9ac1356265df26e569",
+        "bytes": 483771,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -24420,10 +24420,10 @@
       "productUrl": "https://www.ums-rf.com/products/cht4012-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHT4012-QDG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/a0a68abb5a1f4d7ff5f6419b489723eb717718fab46d1ecf6270ea544365018b.pdf",
+        "sha256": "a0a68abb5a1f4d7ff5f6419b489723eb717718fab46d1ecf6270ea544365018b",
+        "bytes": 840546,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -24448,10 +24448,10 @@
       "productUrl": "https://www.ums-rf.com/products/cht4012a98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHP4012a98F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/fe013ec5a5e0e3188597a03bd5a1bed2ee5ec50d547e56c9cdf309306031b451.pdf",
+        "sha256": "fe013ec5a5e0e3188597a03bd5a1bed2ee5ec50d547e56c9cdf309306031b451",
+        "bytes": 910321,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -24475,10 +24475,10 @@
       "productUrl": "https://www.ums-rf.com/products/cht4016-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHT4016-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/88c03cbcba2f474a4a083f004c1b44ada5ecbb3e8d1158bc9a952f6046882650.pdf",
+        "sha256": "88c03cbcba2f474a4a083f004c1b44ada5ecbb3e8d1158bc9a952f6046882650",
+        "bytes": 653703,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -24503,10 +24503,10 @@
       "productUrl": "https://www.ums-rf.com/products/cht4016-qeg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHT4016-QDG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/f2b3a984088f97057e0002b994c54e56c081bace71233e983a6b4b75a1765d36.pdf",
+        "sha256": "f2b3a984088f97057e0002b994c54e56c081bace71233e983a6b4b75a1765d36",
+        "bytes": 753341,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -24528,10 +24528,10 @@
       "productUrl": "https://www.ums-rf.com/products/cht4660-fab/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2021/01/CHT4660-FAB-Full-0358-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/3827cfda16d9ade52cfacca6839440fe4ffa8005b097163cfbd41a04105599cd.pdf",
+        "sha256": "3827cfda16d9ade52cfacca6839440fe4ffa8005b097163cfbd41a04105599cd",
+        "bytes": 910113,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -24553,10 +24553,10 @@
       "productUrl": "https://www.ums-rf.com/products/cht4660-qag/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHT4660-QAG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/378f1ee9aa43f71f515300397b89b5120fdc1d9331a54ca684e51d41b2281798.pdf",
+        "sha256": "378f1ee9aa43f71f515300397b89b5120fdc1d9331a54ca684e51d41b2281798",
+        "bytes": 851817,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -24578,10 +24578,10 @@
       "productUrl": "https://www.ums-rf.com/products/cht4690-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHT4690-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/cf981583745e542552f5b37c16e38952694fc64db8a331ea86b9bee6a7746aa7.pdf",
+        "sha256": "cf981583745e542552f5b37c16e38952694fc64db8a331ea86b9bee6a7746aa7",
+        "bytes": 594735,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -24603,10 +24603,10 @@
       "productUrl": "https://www.ums-rf.com/products/cht4690-fab/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHT4690-FAB-Full-0091.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/87ff6848a329419a69062813a7d07e3406e436f31d7eecff743595e00fb99a1a.pdf",
+        "sha256": "87ff6848a329419a69062813a7d07e3406e436f31d7eecff743595e00fb99a1a",
+        "bytes": 1106740,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -24628,10 +24628,10 @@
       "productUrl": "https://www.ums-rf.com/products/cht4690-qag/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHT4690-QAG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/c862cd816b9775ee23491589325e267658b8788583c6713aa6a1e81249e24b56.pdf",
+        "sha256": "c862cd816b9775ee23491589325e267658b8788583c6713aa6a1e81249e24b56",
+        "bytes": 635028,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -24653,10 +24653,10 @@
       "productUrl": "https://www.ums-rf.com/products/cht4694-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHT4694-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/a962b339a9464848e4f7d29e0b818a5cea4d0e7d99c85adc7dd6c3bb368d17c5.pdf",
+        "sha256": "a962b339a9464848e4f7d29e0b818a5cea4d0e7d99c85adc7dd6c3bb368d17c5",
+        "bytes": 677092,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -24678,10 +24678,10 @@
       "productUrl": "https://www.ums-rf.com/products/cht4694-qag/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHT4694-QAG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/a4c6760d756fb0911d35946d78bd9b8e13d2fc051f2eca9aa35e19bb50c7d58a.pdf",
+        "sha256": "a4c6760d756fb0911d35946d78bd9b8e13d2fc051f2eca9aa35e19bb50c7d58a",
+        "bytes": 793153,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -24703,10 +24703,10 @@
       "productUrl": "https://www.ums-rf.com/products/cht4699-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHT4699-QDG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/d9ae1adc332d6b366e836cbe64642dac3d2de31a6c14ce27fc9bb1383a1cd9a6.pdf",
+        "sha256": "d9ae1adc332d6b366e836cbe64642dac3d2de31a6c14ce27fc9bb1383a1cd9a6",
+        "bytes": 619252,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -53895,10 +53895,10 @@
       "productUrl": "https://www.ums-rf.com/products/chm1080-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHM1080-98F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/1ba2b4282f8caea42633cabf437f1149ccb134570bf1ded6339c6fdc0e748db6.pdf",
+        "sha256": "1ba2b4282f8caea42633cabf437f1149ccb134570bf1ded6339c6fdc0e748db6",
+        "bytes": 467434,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -53922,10 +53922,10 @@
       "productUrl": "https://www.ums-rf.com/products/chm1270a98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHM1270a98F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/8c1b79385c710a398a56606945f9f3793b6361b7afac1dfc4c44dc523cc0b7a5.pdf",
+        "sha256": "8c1b79385c710a398a56606945f9f3793b6361b7afac1dfc4c44dc523cc0b7a5",
+        "bytes": 487340,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -53949,10 +53949,10 @@
       "productUrl": "https://www.ums-rf.com/products/chm1290-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHM1290-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/6e27678aa1d23deb270519116557ab8c4546f74bb75f9cd3a7898273a09085f7.pdf",
+        "sha256": "6e27678aa1d23deb270519116557ab8c4546f74bb75f9cd3a7898273a09085f7",
+        "bytes": 428215,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -53976,10 +53976,10 @@
       "productUrl": "https://www.ums-rf.com/products/chm1291-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHM1291-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e03fc0ef461d4fbe2b7ebed3e5b27440acb88ff820fe9ddd09ebd1f37669599c.pdf",
+        "sha256": "e03fc0ef461d4fbe2b7ebed3e5b27440acb88ff820fe9ddd09ebd1f37669599c",
+        "bytes": 384931,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -54003,10 +54003,10 @@
       "productUrl": "https://www.ums-rf.com/products/chm1294-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHM1294-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/81b88ef295587fc0e07711eedc3574f44949a40085f4cf9a4ae3a5fdc876b46a.pdf",
+        "sha256": "81b88ef295587fc0e07711eedc3574f44949a40085f4cf9a4ae3a5fdc876b46a",
+        "bytes": 187515,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -54030,10 +54030,10 @@
       "productUrl": "https://www.ums-rf.com/products/chm1298-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHM1298-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/1b7d7a627d538a585a0f7873e2db761f84b554844782a76d35d2c05f14da2502.pdf",
+        "sha256": "1b7d7a627d538a585a0f7873e2db761f84b554844782a76d35d2c05f14da2502",
+        "bytes": 320662,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -54057,10 +54057,10 @@
       "productUrl": "https://www.ums-rf.com/products/chm2179b98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHM2179b98F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/4a45b2e28929bfa795521eb21fa3f90878989f5354848971ec16c57c1e6b0af8.pdf",
+        "sha256": "4a45b2e28929bfa795521eb21fa3f90878989f5354848971ec16c57c1e6b0af8",
+        "bytes": 808606,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -54084,10 +54084,10 @@
       "productUrl": "https://www.ums-rf.com/products/chm2378a99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHM2378a99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/948528d2aa074ecc1e4ac73c12829ef64021590f7be59d2ccff9f770a8a915f5.pdf",
+        "sha256": "948528d2aa074ecc1e4ac73c12829ef64021590f7be59d2ccff9f770a8a915f5",
+        "bytes": 301439,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -54112,10 +54112,10 @@
       "productUrl": "https://www.ums-rf.com/products/chr1080a98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHR1080a98F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/8d62f5b5795f08eb1a8daaddc6681d39abbbe802a1cea918614fd76c548ca456.pdf",
+        "sha256": "8d62f5b5795f08eb1a8daaddc6681d39abbbe802a1cea918614fd76c548ca456",
+        "bytes": 452304,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -54139,10 +54139,10 @@
       "productUrl": "https://www.ums-rf.com/products/chr2294-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHR2294-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/738dd60b39f1a14c86b59a2a1dca336bec5d59b7bb8e8c97af977a610530b83d.pdf",
+        "sha256": "738dd60b39f1a14c86b59a2a1dca336bec5d59b7bb8e8c97af977a610530b83d",
+        "bytes": 447585,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -54167,10 +54167,10 @@
       "productUrl": "https://www.ums-rf.com/products/chr2295-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2021/05/CHR2295-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/aaec6e01d9bbf257a0970dc086194c2084df5fa26be69d4a77f8efec7715c600.pdf",
+        "sha256": "aaec6e01d9bbf257a0970dc086194c2084df5fa26be69d4a77f8efec7715c600",
+        "bytes": 144618,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -54195,10 +54195,10 @@
       "productUrl": "https://www.ums-rf.com/products/chr2411-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHR2411-QDG-Full-3116-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/bbe22496cd46e749321b597dc306fa2620ddbcfe36c3d1160d5806771ed8a8d1.pdf",
+        "sha256": "bbe22496cd46e749321b597dc306fa2620ddbcfe36c3d1160d5806771ed8a8d1",
+        "bytes": 595542,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -54223,10 +54223,10 @@
       "productUrl": "https://www.ums-rf.com/products/chr2421-qeg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHR2421-QEG-Full-2079.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/06208a487de80ebd5126621967d07618bb633558b6d63442b29a02d98e2cf575.pdf",
+        "sha256": "06208a487de80ebd5126621967d07618bb633558b6d63442b29a02d98e2cf575",
+        "bytes": 681940,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -54250,10 +54250,10 @@
       "productUrl": "https://www.ums-rf.com/products/chr3352-qeg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHR3352-QEG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/6db80685fb49b60c9d181a2a441a1ffe3fc23e01cd8f3b9d8d023c0c1061520c.pdf",
+        "sha256": "6db80685fb49b60c9d181a2a441a1ffe3fc23e01cd8f3b9d8d023c0c1061520c",
+        "bytes": 1066148,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -54277,10 +54277,10 @@
       "productUrl": "https://www.ums-rf.com/products/chr3362-qeg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHR3362-QEG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/d0df02560fd3f8f8a4ef85f73d1be36b793a048e63da9e1f91bf15e7fd3ff8f1.pdf",
+        "sha256": "d0df02560fd3f8f8a4ef85f73d1be36b793a048e63da9e1f91bf15e7fd3ff8f1",
+        "bytes": 849769,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -54304,10 +54304,10 @@
       "productUrl": "https://www.ums-rf.com/products/chr3364-qeg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHR3364-QEG-Full-6142.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/77a33fc63abefd57d06769b8a546bd2864d9f6113c10f6f32a8a045217a79ca2.pdf",
+        "sha256": "77a33fc63abefd57d06769b8a546bd2864d9f6113c10f6f32a8a045217a79ca2",
+        "bytes": 464093,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -54331,10 +54331,10 @@
       "productUrl": "https://www.ums-rf.com/products/chr3394-qeg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHR3394-QEG_CHR3394-QEG-Full_0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/be771219fcf6a823a18c1b8743759915e191e9f18ec7a90d17346dcaec61e6a3.pdf",
+        "sha256": "be771219fcf6a823a18c1b8743759915e191e9f18ec7a90d17346dcaec61e6a3",
+        "bytes": 407309,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -54358,10 +54358,10 @@
       "productUrl": "https://www.ums-rf.com/products/chr3662-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHR3662-QDG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/1fb4a1c2c68066615b0ef82fe7a2c9deb3e4cbf4c73f9814668e3372c6edee1b.pdf",
+        "sha256": "1fb4a1c2c68066615b0ef82fe7a2c9deb3e4cbf4c73f9814668e3372c6edee1b",
+        "bytes": 734812,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -54385,10 +54385,10 @@
       "productUrl": "https://www.ums-rf.com/products/chr3663-qeg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHR3663-QEG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/caaf82a1b0b4f6aa23d5dbc84354da2eac9742b41cacdababc25f597d8aed7d8.pdf",
+        "sha256": "caaf82a1b0b4f6aa23d5dbc84354da2eac9742b41cacdababc25f597d8aed7d8",
+        "bytes": 603561,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -54412,10 +54412,10 @@
       "productUrl": "https://www.ums-rf.com/products/chr3664-qeg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHR3664-QEG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/80221612cd41499f4af736c00370fc974a3ecae66ad7a1f5c9e56d12536697c9.pdf",
+        "sha256": "80221612cd41499f4af736c00370fc974a3ecae66ad7a1f5c9e56d12536697c9",
+        "bytes": 1001789,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -54440,10 +54440,10 @@
       "productUrl": "https://www.ums-rf.com/products/chr3693-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHR3693-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/9bbf063c1ee2288210d0a34801deacdd16dbf87a85e88d1adc4dc7caf9c8cf9f.pdf",
+        "sha256": "9bbf063c1ee2288210d0a34801deacdd16dbf87a85e88d1adc4dc7caf9c8cf9f",
+        "bytes": 623787,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -54468,10 +54468,10 @@
       "productUrl": "https://www.ums-rf.com/products/chr3693-fab/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHR3693-FAB-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/071daa2fd9726637c7fd07e1c832782229387e118eee620c9a3a9d458b6e03f6.pdf",
+        "sha256": "071daa2fd9726637c7fd07e1c832782229387e118eee620c9a3a9d458b6e03f6",
+        "bytes": 1816166,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -54496,10 +54496,10 @@
       "productUrl": "https://www.ums-rf.com/products/chr3693-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHR3693-QDG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/8b2a854a2c0c3df3c7e4e6404ed251e22f4efdfb9876722392bdbb8b3abc3bdf.pdf",
+        "sha256": "8b2a854a2c0c3df3c7e4e6404ed251e22f4efdfb9876722392bdbb8b3abc3bdf",
+        "bytes": 807629,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -54524,10 +54524,10 @@
       "productUrl": "https://www.ums-rf.com/products/chr3762-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHR3762-QDG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/f9924c588122fb7359a89bcd75c4bc4660c6d50028353936713bf48c011e12c4.pdf",
+        "sha256": "f9924c588122fb7359a89bcd75c4bc4660c6d50028353936713bf48c011e12c4",
+        "bytes": 675540,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -54552,10 +54552,10 @@
       "productUrl": "https://www.ums-rf.com/products/chr3763-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHR3763-QDG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/12456a740eb6b9071f0bccb555f2a064a937d5cca6d1f586f451bc0a95bf4946.pdf",
+        "sha256": "12456a740eb6b9071f0bccb555f2a064a937d5cca6d1f586f451bc0a95bf4946",
+        "bytes": 550529,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -54579,10 +54579,10 @@
       "productUrl": "https://www.ums-rf.com/products/chr3764-qeg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHR3764-QEG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/a443b120b0f928a3911e66a2cf973731f92eb39dbcad48c9a877569265347205.pdf",
+        "sha256": "a443b120b0f928a3911e66a2cf973731f92eb39dbcad48c9a877569265347205",
+        "bytes": 699767,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -54606,10 +54606,10 @@
       "productUrl": "https://www.ums-rf.com/products/chr3861-qeg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHR3861-QEG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/79aa727f6b3cf2cf379a971c4312b0b74f23d230d5bb29ba68eb7df5077838b8.pdf",
+        "sha256": "79aa727f6b3cf2cf379a971c4312b0b74f23d230d5bb29ba68eb7df5077838b8",
+        "bytes": 1071824,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -54633,10 +54633,10 @@
       "productUrl": "https://www.ums-rf.com/products/chr3894-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHR3894-98F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/225e12b6e085b5d775e3fd36e24777a5fca46cbdaa92c685e6644481cc3fe95b.pdf",
+        "sha256": "225e12b6e085b5d775e3fd36e24777a5fca46cbdaa92c685e6644481cc3fe95b",
+        "bytes": 706192,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -54660,10 +54660,10 @@
       "productUrl": "https://www.ums-rf.com/products/chr3894-qeg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHR3894-QEG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/a238ed41b528447d8712d34cfaf9385090809a5fd9420fd198397357755aeef0.pdf",
+        "sha256": "a238ed41b528447d8712d34cfaf9385090809a5fd9420fd198397357755aeef0",
+        "bytes": 673214,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -56198,10 +56198,10 @@
       "productUrl": "https://www.ums-rf.com/products/chu2277-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHU2277-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/70b80f884ee643d93f5804e07870c0da6dd94c5a62b0ad9cdccf88d74d782bb1.pdf",
+        "sha256": "70b80f884ee643d93f5804e07870c0da6dd94c5a62b0ad9cdccf88d74d782bb1",
+        "bytes": 293789,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -56225,10 +56225,10 @@
       "productUrl": "https://www.ums-rf.com/products/chu2277a98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHU2277a98F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/711eb2912d9f0f212a9a42a0fc73958800cca3f9955f8ddf89f3a8f8673b9812.pdf",
+        "sha256": "711eb2912d9f0f212a9a42a0fc73958800cca3f9955f8ddf89f3a8f8673b9812",
+        "bytes": 527389,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -56252,10 +56252,10 @@
       "productUrl": "https://www.ums-rf.com/products/chu3377-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHU3377-98F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/97126cd56b896686c238526c139c704d3595c78645a54d609f7ab20e5460a10b.pdf",
+        "sha256": "97126cd56b896686c238526c139c704d3595c78645a54d609f7ab20e5460a10b",
+        "bytes": 278647,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -56280,10 +56280,10 @@
       "productUrl": "https://www.ums-rf.com/products/chx1162-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHX1162-QDG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/bef78f06bf5ee74638361dfad5d54567dc6249bc402959a1da39f4b91b957ad6.pdf",
+        "sha256": "bef78f06bf5ee74638361dfad5d54567dc6249bc402959a1da39f4b91b957ad6",
+        "bytes": 364101,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -56308,10 +56308,10 @@
       "productUrl": "https://www.ums-rf.com/products/chx1191-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHX1191-98F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/de7e6eb14dfc24dc858b35c0a11b391a340b7c17ce7a053767482ee7dc436624.pdf",
+        "sha256": "de7e6eb14dfc24dc858b35c0a11b391a340b7c17ce7a053767482ee7dc436624",
+        "bytes": 169177,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -56336,10 +56336,10 @@
       "productUrl": "https://www.ums-rf.com/products/chx1191-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHX1191-QDG-Full-4234.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e62339752146fd8870b5bfb9067e09e2cf448bbb0211b0fe26f35cc424a1a809.pdf",
+        "sha256": "e62339752146fd8870b5bfb9067e09e2cf448bbb0211b0fe26f35cc424a1a809",
+        "bytes": 651905,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -56363,10 +56363,10 @@
       "productUrl": "https://www.ums-rf.com/products/chx2089-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHX2089-99F-Full-6184.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/0196aa1a8601713ef888bb99c00171d978bcb16fcba08c1c7b35dafd81a1f7e3.pdf",
+        "sha256": "0196aa1a8601713ef888bb99c00171d978bcb16fcba08c1c7b35dafd81a1f7e3",
+        "bytes": 411715,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -56390,10 +56390,10 @@
       "productUrl": "https://www.ums-rf.com/products/chx2090-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHX2090-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/eb19cdb88867ba8a7b4c608341fe25b67844dcecc1367a362fbad128e7fce181.pdf",
+        "sha256": "eb19cdb88867ba8a7b4c608341fe25b67844dcecc1367a362fbad128e7fce181",
+        "bytes": 104881,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -56417,10 +56417,10 @@
       "productUrl": "https://www.ums-rf.com/products/chx2090-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHX2090-QDG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/f70a280bc6e520f76abcb5e6767da3d485159c1cdd45a139cc16150ba475a62e.pdf",
+        "sha256": "f70a280bc6e520f76abcb5e6767da3d485159c1cdd45a139cc16150ba475a62e",
+        "bytes": 482629,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -56444,10 +56444,10 @@
       "productUrl": "https://www.ums-rf.com/products/chx2091-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHX2091-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/2c1aa76b2b1050c5cfb229706d2ac76539cf59d4004c77b9f2124329e0774b5c.pdf",
+        "sha256": "2c1aa76b2b1050c5cfb229706d2ac76539cf59d4004c77b9f2124329e0774b5c",
+        "bytes": 124627,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -56471,10 +56471,10 @@
       "productUrl": "https://www.ums-rf.com/products/chx2092a99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHX2092a99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/0511473e9adf3d7a12b9a5ebcf3136dae1ed7142833066413110c478643ca54a.pdf",
+        "sha256": "0511473e9adf3d7a12b9a5ebcf3136dae1ed7142833066413110c478643ca54a",
+        "bytes": 107171,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -56498,10 +56498,10 @@
       "productUrl": "https://www.ums-rf.com/products/chx2095a99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHX2095a99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/654abc1eca0ccf625e04b4235fb7049c85cb0b944cb0f90db47552011a71c3bd.pdf",
+        "sha256": "654abc1eca0ccf625e04b4235fb7049c85cb0b944cb0f90db47552011a71c3bd",
+        "bytes": 228106,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -56526,10 +56526,10 @@
       "productUrl": "https://www.ums-rf.com/products/chx2192-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHX2192-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/811b6138e7a12c5f3f92096da1c52923b919b20e59938c7adba7ce0956c31094.pdf",
+        "sha256": "811b6138e7a12c5f3f92096da1c52923b919b20e59938c7adba7ce0956c31094",
+        "bytes": 103728,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -56553,10 +56553,10 @@
       "productUrl": "https://www.ums-rf.com/products/chx2193-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHX2193-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/42abedbda817499486e3fc38e839b90c8de86bae4176896c36b06a247fc7c86e.pdf",
+        "sha256": "42abedbda817499486e3fc38e839b90c8de86bae4176896c36b06a247fc7c86e",
+        "bytes": 134324,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -56580,10 +56580,10 @@
       "productUrl": "https://www.ums-rf.com/products/chx2193-fab/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHX2193-FAB-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/6a0c3e4d64b0e1fbeba524b5eabcc4ce16d2a13b2dd9a7eaa8fa4ae9e32bca5c.pdf",
+        "sha256": "6a0c3e4d64b0e1fbeba524b5eabcc4ce16d2a13b2dd9a7eaa8fa4ae9e32bca5c",
+        "bytes": 815481,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -56607,10 +56607,10 @@
       "productUrl": "https://www.ums-rf.com/products/chx3068-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHX3068-QDG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/af7c1746f7c75693b2b18b53b02728590b1797d94b70c526134d66e7392c7aa1.pdf",
+        "sha256": "af7c1746f7c75693b2b18b53b02728590b1797d94b70c526134d66e7392c7aa1",
+        "bytes": 385896,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -56713,10 +56713,10 @@
       "productUrl": "https://www.ums-rf.com/products/chv1203-fab/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2018/05/CHV1203-FAB-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/5693b7dadb915bbc8048c29510926aa385b588ef221e897756c31274bfddb878.pdf",
+        "sha256": "5693b7dadb915bbc8048c29510926aa385b588ef221e897756c31274bfddb878",
+        "bytes": 451784,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -56738,10 +56738,10 @@
       "productUrl": "https://www.ums-rf.com/products/chv1203a98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2018/05/CHV1203a98F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/8d1c6b79f02ff7bef49db925617beb52c0ad3b57db50b784133e88c01c297917.pdf",
+        "sha256": "8d1c6b79f02ff7bef49db925617beb52c0ad3b57db50b784133e88c01c297917",
+        "bytes": 464140,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -56763,10 +56763,10 @@
       "productUrl": "https://www.ums-rf.com/products/chv1206a98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2018/05/CHV1206a98F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/210026d13a47caf48a0382a49bb21715fff7efdf7d89c1e6c7cbc6f6ee97d37e.pdf",
+        "sha256": "210026d13a47caf48a0382a49bb21715fff7efdf7d89c1e6c7cbc6f6ee97d37e",
+        "bytes": 209256,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -56788,10 +56788,10 @@
       "productUrl": "https://www.ums-rf.com/products/chv2240-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2018/05/CHV2240-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/57e2778c06326c00a26e80922e4041ab74be44e28fb54f19c17f32f31ab9b0f8.pdf",
+        "sha256": "57e2778c06326c00a26e80922e4041ab74be44e28fb54f19c17f32f31ab9b0f8",
+        "bytes": 218313,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -56813,10 +56813,10 @@
       "productUrl": "https://www.ums-rf.com/products/chv2243a99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2018/05/CHV2243a99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/75b69700c65f00667164d2d0c0bc45f4fd3711fc56a7cb365e7b857b8a7332a0.pdf",
+        "sha256": "75b69700c65f00667164d2d0c0bc45f4fd3711fc56a7cb365e7b857b8a7332a0",
+        "bytes": 203011,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -56838,10 +56838,10 @@
       "productUrl": "https://www.ums-rf.com/products/chv2411aqdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHV2411aQDG-Full-3232.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/f1f5220034fab251f2b2d86390e262336c837779ce0feab7ae9940c3d53c70f2.pdf",
+        "sha256": "f1f5220034fab251f2b2d86390e262336c837779ce0feab7ae9940c3d53c70f2",
+        "bytes": 1400397,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -56863,10 +56863,10 @@
       "productUrl": "https://www.ums-rf.com/products/chv2421-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHV2421-QDG-Full-2201.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/dffcf600040b6ac26bf1ff65f9c2b9d0c0105e5feadc969be54da4403ae99334.pdf",
+        "sha256": "dffcf600040b6ac26bf1ff65f9c2b9d0c0105e5feadc969be54da4403ae99334",
+        "bytes": 965287,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -56886,10 +56886,10 @@
       "productUrl": "https://www.ums-rf.com/products/chv3241-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHV3241-QDG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/12c56297f719407311b2c0faa7406af30fbbcc0c884f2efce65904e3c508cc71.pdf",
+        "sha256": "12c56297f719407311b2c0faa7406af30fbbcc0c884f2efce65904e3c508cc71",
+        "bytes": 1238673,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -62340,10 +62340,10 @@
       "productUrl": "https://www.ums-rf.com/products/chw4212-qka/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2022/09/CHW4212-QKA-Full-3241.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/9bce2d56a1d3d8eb4611abc1321f2d0854b33e9d121b935e1803c73f3a0a916a.pdf",
+        "sha256": "9bce2d56a1d3d8eb4611abc1321f2d0854b33e9d121b935e1803c73f3a0a916a",
+        "bytes": 616980,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -62367,10 +62367,10 @@
       "productUrl": "https://www.ums-rf.com/products/chw4213-qag/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2022/07/CHW4213-QAG-Full-3219-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/2033b0d40efc15bd78de6e4b82060f2b39ddf8405ee35e8c73bb10a9fa1bde68.pdf",
+        "sha256": "2033b0d40efc15bd78de6e4b82060f2b39ddf8405ee35e8c73bb10a9fa1bde68",
+        "bytes": 599280,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -62394,10 +62394,10 @@
       "productUrl": "https://www.ums-rf.com/products/chw4312-qka/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2022/09/CHW4312-QKA-Full-3241.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/4588683e3edb33225f502f0c591798cdc72e42d35012fa870bfdfc1332f8d05d.pdf",
+        "sha256": "4588683e3edb33225f502f0c591798cdc72e42d35012fa870bfdfc1332f8d05d",
+        "bytes": 620252,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -62421,10 +62421,10 @@
       "productUrl": "https://www.ums-rf.com/products/chw4313-qag/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2022/07/CHW4313-QAG-Full-3219.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/5170f96fe5e42b152d94f681e31c9c56c2dc160d267e1c4d29286db59abc863a.pdf",
+        "sha256": "5170f96fe5e42b152d94f681e31c9c56c2dc160d267e1c4d29286db59abc863a",
+        "bytes": 629786,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -66076,11 +66076,11 @@
       "productUrl": "https://psemi.com/products/rf-switches/low-il-rf-switches/pe423213/",
       "datasheet": {
         "sourceUrl": "https://psemi.com/wp-content/uploads/pdf/datasheets/pe423213ds.pdf",
-        "file": "datasheets/d9751589dcac27165a00c75a54134adeb307a00358b2fd08f883673418e2cf68.pdf",
-        "sha256": "d9751589dcac27165a00c75a54134adeb307a00358b2fd08f883673418e2cf68",
-        "bytes": 1705703,
-        "updated": "2026-11-27",
-        "changed": null
+        "file": "datasheets/a427550f2729c5e68283f49604726e281c0ca072d535fcdad37e30c2d08de375.pdf",
+        "sha256": "a427550f2729c5e68283f49604726e281c0ca072d535fcdad37e30c2d08de375",
+        "bytes": 1698086,
+        "updated": "2026-12-01",
+        "changed": "2026-12-01"
       }
     },
     {
@@ -68441,10 +68441,10 @@
       "productUrl": "https://www.ums-rf.com/products/chs5100-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHS5100-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/1ff9b6b260023ceae3dec99c7caf76c14f3b9e758d08881f849e9961a1d70f63.pdf",
+        "sha256": "1ff9b6b260023ceae3dec99c7caf76c14f3b9e758d08881f849e9961a1d70f63",
+        "bytes": 329315,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -68467,10 +68467,10 @@
       "productUrl": "https://www.ums-rf.com/products/chs5104-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHS5104-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/73e0806fd93aa095bd13ed86a6720e544c527260211349889d2e65fad9920577.pdf",
+        "sha256": "73e0806fd93aa095bd13ed86a6720e544c527260211349889d2e65fad9920577",
+        "bytes": 550689,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -68493,10 +68493,10 @@
       "productUrl": "https://www.ums-rf.com/products/chs5104-fab/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2018/02/CHS5104-FAB-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/314131d06bf62d6fd4f25057f6ad704aa1035febf701af8b22d315dccde29cad.pdf",
+        "sha256": "314131d06bf62d6fd4f25057f6ad704aa1035febf701af8b22d315dccde29cad",
+        "bytes": 951349,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -68519,10 +68519,10 @@
       "productUrl": "https://www.ums-rf.com/products/chs5105-qag/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHS5105-QAG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/6b4e7d66812beff917e27dbb321f6c1e38e3f5c81e5a5af62df3cd1940e7d19f.pdf",
+        "sha256": "6b4e7d66812beff917e27dbb321f6c1e38e3f5c81e5a5af62df3cd1940e7d19f",
+        "bytes": 794602,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -68545,10 +68545,10 @@
       "productUrl": "https://www.ums-rf.com/products/chs7012-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/12/CHS7012-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/14c8968591026e1386bcc4344e4b3476008e0618ce0cba983a6b3c1742447ba5.pdf",
+        "sha256": "14c8968591026e1386bcc4344e4b3476008e0618ce0cba983a6b3c1742447ba5",
+        "bytes": 1275859,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -68571,10 +68571,10 @@
       "productUrl": "https://www.ums-rf.com/products/chs8618-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHS8618-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/abbbc8fef527651b9eff7122099d5cb1c93c4dfaac9dd74021d58e06654940cb.pdf",
+        "sha256": "abbbc8fef527651b9eff7122099d5cb1c93c4dfaac9dd74021d58e06654940cb",
+        "bytes": 857114,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -68899,10 +68899,10 @@
       "productUrl": "https://www.ums-rf.com/products/che1260-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHE1260-98F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/bda963279a02822c353c22a08efcc8c8ae30ea334b565401924a467d3c1da842.pdf",
+        "sha256": "bda963279a02822c353c22a08efcc8c8ae30ea334b565401924a467d3c1da842",
+        "bytes": 1029503,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -68923,10 +68923,10 @@
       "productUrl": "https://www.ums-rf.com/products/che1260-qag/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHE1260-QAG-Full-4234.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/beaefe67aea796e01a86121e472e2adbcdf2628e5d8398c052663b3849f27004.pdf",
+        "sha256": "beaefe67aea796e01a86121e472e2adbcdf2628e5d8398c052663b3849f27004",
+        "bytes": 901290,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -68946,10 +68946,10 @@
       "productUrl": "https://www.ums-rf.com/products/che1270-qag/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHE1270-QAG-Full-4257-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/957e6a9dd39e1a7f7c4231728fda44769dc1f075de56ff07f14f6acef076599e.pdf",
+        "sha256": "957e6a9dd39e1a7f7c4231728fda44769dc1f075de56ff07f14f6acef076599e",
+        "bytes": 550385,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -68969,10 +68969,10 @@
       "productUrl": "https://www.ums-rf.com/products/che1270a98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHE1270a98F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/3423d88c9ca0b7b99bfbffaafe435b6b605aade457073560f5db515cb1b8ca6a.pdf",
+        "sha256": "3423d88c9ca0b7b99bfbffaafe435b6b605aade457073560f5db515cb1b8ca6a",
+        "bytes": 276098,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -68992,10 +68992,10 @@
       "productUrl": "https://www.ums-rf.com/products/che1270a99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHE1270a99F-Full-6170.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/2e18db70b8582161d8e5311237768c9e951dac1ea294cecb38b73e717c4ad1e5.pdf",
+        "sha256": "2e18db70b8582161d8e5311237768c9e951dac1ea294cecb38b73e717c4ad1e5",
+        "bytes": 408056,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -94781,10 +94781,10 @@
       "productUrl": "https://www.ums-rf.com/products/chp3010-qfg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHP3010-QFG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/98af60000b22b018595cb6dd2971936f867fbac046a0d728b02562ac91ff7f5a.pdf",
+        "sha256": "98af60000b22b018595cb6dd2971936f867fbac046a0d728b02562ac91ff7f5a",
+        "bytes": 1248661,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -94808,10 +94808,10 @@
       "productUrl": "https://www.ums-rf.com/products/chp3010a98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2025/09/CHP3010a98F-Full-5252.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e031c3ce3ad54346a8c61d266d8e0eb2c787d41443bed902537b76363ee4e6f4.pdf",
+        "sha256": "e031c3ce3ad54346a8c61d266d8e0eb2c787d41443bed902537b76363ee4e6f4",
+        "bytes": 1065979,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -94835,10 +94835,10 @@
       "productUrl": "https://www.ums-rf.com/products/chp3015-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/product_222_68aed9ce23cf4.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/5730f86f98da7ce3b58e16a74aa5c75550dcfac0c368aa06ab755aad1831282c.pdf",
+        "sha256": "5730f86f98da7ce3b58e16a74aa5c75550dcfac0c368aa06ab755aad1831282c",
+        "bytes": 1053564,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -94862,10 +94862,10 @@
       "productUrl": "https://www.ums-rf.com/products/chp3015-qdg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHP3015-QDG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/c41e944d3af7d8e97d84d7ed3227b6aaf744f2bf9b83497a2a1a8257e90a1a28.pdf",
+        "sha256": "c41e944d3af7d8e97d84d7ed3227b6aaf744f2bf9b83497a2a1a8257e90a1a28",
+        "bytes": 1173265,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -94889,10 +94889,10 @@
       "productUrl": "https://www.ums-rf.com/products/chp4010-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHP4010-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/21340b9e5fdd9ec9e07d9f7ad334530913a1909f9c57e59d207e05a2e22ee1a9.pdf",
+        "sha256": "21340b9e5fdd9ec9e07d9f7ad334530913a1909f9c57e59d207e05a2e22ee1a9",
+        "bytes": 1014717,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -94916,10 +94916,10 @@
       "productUrl": "https://www.ums-rf.com/products/chp4012-qeg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/product_216_68e4bfbb83648.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/92f889198306c299abce65ca3e114b8c90377c403ce625a0f615d6bcc667a9ab.pdf",
+        "sha256": "92f889198306c299abce65ca3e114b8c90377c403ce625a0f615d6bcc667a9ab",
+        "bytes": 761308,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -94943,10 +94943,10 @@
       "productUrl": "https://www.ums-rf.com/products/chp4012a98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHP4012a98F_CHP4012a98F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e9982eb05e415777d50e47630898a91a8f6704c4d320b7b0dbc429c7c7d19c9d.pdf",
+        "sha256": "e9982eb05e415777d50e47630898a91a8f6704c4d320b7b0dbc429c7c7d19c9d",
+        "bytes": 1016981,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -94970,10 +94970,10 @@
       "productUrl": "https://www.ums-rf.com/products/chp4014-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHP4014-98F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/ed9b8bfb556d8ab5d4fd1899a1023b0adefdbabce1a287103642d9a1d31ad4df.pdf",
+        "sha256": "ed9b8bfb556d8ab5d4fd1899a1023b0adefdbabce1a287103642d9a1d31ad4df",
+        "bytes": 768828,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -94997,10 +94997,10 @@
       "productUrl": "https://www.ums-rf.com/products/chp4014-qeg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHP4014-QEG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/2bb9ba16108f92acfebe461c7449bc5944952db63950b6c0e7a9f850f9b8ea2e.pdf",
+        "sha256": "2bb9ba16108f92acfebe461c7449bc5944952db63950b6c0e7a9f850f9b8ea2e",
+        "bytes": 700356,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -95024,10 +95024,10 @@
       "productUrl": "https://www.ums-rf.com/products/chp4511-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHP4511-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/b8e00025b94046529a17fcbc33efb123dfb595df0eb06bb9968bde8596b69a49.pdf",
+        "sha256": "b8e00025b94046529a17fcbc33efb123dfb595df0eb06bb9968bde8596b69a49",
+        "bytes": 772608,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -95051,10 +95051,10 @@
       "productUrl": "https://www.ums-rf.com/products/chp6013-srf/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHP6013-SRF-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/8e8de20d63bd2970ef3b0ffc0f6fee75ee231584d37d567583b876271a4066da.pdf",
+        "sha256": "8e8de20d63bd2970ef3b0ffc0f6fee75ee231584d37d567583b876271a4066da",
+        "bytes": 365971,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -95361,10 +95361,10 @@
       "productUrl": "https://www.ums-rf.com/products/chc3014-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHC3014-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/eea2e36b4e15378e2b2a9e16837b148fd9d715303ed9e8f7b4c6a009456b2fa3.pdf",
+        "sha256": "eea2e36b4e15378e2b2a9e16837b148fd9d715303ed9e8f7b4c6a009456b2fa3",
+        "bytes": 1387757,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -95388,10 +95388,10 @@
       "productUrl": "https://www.ums-rf.com/products/chc6054-qqa/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2022/09/CHC6054-QQA-Full-2203.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/72f0576121241dd787cad4360266f93ee24618a175cc975a203194ca55bc0e3d.pdf",
+        "sha256": "72f0576121241dd787cad4360266f93ee24618a175cc975a203194ca55bc0e3d",
+        "bytes": 734834,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -95415,10 +95415,10 @@
       "productUrl": "https://www.ums-rf.com/products/chc6094-qkb/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2024/08/CHC6094-QKB-Full-4227.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/dcf2ec39b16ff11be4667dc5421ef379704928e854efd6a6ab2dd99f6d364f10.pdf",
+        "sha256": "dcf2ec39b16ff11be4667dc5421ef379704928e854efd6a6ab2dd99f6d364f10",
+        "bytes": 1309296,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -95440,10 +95440,10 @@
       "productUrl": "https://www.ums-rf.com/products/chp1102-98f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/ums-products/CHP1102-98F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/d1547ef45144d48d4a278a84db4b42206b5bc86e3caba7170b0497088af3a7a9.pdf",
+        "sha256": "d1547ef45144d48d4a278a84db4b42206b5bc86e3caba7170b0497088af3a7a9",
+        "bytes": 970262,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -95465,10 +95465,10 @@
       "productUrl": "https://www.ums-rf.com/products/chp1102-qgg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHP1102-QGG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/3a0c4801c38b35ba43a497009bdec9e54aeac71297c0cdc777628aeaa1ebea90.pdf",
+        "sha256": "3a0c4801c38b35ba43a497009bdec9e54aeac71297c0cdc777628aeaa1ebea90",
+        "bytes": 1319179,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -95491,10 +95491,10 @@
       "productUrl": "https://www.ums-rf.com/products/chk015aaqia/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHK015AaQIA-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/818c7699b9a136b3988d6595fc84ef49fdd6cfc1651e312f819b3b71399b50a2.pdf",
+        "sha256": "818c7699b9a136b3988d6595fc84ef49fdd6cfc1651e312f819b3b71399b50a2",
+        "bytes": 835370,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -95517,10 +95517,10 @@
       "productUrl": "https://www.ums-rf.com/products/chk5010-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2023/11/CHK5010-99F-Full-3311.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/325924c33c1f982d611d8b32706aca5f49b89ee605c06676ad2a12a3154815af.pdf",
+        "sha256": "325924c33c1f982d611d8b32706aca5f49b89ee605c06676ad2a12a3154815af",
+        "bytes": 940539,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -95543,10 +95543,10 @@
       "productUrl": "https://www.ums-rf.com/products/chk8013-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHK8013-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/75c1083e9b9a7cf6a3a9b912eac8cee1d5cdbe02857ab1b270f62065e638a4a4.pdf",
+        "sha256": "75c1083e9b9a7cf6a3a9b912eac8cee1d5cdbe02857ab1b270f62065e638a4a4",
+        "bytes": 888716,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -95569,10 +95569,10 @@
       "productUrl": "https://www.ums-rf.com/products/chk8015-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHK8015-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/7efbfe1d4c936375e067858093bbc523e836596b9f88db9b23d02416e625e9d8.pdf",
+        "sha256": "7efbfe1d4c936375e067858093bbc523e836596b9f88db9b23d02416e625e9d8",
+        "bytes": 336153,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -95595,10 +95595,10 @@
       "productUrl": "https://www.ums-rf.com/products/chk8101-syc/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2022/07/CHK8101-SYC-Full-2200-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/1bc778d42d89f9e48099d261fe45cc7fa8ec4cdb7f56edbac6b55bf5fd08025e.pdf",
+        "sha256": "1bc778d42d89f9e48099d261fe45cc7fa8ec4cdb7f56edbac6b55bf5fd08025e",
+        "bytes": 751317,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -95621,10 +95621,10 @@
       "productUrl": "https://www.ums-rf.com/products/chk8101a99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHK8101a99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/772f0096b32af260fb05c3a59e62d55fd8fe88c55f6ea6d9675d5425443caefc.pdf",
+        "sha256": "772f0096b32af260fb05c3a59e62d55fd8fe88c55f6ea6d9675d5425443caefc",
+        "bytes": 561062,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -95647,10 +95647,10 @@
       "productUrl": "https://www.ums-rf.com/products/chk8201-sya/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2022/09/CHK8201-SYA-Full-2264.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e8a15de63ddded1fda5d7523bdafcbac42463dfaca654cdb850cbaa5f672259a.pdf",
+        "sha256": "e8a15de63ddded1fda5d7523bdafcbac42463dfaca654cdb850cbaa5f672259a",
+        "bytes": 721391,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -95699,10 +95699,10 @@
       "productUrl": "https://www.ums-rf.com/products/chk9014-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHK9014-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/7659ce0280bd936d3b03e8e60970aa0f68eab606a9eaf7bfce852e13280deb80.pdf",
+        "sha256": "7659ce0280bd936d3b03e8e60970aa0f68eab606a9eaf7bfce852e13280deb80",
+        "bytes": 860744,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -95725,10 +95725,10 @@
       "productUrl": "https://www.ums-rf.com/products/chka011asxa/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHKA011aSXA-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/da42e8b7d0dab6b76ff911e610d677e8ce9f5fa88f72e794509428b56603d27c.pdf",
+        "sha256": "da42e8b7d0dab6b76ff911e610d677e8ce9f5fa88f72e794509428b56603d27c",
+        "bytes": 791140,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -95751,10 +95751,10 @@
       "productUrl": "https://www.ums-rf.com/products/chka012a99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHKA012a99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/311ee94d0d38b7ba49dc2ce852bb8e8333f4d8c04d1e481b324fbf1e75a4c081.pdf",
+        "sha256": "311ee94d0d38b7ba49dc2ce852bb8e8333f4d8c04d1e481b324fbf1e75a4c081",
+        "bytes": 528356,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -95777,10 +95777,10 @@
       "productUrl": "https://www.ums-rf.com/products/chka012bsya/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2022/10/CHKA012bSYA-Full-2284.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/313f5ed8029dbdbc6824f2409f3c3c3bbc5c63dd6398a1a89344dc54cd1eb718.pdf",
+        "sha256": "313f5ed8029dbdbc6824f2409f3c3c3bbc5c63dd6398a1a89344dc54cd1eb718",
+        "bytes": 604503,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -95804,10 +95804,10 @@
       "productUrl": "https://www.ums-rf.com/products/chz015aaqeg/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHZ015AaQEG-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/9dd97088f86174eaa00cb7ca9f2e6c31ceb056d7da15de5523e6ae53bb0506c8.pdf",
+        "sha256": "9dd97088f86174eaa00cb7ca9f2e6c31ceb056d7da15de5523e6ae53bb0506c8",
+        "bytes": 994973,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -95831,10 +95831,10 @@
       "productUrl": "https://www.ums-rf.com/products/chz180aaseb/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHZ180AaSEB_Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/216213bd28520bc97d0699626e3fbdf0a244862ec5aa316386c49d864ed3929d.pdf",
+        "sha256": "216213bd28520bc97d0699626e3fbdf0a244862ec5aa316386c49d864ed3929d",
+        "bytes": 639076,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -95858,10 +95858,10 @@
       "productUrl": "https://www.ums-rf.com/products/chz8012-qja/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHZ8012-QJA-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/98535f248e0b9072bea696416651ec24d3dd25d8c06ac719684625b39ddc5010.pdf",
+        "sha256": "98535f248e0b9072bea696416651ec24d3dd25d8c06ac719684625b39ddc5010",
+        "bytes": 680820,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -95885,10 +95885,10 @@
       "productUrl": "https://www.ums-rf.com/products/chz9012-qfa/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2018/10/CHZ9012-QFA-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/72548eadce7f879c282f14a297971059afaeaf6c18930a0098f5892f6b070eff.pdf",
+        "sha256": "72548eadce7f879c282f14a297971059afaeaf6c18930a0098f5892f6b070eff",
+        "bytes": 445320,
+        "updated": "2026-12-01",
         "changed": null
       }
     },
@@ -95910,10 +95910,10 @@
       "productUrl": "https://www.ums-rf.com/products/ec2612-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/EC2612-99F-Full-1334.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/92cb44dd3d7ff360daa50254dd556a9f46e351c5e8e9464982414acc84ab8120.pdf",
+        "sha256": "92cb44dd3d7ff360daa50254dd556a9f46e351c5e8e9464982414acc84ab8120",
+        "bytes": 837203,
+        "updated": "2026-12-01",
         "changed": null
       }
     }
