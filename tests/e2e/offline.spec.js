@@ -217,6 +217,29 @@ test('an interrupted Download all resumes without duplicates or damaged files', 
   await good.goOffline();
 });
 
+test('Cancel stops a download even when the progress redraws during the tap', async ({ page }) => {
+  // Two files arrive at once, the rest take 8 seconds: a run that is still going.
+  const slow = await startServer({ holdBackAfter: 2, holdMs: 8000 });
+  await openApp(page, `${slow.url}#/settings`);
+  await page.getByRole('button', { name: 'Download all' }).click();
+  await expect(page.locator('.big-stat')).toContainText('2 of 5');
+  const cancel = page.locator('.download-progress').getByRole('button', { name: 'Cancel' });
+
+  // A finger goes down on Cancel, the progress redraws (as it does whenever a
+  // file finishes), then the finger lifts. The tap must still count.
+  const box = await cancel.boundingBox();
+  await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
+  await page.mouse.down();
+  await page.evaluate(() => window.dispatchEvent(new Event('linecard:storage-changed')));
+  await page.waitForTimeout(400);
+  await page.mouse.up();
+
+  await expect(page.locator('.download-progress')).toContainText('Download cancelled', { timeout: 3000 });
+  await expect(page.getByRole('button', { name: 'Download all' })).toBeEnabled();
+  await expect(page.locator('.big-stat')).toContainText('2 of 5'); // what was saved stays saved
+  await slow.goOffline();
+});
+
 test('phase 3 done-when: Send datasheet attaches the PDF while offline', async ({ page, context }) => {
   // Stand-in for the share sheet (the real one is an OS window).
   await context.addInitScript(() => {

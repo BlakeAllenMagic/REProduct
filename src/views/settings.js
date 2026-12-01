@@ -123,7 +123,13 @@ class SettingsScreen {
     const withDatasheet = parts.filter((p) => p.datasheet?.sha256).length;
     const percent = parts.length ? Math.round((withDatasheet / parts.length) * 100) : 0;
 
-    this.sections.datasheets.replaceChildren(
+    // The progress area stays in place below this card's other contents
+    // (moving it would detach the Cancel button mid-tap; see renderDownloads).
+    if (!this.datasheetsBody) {
+      this.datasheetsBody = el('div', { class: 'card-body' });
+      this.sections.datasheets.replaceChildren(this.datasheetsBody, this.sections.progress);
+    }
+    this.datasheetsBody.replaceChildren(
       el('h2', { id: 'h-datasheets' }, 'Datasheets on this device'),
       el(
         'p',
@@ -154,7 +160,6 @@ class SettingsScreen {
         disabled: allSaved || downloads.running,
       }),
       this.renderUpdateCheck(),
-      this.sections.progress,
     );
   }
 
@@ -191,26 +196,39 @@ class SettingsScreen {
     );
   }
 
+  // The progress area is built once and then only updated in place. Redrawing
+  // it (every time a file finishes, and twice a second while files land) used
+  // to replace the Cancel button, and a tap that started on the old button and
+  // ended on the new one was lost.
   renderDownloads(state) {
     const box = this.sections.progress;
     if (!state.running && !this.lastRun) {
       box.replaceChildren();
       return;
     }
+    if (!this.dl) {
+      const title = el('strong', {});
+      const counts = el('span', {});
+      const bar = el('progress', { max: 100, value: 0, 'aria-label': 'Download progress' });
+      const cancel = button('Cancel', () => {
+        cancel.disabled = true; // feedback right away; the run ends within a moment
+        title.textContent = 'Cancelling…';
+        downloads.cancel();
+      });
+      this.dl = { line: el('div', { class: 'progress-line' }, title, counts), title, counts, bar, cancel, extra: el('div', {}) };
+    }
+    const { line, title, counts, bar, cancel, extra } = this.dl;
+    if (box.firstChild !== line) box.replaceChildren(line, bar, cancel, extra);
+
     const s = state.running ? state : this.lastRun;
     const percent = s.bytesTotal ? Math.round((s.bytesDone / s.bytesTotal) * 100) : 100;
-    const children = [
-      el(
-        'div',
-        { class: 'progress-line' },
-        el('strong', {}, state.running ? 'Downloading…' : summary(s)),
-        el('span', {}, `${s.done} / ${s.total} files · ${formatBytes(s.bytesDone)} / ${formatBytes(s.bytesTotal)}`),
-      ),
-      el('progress', { max: 100, value: Math.min(percent, 100), 'aria-label': 'Download progress' }),
-    ];
-    if (state.running) {
-      children.push(button('Cancel', () => downloads.cancel()));
-    }
+    if (!(state.running && downloads.cancelled)) title.textContent = state.running ? 'Downloading…' : summary(s);
+    counts.textContent = `${s.done} / ${s.total} files · ${formatBytes(s.bytesDone)} / ${formatBytes(s.bytesTotal)}`;
+    bar.value = Math.min(percent, 100);
+    cancel.hidden = !state.running;
+    if (state.running && !downloads.cancelled) cancel.disabled = false;
+
+    const children = [];
     if (s.error) children.push(el('p', { class: 'error-text' }, s.error));
     if (s.quotaExceeded) {
       children.push(
@@ -233,7 +251,7 @@ class SettingsScreen {
       );
       if (!state.running) children.push(button('Retry failed', () => downloads.retryFailed()));
     }
-    box.replaceChildren(...children);
+    extra.replaceChildren(...children);
   }
 
   /**

@@ -55,7 +55,8 @@
   white-space: nowrap;
 }
 
-.card > .btn-primary {
+.card > .btn-primary,
+.card-body > .btn-primary {
   margin: 12px 0 4px;
   min-width: 200px;
 }
