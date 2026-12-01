@@ -283,6 +283,43 @@ class SyncTests(SyncTestCase):
         gaps = [b - a for a, b in zip(times, times[1:])]
         self.assertTrue(all(gap >= 0.18 for gap in gaps), gaps)
 
+    def test_websites_are_checked_at_the_same_time(self) -> None:
+        # Two of the links move to a second "website" (localhost instead of
+        # 127.0.0.1: same server, different host name). Every reply takes
+        # 0.4 s: one after another that's 2 s, in parallel about 1.2 s.
+        for mpn, body in self.pdfs.items():
+            self.serve(mpn, body, delay=0.4)
+        port = self.maker.url.rsplit(":", 1)[1]
+        for csv in (self.data / "parts").glob("*.csv"):
+            text = csv.read_text(encoding="utf-8")
+            for mpn in ("ALM-1234", "NLA-0310"):
+                text = text.replace(f"{self.maker.url}/up/{mpn}.pdf", f"http://localhost:{port}/up/{mpn}.pdf")
+            csv.write_text(text, encoding="utf-8")
+        began = time.monotonic()
+        code, out, err = self.run_sync()
+        elapsed = time.monotonic() - began
+        self.assertEqual(code, 0, err)
+        self.assertLess(elapsed, 1.8, out)
+        self.assertIn("on 2 websites", out)
+        self.assertIn("DONE      localhost:", out)  # a per-website summary
+        self.assertRegex(out, r"\[127\.0\.0\.1:\d+ 9/9, \d+\.\d s\]")  # progress with timing
+        self.assertEqual(len(self.site_files()), 5)
+
+    def test_time_budget_keeps_what_is_hosted_and_leaves_the_rest_for_next_run(self) -> None:
+        self.first_run()
+        self.maker.requests.clear()
+        code, out, err = self.run_sync("--time-budget", "0.000001")  # already over budget
+        self.assertEqual(code, 0, err)
+        self.assertEqual(self.maker.requests, [])  # nothing downloaded from the manufacturer...
+        self.assertEqual(len(self.site_files()), 5)  # ...but every hosted datasheet is kept
+        self.assertIn("Not checked this run", out)
+        pending = json.loads((self.data / "sync-pending.json").read_text(encoding="utf-8"))
+        self.assertEqual(pending["count"], 11)  # the 5 kept and the 6 the site doesn't have
+        # The next run checks everything and removes the note.
+        code, _, err = self.run_sync()
+        self.assertEqual(code, 0, err)
+        self.assertFalse((self.data / "sync-pending.json").exists())
+
     def test_sends_a_browser_user_agent(self) -> None:
         self.run_sync()
         _, headers, _ = self.maker.requests[0]

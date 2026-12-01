@@ -12,6 +12,18 @@ datasheet_url (once per distinct link):
   4. If the download failed or was "not modified", copy the previous version
      from the live datasheet site by its hash instead.
 
+Each website is checked by its own worker, in parallel with the others
+(still one request at a time per website, --interval apart), so one slow
+manufacturer site doesn't hold the rest up. Progress is printed as it goes,
+with how long each link took.
+
+With --time-budget, once that many minutes have passed no new downloads are
+started: links not checked yet keep the version already on the site (copied
+from it as usual), and new ones wait for the next run. Their count is saved in
+data/sync-pending.json, which makes the next 2-hourly run check datasheets
+again; the file is removed once a run checks everything. So every run
+finishes and saves its work, however slow a website is.
+
 Then it writes the COMPLETE datasheet site into --out (a Pages upload replaces
 the whole site): datasheets/<sha256>.pdf for every current datasheet, plus
 index.html and _headers.
@@ -40,9 +52,11 @@ import os
 import re
 import shutil
 import sys
+import threading
 import time
 import urllib.error
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from pathlib import Path
@@ -91,13 +105,19 @@ class Fetcher:
     retry_delays: tuple[float, ...] = (2.0, 5.0)
     max_bytes: int = MAX_BYTES
     _last_request: dict[str, float] = field(default_factory=dict)
+    _lock: threading.Lock = field(default_factory=threading.Lock)
 
     def _pause_for(self, url: str, interval: float) -> None:
+        """Space out requests to one website. Each website is fetched by one
+        worker at a time (see sync), so this only ever waits on itself."""
         host = urlsplit(url).netloc
-        wait = self._last_request.get(host, 0.0) + interval - time.monotonic()
+        with self._lock:
+            last = self._last_request.get(host, 0.0)
+        wait = last + interval - time.monotonic()
         if wait > 0:
             time.sleep(wait)
-        self._last_request[host] = time.monotonic()
+        with self._lock:
+            self._last_request[host] = time.monotonic()
 
     def get(
         self, url: str, headers: dict[str, str] | None = None, polite: bool = True
@@ -157,12 +177,16 @@ class Outcome:
     url: str
     part_ids: list[str]
     mpns: list[str]
-    status: str  # new | changed | unchanged | kept | too_big | missing
+    status: str  # new | changed | unchanged | kept | deferred | too_big | missing
     sha: str | None = None
     bytes: int | None = None
     etag: str | None = None
     last_modified: str | None = None
     note: str = ""
+
+
+NOT_CHECKED = "not checked this run (time budget); previous version kept"
+NOT_CHECKED_NEW = "not checked this run (time budget); it will be tried next run"
 
 
 def sync(
@@ -171,31 +195,105 @@ def sync(
     site_url: str,
     fetcher: Fetcher,
     log=print,
+    deadline: float | None = None,
+    workers: int = 8,
 ) -> tuple[list[Outcome], dict[str, bytes]]:
-    """Fetch everything. Returns (outcomes, files by sha). Writes nothing."""
+    """Fetch everything. Returns (outcomes, files by sha). Writes nothing.
+
+    Links are grouped by website; each website's links are fetched in order by
+    one worker, up to `workers` websites at once. `deadline` (time.monotonic()
+    value): after it, links not started yet aren't downloaded (see NOT_CHECKED).
+    """
     by_url: dict[str, list[dict[str, Any]]] = {}
     for part in parts:
         url = part["datasheet"].get("sourceUrl")
         if url:
             by_url.setdefault(url, []).append(part)
+    jobs = list(by_url.items())
+    by_host: dict[str, list[int]] = {}
+    for index, (url, _) in enumerate(jobs):
+        by_host.setdefault(urlsplit(download_url(url)).netloc.lower(), []).append(index)
 
-    files: dict[str, bytes] = {}
+    results: list[tuple[Outcome, dict[str, bytes]] | None] = [None] * len(jobs)
+    stop = threading.Event()  # set when one link must stop the whole run
+    lock = threading.Lock()
+    started = time.monotonic()
+
+    def say(text: str) -> None:
+        with lock:
+            log(text)
+
+    def run_host(host: str, indexes: list[int]) -> None:
+        began = time.monotonic()
+        for n, index in enumerate(indexes, 1):
+            if stop.is_set():
+                return
+            url, url_parts = jobs[index]
+            t0 = time.monotonic()
+            late = deadline is not None and t0 > deadline
+            try:
+                results[index] = sync_one(url, url_parts, records, site_url, fetcher, skip=late)
+            except SystemExit:
+                stop.set()
+                raise
+            outcome = results[index][0]
+            line = f"{outcome.status.upper():9} {', '.join(outcome.mpns)}"
+            if outcome.note:
+                line += f": {outcome.note}"
+            say(f"{line}  [{host} {n}/{len(indexes)}, {time.monotonic() - t0:.1f} s]")
+        say(f"DONE      {host}: {len(indexes)} links in {(time.monotonic() - began) / 60:.1f} min")
+
+    say(f"Checking {len(jobs)} datasheet links on {len(by_host)} websites, "
+        f"{min(workers, max(len(by_host), 1))} at a time.")
+    with ThreadPoolExecutor(max_workers=max(1, min(workers, len(by_host)))) as pool:
+        futures = [pool.submit(run_host, host, indexes) for host, indexes in by_host.items()]
+        error: BaseException | None = None
+        for future in futures:
+            try:
+                future.result()
+            except SystemExit as stopped:
+                error = error or stopped
+    if error:
+        raise error
+    say(f"All websites done in {(time.monotonic() - started) / 60:.1f} min.")
+
     outcomes: list[Outcome] = []
-    for url, url_parts in by_url.items():
-        ids = [p["id"] for p in url_parts]
-        mpns = [p["mpn"] for p in url_parts]
-        previous = next((records[i] for i in ids if i in records), None)
-        outcome = Outcome(url=url, part_ids=ids, mpns=mpns, status="missing")
+    files: dict[str, bytes] = {}
+    for result in results:
+        assert result is not None
+        outcome, found = result
+        outcomes.append(outcome)
+        files.update(found)
+    return outcomes, files
 
+
+def sync_one(
+    url: str,
+    url_parts: list[dict[str, Any]],
+    records: dict[str, dict[str, Any]],
+    site_url: str,
+    fetcher: Fetcher,
+    skip: bool = False,
+) -> tuple[Outcome, dict[str, bytes]]:
+    """One datasheet link: download it (or, with `skip`, don't) and decide what
+    the site keeps. Returns (outcome, {sha: pdf}). Raises SystemExit if a
+    datasheet on the site today can't be kept."""
+    ids = [p["id"] for p in url_parts]
+    mpns = [p["mpn"] for p in url_parts]
+    previous = next((records[i] for i in ids if i in records), None)
+    outcome = Outcome(url=url, part_ids=ids, mpns=mpns, status="missing")
+
+    body: bytes | None = None
+    problem = ""
+    if skip:
+        problem = NOT_CHECKED if previous is not None else NOT_CHECKED_NEW
+    else:
         conditional: dict[str, str] = {}
         if previous:
             if previous.get("etag"):
                 conditional["If-None-Match"] = previous["etag"]
             if previous.get("lastModified"):
                 conditional["If-Modified-Since"] = previous["lastModified"]
-
-        body: bytes | None = None
-        problem = ""
         try:
             status, data, headers = fetcher.get(download_url(url), conditional)
             if status == 304:
@@ -203,9 +301,7 @@ def sync(
             elif len(data) > fetcher.max_bytes:
                 outcome.status = "too_big"
                 outcome.note = f"over {fetcher.max_bytes // (1024 * 1024)} MiB"
-                outcomes.append(outcome)
-                log(f"TOO BIG   {', '.join(mpns)}: {url}")
-                continue
+                return outcome, {}
             elif not looks_like_pdf(data):
                 problem = "the reply was not a PDF (an error or login page?)"
             else:
@@ -215,38 +311,34 @@ def sync(
         except FetchError as error:
             problem = str(error)
 
-        if body is not None:
-            sha = hashlib.sha256(body).hexdigest()
-            files[sha] = body
-            outcome.sha, outcome.bytes = sha, len(body)
-            if previous is None:
-                outcome.status = "new"
-            elif previous["sha256"] == sha:
-                outcome.status = "unchanged"
-            else:
-                outcome.status = "changed"
-            log(f"{outcome.status.upper():9} {', '.join(mpns)}")
-        elif previous is not None:
-            # Keep the version we already host: copy it from the live site.
-            sha = previous["sha256"]
-            kept = files.get(sha) or fetch_from_site(site_url, sha, fetcher)
-            if kept is None:
-                raise SystemExit(
-                    f"STOPPED: {', '.join(mpns)} could not be downloaded ({problem}) and its current "
-                    f"version {sha[:12]}... could not be copied from {site_url}. Uploading now would "
-                    "remove it from the datasheet site, so nothing was changed."
-                )
-            files[sha] = kept
-            outcome.sha, outcome.bytes = sha, len(kept)
-            outcome.etag, outcome.last_modified = previous.get("etag"), previous.get("lastModified")
-            outcome.status = "unchanged" if problem == "not modified" else "kept"
-            outcome.note = "" if problem == "not modified" else problem
-            log(f"{outcome.status.upper():9} {', '.join(mpns)}{'' if not outcome.note else ': ' + outcome.note}")
+    if body is not None:
+        sha = hashlib.sha256(body).hexdigest()
+        outcome.sha, outcome.bytes = sha, len(body)
+        if previous is None:
+            outcome.status = "new"
+        elif previous["sha256"] == sha:
+            outcome.status = "unchanged"
         else:
-            outcome.note = problem
-            log(f"MISSING   {', '.join(mpns)}: {problem}")
-        outcomes.append(outcome)
-    return outcomes, files
+            outcome.status = "changed"
+        return outcome, {sha: body}
+    if previous is not None:
+        # Keep the version we already host: copy it from the live site.
+        sha = previous["sha256"]
+        kept = fetch_from_site(site_url, sha, fetcher)
+        if kept is None:
+            raise SystemExit(
+                f"STOPPED: {', '.join(mpns)} could not be downloaded ({problem}) and its current "
+                f"version {sha[:12]}... could not be copied from {site_url}. Uploading now would "
+                "remove it from the datasheet site, so nothing was changed."
+            )
+        outcome.sha, outcome.bytes = sha, len(kept)
+        outcome.etag, outcome.last_modified = previous.get("etag"), previous.get("lastModified")
+        outcome.status = "deferred" if skip else "unchanged" if problem == "not modified" else "kept"
+        outcome.note = "" if problem == "not modified" else problem
+        return outcome, {sha: kept}
+    outcome.status = "deferred" if skip else "missing"
+    outcome.note = problem
+    return outcome, {}
 
 
 def fetch_from_site(site_url: str, sha: str, fetcher: Fetcher) -> bytes | None:
@@ -321,6 +413,7 @@ def report_markdown(outcomes: list[Outcome], data_changed: bool) -> str:
         "changed": "Changed",
         "unchanged": "Unchanged",
         "kept": "Download failed, previous version kept",
+        "deferred": "Not checked this run (time budget); checked next run",
         "too_big": "Too big for the datasheet site (app shows the manufacturer link)",
         "missing": "No datasheet (download failed, nothing to keep)",
     }
@@ -330,7 +423,7 @@ def report_markdown(outcomes: list[Outcome], data_changed: bool) -> str:
     lines = ["## Datasheet sync", "", "| Result | Count |", "|---|---|"]
     lines += [f"| {labels[key]} | {count} |" for key, count in counts.items()]
     lines += ["", "Line card data changed: " + ("**yes**, linecard.json updated" if data_changed else "no")]
-    for status in ("changed", "new", "kept", "too_big", "missing"):
+    for status in ("changed", "new", "kept", "deferred", "too_big", "missing"):
         items = [o for o in outcomes if o.status == status]
         if items:
             lines += ["", f"### {labels[status]}"]
@@ -357,6 +450,9 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--timeout", type=float, default=60.0)
     parser.add_argument("--max-bytes", type=int, default=MAX_BYTES)
     parser.add_argument("--retries", type=int, default=2, help="extra tries after a failed download")
+    parser.add_argument("--time-budget", type=float, default=0,
+                        help="minutes; after this, no new downloads start (0 = no limit)")
+    parser.add_argument("--workers", type=int, default=8, help="websites checked at the same time")
     args = parser.parse_args(argv)
 
     linecard, report = build_linecard.build(args.data, "sync")
@@ -374,7 +470,10 @@ def main(argv: list[str] | None = None) -> int:
         timeout=args.timeout, min_interval=args.interval, max_bytes=args.max_bytes, retries=args.retries
     )
     try:
-        outcomes, files = sync(linecard["parts"], records, args.site_url, fetcher)
+        deadline = time.monotonic() + args.time_budget * 60 if args.time_budget > 0 else None
+        outcomes, files = sync(linecard["parts"], records, args.site_url, fetcher,
+                               log=lambda text: print(text, flush=True), deadline=deadline,
+                               workers=args.workers)
     except SystemExit as stop:
         print(stop, file=sys.stderr)
         return 2
@@ -385,6 +484,16 @@ def main(argv: list[str] | None = None) -> int:
     updated_records = new_records(outcomes, records, now.strftime("%Y-%m-%d"))
     if updated_records != records:
         records_path.write_text(json.dumps(updated_records, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+
+    # Links left for next time (time budget): data/sync-pending.json makes the
+    # next 2-hourly run check datasheets again; removed once nothing is left.
+    pending_path = args.data / "sync-pending.json"
+    pending = [o.url for o in outcomes if o.status == "deferred"]
+    if pending:
+        pending_path.write_text(json.dumps({"count": len(pending), "urls": pending}, indent=1) + "\n",
+                                encoding="utf-8")
+    elif pending_path.exists():
+        pending_path.unlink()
 
     old = json.loads(args.linecard.read_text(encoding="utf-8")) if args.linecard.exists() else {}
     rebuilt, _ = build_linecard.build(args.data, old.get("dataVersion", ""))

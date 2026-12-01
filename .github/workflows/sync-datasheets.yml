@@ -91,8 +91,11 @@ jobs:
       - name: Decide whether to check datasheets
         id: decide
         run: |
+          # data/sync-pending.json: the last run ran out of time before
+          # checking every datasheet, so this run carries on.
           if [ "${{ steps.import.outputs.result }}" = "changed" ] \
             || [ "${{ steps.mouser.outputs.links }}" = "changed" ] \
+            || [ -f data/sync-pending.json ] \
             || [ "${{ github.event_name }}" != "schedule" ] \
             || [ "${{ github.event.schedule }}" = "47 5 * * 1" ]; then
             echo "sync=true" >> "$GITHUB_OUTPUT"
@@ -105,11 +108,15 @@ jobs:
       # is online today couldn't be included.
       - name: Download datasheets and build the site
         if: steps.decide.outputs.sync == 'true'
+        # --time-budget: after 80 minutes no new downloads start, so the run
+        # still uploads and saves its work within the job's 120-minute limit;
+        # what's left is checked by the next run (data/sync-pending.json).
         run: >
-          python tools/sync_datasheets.py
+          python -u tools/sync_datasheets.py
           --site-url https://rf-datasheets.pages.dev
           --out build/datasheet-site
           --report build/sync-report.md
+          --time-budget 80
 
       # The PDFs go online BEFORE the app is told about them (next step), so
       # the app never points at a file that isn't uploaded yet.
@@ -135,6 +142,11 @@ jobs:
           for path in data/parts data/datasheets.json data/datasheet-links.json public/linecard.json public/import-status.json; do
             if [ -e "$path" ]; then git add "$path"; fi
           done
+          # Added when a run runs out of time, removed when one finishes:
+          # stage either (git add -A also stages a deletion).
+          if [ -e data/sync-pending.json ] || git ls-files --error-unmatch data/sync-pending.json >/dev/null 2>&1; then
+            git add -A -- data/sync-pending.json
+          fi
           if git diff --cached --quiet; then
             echo "No changes to commit."
             exit 0
