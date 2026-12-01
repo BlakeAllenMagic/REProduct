@@ -452,6 +452,8 @@ categories:
       - { key: vout_min_v, label: "Vout Min", unit: "V", type: number }
       - { key: vout_max_v, label: "Vout Max", unit: "V", type: number }
       - { key: iout_max_a, label: "Iout Max", unit: "A", type: number, sort: desc }
+      - { key: power_w, label: "Power", unit: "W", type: number, sort: desc }
+      - { key: isolation, label: "Isolation", type: text }
       - { key: efficiency_pct, label: "Efficiency", unit: "%", type: number, sort: desc }
       - { key: fsw_khz, label: "Switching Freq (kHz)", type: text }
       - { key: grade, label: "Grade", type: text }
@@ -459,6 +461,26 @@ categories:
       - { key: case, label: "Case", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
+
+  # AC-DC power supplies (MicroPower Direct): the Power diagram's AC-DC block.
+  - id: ac_dc
+    name: "AC-DC Power Supplies"
+    group: Power
+    blocks: [pw_acdc]
+    specs:
+      - { key: family, label: "Family", type: text }
+      - { key: package, label: "Package", type: text }
+      - { key: vin_min_v, label: "Vin Min", unit: "V", type: number }
+      - { key: vin_max_v, label: "Vin Max", unit: "V", type: number }
+      - { key: input_type, label: "Input", type: text }
+      - { key: vout_min_v, label: "Vout Min", unit: "V", type: number }
+      - { key: vout_max_v, label: "Vout Max", unit: "V", type: number }
+      - { key: iout_max_a, label: "Iout Max", unit: "A", type: number, sort: desc }
+      - { key: power_w, label: "Power", unit: "W", type: number, sort: desc }
+      - { key: isolation, label: "Isolation", type: text }
+      - { key: temp_range, label: "Temp Range", type: text }
+      - { key: case, label: "Case", type: text }
+      - { key: notes, label: "Notes", type: text }
 
   - id: ldo
     name: "LDOs and Load Switches"
@@ -829,4 +851,19 @@ categories:
       - { key: efficiency_pct, label: "Efficiency", unit: "%", type: number, sort: desc }
       - { key: mode, label: "Mode", type: text }
       - { key: supply, label: "Supply", type: text }
+      - { key: notes, label: "Notes", type: text }
+
+  # Antennas: the RF diagram's antenna is a block of its own.
+  - id: antenna
+    name: "Antennas"
+    group: RF
+    blocks: [rf_antenna]
+    specs:
+      - { key: family, label: "Family", type: text }
+      - { key: package, label: "Package", type: text }
+      - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
+      - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
+      - { key: gain_dbi, label: "Gain", unit: "dBi", type: number, sort: desc }
+      - { key: polarization, label: "Polarization", type: text }
+      - { key: case, label: "Size", type: text }
       - { key: notes, label: "Notes", type: text }

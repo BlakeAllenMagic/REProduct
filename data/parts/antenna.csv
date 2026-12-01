@@ -1,0 +1,4 @@
+manufacturer,mpn,description,datasheet_url,product_url,family,package,freq_min_ghz,freq_max_ghz,gain_dbi,polarization,case,notes
+Nuvotronics,PSA1026744,"18 – 40 GHz Spiral Antenna, PolyStrata",https://www.nuvotronics.com/wp-content/uploads/2026/05/Nuvotronics-PSA1026744-Datasheet.pdf,https://www.nuvotronics.com/product/18-40-ghz-4-arm-spiral-antenna/,Spiral,,18,40,,,29.7 x 12.7 x 25.4 mm,
+Nuvotronics,PSA1850C,"18 - 60 GHz Spiral Antenna, PolyStrata",https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_1024442-18-40-GHz-Antenna-REV-A.pdf,https://www.nuvotronics.com/product/18-60-ghz-spiral-antenna/,Spiral,,18,60,,,29.7 x 12.7 x 25.4 mm,
+Nuvotronics,PSA1850C-4,"18 - 50 GHz Sinuous Antenna, PolyStrata",https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_1026675-18-50GHz-Dual-Circular-Antenna.pdf,https://www.nuvotronics.com/product/18-50-ghz-sinuous-antenna/,Sinuous,,18,50,,,30 x 10.4 mm,

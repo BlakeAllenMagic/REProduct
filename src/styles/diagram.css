@@ -75,18 +75,10 @@ html.no-page-zoom {
   /* text-anchor is set on each note in the SVG */
 }
 
-.diagram-wires path,
-.diagram-antenna line {
+.diagram-wires path {
   fill: none;
   stroke: var(--text-muted);
   stroke-width: 2;
-}
-
-.diagram-antenna path {
-  fill: none;
-  stroke: var(--text-muted);
-  stroke-width: 2;
-  stroke-linejoin: round;
 }
 
 .diagram-arrowhead {

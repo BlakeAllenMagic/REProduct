@@ -89,6 +89,11 @@ def symbol(kind, cx, cy):
         p(f"M{cx-20} {cy-4} h12 M{cx-20} {cy+3} h3 m2 0 h3 m2 0 h2 "
           f"M{cx-4} {cy} h8 M{cx+1} {cy-3} l3 3 l-3 3 "
           f"M{cx+8} {cy-4} h12 M{cx+8} {cy+3} h3 m2 0 h3 m2 0 h2")
+    elif kind == "acdc":
+        # AC symbol (a sine) -> DC symbol: mains converted to a DC rail
+        p(f"M{cx-20} {cy} q3 -7 6 0 t6 0 "
+          f"M{cx-4} {cy} h8 M{cx+1} {cy-3} l3 3 l-3 3 "
+          f"M{cx+8} {cy-4} h12 M{cx+8} {cy+3} h3 m2 0 h3 m2 0 h2")
     elif kind == "ldo":
         # regulator: a box with input, output and ground pins
         p(f"M{cx-10} {cy-9} h20 v16 h-20 Z M{cx-20} {cy-1} h10 M{cx+10} {cy-1} h10 M{cx} {cy+7} v7 M{cx-5} {cy+14} h10")
@@ -185,10 +190,17 @@ def svg(name, height, body, wires, notes, extra="", width=1000):
 '''
 
 
-def antenna(x, y_line_bottom):
-    return f'''  <g class="diagram-antenna">
-    <path d="M{x-14} {y_line_bottom-50} L{x+14} {y_line_bottom-50} L{x} {y_line_bottom-28} Z" />
-    <line x1="{x}" y1="{y_line_bottom-28}" x2="{x}" y2="{y_line_bottom}" />
+def antenna_block(block_id, row):
+    """The antenna as a narrow block left of column 0: as tall as the others,
+    60 wide (still at least 44 pt on an upright iPad). The label sits at the
+    bottom, clear of the part-count badge; the mast meets the wire to the
+    switch at the row's middle."""
+    x, w, y = 2, 60, by(row)
+    cx, cy = x + w // 2, mid(row)
+    return f'''  <g data-block="{block_id}" class="block">
+    <rect x="{x}" y="{y}" width="{w}" height="{H}" rx="10" class="block-bg" />
+    <path class="block-symbol" d="M{cx-11} {y+9} H{cx+11} L{cx} {y+25} Z M{cx} {y+25} V{cy} H{x+w}" />
+    <text x="{cx}" y="{y + 63}" class="block-label">Antenna</text>
   </g>'''
 
 
@@ -229,6 +241,7 @@ def lo_chain(prefix):
 # divider, which feeds the RX mixer above it and the TX mixer below it. The
 # ADC / DAC (row 1, column 6) joins the two IF stages to the digital side.
 rf_body = [
+    antenna_block("rf_antenna", 1),
     block("fe_switch", "Switch /|Diplexer", "diplexer", 0, 1),
     block("rx_limiter", "Limiter /|Bias Tee", "limiter", 1, 0),
     block("rf_filter", "RF Filter", "filter", 2, 0),
@@ -249,7 +262,7 @@ rf_body = [
 c0 = bx(0) + W // 2
 c6 = bx(6) + W // 2
 rf_wires = (
-    [f'    <path d="M28 {mid(1)} H{X0 - 2}" />']                                           # antenna to the switch
+    [f'    <path d="M62 {mid(1)} H{X0 - 2}" />']                                           # antenna to the switch
     + [arrow(f"M{c0} {by(1)} V{mid(0)} H{bx(1) - 2}")]                                    # switch up into receive
     + chain(0, [1, 2, 3, 4, 5, 6])
     + [arrow(f"M{c6} {by(0) + H} V{by(1) - 2}")]                                          # IF amp down to the ADC
@@ -267,7 +280,7 @@ rf_notes = [
     note(bx(4) + W // 2, by(1) + H + 20, "Shared LO"),
     note(right(6) + 34, mid(1) + 26, "Digital"),
 ]
-rf = svg("RF", by(2) + H + 20, rf_body, rf_wires, rf_notes, antenna(28, mid(1)))
+rf = svg("RF", by(2) + H + 20, rf_body, rf_wires, rf_notes)
 
 # ---------------- Digital: RF <-> ADC / DAC <-> DMUX <-> FPGA / DSP <-> fiber <-> host; clock ----------------
 fp_x = bx(2)
@@ -292,8 +305,9 @@ dg_notes = [
     note(right(0) + 12, mid(1) + 5, "Sample clock", "start"),
 ]
 dg = svg("Digital", by(1) + H + 20, dg_body, dg_wires, dg_notes, dg_extra, width=680)
-# ---------------- Power: supply chain row 0, heater branch row 1, power stage row 2 ----------------
+# ---------------- Power: supply chain row 0 (AC in through AC-DC), heater branch row 1, power stage row 2 ----------------
 pw_body = [
+    block("pw_acdc", "AC-DC", "acdc", 0, 0),
     block("pw_ssr", "SSR / SSPC", "ssr", 1, 0),
     block("pw_load_switch", "Load Switch", "switch", 2, 0),
     block("pw_dcdc", "DC-DC", "dcdc", 3, 0),
@@ -305,8 +319,8 @@ pw_body = [
 ]
 pw_tap = right(1) + 14
 pw_wires = (
-    [arrow(f"M20 {mid(0)} H{bx(1) - 2}")]
-    + chain(0, [1, 2, 3, 4])
+    [arrow(f"M20 {mid(0)} H{bx(0) - 2}")]
+    + chain(0, [0, 1, 2, 3, 4])
     + [arrow(f"M{right(4)} {mid(0)} H{right(4) + 48}")]
     # The switched rail also feeds the heater controller
     + [arrow(f"M{pw_tap} {mid(0)} V{mid(1)} H{bx(2) - 2}")]
@@ -317,7 +331,7 @@ pw_wires = (
     + [arrow(f"M{right(3)} {mid(2)} H{right(3) + 48}")]
 )
 pw_notes = [
-    note(20, mid(0) - 14, "Supply in", "start"),
+    note(20, mid(0) - 14, "AC in", "start"),
     note(right(4) + 58, mid(0) - 4, "Clean rail", "start"),
     note(right(4) + 58, mid(0) + 16, "to RF / ADC", "start"),
     note(right(2) + 58, mid(1) + 5, "Heater", "start"),
