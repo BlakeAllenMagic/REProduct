@@ -42,7 +42,7 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120 # a full datasheet check of ~3,000 parts takes about 50 min
     steps:
       - name: Check out
         uses: actions/checkout@v6
