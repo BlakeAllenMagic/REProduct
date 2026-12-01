@@ -1,10 +1,7 @@
 {
-  "ok": false,
-  "problems": [
-    "No tab for Analog-to-Digital Converters. Add a tab named \"Analog-to-Digital Converters\".",
-    "No tab for Demultiplexers (DMUX). Add a tab named \"Demultiplexers (DMUX)\"."
-  ],
+  "ok": true,
+  "problems": [],
   "warnings": [],
   "importedAt": null,
-  "sheetUrl": "https://docs.google.com/spreadsheets/d/1KIffyU3-Lqb6jEBy6B1yGSp8FuXxWNh9kWMncKWuhBk/edit"
+  "sheetUrl": "https://docs.google.com/spreadsheets/d/1bhyzwVsQ1szGD2k9zVA0JCyas9WHO96sTP9UfWb8BR8/edit"
 }
