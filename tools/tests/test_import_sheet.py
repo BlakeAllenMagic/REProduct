@@ -234,6 +234,12 @@ class Downloading(ImportTestCase):
         self.assertEqual(code, 1)
         self.assertIn("Anyone with the link can view", err)
 
+    def test_numbers_are_written_out_in_full(self) -> None:
+        self.assertEqual(import_sheet.cell_text(0.000009), "0.000009")  # 9 kHz in GHz
+        self.assertEqual(import_sheet.cell_text(0.1 + 0.2), "0.3")
+        self.assertEqual(import_sheet.cell_text(20000000.0), "20000000")
+        self.assertEqual(import_sheet.cell_text(7.125), "7.125")
+
     def test_sheet_link_or_id(self) -> None:
         sid = "1AbCdEfGhIjKlMnOpQrStUvWxYz0123456789"
         self.assertEqual(import_sheet.sheet_id(f"https://docs.google.com/spreadsheets/d/{sid}/edit#gid=0"), sid)

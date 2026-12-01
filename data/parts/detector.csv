@@ -6,3 +6,8 @@ Marki Microwave,DET-15PP00WG,"Detectors, 50 to 75 GHz",,,Detectors,Waveguide,50,
 Marki Microwave,DET-12PP00WG,"Detectors, 60 to 90 GHz",,,Detectors,Waveguide,60,90,1000,15 to -40,UG-387/U,Flatness: +/- 1.5,EAR99
 Marki Microwave,DET-10PP00WG,"Detectors, 75 to 110 GHz",,,Detectors,Waveguide,75,110,800,15 to -40,UG-387/U,Flatness: +/- 1.5,EAR99
 Marki Microwave,DET-08PP00WG,"Detectors, 90 to 140 GHz",,,Detectors,Waveguide,90,140,700,15 to -40,UG-387/U,Flatness: +/- 1.7,EAR99
+JFW Industries,75D-010,75 Ohm RF Detector 1-2200 MHz,https://www.jfwindustries.com/pdf/75D-010.pdf,https://www.jfwindustries.com/product/75d-010-rf-detector/,RF detector,"BNC, F, N",0.001,2.2,,,,RF input power 100 mW,
+JFW Industries,75D-009,75 Ohm RF Detector 1-1000 MHz,https://www.jfwindustries.com/pdf/75D-009.pdf,https://www.jfwindustries.com/product/75d-009-rf-detector/,RF detector,"BNC, F, N",0.001,1,,,,RF input power 100 mW,
+JFW Industries,50D-052,50 Ohm RF Detector 1-3000 MHz,https://www.jfwindustries.com/pdf/50D-052.pdf,https://www.jfwindustries.com/product/50d-052-rf-detector/,RF detector,"BNC, N, SMA, TNC",0.001,3,,,,RF input power 100 mW,
+JFW Industries,50D-051,50 Ohm RF Detector 1-2000 MHz,https://www.jfwindustries.com/pdf/50D-051.pdf,https://www.jfwindustries.com/product/50d-051-rf-detector/,RF detector,"BNC, N, SMA, TNC, 7/16",0.001,2,,,,RF input power 100 mW,
+JFW Industries,50D-050,50 Ohm RF Detector 1-1000 MHz,https://www.jfwindustries.com/pdf/50D-050.pdf,https://www.jfwindustries.com/product/50d-050-rf-detector/,RF detector,"BNC, N, SMA, TNC",0.001,1,,,,RF input power 100 mW,

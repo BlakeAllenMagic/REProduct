@@ -35,6 +35,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+from decimal import Decimal
 import csv
 import io
 import json
@@ -116,7 +117,12 @@ def cell_text(value: Any) -> str:
     if isinstance(value, int):
         return str(value)
     if isinstance(value, float):
-        return str(int(value)) if value.is_integer() else format(value, ".12g")
+        if value.is_integer():
+            return str(int(value))
+        # 12 significant digits (hides float noise like 0.30000000000000004),
+        # written out in full: 0.000009, never 9e-06.
+        text = format(Decimal(format(value, ".12g")), "f")
+        return text.rstrip("0").rstrip(".") if "." in text else text
     return str(value).strip()
 
 

@@ -47,6 +47,7 @@ categories:
     blocks: [rx_atten, tx_atten]
     specs:
       - { key: family, label: "Family", type: text }
+      - { key: impedance, label: "Impedance", type: text }
       - { key: package, label: "Package", type: text }
       - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
       - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
@@ -55,6 +56,8 @@ categories:
       - { key: bits, label: "Bits", type: number }
       - { key: step_db, label: "Step (dB)", type: text }
       - { key: control, label: "Control", type: text }
+      - { key: power_w, label: "Power", unit: "W", type: number, sort: desc }
+      - { key: max_power_dbm, label: "Max Power", unit: "dBm", type: number, sort: desc }
       - { key: insertion_loss_db, label: "IL", unit: "dB", type: number, sort: asc }
       - { key: iip3_dbm, label: "IIP3", unit: "dBm", type: number, sort: desc }
       - { key: supply_v, label: "Supply (V)", type: text }
@@ -97,6 +100,7 @@ categories:
     specs:
       - { key: family, label: "Family", type: text }
       - { key: package, label: "Package", type: text }
+      - { key: impedance, label: "Impedance", type: text }
       - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
       - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
       - { key: insertion_loss_db, label: "Loss", unit: "dB", type: number, sort: asc }
@@ -106,6 +110,7 @@ categories:
       - { key: rise_time_ps, label: "Rise Time", unit: "ps", type: number, sort: asc }
       - { key: group_delay_ps, label: "Group Delay", unit: "ps", type: number, sort: asc }
       - { key: case, label: "Case", type: text }
+      - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
   - id: coupler
@@ -276,13 +281,17 @@ categories:
       - { key: family, label: "Family", type: text }
       - { key: package, label: "Package", type: text }
       - { key: kind, label: "Type", type: text }
+      - { key: ways, label: "Ways", type: number }
+      - { key: impedance, label: "Impedance", type: text }
       - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
       - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
       - { key: insertion_loss_db, label: "Loss", unit: "dB", type: number, sort: asc }
       - { key: amp_bal_db, label: "Amp Bal", unit: "dB", type: number, sort: asc }
       - { key: phase_bal_deg, label: "Phase Bal", unit: "°", type: number, sort: asc }
       - { key: isolation_db, label: "Isolation", unit: "dB", type: number, sort: desc }
+      - { key: power_w, label: "Power", unit: "W", type: number, sort: desc }
       - { key: case, label: "Case", type: text }
+      - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
   - id: switch
@@ -304,6 +313,7 @@ categories:
       - { key: max_power_dbm, label: "Max Power", unit: "dBm", type: number, sort: desc }
       - { key: iip3_dbm, label: "IIP3", unit: "dBm", type: number, sort: desc }
       - { key: supply_v, label: "Supply (V)", type: text }
+      - { key: control, label: "Control", type: text }
       - { key: case, label: "Case", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
@@ -363,11 +373,31 @@ categories:
     specs:
       - { key: family, label: "Family", type: text }
       - { key: package, label: "Package", type: text }
+      - { key: impedance, label: "Impedance", type: text }
       - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
       - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
       - { key: vswr, label: "VSWR", type: number, sort: asc }
       - { key: details, label: "Details", type: text }
       - { key: eccn, label: "ECCN", type: text }
+
+  - id: test_system
+    name: "Test Systems"
+    group: Misc
+    blocks: []
+    specs:
+      - { key: family, label: "Family", type: text }
+      - { key: configuration, label: "Configuration", type: text }
+      - { key: impedance, label: "Impedance", type: text }
+      - { key: package, label: "RF Connectors", type: text }
+      - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
+      - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
+      - { key: attenuation_db, label: "Attenuation", unit: "dB", type: number, sort: desc }
+      - { key: step_db, label: "Step (dB)", type: text }
+      - { key: switching_ns, label: "Switching Time", unit: "ns", type: number, sort: asc }
+      - { key: control, label: "Control", type: text }
+      - { key: enclosure, label: "Enclosure", type: text }
+      - { key: notes, label: "Notes", type: text }
+
 
   - id: waveguide
     name: "Waveguide Parts"
