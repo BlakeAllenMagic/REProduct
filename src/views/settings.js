@@ -165,11 +165,19 @@ class SettingsScreen {
     const check = button('Check for updates', async () => {
       check.disabled = true;
       result.textContent = 'Checking…';
-      const outcome = await checkForUpdates({ fetchLinecard: true });
+      // ask: show the "Download datasheets?" bar even after an earlier "Later".
+      const outcome = await checkForUpdates({ fetchLinecard: true, ask: true });
+      const found = () => {
+        const text = `${outcome.count} new or updated datasheet${outcome.count === 1 ? '' : 's'} (${formatBytes(outcome.bytes)}) to download.`;
+        return outcome.waiting
+          ? `${text} Reload for the update first; then the app asks about them.`
+          : `${text} Tap Download in the bar at the top.`;
+      };
       this.updateMessage = {
         offline: 'Offline. Updates are checked automatically when you are back online.',
         'up-to-date': 'Everything is up to date.',
-        downloading: `Downloading ${outcome.count} updated datasheet${outcome.count === 1 ? '' : 's'}.`,
+        available: outcome.status === 'available' ? found() : '',
+        downloading: 'Datasheets are downloading.',
         error: 'The check failed (see the message at the top).',
       }[outcome.status];
       if (!this.destroyed) this.refresh();

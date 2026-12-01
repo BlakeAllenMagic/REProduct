@@ -292,10 +292,16 @@ test('phase 4 done-when: one changed datasheet means exactly one re-download', a
   server.publish(card, [newPdf]);
   server.pdfLog.length = 0;
 
-  // The rep opens the app again while online.
+  // The rep opens the app again while online. The app asks; nothing is
+  // downloaded until the rep says so.
   await page.close();
   const reopened = await context.newPage();
   await reopened.goto(`${server.url}#/category/filter`);
+  const offer = reopened.locator('.datasheet-offer');
+  await expect(offer).toContainText('1 new or updated datasheet');
+  expect(server.pdfLog).toEqual([]);
+  await offer.getByRole('button', { name: 'Download' }).click();
+  await expect(offer).toHaveCount(0);
 
   // The new version is saved and the old one deleted afterwards.
   await expect.poll(() => savedHashes(reopened), { timeout: 15_000 }).toEqual(
@@ -323,6 +329,7 @@ test('a failed update keeps the previous version viewable', async ({ page, conte
   await page.close();
   const reopened = await context.newPage();
   await reopened.goto(`${server.url}#/settings`);
+  await reopened.locator('.datasheet-offer').getByRole('button', { name: 'Download' }).click();
   await expect.poll(() => server.pdfLog.includes(newSha), { timeout: 15_000 }).toBe(true);
   await reopened.waitForTimeout(500);
 
@@ -340,5 +347,45 @@ test('a line card published while the app is open offers a reload', async ({ pag
   // Coming back online triggers a check, which fetches the new line card.
   await page.evaluate(() => window.dispatchEvent(new Event('online')));
   await expect(page.locator('.linecard-update')).toContainText('The line card was updated.');
+  await server.goOffline();
+});
+
+test('new datasheets: the app asks first, waits while an update is pending, and Later means later', async ({ page }) => {
+  const server = await startServer();
+  await openApp(page, `${server.url}#/`);
+  await downloadAll(page, server.url);
+  const { card, newPdf, newSha } = revisedAfb2450();
+  server.publish(card, [newPdf]);
+  server.pdfLog.length = 0;
+
+  // Coming back online finds a new line card (its bar shows) and a changed
+  // datasheet: the datasheet question waits for the update to be dealt with.
+  await page.evaluate(() => window.dispatchEvent(new Event('online')));
+  const updateBar = page.locator('.linecard-update');
+  const offer = page.locator('.datasheet-offer');
+  await expect(updateBar).toBeVisible();
+  await page.waitForTimeout(500);
+  await expect(offer).toHaveCount(0);
+  expect(server.pdfLog).toEqual([]); // nothing downloaded on its own
+
+  // "Later" on the update: the datasheet question appears instead.
+  await updateBar.getByRole('button', { name: 'Later' }).click();
+  await expect(offer).toContainText('1 new or updated datasheet');
+  expect(server.pdfLog).toEqual([]);
+
+  // "Later" on the question: gone, and not asked again for the same datasheets...
+  await offer.getByRole('button', { name: 'Later' }).click();
+  await expect(offer).toHaveCount(0);
+  await page.evaluate(() => window.dispatchEvent(new Event('online')));
+  await page.waitForTimeout(500);
+  await expect(offer).toHaveCount(0);
+  expect(server.pdfLog).toEqual([]);
+
+  // ...unless the rep checks in Settings, which asks again.
+  await page.goto(`${server.url}#/settings`);
+  await page.getByRole('button', { name: 'Check for updates' }).click();
+  await expect(page.locator('.update-check')).toContainText('1 new or updated datasheet');
+  await offer.getByRole('button', { name: 'Download' }).click();
+  await expect.poll(() => server.pdfLog, { timeout: 15_000 }).toEqual([newSha]);
   await server.goOffline();
 });

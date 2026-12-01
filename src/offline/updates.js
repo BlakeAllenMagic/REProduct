@@ -4,14 +4,22 @@
 //   1. loads the latest linecard.json (the service worker tries the network
 //      first, with a 3 second limit, then falls back to the saved copy);
 //   2. compares its datasheet hashes with what's saved on the device;
-//   3. downloads only the changed (or, in keep-everything mode, new) ones,
-//      through the same verified download manager as "Download all";
+//   3. ASKS before downloading the changed (or, in keep-everything mode, new)
+//      ones: "12 new or updated datasheets (3.4 MB) [Download] [Later]".
+//      Download uses the same verified download manager as "Download all";
 //   4. deletes old versions only once nothing needs them any more.
+//
+// While an app update is waiting ("A new version of the app is ready" or
+// "The line card was updated"), the question waits: after Reload the app
+// starts again, checks again with the new app and line card, and asks then.
+// "Later" on the update bar lets the question appear instead.
 //
 // It runs when the app starts, when the device comes back online, when the
 // app is reopened after 6+ hours, and from Settings > Check for updates.
 
 import { config } from '../config.js';
+import { formatBytes } from '../format.js';
+import { downloadParts } from '../ui/download-actions.js';
 import { button, el } from '../ui/dom.js';
 import { showError } from '../ui/errors.js';
 import { deleteSavedFiles, downloads, getSavedHashes, itemsForParts } from './downloads.js';
@@ -25,6 +33,9 @@ let ctx; // the line card the screens are showing
 let latest; // the newest line card seen (may be newer than ctx until reload)
 let banners;
 let running = null;
+let offer = null; // { key, parts, count, bytes }: found by the last check, not answered yet
+let declined = null; // the offer key the rep said "Later" to (asked again when it changes)
+let offerBar = null;
 
 /** Call once at startup, after the line card has loaded. */
 export function installUpdates(loadedCtx, bannerContainer) {
@@ -40,23 +51,35 @@ export function installUpdates(loadedCtx, bannerContainer) {
   document.addEventListener('visibilitychange', () => {
     const last = getLastChecked();
     if (document.visibilityState === 'visible' && (!last || Date.now() - last.getTime() > RECHECK_AFTER_MS)) {
+      declined = null; // back after 6+ hours: ask again even about the same datasheets
       checkForUpdates({ fetchLinecard: true });
     }
   });
+  // Update bars come and go (one can appear a moment after the question, or
+  // be dismissed with Later): show or hold the question to match.
+  new MutationObserver(renderOffer).observe(banners, { childList: true });
 
   // At startup the line card was just loaded (network first), so no refetch.
   checkForUpdates({ fetchLinecard: false });
 }
 
 /**
- * Check for and download updated datasheets. Safe to call any time; calls
- * while one is running share it. Resolves to a short summary for Settings.
+ * Check for updated datasheets and, if there are any, ask whether to download
+ * them. Safe to call any time; calls while one is running share it. `ask`
+ * (Settings > Check for updates) asks even after an earlier "Later".
+ * Resolves to a short summary for Settings.
  */
-export function checkForUpdates({ fetchLinecard = true } = {}) {
+export function checkForUpdates({ fetchLinecard = true, ask = false } = {}) {
   running ??= run(fetchLinecard).finally(() => {
     running = null;
   });
-  return running;
+  return running.then((result) => {
+    if (ask && result.status === 'available') {
+      declined = null;
+      renderOffer();
+    }
+    return { ...result, waiting: updateWaiting() };
+  });
 }
 
 async function run(fetchLinecard) {
@@ -69,13 +92,23 @@ async function run(fetchLinecard) {
     const todo = partsToUpdate(parts, saved, savedParts, getKeepEverything());
     setLastChecked();
     if (todo.length === 0) {
+      offer = null;
+      renderOffer();
       await tidyUp();
       return { status: 'up-to-date' };
     }
-    // Quiet: no space question. If storage runs out, the download manager
-    // stops and Settings shows the message; nothing saved is lost.
-    downloads.download(itemsForParts(todo));
-    return { status: 'downloading', count: new Set(todo.map((p) => p.datasheet.sha256)).size };
+    if (downloads.running) return { status: 'downloading' };
+    // Ask, never download on its own (the rep may be on a metered connection,
+    // or in the middle of a demo).
+    const items = itemsForParts(todo);
+    offer = {
+      key: items.map((i) => i.sha).sort().join(','),
+      parts: todo,
+      count: items.length,
+      bytes: items.reduce((sum, i) => sum + (i.bytes ?? 0), 0),
+    };
+    renderOffer();
+    return { status: 'available', count: offer.count, bytes: offer.bytes };
   } catch (error) {
     showError(error, `Couldn't check for updated datasheets`);
     return { status: 'error' };
@@ -116,4 +149,56 @@ function showReloadBar() {
     button('Later', () => bar.remove()),
   );
   banners.append(bar);
+}
+
+/** True while an app or line card update is waiting for a Reload. */
+function updateWaiting() {
+  return Boolean(banners?.querySelector('.update-bar:not(.datasheet-offer):not(.install-hint)'));
+}
+
+/**
+ * Show the "Download datasheets?" bar when there's something to ask about,
+ * the rep hasn't said Later to it, nothing is downloading, and no update is
+ * waiting; otherwise make sure it's hidden. Safe to call any time.
+ */
+function renderOffer() {
+  if (!banners) return;
+  const show = offer && offer.key !== declined && !downloads.running && !updateWaiting();
+  if (!show) {
+    offerBar?.remove();
+    offerBar = null;
+    return;
+  }
+  if (offerBar?.dataset.key === offer.key) {
+    if (!offerBar.isConnected) banners.append(offerBar);
+    return;
+  }
+  offerBar?.remove();
+  const { count, bytes, parts, key } = offer;
+  const plural = count === 1 ? '' : 's';
+  offerBar = el(
+    'div',
+    { class: 'update-bar datasheet-offer', role: 'status', 'data-key': key },
+    // Phones show the short text so the bar stays on one line (settings.css).
+    el(
+      'span',
+      { class: 'update-text' },
+      el('span', { class: 'update-text-long' }, `${count} new or updated datasheet${plural} (${formatBytes(bytes)}).`),
+      el('span', { class: 'update-text-short' }, `${count} datasheet${plural}`),
+    ),
+    button(
+      'Download',
+      () => {
+        offer = null;
+        renderOffer();
+        downloadParts(parts); // checks for space first; errors show at the top
+      },
+      { primary: true },
+    ),
+    button('Later', () => {
+      declined = key;
+      renderOffer();
+    }),
+  );
+  banners.append(offerBar);
 }

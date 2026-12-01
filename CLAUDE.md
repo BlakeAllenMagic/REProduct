@@ -12,7 +12,7 @@ An offline-first web app (PWA) that a manufacturer's sales rep uses during custo
 4. He taps a part, and its datasheet opens inside the app.
 5. He taps "Send datasheet," and the PDF goes to the customer by email.
 
-All of this must work with no internet connection. When the device is online, the app quietly checks for updated datasheets and downloads only the ones that changed.
+All of this must work with no internet connection. When the device is online, the app quietly checks for updated datasheets and asks before downloading the ones that changed (never downloads on its own).
 
 ## Users and context
 
@@ -129,7 +129,7 @@ Use two separate caches with different lifecycles:
 
 1. Fetch `linecard.json` network-first, falling back to the cached copy.
 2. Compare its datasheet hashes with what's in the datasheet cache.
-3. Queue only new or changed hashes. Delete orphaned hashes only after the new files are cached successfully.
+3. Find only new or changed hashes, then **ask**: a bar says "12 new or updated datasheets (3.4 MB)" with Download and Later (`src/offline/updates.js`). Nothing downloads until Download is tapped. While an app or line card update is waiting for Reload, the question waits; after Reload the app checks again and asks then (Later on the update bar shows the question instead). Later isn't asked again for the same datasheets until the app is reopened or after 6+ hours; Settings > Check for updates always asks. Delete orphaned hashes only after the new files are cached successfully.
 4. Mark parts whose datasheet changed in the last 30 days with an "Updated" badge. `changed` is the date a part's datasheet was replaced by a different file (null when it was only ever saved once), so a part whose datasheet was just added gets no badge.
 
 **Service worker routing:**
