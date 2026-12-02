@@ -6640,6 +6640,372 @@
     "sha256": "6d3f00c7b5e13f087b379ae6551ce77ff701708b0aeb9f50b2bcc5e8f49b979a",
     "updated": "2026-12-01"
   },
+  "nuvotronics-psa1026744": {
+    "bytes": 1628196,
+    "lastModified": "Wed, 25 Nov 2026 08:03:30 GMT",
+    "sha256": "bab4aefd1b7f79c916d819c8e18b734b961af328d01040c1bf1c7b052bffad99",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psa1850c": {
+    "bytes": 547391,
+    "lastModified": "Wed, 25 Nov 2026 08:03:28 GMT",
+    "sha256": "fcf515a8f276f7a3cc77e83209acd40328618f12501c9f15f52d0230e0d00406",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psa1850c4": {
+    "bytes": 605067,
+    "lastModified": "Wed, 25 Nov 2026 08:03:28 GMT",
+    "sha256": "acbe960e89566688d1da1a7cb4deda3f2d64450aa9a0741a31f874edd612279c",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psb1030148": {
+    "bytes": 1924671,
+    "lastModified": "Wed, 25 Nov 2026 08:03:30 GMT",
+    "sha256": "8abf7fa61ffa9cdf96ed6f57497a4072493e931a3918d615094195f152bbee4d",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psc18h07s": {
+    "bytes": 698601,
+    "lastModified": "Wed, 25 Nov 2026 08:03:28 GMT",
+    "sha256": "e1c3e2dfa15b3a9b0174ca22678c99bb022aebc7a7e3944bc7fe763d1794b67d",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psc18h17s": {
+    "bytes": 841748,
+    "lastModified": "Wed, 25 Nov 2026 08:03:29 GMT",
+    "sha256": "82a0b32cbf2a0f02e5fd36f6fe485b451a63d2888dc2167e6e085bd9f1f5d0c7",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psc50d07s": {
+    "bytes": 697489,
+    "lastModified": "Wed, 25 Nov 2026 08:03:28 GMT",
+    "sha256": "5d64524441bdb2210a3a4bfc741aa5a73e70df93c2a952d7e1f4775ea7782aff",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psc50h08s": {
+    "bytes": 659175,
+    "lastModified": "Wed, 25 Nov 2026 08:03:28 GMT",
+    "sha256": "4a8dabf8abf9b2ee3b71a17973d886c0d1e98ce62b6a0c00622ce85f8491c330",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psd1840b2s": {
+    "bytes": 1651482,
+    "lastModified": "Wed, 25 Nov 2026 08:03:29 GMT",
+    "sha256": "473862b4977ed41d547f0a9aa0b63ff83b19c6a1e0c5e413b0fa98cf6fd86190",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psd1840b2sv2": {
+    "bytes": 1559728,
+    "lastModified": "Wed, 25 Nov 2026 08:03:29 GMT",
+    "sha256": "110a3d57b433f9db74b6b16f65281db63eb132fe67e6e9702f7978230def3d1e",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf1031352aa": {
+    "bytes": 138834,
+    "lastModified": "Wed, 25 Nov 2026 08:03:30 GMT",
+    "sha256": "2b17bb9ef95b8e4a6f8a149ad196d80852dd2af86f23f89ab2ccc20f9fd12dc3",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf1031353aa": {
+    "bytes": 144283,
+    "lastModified": "Wed, 25 Nov 2026 08:03:30 GMT",
+    "sha256": "28be3edb9e4c4bb9236b6c72bf7466d35f7b1a3ca5db331010bab8739fd64f62",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf1031354aa": {
+    "bytes": 140403,
+    "lastModified": "Wed, 25 Nov 2026 08:03:30 GMT",
+    "sha256": "2a8ff22207b4f2acb64a17e0cc81c997ddc428019930634440dca0b34e73e5a8",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf1031355aa": {
+    "bytes": 144174,
+    "lastModified": "Wed, 25 Nov 2026 08:03:30 GMT",
+    "sha256": "9360efdaca5eb0420c27494baf368460934d4472affb00c4c47f628ec83900f3",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf1031356aa": {
+    "bytes": 152843,
+    "lastModified": "Wed, 25 Nov 2026 08:03:30 GMT",
+    "sha256": "489597b6124548faca13e6cdbfbb9f8bfeff130b83e5d08d9746e1bf67caa9d4",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf1031758": {
+    "bytes": 2536292,
+    "lastModified": "Wed, 25 Nov 2026 08:03:31 GMT",
+    "sha256": "99dd72cd5d2ba8b969f2c05e70d721813ee2a34bc03696845fb067e1511afd49",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf1031759": {
+    "bytes": 2533136,
+    "lastModified": "Wed, 25 Nov 2026 08:03:31 GMT",
+    "sha256": "4f13b8421399228218a76366b43e3593e3b1b2c1cdf6cf76175e15d21a0ef15b",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf1031760": {
+    "bytes": 2517887,
+    "lastModified": "Wed, 25 Nov 2026 08:03:31 GMT",
+    "sha256": "aa446f94b3eecdd68b6c1d0b504024fd33d6faaa9ef7d60bea012774dff871bb",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf1032049": {
+    "bytes": 128163,
+    "lastModified": "Wed, 25 Nov 2026 08:03:30 GMT",
+    "sha256": "64f2491dd23d40357ad52179799480de3fa3bb459d6beebb0710f1c3a95fb735",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf1032078": {
+    "bytes": 140204,
+    "lastModified": "Wed, 25 Nov 2026 08:03:30 GMT",
+    "sha256": "3820cac5a10f4ddca3d16c62cd9f17002e732135f1e6da0460e79c9e4bb55311",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf1032079": {
+    "bytes": 149669,
+    "lastModified": "Wed, 25 Nov 2026 08:03:30 GMT",
+    "sha256": "7fe230fa6a545472d9715e07e5cc185836b061a72009620bd1dc56230a542b55",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf1032193": {
+    "bytes": 118742,
+    "lastModified": "Wed, 25 Nov 2026 08:03:30 GMT",
+    "sha256": "8a7065355ad77c1e46717cf030708325213eb62da4a21a0f80bf93e6d2869411",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf1032194": {
+    "bytes": 132906,
+    "lastModified": "Wed, 25 Nov 2026 08:03:30 GMT",
+    "sha256": "0bbcd9e549e6f50a3b02de6172aa57ede70f2b8bbddfa6056ab12a43e0e5a2bc",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf1032410": {
+    "bytes": 138958,
+    "lastModified": "Wed, 25 Nov 2026 08:03:30 GMT",
+    "sha256": "fd41602a921d8311df53ade5aaeebea8d1e745b798b4b62b7136632a3b9b3b56",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf1032468": {
+    "bytes": 125062,
+    "lastModified": "Wed, 25 Nov 2026 08:03:30 GMT",
+    "sha256": "25c72904f5442599764f1e094944798419260dca052fb0ea59ce6eb031a95f98",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf19b02s": {
+    "bytes": 1359949,
+    "lastModified": "Wed, 25 Nov 2026 08:03:27 GMT",
+    "sha256": "b6681ad2c4df1690b02f8c59cf0fe3d883a02667c946b42c4831231435aba540",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf19b02v3s": {
+    "bytes": 1130006,
+    "lastModified": "Wed, 25 Nov 2026 08:03:28 GMT",
+    "sha256": "57d641c49d1a2094cae7288d244196cecfaba1db898113cddc4854b15c619431",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf19b03s": {
+    "bytes": 2136401,
+    "lastModified": "Wed, 25 Nov 2026 08:03:27 GMT",
+    "sha256": "8449c585e560352548c1823cac53b5cad96ce32622dafbef3080693c6666372b",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf28b01s": {
+    "bytes": 542098,
+    "lastModified": "Wed, 25 Nov 2026 08:03:29 GMT",
+    "sha256": "0b9cb688a5280dd17d0b43df4cb363a2eb584bbbaedd2c0d1004adb20c5658af",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf28b02s": {
+    "bytes": 1192260,
+    "lastModified": "Wed, 25 Nov 2026 08:03:28 GMT",
+    "sha256": "fef50ec628470b19f6c039847a7966714c6cb5a24ce8c7a266fc601d21a148cf",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf29b01s": {
+    "bytes": 599156,
+    "lastModified": "Wed, 25 Nov 2026 08:03:29 GMT",
+    "sha256": "66cc59f3ce6d0725c2188a6d3db52f63b14c67840e92a4765b46f0704b00a0d0",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf29b02s": {
+    "bytes": 1187765,
+    "lastModified": "Wed, 25 Nov 2026 08:03:28 GMT",
+    "sha256": "9f9a1aa24d9c57ffe12b8ea794a6876e76a35bdd385b8252fbd5b1970f349b74",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf29b03s": {
+    "bytes": 1170219,
+    "lastModified": "Wed, 25 Nov 2026 08:03:28 GMT",
+    "sha256": "6187aa9dc98f40510389b78f421eae3eb7befb41c4870b4fb1fe3950ae05429a",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf29b22s": {
+    "bytes": 742226,
+    "lastModified": "Wed, 25 Nov 2026 08:03:28 GMT",
+    "sha256": "0ae5b4c36709199a777c59a034706791e55039a4c02324c741c5a0fb821d638e",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf30b01s": {
+    "bytes": 599538,
+    "lastModified": "Wed, 25 Nov 2026 08:03:29 GMT",
+    "sha256": "04486f5864c9cf5b1bb15aa75e96bbfdcbc931916a99220eb562833b332d3c03",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf31b01s": {
+    "bytes": 599286,
+    "lastModified": "Wed, 25 Nov 2026 08:03:29 GMT",
+    "sha256": "813eb7cbd78bc438efdc1b3e3354ec82983d022346bb40f7a15d0421527edd72",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf32b01s": {
+    "bytes": 599415,
+    "lastModified": "Wed, 25 Nov 2026 08:03:29 GMT",
+    "sha256": "c4a311f0298dc4e2bcd0756527dfb1654cd7878cbc2abba0d9f9d7d2363cbebb",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf34b32s": {
+    "bytes": 792783,
+    "lastModified": "Wed, 25 Nov 2026 08:03:28 GMT",
+    "sha256": "834627413d267c99bb562d53279edf7e5da2a97b1b95f4e91ce583a32f80c253",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf40b05s": {
+    "bytes": 1122947,
+    "lastModified": "Wed, 25 Nov 2026 08:03:28 GMT",
+    "sha256": "e8fd97cb2ca32f721b536b0b26e8655046952a0d0ca2c1cc6e06cc2c0b586dab",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psf49b05s": {
+    "bytes": 1113876,
+    "lastModified": "Wed, 25 Nov 2026 08:03:28 GMT",
+    "sha256": "3d0c6edb64fc7c2e88dbd7a99bb7686136d1904e1bb4193f91de0820da7f96e8",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psfl06s": {
+    "bytes": 1652533,
+    "lastModified": "Wed, 25 Nov 2026 08:03:28 GMT",
+    "sha256": "35a3d97246cf6933d5ba81de44ab10997f7eb7374cbcc8cb462bff3b382d4a83",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psfl12s": {
+    "bytes": 442414,
+    "lastModified": "Wed, 25 Nov 2026 08:03:29 GMT",
+    "sha256": "b00f3f9b5ad2a9861762e24b6c1d3941f296c437c466f4f823f880e59c8b0497",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psfl18s": {
+    "bytes": 456674,
+    "lastModified": "Wed, 25 Nov 2026 08:03:29 GMT",
+    "sha256": "85ecd96d93d446ad414b119ea2a58be90e4f4bd7b24652a0af647b6f880e8f96",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psfl40s": {
+    "bytes": 1456656,
+    "lastModified": "Wed, 25 Nov 2026 08:03:28 GMT",
+    "sha256": "5d8ad83b84879825d8af16e32d12e154aa3365d1e526f52d632574ed3697309a",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psm0206b3s": {
+    "bytes": 2178445,
+    "lastModified": "Wed, 25 Nov 2026 08:03:28 GMT",
+    "sha256": "59fdc906e608b431c864df2b6bbaf5b0ddcacbbac912e49f0c4493f13d7e9c25",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psm0218b5s": {
+    "bytes": 2326631,
+    "lastModified": "Wed, 25 Nov 2026 08:03:28 GMT",
+    "sha256": "6c3679f87a83fff8811510165c40c48e2ed47b4a9e8bf738da41469cdf438e2e",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psm0640b4s": {
+    "bytes": 1991198,
+    "lastModified": "Wed, 25 Nov 2026 08:03:28 GMT",
+    "sha256": "17dc30636932f3523bf09663df2fc13c925c527f21dd3d66cf7932f5f185a307",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psp1028107": {
+    "bytes": 722318,
+    "lastModified": "Wed, 25 Nov 2026 08:03:29 GMT",
+    "sha256": "eaab5c20fb973e007d65523952b18147626b0bb86d612408c332a728452e0a21",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psp1028108": {
+    "bytes": 901083,
+    "lastModified": "Wed, 25 Nov 2026 08:03:29 GMT",
+    "sha256": "55f4c761788a182f72e5e43c23216c6fbd9369f4490073cd83db2f722a43144e",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psp1028109": {
+    "bytes": 841138,
+    "lastModified": "Wed, 25 Nov 2026 08:03:29 GMT",
+    "sha256": "25f92524c6e5d5ce9a0ee18df7b6ce47546ae70f42f873e57e9f9ec3d6dc5683",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psp1028111": {
+    "bytes": 454879,
+    "lastModified": "Wed, 25 Nov 2026 08:03:29 GMT",
+    "sha256": "f2534e552a615c55034f868c077451a3e2861d54a6838b0393245d7eb965fa62",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psp1028112": {
+    "bytes": 782878,
+    "lastModified": "Wed, 25 Nov 2026 08:03:29 GMT",
+    "sha256": "08ec659119117a1d17e0d51717f885d99d71730ae1fe9707af3202cc966f96b6",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psp1029439": {
+    "bytes": 964883,
+    "lastModified": "Wed, 25 Nov 2026 08:03:29 GMT",
+    "sha256": "18fafb2c0b6ac7dd114ae3ab4434a7a868c34611b607c9b6014c72dd2c74a5d4",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-pstlc02s": {
+    "bytes": 816934,
+    "lastModified": "Wed, 25 Nov 2026 08:03:30 GMT",
+    "sha256": "f85363aff8dc875293258b2b5e6873df17fe53998d03ed02db04cb270cc7086d",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-pstlc04s": {
+    "bytes": 2977159,
+    "lastModified": "Wed, 25 Nov 2026 08:03:29 GMT",
+    "sha256": "883a9003045d32508c4b624c99734dcc7f98f9ee68adf22181d840c68a48c968",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-pstlc04sv2": {
+    "bytes": 7573423,
+    "lastModified": "Wed, 25 Nov 2026 08:03:30 GMT",
+    "sha256": "6073383fba0b556d3aaeed250303812b5d5546e8525a3dd2cb54e1ae90bd0cd5",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-pstlc04w": {
+    "bytes": 1128176,
+    "lastModified": "Wed, 25 Nov 2026 08:03:29 GMT",
+    "sha256": "fc6c85c1db3ef4a385fdaf71cf5aea2946edc5b0ecdda8d0e37253a19372f7d4",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psx12q12w": {
+    "bytes": 1674423,
+    "lastModified": "Wed, 25 Nov 2026 08:03:28 GMT",
+    "sha256": "8101f096fb752b97e3dde16403a14e9723546d51e0aece6f12ac2aa49ac79dc9",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psx29q03w": {
+    "bytes": 1298393,
+    "lastModified": "Wed, 25 Nov 2026 08:03:28 GMT",
+    "sha256": "86ccc6c8a6f8b3d1c81a3f9e7e57af6111300ddba20e20d749b5b4ecfa4ac9a9",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psx29q22w": {
+    "bytes": 1558654,
+    "lastModified": "Wed, 25 Nov 2026 08:03:28 GMT",
+    "sha256": "c3b88d12b14c767eff51121d25f9b8e9f46be0bd8ea15435a3055a5e38af4856",
+    "updated": "2026-12-02"
+  },
+  "nuvotronics-psx50q05w": {
+    "bytes": 1573945,
+    "lastModified": "Wed, 25 Nov 2026 08:03:28 GMT",
+    "sha256": "13c8ebaa4f1e3ae997db6f0b8c2e3d0e02ff9591e251a47f275138ef3ad4f698",
+    "updated": "2026-12-02"
+  },
   "psemi-arc1c0605": {
     "bytes": 2921554,
     "etag": "\"6a84b221-2c9452\"",
@@ -9918,6 +10284,36 @@
     "sha256": "ca8820f4230e96e967f5f7211fcce1ca03084c0c7fdacd71ab1333284fffc5f0",
     "updated": "2026-11-26"
   },
+  "teledyne-ddr4t04g72azr2x": {
+    "bytes": 2715570,
+    "sha256": "eb3ba918b1e3035c614c3ffaeeff4026ab7c4ed80b22e153090879ac9a4f0e52",
+    "updated": "2026-12-02"
+  },
+  "teledyne-ddr4t04g72mzr2x": {
+    "bytes": 2715570,
+    "sha256": "eb3ba918b1e3035c614c3ffaeeff4026ab7c4ed80b22e153090879ac9a4f0e52",
+    "updated": "2026-12-02"
+  },
+  "teledyne-ddr4t08g72azr2x": {
+    "bytes": 2134453,
+    "sha256": "e6f1e9151e0b1819d3dcbe207af7f2551a9b33e2dd89329e294d25befe6abc50",
+    "updated": "2026-12-02"
+  },
+  "teledyne-ddr4t08g72mzr2x": {
+    "bytes": 2134453,
+    "sha256": "e6f1e9151e0b1819d3dcbe207af7f2551a9b33e2dd89329e294d25befe6abc50",
+    "updated": "2026-12-02"
+  },
+  "teledyne-ddr4t16g72azr2x": {
+    "bytes": 2395376,
+    "sha256": "912091f64988b12ee252ddd659f1e2ba6fd5cc6ea407469bf25a36ca6cf53912",
+    "updated": "2026-12-02"
+  },
+  "teledyne-ddr4t16g72mzr2x": {
+    "bytes": 2395376,
+    "sha256": "912091f64988b12ee252ddd659f1e2ba6fd5cc6ea407469bf25a36ca6cf53912",
+    "updated": "2026-12-02"
+  },
   "teledyne-ipc01280vac5ast": {
     "bytes": 333124,
     "etag": "\"{49C0FBCC-5CC7-4E63-ABE9-A2D32533E90D},2\"",
@@ -9945,6 +10341,11 @@
     "lastModified": "Mon, 23 Jun 2025 23:01:46 GMT",
     "sha256": "ee87a7a8158451944415ae677e6c594519131a4a73b6b8d99c58675e9f69e13b",
     "updated": "2026-11-26"
+  },
+  "teledyne-lx2160": {
+    "bytes": 1016390,
+    "sha256": "f7dbd44391111c55967e7b602eb773110d12f48f6ac5cc0ab96b34684cca87fd",
+    "updated": "2026-12-02"
   },
   "ums-cha100899f": {
     "bytes": 309630,

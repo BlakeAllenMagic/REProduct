@@ -1,1 +1,7 @@
 manufacturer,mpn,description,datasheet_url,product_url,family,density,organization,interface,speed_mtps,clock_mhz,access_ns,supply_v,endurance,retention,temp_range,grade,tid_krad,see,package,status,notes,eccn
+Teledyne e2v,DDR4T04G72AZR2x,,https://flir.netx.net/file/asset/68951/original/attachment/,https://semiconductors.teledyne-e2v.com/products/space-radiation-tolerant-ddr4/?model=4GB%20DDR4,,,,,,,,,,,,,,,,,,
+Teledyne e2v,DDR4T08G72AZR2x,,https://flir.netx.net/file/asset/72701/original/attachment/,https://semiconductors.teledyne-e2v.com/products/space-radiation-tolerant-ddr4/?model=8GB%20DDR4,,,,,,,,,,,,,,,,,,
+Teledyne e2v,DDR4T16G72AZR2x,,https://flir.netx.net/file/asset/73155/original/attachment/,https://semiconductors.teledyne-e2v.com/products/space-radiation-tolerant-ddr4/?model=16GB%20DDR4,,,,,,,,,,,,,,,,,,
+Teledyne e2v,DDR4T04G72MZR2x,,https://flir.netx.net/file/asset/68951/original/attachment/,https://semiconductors.teledyne-e2v.com/products/space-radiation-tolerant-ddr4/?model=4GB%20DDR4,,,,,,,,,,,,,,,,,,
+Teledyne e2v,DDR4T08G72MZR2x,,https://flir.netx.net/file/asset/72701/original/attachment/,https://semiconductors.teledyne-e2v.com/products/space-radiation-tolerant-ddr4/?model=8GB%20DDR4,,,,,,,,,,,,,,,,,,
+Teledyne e2v,DDR4T16G72MZR2x,,https://flir.netx.net/file/asset/73155/original/attachment/,https://semiconductors.teledyne-e2v.com/products/space-radiation-tolerant-ddr4/?model=16GB%20DDR4,,,,,,,,,,,,,,,,,,

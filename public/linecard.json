@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-12-02T00:15:15Z",
+  "dataVersion": "2026-12-02T01:04:39Z",
   "groups": [
     "RF",
     "Power",
@@ -38718,10 +38718,10 @@
       "productUrl": "https://www.nuvotronics.com/product/6-18-ghz-90-degree-hybrid-coupler/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_-1024775-PSC18H07S-6-18-GHz-Coupler.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e1c3e2dfa15b3a9b0174ca22678c99bb022aebc7a7e3944bc7fe763d1794b67d.pdf",
+        "sha256": "e1c3e2dfa15b3a9b0174ca22678c99bb022aebc7a7e3944bc7fe763d1794b67d",
+        "bytes": 698601,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -38742,10 +38742,10 @@
       "productUrl": "https://www.nuvotronics.com/product/2-18-ghz-90-degree-hybrid-coupler/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/06/Nuvotronics_-1024701-PSC18H17S-2-18-GHz-Coupler.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/82a0b32cbf2a0f02e5fd36f6fe485b451a63d2888dc2167e6e085bd9f1f5d0c7.pdf",
+        "sha256": "82a0b32cbf2a0f02e5fd36f6fe485b451a63d2888dc2167e6e085bd9f1f5d0c7",
+        "bytes": 841748,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -38766,10 +38766,10 @@
       "productUrl": "https://www.nuvotronics.com/product/18-50-ghz-directional-coupler/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_-1025417-PSC50D07S-18-50-GHz-Directional-Coupler.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/5d64524441bdb2210a3a4bfc741aa5a73e70df93c2a952d7e1f4775ea7782aff.pdf",
+        "sha256": "5d64524441bdb2210a3a4bfc741aa5a73e70df93c2a952d7e1f4775ea7782aff",
+        "bytes": 697489,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -38790,10 +38790,10 @@
       "productUrl": "https://www.nuvotronics.com/product/18-50-ghz-90-degree-hybrid-coupler/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_-1024705-PSC50H08S-18-50-GHz-Coupler.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/4a8dabf8abf9b2ee3b71a17973d886c0d1e98ce62b6a0c00622ce85f8491c330.pdf",
+        "sha256": "4a8dabf8abf9b2ee3b71a17973d886c0d1e98ce62b6a0c00622ce85f8491c330",
+        "bytes": 659175,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -40134,10 +40134,10 @@
       "productUrl": "https://www.nuvotronics.com/product/18-ghz-cross-over-lpf-bpf-diplexer/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_1029750-PSD1840B2S-DIPLEXER-0-40GHZ-0-18-40-SMT-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/473862b4977ed41d547f0a9aa0b63ff83b19c6a1e0c5e413b0fa98cf6fd86190.pdf",
+        "sha256": "473862b4977ed41d547f0a9aa0b63ff83b19c6a1e0c5e413b0fa98cf6fd86190",
+        "bytes": 1651482,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -40161,10 +40161,10 @@
       "productUrl": "https://www.nuvotronics.com/product/18-ghz-cross-over-lpf-hpf-diplexer/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_1030146-PSD1840B2SV2-DIPLEXER-0-40GHZ-0-18-SMT-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/110a3d57b433f9db74b6b16f65281db63eb132fe67e6e9702f7978230def3d1e.pdf",
+        "sha256": "110a3d57b433f9db74b6b16f65281db63eb132fe67e6e9702f7978230def3d1e",
+        "bytes": 1559728,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -40188,10 +40188,10 @@
       "productUrl": "https://www.nuvotronics.com/product/3-channel-multiplexer/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_1028947-PSM0206B3S-MUX-0-6GHZ-3-BAND-0-2-3.5-6-SMT-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/59fdc906e608b431c864df2b6bbaf5b0ddcacbbac912e49f0c4493f13d7e9c25.pdf",
+        "sha256": "59fdc906e608b431c864df2b6bbaf5b0ddcacbbac912e49f0c4493f13d7e9c25",
+        "bytes": 2178445,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -40215,10 +40215,10 @@
       "productUrl": "https://www.nuvotronics.com/product/5-channel-multiplexer/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_1028945-PSM0218B5S-MUX-0-18GHZ-5-BAND-0-2-4-8-12-SMT-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/6c3679f87a83fff8811510165c40c48e2ed47b4a9e8bf738da41469cdf438e2e.pdf",
+        "sha256": "6c3679f87a83fff8811510165c40c48e2ed47b4a9e8bf738da41469cdf438e2e",
+        "bytes": 2326631,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -40242,10 +40242,10 @@
       "productUrl": "https://www.nuvotronics.com/product/4-channel-multiplexer/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_1028946-PSM0640B4S-MUX-0-40GHZ-4-BAND-0-6-10.5-18-40-SMT-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/17dc30636932f3523bf09663df2fc13c925c527f21dd3d66cf7932f5f185a307.pdf",
+        "sha256": "17dc30636932f3523bf09663df2fc13c925c527f21dd3d66cf7932f5f185a307",
+        "bytes": 1991198,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -55423,10 +55423,10 @@
       "productUrl": "https://www.nuvotronics.com/product/17-5-24-29-5-35-40-ghz-4-channel/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2026/03/Nuvotronics-PSB1030148-Datasheet.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/8abf7fa61ffa9cdf96ed6f57497a4072493e931a3918d615094195f152bbee4d.pdf",
+        "sha256": "8abf7fa61ffa9cdf96ed6f57497a4072493e931a3918d615094195f152bbee4d",
+        "bytes": 1924671,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -55447,10 +55447,10 @@
       "productUrl": "https://www.nuvotronics.com/product/17-8-19-4-ghz-bandpass-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2026/03/Nuvotronics-PSF1031352-AA-Datasheet.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/2b17bb9ef95b8e4a6f8a149ad196d80852dd2af86f23f89ab2ccc20f9fd12dc3.pdf",
+        "sha256": "2b17bb9ef95b8e4a6f8a149ad196d80852dd2af86f23f89ab2ccc20f9fd12dc3",
+        "bytes": 138834,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -55471,10 +55471,10 @@
       "productUrl": "https://www.nuvotronics.com/product/19-2-21-1-ghz-bandpass-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2026/03/Nuvotronics-PSF1031353-AA-Datasheet.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/28be3edb9e4c4bb9236b6c72bf7466d35f7b1a3ca5db331010bab8739fd64f62.pdf",
+        "sha256": "28be3edb9e4c4bb9236b6c72bf7466d35f7b1a3ca5db331010bab8739fd64f62",
+        "bytes": 144283,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -55495,10 +55495,10 @@
       "productUrl": "https://www.nuvotronics.com/product/10-8-12-6-ghz-bandpass-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2026/03/Nuvotronics-PSF1031354-AA-Datasheet.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/2a8ff22207b4f2acb64a17e0cc81c997ddc428019930634440dca0b34e73e5a8.pdf",
+        "sha256": "2a8ff22207b4f2acb64a17e0cc81c997ddc428019930634440dca0b34e73e5a8",
+        "bytes": 140403,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -55519,10 +55519,10 @@
       "productUrl": "https://www.nuvotronics.com/product/27-8-30-8-ghz-bandpass-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2026/03/Nuvotronics-PSF1031355-AA-Datasheet.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/9360efdaca5eb0420c27494baf368460934d4472affb00c4c47f628ec83900f3.pdf",
+        "sha256": "9360efdaca5eb0420c27494baf368460934d4472affb00c4c47f628ec83900f3",
+        "bytes": 144174,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -55543,10 +55543,10 @@
       "productUrl": "https://www.nuvotronics.com/product/13-8-14-5-ghz-bandpass-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2026/03/Nuvotronics-PSF1031356-AA-Datasheet.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/489597b6124548faca13e6cdbfbb9f8bfeff130b83e5d08d9746e1bf67caa9d4.pdf",
+        "sha256": "489597b6124548faca13e6cdbfbb9f8bfeff130b83e5d08d9746e1bf67caa9d4",
+        "bytes": 152843,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -55567,10 +55567,10 @@
       "productUrl": "https://www.nuvotronics.com/product/9-9-5-ghz-4th-order-interdigital-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/Nuvotronics-PSF1031758-Datasheet.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/99dd72cd5d2ba8b969f2c05e70d721813ee2a34bc03696845fb067e1511afd49.pdf",
+        "sha256": "99dd72cd5d2ba8b969f2c05e70d721813ee2a34bc03696845fb067e1511afd49",
+        "bytes": 2536292,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -55591,10 +55591,10 @@
       "productUrl": "https://www.nuvotronics.com/product/9-5-10-ghz-4th-order-interdigital-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/Nuvotronics-PSF1031759-Datasheet.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/4f13b8421399228218a76366b43e3593e3b1b2c1cdf6cf76175e15d21a0ef15b.pdf",
+        "sha256": "4f13b8421399228218a76366b43e3593e3b1b2c1cdf6cf76175e15d21a0ef15b",
+        "bytes": 2533136,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -55615,10 +55615,10 @@
       "productUrl": "https://www.nuvotronics.com/product/10-10-5-ghz-4th-order-interdigital-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/Nuvotronics-PSF1031760-Datasheet.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/aa446f94b3eecdd68b6c1d0b504024fd33d6faaa9ef7d60bea012774dff871bb.pdf",
+        "sha256": "aa446f94b3eecdd68b6c1d0b504024fd33d6faaa9ef7d60bea012774dff871bb",
+        "bytes": 2517887,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -55639,10 +55639,10 @@
       "productUrl": "https://www.nuvotronics.com/product/27-5-31-ghz-bandpass-filter-2/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2026/03/Nuvotronics-PSF1032049-Datasheet.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/64f2491dd23d40357ad52179799480de3fa3bb459d6beebb0710f1c3a95fb735.pdf",
+        "sha256": "64f2491dd23d40357ad52179799480de3fa3bb459d6beebb0710f1c3a95fb735",
+        "bytes": 128163,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -55663,10 +55663,10 @@
       "productUrl": "https://www.nuvotronics.com/product/48-4-49-9-ghz-bandpass-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2026/03/Nuvotronics-PSF1032078-Datasheet.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/3820cac5a10f4ddca3d16c62cd9f17002e732135f1e6da0460e79c9e4bb55311.pdf",
+        "sha256": "3820cac5a10f4ddca3d16c62cd9f17002e732135f1e6da0460e79c9e4bb55311",
+        "bytes": 140204,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -55687,10 +55687,10 @@
       "productUrl": "https://www.nuvotronics.com/product/37-4-41-ghz-bandpass-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2026/03/Nuvotronics-PSF1032079-Datasheet.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/7fe230fa6a545472d9715e07e5cc185836b061a72009620bd1dc56230a542b55.pdf",
+        "sha256": "7fe230fa6a545472d9715e07e5cc185836b061a72009620bd1dc56230a542b55",
+        "bytes": 149669,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -55711,10 +55711,10 @@
       "productUrl": "https://www.nuvotronics.com/product/71-76-ghz-bandpass-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2026/03/Nuvotronics-PSF1032193-Datasheet.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/8a7065355ad77c1e46717cf030708325213eb62da4a21a0f80bf93e6d2869411.pdf",
+        "sha256": "8a7065355ad77c1e46717cf030708325213eb62da4a21a0f80bf93e6d2869411",
+        "bytes": 118742,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -55735,10 +55735,10 @@
       "productUrl": "https://www.nuvotronics.com/product/81-86-ghz-bandpass-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2026/03/Nuvotronics-PSF1032194-Datasheet.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/0bbcd9e549e6f50a3b02de6172aa57ede70f2b8bbddfa6056ab12a43e0e5a2bc.pdf",
+        "sha256": "0bbcd9e549e6f50a3b02de6172aa57ede70f2b8bbddfa6056ab12a43e0e5a2bc",
+        "bytes": 132906,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -55759,10 +55759,10 @@
       "productUrl": "https://www.nuvotronics.com/product/17-3-21-2-ghz-bandpass-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2026/03/Nuvotronics-PSF1032410-Datasheet.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/fd41602a921d8311df53ade5aaeebea8d1e745b798b4b62b7136632a3b9b3b56.pdf",
+        "sha256": "fd41602a921d8311df53ade5aaeebea8d1e745b798b4b62b7136632a3b9b3b56",
+        "bytes": 138958,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -55783,10 +55783,10 @@
       "productUrl": "https://www.nuvotronics.com/product/13-7-14-5-ghz-bandpass-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2026/03/Nuvotronics-PSF1032468-Datasheet.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/25c72904f5442599764f1e094944798419260dca052fb0ea59ce6eb031a95f98.pdf",
+        "sha256": "25c72904f5442599764f1e094944798419260dca052fb0ea59ce6eb031a95f98",
+        "bytes": 125062,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -55807,10 +55807,10 @@
       "productUrl": "https://www.nuvotronics.com/product/17-7-20-2-ghz-bandpass-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/03/Nuvotronics_1018308-Datasheet.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/b6681ad2c4df1690b02f8c59cf0fe3d883a02667c946b42c4831231435aba540.pdf",
+        "sha256": "b6681ad2c4df1690b02f8c59cf0fe3d883a02667c946b42c4831231435aba540",
+        "bytes": 1359949,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -55831,10 +55831,10 @@
       "productUrl": "https://www.nuvotronics.com/product/17-8-20-2-ghz-bandpass-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_1027061-PSF19B02V3S-17.8-20.2-GHz-Filter.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/57d641c49d1a2094cae7288d244196cecfaba1db898113cddc4854b15c619431.pdf",
+        "sha256": "57d641c49d1a2094cae7288d244196cecfaba1db898113cddc4854b15c619431",
+        "bytes": 1130006,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -55855,10 +55855,10 @@
       "productUrl": "https://www.nuvotronics.com/product/17-7-21-2-ghz-bandpass-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/03/Nuvotronics_1027060-PSF19B03S-17.7-21.2-GHz-Filter.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/8449c585e560352548c1823cac53b5cad96ce32622dafbef3080693c6666372b.pdf",
+        "sha256": "8449c585e560352548c1823cac53b5cad96ce32622dafbef3080693c6666372b",
+        "bytes": 2136401,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -55879,10 +55879,10 @@
       "productUrl": "https://www.nuvotronics.com/product/27-5-28-5-ghz-bandpass-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_1029848-PSF28B01S-27.5-28.5-GHz-Bandpass-Filter-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/0b9cb688a5280dd17d0b43df4cb363a2eb584bbbaedd2c0d1004adb20c5658af.pdf",
+        "sha256": "0b9cb688a5280dd17d0b43df4cb363a2eb584bbbaedd2c0d1004adb20c5658af",
+        "bytes": 542098,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -55903,10 +55903,10 @@
       "productUrl": "https://www.nuvotronics.com/product/27-5-30-ghz-bandpass-filter-1db/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_1027062-PSF28B02S-27.5-30-GHz-Filter.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/fef50ec628470b19f6c039847a7966714c6cb5a24ce8c7a266fc601d21a148cf.pdf",
+        "sha256": "fef50ec628470b19f6c039847a7966714c6cb5a24ce8c7a266fc601d21a148cf",
+        "bytes": 1192260,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -55927,10 +55927,10 @@
       "productUrl": "https://www.nuvotronics.com/product/28-29-ghz-bandpass-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_1029850-PSF29B01S-28.0-29.0-GHz-Bandpass-Filter-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/66cc59f3ce6d0725c2188a6d3db52f63b14c67840e92a4765b46f0704b00a0d0.pdf",
+        "sha256": "66cc59f3ce6d0725c2188a6d3db52f63b14c67840e92a4765b46f0704b00a0d0",
+        "bytes": 599156,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -55951,10 +55951,10 @@
       "productUrl": "https://www.nuvotronics.com/product/27-5-30-ghz-bandpass-filter-50-ω/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_1018312-Datasheet.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/9f9a1aa24d9c57ffe12b8ea794a6876e76a35bdd385b8252fbd5b1970f349b74.pdf",
+        "sha256": "9f9a1aa24d9c57ffe12b8ea794a6876e76a35bdd385b8252fbd5b1970f349b74",
+        "bytes": 1187765,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -55975,10 +55975,10 @@
       "productUrl": "https://www.nuvotronics.com/product/27-5-31-ghz-bandpass-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_1027063-PSF29B03S-27.5-31-GHz-Filter.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/6187aa9dc98f40510389b78f421eae3eb7befb41c4870b4fb1fe3950ae05429a.pdf",
+        "sha256": "6187aa9dc98f40510389b78f421eae3eb7befb41c4870b4fb1fe3950ae05429a",
+        "bytes": 1170219,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -55999,10 +55999,10 @@
       "productUrl": "https://www.nuvotronics.com/product/18-40-ghz-wideband-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_-1024704-PSF29B22S-18-40-GHz-Filter-FINAL.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/0ae5b4c36709199a777c59a034706791e55039a4c02324c741c5a0fb821d638e.pdf",
+        "sha256": "0ae5b4c36709199a777c59a034706791e55039a4c02324c741c5a0fb821d638e",
+        "bytes": 742226,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -56023,10 +56023,10 @@
       "productUrl": "https://www.nuvotronics.com/product/29-30-ghz-bandpass-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_1029852-PSF30B01S-29.0-30.0-GHz-Bandpass-Filter-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/04486f5864c9cf5b1bb15aa75e96bbfdcbc931916a99220eb562833b332d3c03.pdf",
+        "sha256": "04486f5864c9cf5b1bb15aa75e96bbfdcbc931916a99220eb562833b332d3c03",
+        "bytes": 599538,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -56047,10 +56047,10 @@
       "productUrl": "https://www.nuvotronics.com/product/30-31-ghz-bandpass-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_1029854-PSF31B01S-30.0-31.0-GHz-Bandpass-Filter-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/813eb7cbd78bc438efdc1b3e3354ec82983d022346bb40f7a15d0421527edd72.pdf",
+        "sha256": "813eb7cbd78bc438efdc1b3e3354ec82983d022346bb40f7a15d0421527edd72",
+        "bytes": 599286,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -56071,10 +56071,10 @@
       "productUrl": "https://www.nuvotronics.com/product/31-2-32-8-ghz-bandpass-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_1029856-PSF32B01S-31.2-32.75-GHz-Bandpass-Filter-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/c4a311f0298dc4e2bcd0756527dfb1654cd7878cbc2abba0d9f9d7d2363cbebb.pdf",
+        "sha256": "c4a311f0298dc4e2bcd0756527dfb1654cd7878cbc2abba0d9f9d7d2363cbebb",
+        "bytes": 599415,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -56095,10 +56095,10 @@
       "productUrl": "https://www.nuvotronics.com/product/18-50-ghz-wideband-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_-1024702-PSF34B32S-18-50-GHz-Filter-FINAL.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/834627413d267c99bb562d53279edf7e5da2a97b1b95f4e91ce583a32f80c253.pdf",
+        "sha256": "834627413d267c99bb562d53279edf7e5da2a97b1b95f4e91ce583a32f80c253",
+        "bytes": 792783,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -56119,10 +56119,10 @@
       "productUrl": "https://www.nuvotronics.com/product/37-5-42-5-ghz-bandpass-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_1027064-PSF40B05S-37.5-42.5-GHz-Filter.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e8fd97cb2ca32f721b536b0b26e8655046952a0d0ca2c1cc6e06cc2c0b586dab.pdf",
+        "sha256": "e8fd97cb2ca32f721b536b0b26e8655046952a0d0ca2c1cc6e06cc2c0b586dab",
+        "bytes": 1122947,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -56143,10 +56143,10 @@
       "productUrl": "https://www.nuvotronics.com/product/47-2-52-4-ghz-bandpass-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_1027065-PSF49B05S-47.2-52.4-GHz-Filter.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/3d0c6edb64fc7c2e88dbd7a99bb7686136d1904e1bb4193f91de0820da7f96e8.pdf",
+        "sha256": "3d0c6edb64fc7c2e88dbd7a99bb7686136d1904e1bb4193f91de0820da7f96e8",
+        "bytes": 1113876,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -56167,10 +56167,10 @@
       "productUrl": "https://www.nuvotronics.com/product/6-ghz-lowpass-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_1028948-PSFL06S-LPF-WBE-6GHZ-SMT-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/35a3d97246cf6933d5ba81de44ab10997f7eb7374cbcc8cb462bff3b382d4a83.pdf",
+        "sha256": "35a3d97246cf6933d5ba81de44ab10997f7eb7374cbcc8cb462bff3b382d4a83",
+        "bytes": 1652533,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -56191,10 +56191,10 @@
       "productUrl": "https://www.nuvotronics.com/product/12-ghz-lowpass-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_1029914-PSFL12S-LPF-WBE-12GHZ-SMT.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/b00f3f9b5ad2a9861762e24b6c1d3941f296c437c466f4f823f880e59c8b0497.pdf",
+        "sha256": "b00f3f9b5ad2a9861762e24b6c1d3941f296c437c466f4f823f880e59c8b0497",
+        "bytes": 442414,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -56215,10 +56215,10 @@
       "productUrl": "https://www.nuvotronics.com/product/18-ghz-lowpass-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_1029916-PSFL18S-LPF-WBE-18GHZ-SMT.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/85ecd96d93d446ad414b119ea2a58be90e4f4bd7b24652a0af647b6f880e8f96.pdf",
+        "sha256": "85ecd96d93d446ad414b119ea2a58be90e4f4bd7b24652a0af647b6f880e8f96",
+        "bytes": 456674,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -56239,10 +56239,10 @@
       "productUrl": "https://www.nuvotronics.com/product/40-ghz-lowpass-filter/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_1029749-PSFL40S-LPF-WBE-40GHZ-SMT-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/5d8ad83b84879825d8af16e32d12e154aa3365d1e526f52d632574ed3697309a.pdf",
+        "sha256": "5d8ad83b84879825d8af16e32d12e154aa3365d1e526f52d632574ed3697309a",
+        "bytes": 1456656,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -71188,10 +71188,10 @@
       "productUrl": "https://www.nuvotronics.com/product/6-18-ghz-4-way-combiner/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_1027461-PSX12Q12W-6-18-GHz-Combiner-Rev-B.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/8101f096fb752b97e3dde16403a14e9723546d51e0aece6f12ac2aa49ac79dc9.pdf",
+        "sha256": "8101f096fb752b97e3dde16403a14e9723546d51e0aece6f12ac2aa49ac79dc9",
+        "bytes": 1674423,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -71214,10 +71214,10 @@
       "productUrl": "https://www.nuvotronics.com/product/27-5-31-ghz-4-way-combiner/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_1027462-PSX29Q03W-27.5-31-GHz-Combiner-Rev-A.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/86ccc6c8a6f8b3d1c81a3f9e7e57af6111300ddba20e20d749b5b4ecfa4ac9a9.pdf",
+        "sha256": "86ccc6c8a6f8b3d1c81a3f9e7e57af6111300ddba20e20d749b5b4ecfa4ac9a9",
+        "bytes": 1298393,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -71240,10 +71240,10 @@
       "productUrl": "https://www.nuvotronics.com/product/18-40-ghz-4-way-combiner/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_1027559-PSX29Q22W-18-40-GHz_Combiner-Rev-B.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/c3b88d12b14c767eff51121d25f9b8e9f46be0bd8ea15435a3055a5e38af4856.pdf",
+        "sha256": "c3b88d12b14c767eff51121d25f9b8e9f46be0bd8ea15435a3055a5e38af4856",
+        "bytes": 1558654,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -71266,10 +71266,10 @@
       "productUrl": "https://www.nuvotronics.com/product/47-2-52-4-ghz-4-way-combiner/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_1027575-PSX50Q05W-47.2-52.4-GHz_Combiner-Rev-A-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/13c8ebaa4f1e3ae997db6f0b8c2e3d0e02ff9591e251a47f275138ef3ad4f698.pdf",
+        "sha256": "13c8ebaa4f1e3ae997db6f0b8c2e3d0e02ff9591e251a47f275138ef3ad4f698",
+        "bytes": 1573945,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -83044,10 +83044,10 @@
       "productUrl": "https://www.nuvotronics.com/product/rf-mmwave-package-psp1028107/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/PSP1028107-Package-Datasheet-Rev-B.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/eaab5c20fb973e007d65523952b18147626b0bb86d612408c332a728452e0a21.pdf",
+        "sha256": "eaab5c20fb973e007d65523952b18147626b0bb86d612408c332a728452e0a21",
+        "bytes": 722318,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -83067,10 +83067,10 @@
       "productUrl": "https://www.nuvotronics.com/product/rf-mmwave-package-psp1028108/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/PSP1028108-Package-Datasheet-Rev-B.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/55f4c761788a182f72e5e43c23216c6fbd9369f4490073cd83db2f722a43144e.pdf",
+        "sha256": "55f4c761788a182f72e5e43c23216c6fbd9369f4490073cd83db2f722a43144e",
+        "bytes": 901083,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -83089,10 +83089,10 @@
       "productUrl": "https://www.nuvotronics.com/product/rf-mmwave-package-psp1028109/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/PSP1028109-Package-Datasheet-Rev-C.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/25f92524c6e5d5ce9a0ee18df7b6ce47546ae70f42f873e57e9f9ec3d6dc5683.pdf",
+        "sha256": "25f92524c6e5d5ce9a0ee18df7b6ce47546ae70f42f873e57e9f9ec3d6dc5683",
+        "bytes": 841138,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -83111,10 +83111,10 @@
       "productUrl": "https://www.nuvotronics.com/product/rf-mmwave-package-psp1028111/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/PSP1028111-Package-Datasheet-Rev-C.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/f2534e552a615c55034f868c077451a3e2861d54a6838b0393245d7eb965fa62.pdf",
+        "sha256": "f2534e552a615c55034f868c077451a3e2861d54a6838b0393245d7eb965fa62",
+        "bytes": 454879,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -83133,10 +83133,10 @@
       "productUrl": "https://www.nuvotronics.com/product/rf-mmwave-package-psp1028112/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/PSP1028112-Package-Datasheet-Rev-C.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/08ec659119117a1d17e0d51717f885d99d71730ae1fe9707af3202cc966f96b6.pdf",
+        "sha256": "08ec659119117a1d17e0d51717f885d99d71730ae1fe9707af3202cc966f96b6",
+        "bytes": 782878,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -83154,10 +83154,10 @@
       "productUrl": "https://www.nuvotronics.com/product/rf-mmwave-package-psp1029439/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/PSP1029439-Package-Datasheet.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/18fafb2c0b6ac7dd114ae3ab4434a7a868c34611b607c9b6014c72dd2c74a5d4.pdf",
+        "sha256": "18fafb2c0b6ac7dd114ae3ab4434a7a868c34611b607c9b6014c72dd2c74a5d4",
+        "bytes": 964883,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -83177,10 +83177,10 @@
       "productUrl": "https://www.nuvotronics.com/product/ultra-broadband-cross-over-interconnect-bridge-pstlc02s/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2026/06/Nuvotronics-PSTLC02S-Datasheet.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/f85363aff8dc875293258b2b5e6873df17fe53998d03ed02db04cb270cc7086d.pdf",
+        "sha256": "f85363aff8dc875293258b2b5e6873df17fe53998d03ed02db04cb270cc7086d",
+        "bytes": 816934,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -83200,10 +83200,10 @@
       "productUrl": "https://www.nuvotronics.com/product/ultra-broadband-cross-over-interconnect-bridge-pstlc04s/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/06/Nuvotronics-PSTLC04S-Datasheet.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/883a9003045d32508c4b624c99734dcc7f98f9ee68adf22181d840c68a48c968.pdf",
+        "sha256": "883a9003045d32508c4b624c99734dcc7f98f9ee68adf22181d840c68a48c968",
+        "bytes": 2977159,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -83223,10 +83223,10 @@
       "productUrl": "https://www.nuvotronics.com/product/ultra-broadband-cross-over-interconnect-bridge-pstlc04s/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2026/06/Nuvotronics-PSTLC04SV2-Datasheet.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/6073383fba0b556d3aaeed250303812b5d5546e8525a3dd2cb54e1ae90bd0cd5.pdf",
+        "sha256": "6073383fba0b556d3aaeed250303812b5d5546e8525a3dd2cb54e1ae90bd0cd5",
+        "bytes": 7573423,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -83246,10 +83246,10 @@
       "productUrl": "https://www.nuvotronics.com/product/ultra-broadband-cross-over-interconnect-bridge-pstlc04w/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/06/Nuvotronics-PSTLC04W-Datasheet.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/fc6c85c1db3ef4a385fdaf71cf5aea2946edc5b0ecdda8d0e37253a19372f7d4.pdf",
+        "sha256": "fc6c85c1db3ef4a385fdaf71cf5aea2946edc5b0ecdda8d0e37253a19372f7d4",
+        "bytes": 1128176,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -114131,10 +114131,10 @@
       "productUrl": "https://www.nuvotronics.com/product/18-40-ghz-4-arm-spiral-antenna/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2026/05/Nuvotronics-PSA1026744-Datasheet.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/bab4aefd1b7f79c916d819c8e18b734b961af328d01040c1bf1c7b052bffad99.pdf",
+        "sha256": "bab4aefd1b7f79c916d819c8e18b734b961af328d01040c1bf1c7b052bffad99",
+        "bytes": 1628196,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -114153,10 +114153,10 @@
       "productUrl": "https://www.nuvotronics.com/product/18-60-ghz-spiral-antenna/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_1024442-18-40-GHz-Antenna-REV-A.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/fcf515a8f276f7a3cc77e83209acd40328618f12501c9f15f52d0230e0d00406.pdf",
+        "sha256": "fcf515a8f276f7a3cc77e83209acd40328618f12501c9f15f52d0230e0d00406",
+        "bytes": 547391,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -114175,10 +114175,142 @@
       "productUrl": "https://www.nuvotronics.com/product/18-50-ghz-sinuous-antenna/",
       "datasheet": {
         "sourceUrl": "https://www.nuvotronics.com/wp-content/uploads/2025/05/Nuvotronics_1026675-18-50GHz-Dual-Circular-Antenna.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/acbe960e89566688d1da1a7cb4deda3f2d64450aa9a0741a31f874edd612279c.pdf",
+        "sha256": "acbe960e89566688d1da1a7cb4deda3f2d64450aa9a0741a31f874edd612279c",
+        "bytes": 605067,
+        "updated": "2026-12-02",
+        "changed": null
+      }
+    },
+    {
+      "id": "teledyne-lx2160",
+      "category": "microprocessor",
+      "manufacturer": "Teledyne e2v",
+      "mpn": "LX2160",
+      "description": "Radiation-tolerant 16-core Arm Cortex-A72 processor (2.2 GHz) with dual DDR4, 100 GbE, PCIe Gen3 and hardware encryption, rated from -55 to +125°C for edge computing and AI in space and defense systems.",
+      "specs": {
+        "family": "NXP Layerscape",
+        "core": "ARM A72",
+        "cores": 16,
+        "freq_max_mhz": 2.2,
+        "memory_interface": "DDR4",
+        "interfaces": "100 GbE, PCIe Gen3",
+        "temp_range": "-55C to 125C",
+        "grade": "Military, New Space to NASA",
+        "tid_krad": 100,
+        "see": "60 MeV",
+        "package": "1517 pin FCBGA",
+        "notes": "Military, SnPb Reballing, New Space to NASA"
+      },
+      "productUrl": "https://semiconductors.teledyne-e2v.com/products/qorlq-layerscape-series/?model=LX2160-Space",
+      "datasheet": {
+        "sourceUrl": "https://flir.netx.net/file/asset/71493/original/attachment/",
+        "file": "datasheets/f7dbd44391111c55967e7b602eb773110d12f48f6ac5cc0ab96b34684cca87fd.pdf",
+        "sha256": "f7dbd44391111c55967e7b602eb773110d12f48f6ac5cc0ab96b34684cca87fd",
+        "bytes": 1016390,
+        "updated": "2026-12-02",
+        "changed": null
+      }
+    },
+    {
+      "id": "teledyne-ddr4t04g72azr2x",
+      "category": "memory",
+      "manufacturer": "Teledyne e2v",
+      "mpn": "DDR4T04G72AZR2x",
+      "description": "",
+      "specs": {},
+      "productUrl": "https://semiconductors.teledyne-e2v.com/products/space-radiation-tolerant-ddr4/?model=4GB%20DDR4",
+      "datasheet": {
+        "sourceUrl": "https://flir.netx.net/file/asset/68951/original/attachment/",
+        "file": "datasheets/eb3ba918b1e3035c614c3ffaeeff4026ab7c4ed80b22e153090879ac9a4f0e52.pdf",
+        "sha256": "eb3ba918b1e3035c614c3ffaeeff4026ab7c4ed80b22e153090879ac9a4f0e52",
+        "bytes": 2715570,
+        "updated": "2026-12-02",
+        "changed": null
+      }
+    },
+    {
+      "id": "teledyne-ddr4t04g72mzr2x",
+      "category": "memory",
+      "manufacturer": "Teledyne e2v",
+      "mpn": "DDR4T04G72MZR2x",
+      "description": "",
+      "specs": {},
+      "productUrl": "https://semiconductors.teledyne-e2v.com/products/space-radiation-tolerant-ddr4/?model=4GB%20DDR4",
+      "datasheet": {
+        "sourceUrl": "https://flir.netx.net/file/asset/68951/original/attachment/",
+        "file": "datasheets/eb3ba918b1e3035c614c3ffaeeff4026ab7c4ed80b22e153090879ac9a4f0e52.pdf",
+        "sha256": "eb3ba918b1e3035c614c3ffaeeff4026ab7c4ed80b22e153090879ac9a4f0e52",
+        "bytes": 2715570,
+        "updated": "2026-12-02",
+        "changed": null
+      }
+    },
+    {
+      "id": "teledyne-ddr4t08g72azr2x",
+      "category": "memory",
+      "manufacturer": "Teledyne e2v",
+      "mpn": "DDR4T08G72AZR2x",
+      "description": "",
+      "specs": {},
+      "productUrl": "https://semiconductors.teledyne-e2v.com/products/space-radiation-tolerant-ddr4/?model=8GB%20DDR4",
+      "datasheet": {
+        "sourceUrl": "https://flir.netx.net/file/asset/72701/original/attachment/",
+        "file": "datasheets/e6f1e9151e0b1819d3dcbe207af7f2551a9b33e2dd89329e294d25befe6abc50.pdf",
+        "sha256": "e6f1e9151e0b1819d3dcbe207af7f2551a9b33e2dd89329e294d25befe6abc50",
+        "bytes": 2134453,
+        "updated": "2026-12-02",
+        "changed": null
+      }
+    },
+    {
+      "id": "teledyne-ddr4t08g72mzr2x",
+      "category": "memory",
+      "manufacturer": "Teledyne e2v",
+      "mpn": "DDR4T08G72MZR2x",
+      "description": "",
+      "specs": {},
+      "productUrl": "https://semiconductors.teledyne-e2v.com/products/space-radiation-tolerant-ddr4/?model=8GB%20DDR4",
+      "datasheet": {
+        "sourceUrl": "https://flir.netx.net/file/asset/72701/original/attachment/",
+        "file": "datasheets/e6f1e9151e0b1819d3dcbe207af7f2551a9b33e2dd89329e294d25befe6abc50.pdf",
+        "sha256": "e6f1e9151e0b1819d3dcbe207af7f2551a9b33e2dd89329e294d25befe6abc50",
+        "bytes": 2134453,
+        "updated": "2026-12-02",
+        "changed": null
+      }
+    },
+    {
+      "id": "teledyne-ddr4t16g72azr2x",
+      "category": "memory",
+      "manufacturer": "Teledyne e2v",
+      "mpn": "DDR4T16G72AZR2x",
+      "description": "",
+      "specs": {},
+      "productUrl": "https://semiconductors.teledyne-e2v.com/products/space-radiation-tolerant-ddr4/?model=16GB%20DDR4",
+      "datasheet": {
+        "sourceUrl": "https://flir.netx.net/file/asset/73155/original/attachment/",
+        "file": "datasheets/912091f64988b12ee252ddd659f1e2ba6fd5cc6ea407469bf25a36ca6cf53912.pdf",
+        "sha256": "912091f64988b12ee252ddd659f1e2ba6fd5cc6ea407469bf25a36ca6cf53912",
+        "bytes": 2395376,
+        "updated": "2026-12-02",
+        "changed": null
+      }
+    },
+    {
+      "id": "teledyne-ddr4t16g72mzr2x",
+      "category": "memory",
+      "manufacturer": "Teledyne e2v",
+      "mpn": "DDR4T16G72MZR2x",
+      "description": "",
+      "specs": {},
+      "productUrl": "https://semiconductors.teledyne-e2v.com/products/space-radiation-tolerant-ddr4/?model=16GB%20DDR4",
+      "datasheet": {
+        "sourceUrl": "https://flir.netx.net/file/asset/73155/original/attachment/",
+        "file": "datasheets/912091f64988b12ee252ddd659f1e2ba6fd5cc6ea407469bf25a36ca6cf53912.pdf",
+        "sha256": "912091f64988b12ee252ddd659f1e2ba6fd5cc6ea407469bf25a36ca6cf53912",
+        "bytes": 2395376,
+        "updated": "2026-12-02",
         "changed": null
       }
     }
