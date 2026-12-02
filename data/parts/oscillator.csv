@@ -1,12 +1,12 @@
-manufacturer,mpn,description,datasheet_url,product_url,family,package,freq_ghz,output_power_dbm,pn_1k_dbc_hz,pn_10k_dbc_hz,pn_100k_dbc_hz,pn_1m_dbc_hz,tuning_bw_ghz,notes,eccn
-Marki Microwave,SLCO-0800000,"Sapphire loaded cavity oscillators, 8 GHz",,,Sapphire loaded cavity oscillators,Connectorized,8,12,-132,-155,-167,-171,,,3A001.b.10
-Marki Microwave,SLCO-1000000,"Sapphire loaded cavity oscillators, 10 GHz",,,Sapphire loaded cavity oscillators,Connectorized,10,12,-125,-150,-165,-170,,,3A001.b.10
-Marki Microwave,SLCO-1024000,"Sapphire loaded cavity oscillators, 10.24 GHz",,,Sapphire loaded cavity oscillators,Connectorized,10.24,12,-125,-150,-165,-170,,,3A001.b.10
-UMS,CHV1203-FAB,Low Phase Noise S band HBT VCO,https://www.ums-rf.com/wp-content/uploads/2018/05/CHV1203-FAB-Full-0301.pdf,https://www.ums-rf.com/products/chv1203-fab/,VCO,Hermetic SMD,2.8,8,,,-108,,0.4,"Bias 3 V, 50 mA",
-UMS,CHV1203a98F,Low Phase Noise S band HBT VCO,https://www.ums-rf.com/wp-content/uploads/2018/05/CHV1203a98F-Full-0301.pdf,https://www.ums-rf.com/products/chv1203a98f/,VCO,Die,2.6,8,,,-108,,0.4,"Bias 3 V, 50 mA",
-UMS,CHV1206a98F,Low phase Noise C band HBT VCO,https://www.ums-rf.com/wp-content/uploads/2018/05/CHV1206a98F-Full-0301.pdf,https://www.ums-rf.com/products/chv1206a98f/,VCO,Die,5.725,8.5,,,-100,,0.75,"Bias 3 V, 75 mA",
-UMS,CHV2240-99F,Multifunction K band VCO and Q band Multiplier,https://www.ums-rf.com/wp-content/uploads/2018/05/CHV2240-99F-Full-0301.pdf,https://www.ums-rf.com/products/chv2240-99f/,VCO,Die,38.25,9,,,-100,,1.5,"Bias 5 V, 120 mA",
-UMS,CHV2243a99F,Fully integrated Q band VCO,https://www.ums-rf.com/wp-content/uploads/2018/05/CHV2243a99F-Full-0301.pdf,https://www.ums-rf.com/products/chv2243a99f/,VCO,Die,38.25,8,,,-65,,3,"Bias 5 V, 110 mA",
-UMS,CHV2411aQDG,Fully integrated HBT K band VCO,https://www.ums-rf.com/wp-content/uploads/2017/01/CHV2411aQDG-Full-3232.pdf,https://www.ums-rf.com/products/chv2411aqdg/,VCO,QFN,24.125,16,,,-90,,2,"Bias 5 V, 220 mA",
-UMS,CHV2421-QDG,24-24.5GHz Tx Multifunction,https://www.ums-rf.com/wp-content/uploads/2017/01/CHV2421-QDG-Full-2201.pdf,https://www.ums-rf.com/products/chv2421-qdg/,VCO,QFN,24.25,15,,,-90,,2,"Bias 5 V, 233 mA",
-UMS,CHV3241-QDG,Fully Integrated HBT K-band VCO,https://www.ums-rf.com/wp-content/uploads/ums-products/CHV3241-QDG-Full-0301.pdf,https://www.ums-rf.com/products/chv3241-qdg/,VCO,QFN,,-3,,,-94,,,"Status: New; Bias 1 V, 130 mA",
+manufacturer,mpn,description,datasheet_url,product_url,family,freq_ghz,tuning_bw_ghz,output_power_dbm,pn_10k_dbc_hz,pn_100k_dbc_hz,pn_1k_dbc_hz,pn_1m_dbc_hz,package,notes,eccn
+Marki Microwave,SLCO-0800000,"Sapphire loaded cavity oscillators, 8 GHz",,,Sapphire loaded cavity oscillators,8,,12,-155,-167,-132,-171,Connectorized,,3A001.b.10
+Marki Microwave,SLCO-1000000,"Sapphire loaded cavity oscillators, 10 GHz",,,Sapphire loaded cavity oscillators,10,,12,-150,-165,-125,-170,Connectorized,,3A001.b.10
+Marki Microwave,SLCO-1024000,"Sapphire loaded cavity oscillators, 10.24 GHz",,,Sapphire loaded cavity oscillators,10.24,,12,-150,-165,-125,-170,Connectorized,,3A001.b.10
+UMS,CHV1203-FAB,Low Phase Noise S band HBT VCO,https://www.ums-rf.com/wp-content/uploads/2018/05/CHV1203-FAB-Full-0301.pdf,https://www.ums-rf.com/products/chv1203-fab/,VCO,2.8,0.4,8,,-108,,,Hermetic SMD,"Bias 3 V, 50 mA",
+UMS,CHV1203a98F,Low Phase Noise S band HBT VCO,https://www.ums-rf.com/wp-content/uploads/2018/05/CHV1203a98F-Full-0301.pdf,https://www.ums-rf.com/products/chv1203a98f/,VCO,2.6,0.4,8,,-108,,,Die,"Bias 3 V, 50 mA",
+UMS,CHV1206a98F,Low phase Noise C band HBT VCO,https://www.ums-rf.com/wp-content/uploads/2018/05/CHV1206a98F-Full-0301.pdf,https://www.ums-rf.com/products/chv1206a98f/,VCO,5.725,0.75,8.5,,-100,,,Die,"Bias 3 V, 75 mA",
+UMS,CHV2240-99F,Multifunction K band VCO and Q band Multiplier,https://www.ums-rf.com/wp-content/uploads/2018/05/CHV2240-99F-Full-0301.pdf,https://www.ums-rf.com/products/chv2240-99f/,VCO,38.25,1.5,9,,-100,,,Die,"Bias 5 V, 120 mA",
+UMS,CHV2243a99F,Fully integrated Q band VCO,https://www.ums-rf.com/wp-content/uploads/2018/05/CHV2243a99F-Full-0301.pdf,https://www.ums-rf.com/products/chv2243a99f/,VCO,38.25,3,8,,-65,,,Die,"Bias 5 V, 110 mA",
+UMS,CHV2411aQDG,Fully integrated HBT K band VCO,https://www.ums-rf.com/wp-content/uploads/2017/01/CHV2411aQDG-Full-3232.pdf,https://www.ums-rf.com/products/chv2411aqdg/,VCO,24.125,2,16,,-90,,,QFN,"Bias 5 V, 220 mA",
+UMS,CHV2421-QDG,24-24.5GHz Tx Multifunction,https://www.ums-rf.com/wp-content/uploads/2017/01/CHV2421-QDG-Full-2201.pdf,https://www.ums-rf.com/products/chv2421-qdg/,VCO,24.25,2,15,,-90,,,QFN,"Bias 5 V, 233 mA",
+UMS,CHV3241-QDG,Fully Integrated HBT K-band VCO,https://www.ums-rf.com/wp-content/uploads/ums-products/CHV3241-QDG-Full-0301.pdf,https://www.ums-rf.com/products/chv3241-qdg/,VCO,,,-3,,-94,,,QFN,"Status: New; Bias 1 V, 130 mA",

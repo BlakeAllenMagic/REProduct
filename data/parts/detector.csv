@@ -1,18 +1,18 @@
-manufacturer,mpn,description,datasheet_url,product_url,family,package,freq_min_ghz,freq_max_ghz,sensitivity_v_mw,operating_range,flange,notes,eccn
-Marki Microwave,DET-28PP00WG,"Detectors, 26.5 to 40 GHz",,,Detectors,Waveguide,26.5,40,1800,15 to -40,UG-599/U,Flatness: +/- 1.5,EAR99
-Marki Microwave,DET-22PP00WG,"Detectors, 33 to 50 GHz",,,Detectors,Waveguide,33,50,1500,15 to -40,UG-383/U,Flatness: +/- 1.5,EAR99
-Marki Microwave,DET-19PP00WG,"Detectors, 40 to 60 GHz",,,Detectors,Waveguide,40,60,1500,15 to -40,UG-383/U,Flatness: +/- 2.0,EAR99
-Marki Microwave,DET-15PP00WG,"Detectors, 50 to 75 GHz",,,Detectors,Waveguide,50,75,1200,15 to -40,UG-385/U,Flatness: +/- 1.5,EAR99
-Marki Microwave,DET-12PP00WG,"Detectors, 60 to 90 GHz",,,Detectors,Waveguide,60,90,1000,15 to -40,UG-387/U,Flatness: +/- 1.5,EAR99
-Marki Microwave,DET-10PP00WG,"Detectors, 75 to 110 GHz",,,Detectors,Waveguide,75,110,800,15 to -40,UG-387/U,Flatness: +/- 1.5,EAR99
-Marki Microwave,DET-08PP00WG,"Detectors, 90 to 140 GHz",,,Detectors,Waveguide,90,140,700,15 to -40,UG-387/U,Flatness: +/- 1.7,EAR99
-JFW Industries,75D-010,75 Ohm RF Detector 1-2200 MHz,https://www.jfwindustries.com/pdf/75D-010.pdf,https://www.jfwindustries.com/product/75d-010-rf-detector/,RF detector,"BNC, F, N",0.001,2.2,,,,RF input power 100 mW,
-JFW Industries,75D-009,75 Ohm RF Detector 1-1000 MHz,https://www.jfwindustries.com/pdf/75D-009.pdf,https://www.jfwindustries.com/product/75d-009-rf-detector/,RF detector,"BNC, F, N",0.001,1,,,,RF input power 100 mW,
-JFW Industries,50D-052,50 Ohm RF Detector 1-3000 MHz,https://www.jfwindustries.com/pdf/50D-052.pdf,https://www.jfwindustries.com/product/50d-052-rf-detector/,RF detector,"BNC, N, SMA, TNC",0.001,3,,,,RF input power 100 mW,
-JFW Industries,50D-051,50 Ohm RF Detector 1-2000 MHz,https://www.jfwindustries.com/pdf/50D-051.pdf,https://www.jfwindustries.com/product/50d-051-rf-detector/,RF detector,"BNC, N, SMA, TNC, 7/16",0.001,2,,,,RF input power 100 mW,
-JFW Industries,50D-050,50 Ohm RF Detector 1-1000 MHz,https://www.jfwindustries.com/pdf/50D-050.pdf,https://www.jfwindustries.com/product/50d-050-rf-detector/,RF detector,"BNC, N, SMA, TNC",0.001,1,,,,RF input power 100 mW,
-UMS,CHE1260-98F,10-27GHz Bidirectionnal Detector,https://www.ums-rf.com/wp-content/uploads/2017/01/CHE1260-98F-Full-0301.pdf,https://www.ums-rf.com/products/che1260-98f/,Bidirectional,Die,10,27,,30 dB dynamic range,,Loss 0.8 dB,
-UMS,CHE1260-QAG,10-27GHz Bidirectionnal Detector,https://www.ums-rf.com/wp-content/uploads/2017/01/CHE1260-QAG-Full-4234.pdf,https://www.ums-rf.com/products/che1260-qag/,Bidirectional,QFN,10,27,,30 dB dynamic range,,Loss 1 dB,
-UMS,CHE1270-QAG,5-44GHz Detector,https://www.ums-rf.com/wp-content/uploads/2017/01/CHE1270-QAG-Full-4257-1.pdf,https://www.ums-rf.com/products/che1270-qag/,Wide-Band,QFN,5,44,,30 dB dynamic range,,,
-UMS,CHE1270a98F,5-44GHz Detector,https://www.ums-rf.com/wp-content/uploads/2017/01/CHE1270a98F-Full-0301.pdf,https://www.ums-rf.com/products/che1270a98f/,Wide-Band,Die,5,44,,30 dB dynamic range,,,
-UMS,CHE1270a99F,5-44GHz Detector,https://www.ums-rf.com/wp-content/uploads/ums-products/CHE1270a99F-Full-6170.pdf,https://www.ums-rf.com/products/che1270a99f/,Wide-Band,Die,5,44,,30 dB dynamic range,,,
+manufacturer,mpn,description,datasheet_url,product_url,family,freq_min_ghz,freq_max_ghz,sensitivity_v_mw,operating_range,package,flange,notes,eccn
+Marki Microwave,DET-28PP00WG,"Detectors, 26.5 to 40 GHz",,,Detectors,26.5,40,1800,15 to -40,Waveguide,UG-599/U,Flatness: +/- 1.5,EAR99
+Marki Microwave,DET-22PP00WG,"Detectors, 33 to 50 GHz",,,Detectors,33,50,1500,15 to -40,Waveguide,UG-383/U,Flatness: +/- 1.5,EAR99
+Marki Microwave,DET-19PP00WG,"Detectors, 40 to 60 GHz",,,Detectors,40,60,1500,15 to -40,Waveguide,UG-383/U,Flatness: +/- 2.0,EAR99
+Marki Microwave,DET-15PP00WG,"Detectors, 50 to 75 GHz",,,Detectors,50,75,1200,15 to -40,Waveguide,UG-385/U,Flatness: +/- 1.5,EAR99
+Marki Microwave,DET-12PP00WG,"Detectors, 60 to 90 GHz",,,Detectors,60,90,1000,15 to -40,Waveguide,UG-387/U,Flatness: +/- 1.5,EAR99
+Marki Microwave,DET-10PP00WG,"Detectors, 75 to 110 GHz",,,Detectors,75,110,800,15 to -40,Waveguide,UG-387/U,Flatness: +/- 1.5,EAR99
+Marki Microwave,DET-08PP00WG,"Detectors, 90 to 140 GHz",,,Detectors,90,140,700,15 to -40,Waveguide,UG-387/U,Flatness: +/- 1.7,EAR99
+JFW Industries,75D-010,75 Ohm RF Detector 1-2200 MHz,https://www.jfwindustries.com/pdf/75D-010.pdf,https://www.jfwindustries.com/product/75d-010-rf-detector/,RF detector,0.001,2.2,,,"BNC, F, N",,RF input power 100 mW,
+JFW Industries,75D-009,75 Ohm RF Detector 1-1000 MHz,https://www.jfwindustries.com/pdf/75D-009.pdf,https://www.jfwindustries.com/product/75d-009-rf-detector/,RF detector,0.001,1,,,"BNC, F, N",,RF input power 100 mW,
+JFW Industries,50D-052,50 Ohm RF Detector 1-3000 MHz,https://www.jfwindustries.com/pdf/50D-052.pdf,https://www.jfwindustries.com/product/50d-052-rf-detector/,RF detector,0.001,3,,,"BNC, N, SMA, TNC",,RF input power 100 mW,
+JFW Industries,50D-051,50 Ohm RF Detector 1-2000 MHz,https://www.jfwindustries.com/pdf/50D-051.pdf,https://www.jfwindustries.com/product/50d-051-rf-detector/,RF detector,0.001,2,,,"BNC, N, SMA, TNC, 7/16",,RF input power 100 mW,
+JFW Industries,50D-050,50 Ohm RF Detector 1-1000 MHz,https://www.jfwindustries.com/pdf/50D-050.pdf,https://www.jfwindustries.com/product/50d-050-rf-detector/,RF detector,0.001,1,,,"BNC, N, SMA, TNC",,RF input power 100 mW,
+UMS,CHE1260-98F,10-27GHz Bidirectionnal Detector,https://www.ums-rf.com/wp-content/uploads/2017/01/CHE1260-98F-Full-0301.pdf,https://www.ums-rf.com/products/che1260-98f/,Bidirectional,10,27,,30 dB dynamic range,Die,,Loss 0.8 dB,
+UMS,CHE1260-QAG,10-27GHz Bidirectionnal Detector,https://www.ums-rf.com/wp-content/uploads/2017/01/CHE1260-QAG-Full-4234.pdf,https://www.ums-rf.com/products/che1260-qag/,Bidirectional,10,27,,30 dB dynamic range,QFN,,Loss 1 dB,
+UMS,CHE1270-QAG,5-44GHz Detector,https://www.ums-rf.com/wp-content/uploads/2017/01/CHE1270-QAG-Full-4257-1.pdf,https://www.ums-rf.com/products/che1270-qag/,Wide-Band,5,44,,30 dB dynamic range,QFN,,,
+UMS,CHE1270a98F,5-44GHz Detector,https://www.ums-rf.com/wp-content/uploads/2017/01/CHE1270a98F-Full-0301.pdf,https://www.ums-rf.com/products/che1270a98f/,Wide-Band,5,44,,30 dB dynamic range,Die,,,
+UMS,CHE1270a99F,5-44GHz Detector,https://www.ums-rf.com/wp-content/uploads/ums-products/CHE1270a99F-Full-6170.pdf,https://www.ums-rf.com/products/che1270a99f/,Wide-Band,5,44,,30 dB dynamic range,Die,,,

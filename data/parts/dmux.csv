@@ -1,2 +1,2 @@
-manufacturer,mpn,description,datasheet_url,product_url,resolution_bits,rate_gsps,channels,status,power_w,package,temp_range,grade,notes,eccn
-Teledyne e2v,AT84CS001,2.2 GSps 10-bit demultiplexer (DMUX),,,10,2.2,2,Check with e2v,2.7,"EBGA240 (also TBGA240, CQFP196)",,,1:4 DMUX; one e2v listing may show it discontinued (EOL July 2010),
+manufacturer,mpn,description,datasheet_url,product_url,resolution_bits,rate_gsps,channels,power_w,package,temp_range,grade,status,notes,eccn
+Teledyne e2v,AT84CS001,2.2 GSps 10-bit demultiplexer (DMUX),,,10,2.2,2,2.7,"EBGA240 (also TBGA240, CQFP196)",,,Check with e2v,1:4 DMUX; one e2v listing may show it discontinued (EOL July 2010),
