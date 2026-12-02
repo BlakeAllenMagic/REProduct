@@ -470,3 +470,53 @@ html.table-fullscreen .table-scroll {
     margin-left: -6px;
   }
 }
+
+/* ---- Reordering columns by dragging their headings (src/ui/column-drag.js) ---- */
+
+/* A long press on a heading starts a drag: no text selection or callout menu. */
+.parts-table thead th[data-col] {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+/* The heading being moved stays in place, dimmed, while its copy follows the pointer. */
+.parts-table thead th.is-dragging {
+  opacity: 0.35;
+}
+
+.col-drag-ghost {
+  position: fixed;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  background: var(--surface);
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  opacity: 0.95;
+  pointer-events: none;
+  font-weight: 600;
+  transform: scale(1.04);
+}
+
+.col-drag-ghost .sort-button {
+  pointer-events: none;
+}
+
+/* Where the column will land. */
+.col-drop-marker {
+  position: fixed;
+  z-index: 49;
+  width: 4px;
+  border-radius: 2px;
+  background: var(--accent);
+  pointer-events: none;
+}
+
+.parts-table.is-reordering {
+  cursor: grabbing;
+}

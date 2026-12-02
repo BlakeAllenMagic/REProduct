@@ -16,6 +16,8 @@ import { createFilterPanel } from '../ui/filter-panel.js';
 import { showError } from '../ui/errors.js';
 import { isPageZoomed, watchPageZoom } from '../ui/page-zoom.js';
 import { applyTextSize, PHONE_QUERY, readTextSize, setTextSize, sizeLabel, textSizeProfile } from '../ui/text-size.js';
+import { applyOrder, isCustomOrder, resetOrder, saveOrder, savedOrder } from '../table-columns.js';
+import { attachColumnDrag, moveColumn } from '../ui/column-drag.js';
 
 // Sort order per category, kept while the app is open, so opening a
 // datasheet and coming back keeps the table as it was.
@@ -40,9 +42,14 @@ export function renderPartsTable(container, ctx, route) {
   const viewKey = scoped ? `${category.id}|${route.manufacturer}` : category.id; // filters kept per view
   const statusCells = new Map(); // sha -> [cell, ...]
   const columns = columnsFor(category, parts);
+  // Every column after the part number can be dragged into a new place
+  // (src/ui/column-drag.js); the order is kept per product type on this
+  // device (src/table-columns.js).
+  const [mpnColumn, ...defaultMovable] = columns;
+  let movable = applyOrder(defaultMovable, savedOrder(category.id));
   const rows = new Map(); // part id -> <tr>
   const headers = new Map(); // column key -> { th, arrow }
-  const tbody = makeBody(columns, parts, statusCells, rows);
+  const tbody = makeBody(movable, parts, statusCells, rows);
 
   // Put the rows in the current sort order and mark the sorted header.
   const applySort = () => {
@@ -64,7 +71,8 @@ export function renderPartsTable(container, ctx, route) {
     applySort();
   };
 
-  const table = el('table', { class: 'parts-table' }, makeHead(columns, headers, onSort), tbody);
+  const thead = makeHead(mpnColumn, movable, headers, onSort);
+  const table = el('table', { class: 'parts-table' }, thead, tbody);
   applySort();
   const count = el('p', { class: 'table-count', 'aria-live': 'polite' });
   const downloadButton = button('Download this category', () => downloadParts(parts));
@@ -121,7 +129,21 @@ export function renderPartsTable(container, ctx, route) {
   // its header row stays put (src/styles/table.css).
   // Full screen: hides the top bar, this toolbar and the footer (src/ui/fullscreen.js).
   const fullscreen = tableFullscreen();
-  const toolbar = el('div', { class: 'table-toolbar' }, count, filterButton, sizer.element, fullscreen.enter);
+  // Shown only while this table's columns aren't in the default order.
+  const resetColumns = button('Reset columns', () => {
+    resetOrder(category.id);
+    // Move each column back into its default place, in the table as it is
+    // (so the scroll position, sort and filters stay as they are).
+    defaultMovable.forEach((column, i) => {
+      const at = movable.indexOf(column);
+      if (at !== i) {
+        moveColumn(table, at, i, FIRST_MOVABLE_CELL);
+        movable.splice(i, 0, ...movable.splice(at, 1));
+      }
+    });
+    resetColumns.hidden = true;
+  }, { class: 'btn reset-columns', hidden: !isCustomOrder(defaultMovable, movable) });
+  const toolbar = el('div', { class: 'table-toolbar' }, count, filterButton, sizer.element, resetColumns, fullscreen.enter);
   // One manufacturer only: say so, with a way to see everyone's parts.
   const scope = scoped
     ? el(
@@ -133,6 +155,12 @@ export function renderPartsTable(container, ctx, route) {
     : null;
   const controls = el('div', { class: 'table-controls' }, toolbar, scope, panelSlot, noMatch);
   const scroller = el('div', { class: 'table-scroll' }, table);
+  const detachDrag = attachColumnDrag(thead, scroller, (from, to) => {
+    moveColumn(table, from, to, FIRST_MOVABLE_CELL);
+    movable.splice(to, 0, ...movable.splice(from, 1));
+    saveOrder(category.id, movable.map((c) => c.key));
+    resetColumns.hidden = !isCustomOrder(defaultMovable, movable);
+  });
   const footer = el('div', { class: 'table-footer' }, downloadButton);
   container.append(controls, scroller, footer, fullscreen.exit);
   // No pinch-to-zoom on the table: A− / A+ change the size. Exception: if the
@@ -175,6 +203,7 @@ export function renderPartsTable(container, ctx, route) {
       destroyed = true;
       fullscreen.off();
       stopWatchingStars();
+      detachDrag();
       detachPinch();
       stopWatchingZoom();
       sizer.destroy();
@@ -222,25 +251,32 @@ function textSizeControls() {
   };
 }
 
-function makeHead(columns, headers, onSort) {
+// The cells before the movable ones in every row: part number and Datasheet.
+const FIRST_MOVABLE_CELL = 2;
+
+function makeHead(mpnColumn, movable, headers, onSort) {
   const thead = document.createElement('thead');
   const row = thead.insertRow();
-  // Specs come right after the part number, so they're visible without
-  // scrolling sideways; the long description goes last. Every column but
-  // "Datasheet" sorts when its header is tapped.
-  const sortable = (column) => {
+  // The part number and Datasheet come first and stay put; the rest are in
+  // the order chosen for this product type (data-col marks them movable).
+  // Every column but "Datasheet" sorts when its header is tapped.
+  const sortable = (column, isMovable) => {
     const label = column.spec ? specHeader(column.spec) : column.label;
     const arrow = el('span', { class: 'sort-arrow', 'aria-hidden': 'true' });
     const th = el(
       'th',
-      { scope: 'col', class: `sortable${column.type === 'number' ? ' num' : ''}`, 'aria-sort': 'none' },
+      {
+        scope: 'col',
+        class: `sortable${column.type === 'number' ? ' num' : ''}`,
+        'aria-sort': 'none',
+        ...(isMovable ? { 'data-col': column.key } : {}),
+      },
       el('button', { type: 'button', class: 'sort-button', title: `Sort by ${label}`, onclick: () => onSort(column) }, label, arrow),
     );
     headers.set(column.key, { th, arrow });
     return th;
   };
-  const [mpn, ...rest] = columns;
-  row.append(sortable(mpn), el('th', { scope: 'col' }, 'Datasheet'), ...rest.map(sortable));
+  row.append(sortable(mpnColumn, false), el('th', { scope: 'col' }, 'Datasheet'), ...movable.map((c) => sortable(c, true)));
   return thead;
 }
 
@@ -278,14 +314,15 @@ function makeBody(columns, parts, statusCells, rows) {
       setStatus(status, 'none');
     }
 
-    addCell(row, part.manufacturer);
-    // The rest follow the heading order from columnsFor() (specs, description, then ECCN).
+    // The rest in the heading order (makeHead): manufacturer, specs, description.
     for (const column of columns) {
       if (column.spec) {
         const { spec } = column;
         addCell(row, specValue(spec, part.specs[spec.key]), spec.type === 'number' ? 'num' : '');
       } else if (column.key === 'description') {
         addCell(row, part.description || MISSING, 'desc');
+      } else if (column.key === 'manufacturer') {
+        addCell(row, part.manufacturer);
       }
     }
 

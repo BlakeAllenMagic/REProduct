@@ -566,6 +566,95 @@ test('table: the header row stays put on an iPad too, and a short table keeps th
   expect(await page.evaluate(() => document.documentElement.scrollHeight)).toBeLessThanOrEqual(1180 + 1);
 });
 
+/** The movable column headings' texts, in order. */
+const headings = (page) => page.locator('.parts-table thead th[data-col]').allTextContents();
+
+test('columns: drag a heading to a new place; it stays there; Reset columns puts it back', async ({ page }) => {
+  await page.setViewportSize({ width: 1180, height: 820 });
+  await page.goto('#/category/filter');
+  await expect(page.locator('.part-row').first()).toBeVisible();
+  const before = await headings(page);
+  const moving = before[2];
+  // The first row's cell under the third movable heading, to check the cells move too.
+  const cellText = (i) => page.locator('.part-row').first().locator('td').nth(1 + i).textContent(); // td 0 is Datasheet
+  const movingCell = await cellText(2);
+
+  // Drag the third movable heading onto the first one (mouse: press, move, release).
+  const from = await page.locator('.parts-table thead th[data-col]').nth(2).boundingBox();
+  const to = await page.locator('.parts-table thead th[data-col]').nth(0).boundingBox();
+  await page.mouse.move(from.x + from.width / 2, from.y + from.height / 2);
+  await page.mouse.down();
+  for (let i = 1; i <= 8; i++) await page.mouse.move(from.x + from.width / 2 + ((to.x + 4 - from.x - from.width / 2) * i) / 8, from.y + from.height / 2);
+  await expect(page.locator('.col-drop-marker')).toBeVisible();
+  await page.mouse.up();
+
+  const after = await headings(page);
+  expect(after[0]).toBe(moving);
+  expect(after.slice().sort()).toEqual(before.slice().sort()); // nothing lost
+  expect(await cellText(0)).toBe(movingCell); // the cells moved with the heading
+  await expect(page.locator('.col-drag-ghost')).toHaveCount(0);
+  const reset = page.getByRole('button', { name: 'Reset columns' });
+  await expect(reset).toBeVisible();
+
+  // Kept on this device.
+  await page.reload();
+  await expect(page.locator('.part-row').first()).toBeVisible();
+  expect(await headings(page)).toEqual(after);
+
+  // Reset columns: back to the default, and the button goes away.
+  await press(page, page.getByRole('button', { name: 'Reset columns' }));
+  expect(await headings(page)).toEqual(before);
+  await expect(page.getByRole('button', { name: 'Reset columns' })).toBeHidden();
+});
+
+test('columns: on touch, press and hold a heading to drag it; a quick swipe only scrolls', async ({ page, browserName, context }) => {
+  test.skip(browserName !== 'chromium', 'touch simulation is Chromium-only');
+  await page.setViewportSize({ width: 820, height: 1180 });
+  await page.goto('#/category/filter');
+  await expect(page.locator('.part-row').first()).toBeVisible();
+  const before = await headings(page);
+  const cdp = await context.newCDPSession(page);
+  const touch = (type, points) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: points.map(([x, y], id) => ({ x, y, id })) });
+  const from = await page.locator('.parts-table thead th[data-col]').nth(1).boundingBox();
+  const to = await page.locator('.parts-table thead th[data-col]').nth(0).boundingBox();
+  const y = from.y + from.height / 2;
+
+  // A quick swipe (no hold): not a drag.
+  await touch('touchStart', [[from.x + from.width / 2, y]]);
+  for (let i = 1; i <= 5; i++) await touch('touchMove', [[from.x + from.width / 2 - i * 20, y]]);
+  await touch('touchEnd', []);
+  expect(await headings(page)).toEqual(before);
+  await page.waitForTimeout(1200); // let the swipe's momentum scroll finish (a scroll in progress keeps the finger)
+  await page.locator('.table-scroll').evaluate((e) => (e.scrollLeft = 0)); // the swipe scrolled it: back to the start
+
+  // Press and hold, then drag onto the first heading.
+  await touch('touchStart', [[from.x + from.width / 2, y]]);
+  await page.waitForTimeout(500);
+  await expect(page.locator('.col-drag-ghost')).toBeVisible(); // lifted
+  const steps = 8;
+  for (let i = 1; i <= steps; i++) await touch('touchMove', [[from.x + from.width / 2 + ((to.x + 4 - from.x - from.width / 2) * i) / steps, y]]);
+  await touch('touchEnd', []);
+  const after = await headings(page);
+  expect(after[0]).toBe(before[1]);
+  expect(after[1]).toBe(before[0]);
+});
+
+test('Settings: Reset all column orders', async ({ page }) => {
+  await page.goto('#/category/filter');
+  await expect(page.locator('.part-row').first()).toBeVisible();
+  const before = await headings(page);
+  await page.evaluate((keys) => localStorage.setItem('linecard.columns', JSON.stringify({ filter: keys })),
+    await page.locator('.parts-table thead th[data-col]').evaluateAll((ths) => ths.map((t) => t.dataset.col).reverse()));
+  await page.goto('#/settings');
+  const resetAll = page.getByRole('button', { name: 'Reset all column orders' });
+  await expect(resetAll).toBeEnabled();
+  await press(page, resetAll);
+  await expect(resetAll).toBeDisabled();
+  await page.goto('#/category/filter');
+  await expect(page.locator('.part-row').first()).toBeVisible();
+  expect(await headings(page)).toEqual(before);
+});
+
 test('full-screen table: hides the top bar, toolbar and footer for more rows; the corner button brings them back', async ({ page }) => {
   await page.setViewportSize({ width: 844, height: 390 }); // a phone held sideways
   await page.goto('#/category/filter');

@@ -12,6 +12,7 @@ import { showError } from '../ui/errors.js';
 import { getTheme, setTheme, THEMES } from '../ui/theme.js';
 import { BRANCH, IS_TEST_BUILD } from '../build-info.js';
 import { getForceLandscape, setForceLandscape } from '../ui/landscape.js';
+import { hasSavedOrders, resetAllOrders } from '../table-columns.js';
 import {
   canPromptInstall,
   installInstructions,
@@ -110,6 +111,18 @@ class SettingsScreen {
         'p',
         { class: 'message-note' },
         'Force landscape: on an upright screen, full screen turns the table or diagram sideways, so turning the iPad to the left shows it the wide way, even with Rotation Lock on.',
+      ),
+      el('h3', { id: 'h-columns', class: 'settings-subhead' }, 'Table columns'),
+      button('Reset all column orders', () => {
+        resetAllOrders();
+        this.renderAppearance();
+      }, { disabled: !hasSavedOrders() }),
+      el(
+        'p',
+        { class: 'message-note' },
+        hasSavedOrders()
+          ? 'Puts every table back in its default column order. To reset just one table, use "Reset columns" above that table.'
+          : 'Every table is in its default column order. Press and hold a column heading, then drag it, to move a column.',
       ),
     );
   }
