@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-12-02T04:13:17Z",
+  "dataVersion": "2026-12-02T04:26:23Z",
   "groups": [
     "RF",
     "Power",
@@ -114282,10 +114282,10 @@
       }
     },
     {
-      "id": "teledyne-ls1046",
+      "id": "teledyne-ls1046space",
       "category": "microprocessor",
       "manufacturer": "Teledyne e2v",
-      "mpn": "LS1046",
+      "mpn": "LS1046-Space",
       "description": "Rad-tolerant quad-core Arm Cortex-A72 processor, 1.8 GHz, for space",
       "specs": {
         "family": "Layerscape",
@@ -114340,10 +114340,10 @@
       }
     },
     {
-      "id": "teledyne-lx2160",
+      "id": "teledyne-lx2160space",
       "category": "microprocessor",
       "manufacturer": "Teledyne e2v",
-      "mpn": "LX2160",
+      "mpn": "LX2160-Space",
       "description": "Rad-tolerant 16-core Arm Cortex-A72 processor, 2.2 GHz, for space",
       "specs": {
         "family": "Layerscape",
