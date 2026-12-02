@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-12-01T23:15:14Z",
+  "dataVersion": "2026-12-02T00:14:18Z",
   "groups": [
     "RF",
     "Power",
@@ -3556,10 +3556,10 @@
       "productUrl": "https://eliterfllc.com/product/broadband-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/AA.01030G3025AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/cfc192c4f2f62e9f097e5b628ce3ee246d25401903c4d33a9ae5734eebcbf356.pdf",
+        "sha256": "cfc192c4f2f62e9f097e5b628ce3ee246d25401903c4d33a9ae5734eebcbf356",
+        "bytes": 246744,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -3583,10 +3583,10 @@
       "productUrl": "https://eliterfllc.com/product/broadband-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/AA.50030G3038AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/2d2053cf678d85821dad0f28028f70cf3159b584d47796aae43d4e9973a24409.pdf",
+        "sha256": "2d2053cf678d85821dad0f28028f70cf3159b584d47796aae43d4e9973a24409",
+        "bytes": 246406,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -3610,10 +3610,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/07/AA020600M3740AC4EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/05a25770552b6ed711b62854926fe70e28c0e8e117001c07e78ab8660e431471.pdf",
+        "sha256": "05a25770552b6ed711b62854926fe70e28c0e8e117001c07e78ab8660e431471",
+        "bytes": 274471,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -3637,10 +3637,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/08/AB.011.0G4748AC-rev-2.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/67a83b485c65d3b72c43644f3ff5f04290e61d40241734a1918959207ecb6014.pdf",
+        "sha256": "67a83b485c65d3b72c43644f3ff5f04290e61d40241734a1918959207ecb6014",
+        "bytes": 208316,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -3664,10 +3664,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/08/AB.011.0G5048AC-rev-2.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/0b084b2085b45a1bf7d669c6b0663515015df10efc2fb3a91f895abd6fe87ac7.pdf",
+        "sha256": "0b084b2085b45a1bf7d669c6b0663515015df10efc2fb3a91f895abd6fe87ac7",
+        "bytes": 224261,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -3691,10 +3691,10 @@
       "productUrl": "https://eliterfllc.com/product/1-5-mhz-18000-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/07/AB.02018G4348ACEliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/bf7c81ee8e81d51b7800ecca3f761335d5e43055243908f88e64e544762e0a51.pdf",
+        "sha256": "bf7c81ee8e81d51b7800ecca3f761335d5e43055243908f88e64e544762e0a51",
+        "bytes": 205460,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -3718,10 +3718,10 @@
       "productUrl": "https://eliterfllc.com/product/20-mhz-6000-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/07/AB.026.0G4040AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/09e9eef7d4160a1fee1bd3ab9696bc34488eecb332987c86cf93e66762fe3a61.pdf",
+        "sha256": "09e9eef7d4160a1fee1bd3ab9696bc34488eecb332987c86cf93e66762fe3a61",
+        "bytes": 254016,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -3745,10 +3745,10 @@
       "productUrl": "https://eliterfllc.com/product/20-mhz-6000-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/AB.026.0G4348AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/ac5d0b2af2e1e23e9f3e7bce0d3468dff9fa52f7f4a28dc31c5f0dd0aeb42e2a.pdf",
+        "sha256": "ac5d0b2af2e1e23e9f3e7bce0d3468dff9fa52f7f4a28dc31c5f0dd0aeb42e2a",
+        "bytes": 356988,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -3772,10 +3772,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/05/AB.081.0G5048AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/d69c881172e5661bfdf18248d74646043982023c16830a72b6b1661c82c1d215.pdf",
+        "sha256": "d69c881172e5661bfdf18248d74646043982023c16830a72b6b1661c82c1d215",
+        "bytes": 288361,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -3799,10 +3799,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/05/AB.101.0G5048AC-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e40e22573f5aed46336b44976b8e5792e1f16f9607b1581998fdc27ee3f6cf8c.pdf",
+        "sha256": "e40e22573f5aed46336b44976b8e5792e1f16f9607b1581998fdc27ee3f6cf8c",
+        "bytes": 298618,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -3826,10 +3826,10 @@
       "productUrl": "https://eliterfllc.com/product/500-mhz-2500-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/07/AB.502.5G4748AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/2fbcc0627de22e8b998293985ef1b5c50af0843de451cb0598bf8ce623cca8f6.pdf",
+        "sha256": "2fbcc0627de22e8b998293985ef1b5c50af0843de451cb0598bf8ce623cca8f6",
+        "bytes": 1282341,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -3853,10 +3853,10 @@
       "productUrl": "https://eliterfllc.com/product/500-mhz-2500-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/AB5025G5048ACEliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/4668b80ff5d0dd786c319803b960827f6f5bc579d5f0271a37eea58ef8e36da1.pdf",
+        "sha256": "4668b80ff5d0dd786c319803b960827f6f5bc579d5f0271a37eea58ef8e36da1",
+        "bytes": 264155,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -3880,10 +3880,10 @@
       "productUrl": "https://eliterfllc.com/product/500-mhz-2500-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/AB5025G5348ACEliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/b907cb9514270c9ebd067515f89724a5d0e223df9d445b23c13f19646d56994e.pdf",
+        "sha256": "b907cb9514270c9ebd067515f89724a5d0e223df9d445b23c13f19646d56994e",
+        "bytes": 298932,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -3907,10 +3907,10 @@
       "productUrl": "https://eliterfllc.com/product/500-mhz-2500-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/05/AB.502.5G5655AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/8190fddcbf79d7bfeb318e065bc44dc0e1c07b03c6adfc562badffc2e9cdc13b.pdf",
+        "sha256": "8190fddcbf79d7bfeb318e065bc44dc0e1c07b03c6adfc562badffc2e9cdc13b",
+        "bytes": 1407178,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -3934,10 +3934,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2022/06/AB7060G4748ACEliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/4be7a34c681c94806f46a48f4cff496646e0b673bfea10cddf8bbe3a590d1085.pdf",
+        "sha256": "4be7a34c681c94806f46a48f4cff496646e0b673bfea10cddf8bbe3a590d1085",
+        "bytes": 287290,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -3961,10 +3961,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/07/AB002250M5650AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/b5d23f4acbf28db1c4e9a7db6692461794435fa4e7ab446532c332de00934aa7.pdf",
+        "sha256": "b5d23f4acbf28db1c4e9a7db6692461794435fa4e7ab446532c332de00934aa7",
+        "bytes": 272597,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -3988,10 +3988,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/05/AB002250M5750AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/5fcb174fc1b657c814de61a8ed6ba09951af1b5cc68cfaa50753145ef07ad144.pdf",
+        "sha256": "5fcb174fc1b657c814de61a8ed6ba09951af1b5cc68cfaa50753145ef07ad144",
+        "bytes": 311052,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4015,10 +4015,10 @@
       "productUrl": "https://eliterfllc.com/product/k-band-rf-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/10/AB018026G4040AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/eb44c6860e2af9e56d16468d72204ca8eb53e81f8b6cec15b86c36b7941ebb42.pdf",
+        "sha256": "eb44c6860e2af9e56d16468d72204ca8eb53e81f8b6cec15b86c36b7941ebb42",
+        "bytes": 3055863,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4042,10 +4042,10 @@
       "productUrl": "https://eliterfllc.com/product/ka-band-rf-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/10/AB026040G4040AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/07630160ea4bb96edeed60cf1089bd2d8863435500c4d64fe2b81e30c88e8a07.pdf",
+        "sha256": "07630160ea4bb96edeed60cf1089bd2d8863435500c4d64fe2b81e30c88e8a07",
+        "bytes": 243345,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4126,10 +4126,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/07/AB1.01.8G4748AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/7fc42958903151c8590e16cd5e459fa671294f7a8d989c1539341ba8041059ac.pdf",
+        "sha256": "7fc42958903151c8590e16cd5e459fa671294f7a8d989c1539341ba8041059ac",
+        "bytes": 259974,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4153,10 +4153,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/04/AB1.02.0G5455AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/b984a8261adf0a40acd28811b5771bdd5943e567be957f9af591021ea6b64f5a.pdf",
+        "sha256": "b984a8261adf0a40acd28811b5771bdd5943e567be957f9af591021ea6b64f5a",
+        "bytes": 1577200,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4180,10 +4180,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/05/AB1.02.0G5655AC-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/290dcb6ebcbba679cf3e7a154fa24987f510635ecc34cc6ececffa7961672a7f.pdf",
+        "sha256": "290dcb6ebcbba679cf3e7a154fa24987f510635ecc34cc6ececffa7961672a7f",
+        "bytes": 1465127,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4226,10 +4226,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2022/06/AB1323G5657ACEliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/38c7da0b782dfbabd86382635e2d31ab86202e600884329fdd6a5f3c15f688eb.pdf",
+        "sha256": "38c7da0b782dfbabd86382635e2d31ab86202e600884329fdd6a5f3c15f688eb",
+        "bytes": 263172,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4253,10 +4253,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2023/01/ab1-82-4g4750ac.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/213f17053c3a1e508dd6285401d15a8dacd81e52d852697e23533769533375cd.pdf",
+        "sha256": "213f17053c3a1e508dd6285401d15a8dacd81e52d852697e23533769533375cd",
+        "bytes": 189326,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4280,10 +4280,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/08/AB100500M6063AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/2d308b97d5bd83ac5782e2bb33100c2d2f9d36cd65dc755b12a466ce0baebfe2.pdf",
+        "sha256": "2d308b97d5bd83ac5782e2bb33100c2d2f9d36cd65dc755b12a466ce0baebfe2",
+        "bytes": 205051,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4307,10 +4307,10 @@
       "productUrl": "https://eliterfllc.com/product/2-0-ghz-18-0-ghz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/09/AB2.0018G3748AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/0d1b8128d8b28d092858b44205c5e75f723951cf9028b150bab4d2589a1c2ba9.pdf",
+        "sha256": "0d1b8128d8b28d092858b44205c5e75f723951cf9028b150bab4d2589a1c2ba9",
+        "bytes": 327506,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4334,10 +4334,10 @@
       "productUrl": "https://eliterfllc.com/product/2-0-ghz-18-0-ghz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/AB2.0018G4348AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/064323792e0adefc4f9aa4d0cb16c61efdc03605197f9f93d649d11de0520ad5.pdf",
+        "sha256": "064323792e0adefc4f9aa4d0cb16c61efdc03605197f9f93d649d11de0520ad5",
+        "bytes": 194609,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4361,10 +4361,10 @@
       "productUrl": "https://eliterfllc.com/product/2-0-ghz-6-0-ghz-rf-poweramplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/AB2060G4040ACEliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/0304207de921deaa519912d20068b6396253eb741759f49a7300c88a782f1c5e.pdf",
+        "sha256": "0304207de921deaa519912d20068b6396253eb741759f49a7300c88a782f1c5e",
+        "bytes": 245912,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4388,10 +4388,10 @@
       "productUrl": "https://eliterfllc.com/product/2-0-ghz-6-0-ghz-rf-poweramplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/ab2-06-0g4448ac-2.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/7a450c94a5b5db5fda1de004bfb220effacde6317cb79c3cac1759666fce40c3.pdf",
+        "sha256": "7a450c94a5b5db5fda1de004bfb220effacde6317cb79c3cac1759666fce40c3",
+        "bytes": 245006,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4453,10 +4453,10 @@
       "productUrl": "https://eliterfllc.com/product/ism-band-rf-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/AB2.42.5G5855AC-.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/900a4dc17cad9d65ed781348cf3b3b4ca08be95c60e94125e5638f6d46d54f1d.pdf",
+        "sha256": "900a4dc17cad9d65ed781348cf3b3b4ca08be95c60e94125e5638f6d46d54f1d",
+        "bytes": 374362,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4480,10 +4480,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2023/01/AB2.42.6G6050AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/66c423d011b85bfa848d606538ed591dd4bd8eac405432f66397692bc19aa6ca.pdf",
+        "sha256": "66c423d011b85bfa848d606538ed591dd4bd8eac405432f66397692bc19aa6ca",
+        "bytes": 314867,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4507,10 +4507,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2022/06/AB3135G5755ACEliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/344c8b3cd7373af04dc89681ce54527bafc224d7b0b50825bd53f0d1d1566765.pdf",
+        "sha256": "344c8b3cd7373af04dc89681ce54527bafc224d7b0b50825bd53f0d1d1566765",
+        "bytes": 259624,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4553,10 +4553,10 @@
       "productUrl": "https://eliterfllc.com/product/1-5-mhz-18000-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/01/AB500M18G4747AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/6721d56b2fdb2e8aa1d7d98871b97938bc6300c11e3998d6ccfc9e3c039367a6.pdf",
+        "sha256": "6721d56b2fdb2e8aa1d7d98871b97938bc6300c11e3998d6ccfc9e3c039367a6",
+        "bytes": 2668966,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4607,10 +4607,10 @@
       "productUrl": "https://eliterfllc.com/product/6-0-ghz-12-0-ghz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/AB6.0012G4448AC-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/bf7da08e91d1f3d5589222cd35249330bf3860da313576885a9c6b8acd0210ce.pdf",
+        "sha256": "bf7da08e91d1f3d5589222cd35249330bf3860da313576885a9c6b8acd0210ce",
+        "bytes": 267413,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4634,10 +4634,10 @@
       "productUrl": "https://eliterfllc.com/product/6-0-ghz-12-0-ghz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/AB6.0012G4748AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/f93c1f956bc01aad2dd27679ff2ed67c21b83f7f0f161ef2ab9b0fb74af97549.pdf",
+        "sha256": "f93c1f956bc01aad2dd27679ff2ed67c21b83f7f0f161ef2ab9b0fb74af97549",
+        "bytes": 253041,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4688,10 +4688,10 @@
       "productUrl": "https://eliterfllc.com/product/6-0-ghz-18-0-ghz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/ab6-0018g4348ac-2.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/06a855461f532faca0a79fac38abe77a93345402ee536247ca32f14c1a3498c1.pdf",
+        "sha256": "06a855461f532faca0a79fac38abe77a93345402ee536247ca32f14c1a3498c1",
+        "bytes": 243159,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4715,10 +4715,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2022/06/AB95103G5330ACEliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/b6464c563d642b103adc26bc7f7a9ec323b3eaf776e5fd44ac6c5647885269e3.pdf",
+        "sha256": "b6464c563d642b103adc26bc7f7a9ec323b3eaf776e5fd44ac6c5647885269e3",
+        "bytes": 281946,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4742,10 +4742,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2022/06/AB902928M5348ACEliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/431b10b6f8da1d9d1bb35255e140266935c44e8b6e3ec19e49c4762381e66e65.pdf",
+        "sha256": "431b10b6f8da1d9d1bb35255e140266935c44e8b6e3ec19e49c4762381e66e65",
+        "bytes": 285078,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4769,10 +4769,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/03/AP174620M5455AC-E.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/581e06a4398b36c9c432374f2e1c335363ef801625e15425fa4e445d84302cfb.pdf",
+        "sha256": "581e06a4398b36c9c432374f2e1c335363ef801625e15425fa4e445d84302cfb",
+        "bytes": 3146660,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4796,10 +4796,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/03/AP174640M5455AC-E.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/b382c65cf37cbfc39069c49f6d4624a282d5b270945e0af2d6baf800b3a5a965.pdf",
+        "sha256": "b382c65cf37cbfc39069c49f6d4624a282d5b270945e0af2d6baf800b3a5a965",
+        "bytes": 3157107,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4823,10 +4823,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/03/AP174640M5860AC-E.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/87ce33174c4176d7e515c56603d461aa8d5ec187ab119655e42adf4191ddd8ac.pdf",
+        "sha256": "87ce33174c4176d7e515c56603d461aa8d5ec187ab119655e42adf4191ddd8ac",
+        "bytes": 3915687,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4850,10 +4850,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2022/06/AP2931G5750ACEliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/dc52240ae0319dab0c72ed0b04b1d0a65a6f049bc3cd11009260150c373162cc.pdf",
+        "sha256": "dc52240ae0319dab0c72ed0b04b1d0a65a6f049bc3cd11009260150c373162cc",
+        "bytes": 291461,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4877,10 +4877,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2022/06/AP2931G6050ACEliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/f11b8afcbd69b043d4e3b7b4989294d67bf1e26d254acd98cac40ddb7f21e196.pdf",
+        "sha256": "f11b8afcbd69b043d4e3b7b4989294d67bf1e26d254acd98cac40ddb7f21e196",
+        "bytes": 318583,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4904,10 +4904,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/05/AP215225M6050AC-T.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/ea6788f42ae68c92830e591e54f4e596d940d27ce226c4e265c3febba8cd2599.pdf",
+        "sha256": "ea6788f42ae68c92830e591e54f4e596d940d27ce226c4e265c3febba8cd2599",
+        "bytes": 264427,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4931,10 +4931,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/01/AP218228M6060AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/9f6ce8d8e86ad248af8cfdd9c47da9068136faec33bcf296b5deecd8185d8cb8.pdf",
+        "sha256": "9f6ce8d8e86ad248af8cfdd9c47da9068136faec33bcf296b5deecd8185d8cb8",
+        "bytes": 200344,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -4977,10 +4977,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2023/01/ap3-84-2g5750ac.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/0d9b5d015037fa720f691779edae21f1851a447a5470b661f50cd82d4210aa0b.pdf",
+        "sha256": "0d9b5d015037fa720f691779edae21f1851a447a5470b661f50cd82d4210aa0b",
+        "bytes": 273842,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5004,10 +5004,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/07/AP420440M6460AC-.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/6d0c6d695f5f855b08e4b56672ec7241b73c1c42d601f0a8d3bc8bc6f5c3d5a5.pdf",
+        "sha256": "6d0c6d695f5f855b08e4b56672ec7241b73c1c42d601f0a8d3bc8bc6f5c3d5a5",
+        "bytes": 323653,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5069,10 +5069,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/11/AP5.45.9G6760AC-W.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/a588b8258bd156c039a3156e89d9d6927908f938fe9ade78f9f5aa151345a79c.pdf",
+        "sha256": "a588b8258bd156c039a3156e89d9d6927908f938fe9ade78f9f5aa151345a79c",
+        "bytes": 225890,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5096,10 +5096,10 @@
       "productUrl": "https://eliterfllc.com/product/rack-mount-benchtop-rf-amplifier/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/07/AP5.45.9G6160AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/98f67b3bf7127d3b963a46ec0968f14c335bb22e1a61658ae9220dac8b9f092c.pdf",
+        "sha256": "98f67b3bf7127d3b963a46ec0968f14c335bb22e1a61658ae9220dac8b9f092c",
+        "bytes": 256342,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5123,10 +5123,10 @@
       "productUrl": "https://eliterfllc.com/product/x-band-rf-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/ap8-0011g5348ac-3.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/981220aa164442c243a27700bb3a17adc7cbf50792eca5c42d4368b053a7eeb8.pdf",
+        "sha256": "981220aa164442c243a27700bb3a17adc7cbf50792eca5c42d4368b053a7eeb8",
+        "bytes": 247282,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5150,10 +5150,10 @@
       "productUrl": "https://eliterfllc.com/product/ism-band-rf-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/07/AP905925M6460AC-.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/08a2a42c770764f8ec43365a317720877b6854b75a6206b4891e8d35a6730007.pdf",
+        "sha256": "08a2a42c770764f8ec43365a317720877b6854b75a6206b4891e8d35a6730007",
+        "bytes": 354371,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5177,10 +5177,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-microwave-power-amplifiers-for-emc-testing/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/08/DA.081.0G5252AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/d434d39462184428f42edb40487fdebaa58bec58424592628ed965732f0ed755.pdf",
+        "sha256": "d434d39462184428f42edb40487fdebaa58bec58424592628ed965732f0ed755",
+        "bytes": 290767,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5204,10 +5204,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-microwave-power-amplifiers-for-emc-testing/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/07/DA.081.0G5454AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e2628406db436c06ea44fb6175f42e4bced33a91b71a79554949f9bcb7104ad0.pdf",
+        "sha256": "e2628406db436c06ea44fb6175f42e4bced33a91b71a79554949f9bcb7104ad0",
+        "bytes": 267181,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5231,10 +5231,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/03/DA.081.0G5757AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/6f7793997b33c3af3163e4f333080288058dde9713083cf14635efbf7d15491d.pdf",
+        "sha256": "6f7793997b33c3af3163e4f333080288058dde9713083cf14635efbf7d15491d",
+        "bytes": 346131,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5310,10 +5310,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/02/DA.081.0G6262AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/a9fdc7c4e339da069d7321139688bab11e2d1c3811f4f4e609c95ce6187ff85a.pdf",
+        "sha256": "a9fdc7c4e339da069d7321139688bab11e2d1c3811f4f4e609c95ce6187ff85a",
+        "bytes": 232671,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5337,10 +5337,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/07/DA.081.0G6363AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/d3eac6abe5c6104a625b014d49006972e85daaaa1d1bf1654555d9fdcfe3b6c9.pdf",
+        "sha256": "d3eac6abe5c6104a625b014d49006972e85daaaa1d1bf1654555d9fdcfe3b6c9",
+        "bytes": 249852,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5390,10 +5390,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/04/DA020500M6060AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/3b9fb7bc25ebce4779b1d0c074fc776d6dd9b818a9d44e9af0c3225bb0838a3a.pdf",
+        "sha256": "3b9fb7bc25ebce4779b1d0c074fc776d6dd9b818a9d44e9af0c3225bb0838a3a",
+        "bytes": 4589208,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5417,10 +5417,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/02/DA1.030M6060AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/61b797e7db899d37b1e7300d86532d0f72b2b65fc79912c2a64bd7e1111c7293.pdf",
+        "sha256": "61b797e7db899d37b1e7300d86532d0f72b2b65fc79912c2a64bd7e1111c7293",
+        "bytes": 289252,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5444,10 +5444,10 @@
       "productUrl": "https://eliterfllc.com/product/1-0-ghz-6-0-ghz-rf-poweramplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/07/DA1.06.0G4545AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/9337a1bcea1e7ff8c513b76fb0939a7a79bfddadc8d030bf0716aa7de1d4d12b.pdf",
+        "sha256": "9337a1bcea1e7ff8c513b76fb0939a7a79bfddadc8d030bf0716aa7de1d4d12b",
+        "bytes": 249527,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5471,10 +5471,10 @@
       "productUrl": "https://eliterfllc.com/product/1-0-ghz-6-0-ghz-rf-poweramplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/02/DA1.06.0G4747AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/6f2cebc911ee2c437397751636c7027e9ab96d75fc6196ab8a69504048ea06c0.pdf",
+        "sha256": "6f2cebc911ee2c437397751636c7027e9ab96d75fc6196ab8a69504048ea06c0",
+        "bytes": 237025,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5498,10 +5498,10 @@
       "productUrl": "https://eliterfllc.com/product/1-0-ghz-6-0-ghz-rf-poweramplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/09/DA1.06.0G5050AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/308de29bc5a8f796addade371109ec6c699c157fda15b3b9e4cf7dcd856a48ab.pdf",
+        "sha256": "308de29bc5a8f796addade371109ec6c699c157fda15b3b9e4cf7dcd856a48ab",
+        "bytes": 226191,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5525,10 +5525,10 @@
       "productUrl": "https://eliterfllc.com/product/1-0-ghz-6-0-ghz-rf-poweramplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/12/DA1.06.0G5353AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/a83c7069b39b809dba763b913c04019417d31a7ee4a032341a258dd58551a9ae.pdf",
+        "sha256": "a83c7069b39b809dba763b913c04019417d31a7ee4a032341a258dd58551a9ae",
+        "bytes": 421649,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5552,10 +5552,10 @@
       "productUrl": "https://eliterfllc.com/product/1-0-ghz-6-0-ghz-rf-poweramplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/09/DA1.06.0G5555AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/7a5b6a0cc31aa9437865b630453caeef8d656d4739ed4c3b5006fc559858f61c.pdf",
+        "sha256": "7a5b6a0cc31aa9437865b630453caeef8d656d4739ed4c3b5006fc559858f61c",
+        "bytes": 307217,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5579,10 +5579,10 @@
       "productUrl": "https://eliterfllc.com/product/1-0-ghz-6-0-ghz-rf-poweramplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/07/DA1.06.0G5757AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/2a9a854fe190e666ea65a54f5c8ec7e4b69ed03f9974b68f60e29e2fe8bbf683.pdf",
+        "sha256": "2a9a854fe190e666ea65a54f5c8ec7e4b69ed03f9974b68f60e29e2fe8bbf683",
+        "bytes": 304301,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5626,10 +5626,10 @@
       "productUrl": "https://eliterfllc.com/product/1-0-ghz-6-0-ghz-rf-poweramplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/02/DA1.06.0G6060AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e83dd7f4c42c76d58030004cf0a07479c3ff09d31c07ef84217a149bf465640c.pdf",
+        "sha256": "e83dd7f4c42c76d58030004cf0a07479c3ff09d31c07ef84217a149bf465640c",
+        "bytes": 239911,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5653,10 +5653,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/01/DA100500M6060AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/b69fddef6ff2c7a08e139d29ae8dfd24b472a651d46a8caaee3202f36f726b56.pdf",
+        "sha256": "b69fddef6ff2c7a08e139d29ae8dfd24b472a651d46a8caaee3202f36f726b56",
+        "bytes": 238561,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5680,10 +5680,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/07/DA4.56.0G5757AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/9f0eb11fb7e024995beca44de7f10199f6b01866105845045bf39cf89ec0ed5f.pdf",
+        "sha256": "9f0eb11fb7e024995beca44de7f10199f6b01866105845045bf39cf89ec0ed5f",
+        "bytes": 322514,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5733,10 +5733,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-microwave-power-amplifiers-for-emc-testing/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/08/DA4K400M5350AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/b28bea42c9060eacd42391644da51c27f1a2987c984fb2bd757d278ef76e7932.pdf",
+        "sha256": "b28bea42c9060eacd42391644da51c27f1a2987c984fb2bd757d278ef76e7932",
+        "bytes": 289207,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5760,10 +5760,10 @@
       "productUrl": "https://eliterfllc.com/product/6-0-ghz-18-0-ghz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/11/DA6.0018G4747AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/0c4052b2e056a6b831007188c10383cadc740b66c6d9090f2ec832ad5e165872.pdf",
+        "sha256": "0c4052b2e056a6b831007188c10383cadc740b66c6d9090f2ec832ad5e165872",
+        "bytes": 582235,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5787,10 +5787,10 @@
       "productUrl": "https://eliterfllc.com/product/6-0-ghz-18-0-ghz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/07/DA6.0018G5050AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/2da30395383cfa30023a0636be914cdee5da77fb997e7fd0d9dbd5e6e92270e7.pdf",
+        "sha256": "2da30395383cfa30023a0636be914cdee5da77fb997e7fd0d9dbd5e6e92270e7",
+        "bytes": 306280,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5840,10 +5840,10 @@
       "productUrl": "https://eliterfllc.com/product/6-0-ghz-18-0-ghz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/07/DA6.0018G5353AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/d56205f5ac25d1929733cd543bea66d27b5339465b4432cab805cb176ed1a1a9.pdf",
+        "sha256": "d56205f5ac25d1929733cd543bea66d27b5339465b4432cab805cb176ed1a1a9",
+        "bytes": 311694,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5867,10 +5867,10 @@
       "productUrl": "https://eliterfllc.com/product/6-0-ghz-18-0-ghz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/09/DA6.0018G5555AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/6829c2de5866ef25f767c1304655f48528afff4018b1a35e8409dcc4fa2ac6ef.pdf",
+        "sha256": "6829c2de5866ef25f767c1304655f48528afff4018b1a35e8409dcc4fa2ac6ef",
+        "bytes": 304679,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5894,10 +5894,10 @@
       "productUrl": "https://eliterfllc.com/product/6-0-ghz-18-0-ghz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/07/DA6.0018G5757AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/feea239521af3ad88d1068bae2cc80b413b524bb305b03c4b09b50acde6c51f5.pdf",
+        "sha256": "feea239521af3ad88d1068bae2cc80b413b524bb305b03c4b09b50acde6c51f5",
+        "bytes": 295653,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5921,10 +5921,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-microwave-power-amplifiers-for-emc-testing/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/07/DA9K1000M4747AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/9cd6ff736a72d90a5163636ad26f0921375e82239c5cdb89650e9ee3ebf3b4b8.pdf",
+        "sha256": "9cd6ff736a72d90a5163636ad26f0921375e82239c5cdb89650e9ee3ebf3b4b8",
+        "bytes": 274028,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5948,10 +5948,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/01/DA9K1000M5252AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/438e2fe4a740ec5fd2e6f2765ca38a1c904d1e55a6001c86525f78c8ea474b53.pdf",
+        "sha256": "438e2fe4a740ec5fd2e6f2765ca38a1c904d1e55a6001c86525f78c8ea474b53",
+        "bytes": 304993,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -5975,10 +5975,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/01/DA9K100M5555AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e4647116173e20d22e5a5fa8db41b7e31d2bc25efaff535226e2a3c946131c16.pdf",
+        "sha256": "e4647116173e20d22e5a5fa8db41b7e31d2bc25efaff535226e2a3c946131c16",
+        "bytes": 258308,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6054,10 +6054,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-microwave-power-amplifiers-for-emc-testing/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/07/DA9K100M6060AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/2c323e86ebb919747fedd7974d88845d57b99aa8307dd80d81ef673e0d510954.pdf",
+        "sha256": "2c323e86ebb919747fedd7974d88845d57b99aa8307dd80d81ef673e0d510954",
+        "bytes": 399406,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6081,10 +6081,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/01/DA9K100M6363AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/a65f77574367d5394b5c4d66ad0412a75a0a79097e0ee5497b47ef20c280b015.pdf",
+        "sha256": "a65f77574367d5394b5c4d66ad0412a75a0a79097e0ee5497b47ef20c280b015",
+        "bytes": 232429,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6108,10 +6108,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/01/DA9K100M6565AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/a84af31077c0cd730c290304ed2c0581f24b1c5924629d805c7fe8f6b95973fd.pdf",
+        "sha256": "a84af31077c0cd730c290304ed2c0581f24b1c5924629d805c7fe8f6b95973fd",
+        "bytes": 249834,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6161,10 +6161,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/07/DA9K400M5353AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/d048d3d837baa481977a41ec22680277ea02f0a4ebd484a3a986fd55b5ab6866.pdf",
+        "sha256": "d048d3d837baa481977a41ec22680277ea02f0a4ebd484a3a986fd55b5ab6866",
+        "bytes": 287786,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6188,10 +6188,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/07/DB.021.0G5757AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/a0bbb4076334018102fb4d0c5a3e5a2d421e3ed95d30dd1dd55f682d7bbcefa6.pdf",
+        "sha256": "a0bbb4076334018102fb4d0c5a3e5a2d421e3ed95d30dd1dd55f682d7bbcefa6",
+        "bytes": 312914,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6261,10 +6261,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2023/01/db-321-0g5050ac.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/80f5d66f2f7ef2b191070fbe749c2678f2a7005dacd70765c69eb2bd720e45a7.pdf",
+        "sha256": "80f5d66f2f7ef2b191070fbe749c2678f2a7005dacd70765c69eb2bd720e45a7",
+        "bytes": 188895,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6288,10 +6288,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/01/DB.401.0G5353AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/da03f990a24215f06de3c4080eabf086ef41eb3158321773b02706a84a34d88a.pdf",
+        "sha256": "da03f990a24215f06de3c4080eabf086ef41eb3158321773b02706a84a34d88a",
+        "bytes": 238009,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6315,10 +6315,10 @@
       "productUrl": "https://eliterfllc.com/product/500-mhz-2500-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/02/DB.502.0G4747AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/950b0615b7161db15fab7a15573b617665fe30b5a03d42ff43cb7cc0961a9acc.pdf",
+        "sha256": "950b0615b7161db15fab7a15573b617665fe30b5a03d42ff43cb7cc0961a9acc",
+        "bytes": 1113620,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6342,10 +6342,10 @@
       "productUrl": "https://eliterfllc.com/product/500-mhz-2500-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/02/DB.502.0G5050AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/52932347f1e845797971e6f9df5c5dc9d7133689db79c1babe243f64b7c10c79.pdf",
+        "sha256": "52932347f1e845797971e6f9df5c5dc9d7133689db79c1babe243f64b7c10c79",
+        "bytes": 248900,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6369,10 +6369,10 @@
       "productUrl": "https://eliterfllc.com/product/500-mhz-2500-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/09/DB.502.5G5252AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/8f51d54157e7850ebc1dbb0b84e4752b5d48c23f36f891ab586b94d26829f08a.pdf",
+        "sha256": "8f51d54157e7850ebc1dbb0b84e4752b5d48c23f36f891ab586b94d26829f08a",
+        "bytes": 288571,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6396,10 +6396,10 @@
       "productUrl": "https://eliterfllc.com/product/500-mhz-2500-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/02/DB.502.0G5353AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/1df33a04a52b082b519cbc7bc94b43d9e0f792516b97548313da14736014e63a.pdf",
+        "sha256": "1df33a04a52b082b519cbc7bc94b43d9e0f792516b97548313da14736014e63a",
+        "bytes": 233645,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6423,10 +6423,10 @@
       "productUrl": "https://eliterfllc.com/product/500-mhz-2500-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/02/DB.502.0G5656AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/a3e33b3e2da7e6c3121004471eb6651c6f06634e066b7bae9104e22de6a99d3d.pdf",
+        "sha256": "a3e33b3e2da7e6c3121004471eb6651c6f06634e066b7bae9104e22de6a99d3d",
+        "bytes": 300873,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6450,10 +6450,10 @@
       "productUrl": "https://eliterfllc.com/product/500-mhz-2500-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/02/DB.502.0G5757AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/ddd80592eb149a9336a766c439fa810f10e4b531c1439a644466fc90b0b31110.pdf",
+        "sha256": "ddd80592eb149a9336a766c439fa810f10e4b531c1439a644466fc90b0b31110",
+        "bytes": 309193,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6477,10 +6477,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-microwave-power-amplifiers-for-emc-testing/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/03/DB.502.5G4747AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/f3ae78cbfde56fd3c61ba171e7f202b64243725d51fbadd0e7bc758c020c63b8.pdf",
+        "sha256": "f3ae78cbfde56fd3c61ba171e7f202b64243725d51fbadd0e7bc758c020c63b8",
+        "bytes": 1226729,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6504,10 +6504,10 @@
       "productUrl": "https://eliterfllc.com/product/500-mhz-2500-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/db-502-5g4840ac.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/03e4081bb0c2244ae5373ebd0bcdad58226e01419cf46f0ed14627f13ba7b215.pdf",
+        "sha256": "03e4081bb0c2244ae5373ebd0bcdad58226e01419cf46f0ed14627f13ba7b215",
+        "bytes": 211394,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6531,10 +6531,10 @@
       "productUrl": "https://eliterfllc.com/product/500-mhz-2500-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/01/DB.702.7G5050AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/92cbf2299cfbe4836982eb563871cde57386144b34138e4d5f61190c4ba8c465.pdf",
+        "sha256": "92cbf2299cfbe4836982eb563871cde57386144b34138e4d5f61190c4ba8c465",
+        "bytes": 262973,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6558,10 +6558,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/07/DB.706.0G5050AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/d0aeb7a4b0eb03bdfcd26f0a595e010fe6c7b51063edcc5b4664b22779d05fc0.pdf",
+        "sha256": "d0aeb7a4b0eb03bdfcd26f0a595e010fe6c7b51063edcc5b4664b22779d05fc0",
+        "bytes": 316488,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6585,10 +6585,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/07/DB.706.0G5353AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/7d8f2d9aff3737e961b43c85df9aa31bf78eb07057de7d0bfb7b0b84e16a6778.pdf",
+        "sha256": "7d8f2d9aff3737e961b43c85df9aa31bf78eb07057de7d0bfb7b0b84e16a6778",
+        "bytes": 459330,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6612,10 +6612,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/02/DB.804.0G5050AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/18bd238d73fab8ba7e9455f8d594010f25298b5a429468256c2ca33e3e50cfa3.pdf",
+        "sha256": "18bd238d73fab8ba7e9455f8d594010f25298b5a429468256c2ca33e3e50cfa3",
+        "bytes": 258622,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6665,10 +6665,10 @@
       "productUrl": "https://eliterfllc.com/product/k-band-rf-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/11/DB018027G4348AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e92f861c9b94d241a106f41d9f93bf0b4d6a04e11df3b1cc3494276ab3580a4a.pdf",
+        "sha256": "e92f861c9b94d241a106f41d9f93bf0b4d6a04e11df3b1cc3494276ab3580a4a",
+        "bytes": 228029,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6692,10 +6692,10 @@
       "productUrl": "https://eliterfllc.com/product/k-band-rf-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/07/DB018027G4747AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/f5032d8d4356cf347bb9177a5f969c77e07e9d6f01020708c33a566a249d6426.pdf",
+        "sha256": "f5032d8d4356cf347bb9177a5f969c77e07e9d6f01020708c33a566a249d6426",
+        "bytes": 460618,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6719,10 +6719,10 @@
       "productUrl": "https://eliterfllc.com/product/k-band-rf-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/01/DB018027G5050AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/4e487b5816f9f524a31e8649a2c4514efbc098e7549066b633ccb659ad9857c4.pdf",
+        "sha256": "4e487b5816f9f524a31e8649a2c4514efbc098e7549066b633ccb659ad9857c4",
+        "bytes": 511243,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6772,10 +6772,10 @@
       "productUrl": "https://eliterfllc.com/product/ka-band-rf-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/11/DB027040G4747AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/047706872e42b271dccd1a12ba70c03b2e76ed6bf7b12d943140ff8ba02e336e.pdf",
+        "sha256": "047706872e42b271dccd1a12ba70c03b2e76ed6bf7b12d943140ff8ba02e336e",
+        "bytes": 319403,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6799,10 +6799,10 @@
       "productUrl": "https://eliterfllc.com/product/ka-band-rf-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/01/DB027040G5050AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/bdde2fc49ce4c75f413670fa27dcae7df28b60e2bae74f2438039c8184781926.pdf",
+        "sha256": "bdde2fc49ce4c75f413670fa27dcae7df28b60e2bae74f2438039c8184781926",
+        "bytes": 297690,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6826,10 +6826,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-microwave-power-amplifiers-for-emc-testing/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2026/01/DB027040G5353AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/f2051975effafc8264a104dfdf9db148caa0507eb35d1e26a18288b44d6dde43.pdf",
+        "sha256": "f2051975effafc8264a104dfdf9db148caa0507eb35d1e26a18288b44d6dde43",
+        "bytes": 330773,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6872,10 +6872,10 @@
       "productUrl": "https://eliterfllc.com/product/ka-band-rf-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/03/DB027040G5555AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/bd6ae73c1461f39e7efa064ecda67659114e134253f46508edc99e2a1be16573.pdf",
+        "sha256": "bd6ae73c1461f39e7efa064ecda67659114e134253f46508edc99e2a1be16573",
+        "bytes": 341554,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6899,10 +6899,10 @@
       "productUrl": "https://eliterfllc.com/product/30-mhz-512-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/DB030512M5048ACEliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/8fdfa66407a4bea0e9019f9212607373ecd23144c05b9e2b430d00d923243db4.pdf",
+        "sha256": "8fdfa66407a4bea0e9019f9212607373ecd23144c05b9e2b430d00d923243db4",
+        "bytes": 330282,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6926,10 +6926,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/05/DB075140M5347AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/408a638768016b1a837677a3dae6162ff85a7fe3cb5a598d2bce2c4ae351eb4f.pdf",
+        "sha256": "408a638768016b1a837677a3dae6162ff85a7fe3cb5a598d2bce2c4ae351eb4f",
+        "bytes": 211675,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -6992,10 +6992,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/05/DB118144M6060AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/a6ed410e0bf1bab13071491a4e186c27e7da89e225252a67f7763b50e673de44.pdf",
+        "sha256": "a6ed410e0bf1bab13071491a4e186c27e7da89e225252a67f7763b50e673de44",
+        "bytes": 232206,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7019,10 +7019,10 @@
       "productUrl": "https://eliterfllc.com/product/2-0-ghz-18-0-ghz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/db2-0018g3050ac.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/0415b1f40c64187a47be0024ae48419c6a9d51d2808c5b5ecf8f49a6021b3400.pdf",
+        "sha256": "0415b1f40c64187a47be0024ae48419c6a9d51d2808c5b5ecf8f49a6021b3400",
+        "bytes": 170810,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7046,10 +7046,10 @@
       "productUrl": "https://eliterfllc.com/product/2-0-ghz-18-0-ghz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/10/DB2.0018G4444AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/90f834ee6e70ba5f75be44095f1165a2cb81ef15b2b6df9c1993637df2851ef0.pdf",
+        "sha256": "90f834ee6e70ba5f75be44095f1165a2cb81ef15b2b6df9c1993637df2851ef0",
+        "bytes": 293231,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7099,10 +7099,10 @@
       "productUrl": "https://eliterfllc.com/product/2-0-ghz-18-0-ghz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/07/DB2.0018G5050AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/eea37cbdd0cb21384e0e7c54cb822994211eae089cc1e289aaae6fb08fc96fdf.pdf",
+        "sha256": "eea37cbdd0cb21384e0e7c54cb822994211eae089cc1e289aaae6fb08fc96fdf",
+        "bytes": 487996,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7153,10 +7153,10 @@
       "productUrl": "https://eliterfllc.com/product/2-0-ghz-6-0-ghz-rf-poweramplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/DB2060G4748ACEliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/4f43becd4a432eea46617f22081b72a7db6616b3ecb9ecf6beb640b7fd9be682.pdf",
+        "sha256": "4f43becd4a432eea46617f22081b72a7db6616b3ecb9ecf6beb640b7fd9be682",
+        "bytes": 338560,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7180,10 +7180,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-microwave-power-amplifiers-for-emc-testing/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2026/03/DB2.06.0G5050AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/a80c939b3064a711dcdf75c321f9d9a57a678106c215462fa8c1759bdb58d578.pdf",
+        "sha256": "a80c939b3064a711dcdf75c321f9d9a57a678106c215462fa8c1759bdb58d578",
+        "bytes": 348586,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7207,10 +7207,10 @@
       "productUrl": "https://eliterfllc.com/product/2-0-ghz-6-0-ghz-rf-poweramplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/07/DB2.06.0G5353AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/50785fe716035518ad1e6c2d3668ef537c55ffbd0cf7712dfa0087a41a164cfe.pdf",
+        "sha256": "50785fe716035518ad1e6c2d3668ef537c55ffbd0cf7712dfa0087a41a164cfe",
+        "bytes": 280946,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7234,10 +7234,10 @@
       "productUrl": "https://eliterfllc.com/product/2-0-ghz-6-0-ghz-rf-poweramplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/07/DB2.06.0G5757AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/c2a46109eb4dc8a2744b9c1c3b7ce395df85022251c6879223a7faaa72d1882e.pdf",
+        "sha256": "c2a46109eb4dc8a2744b9c1c3b7ce395df85022251c6879223a7faaa72d1882e",
+        "bytes": 3136663,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7261,10 +7261,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/11/DB2.08.0G5050AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/5b40d3f218313da6b7dc84c4784bd9ca34f98b6107c832d2e65ee1c263b75863.pdf",
+        "sha256": "5b40d3f218313da6b7dc84c4784bd9ca34f98b6107c832d2e65ee1c263b75863",
+        "bytes": 294208,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7288,10 +7288,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-microwave-power-amplifiers-for-emc-testing/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/08/DB2.08.0G5454AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/9ddbcdfa1dd12a867d253c70d800147cdf27204f20bc1ebdacbafeefccecb89b.pdf",
+        "sha256": "9ddbcdfa1dd12a867d253c70d800147cdf27204f20bc1ebdacbafeefccecb89b",
+        "bytes": 307374,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7315,10 +7315,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-microwave-power-amplifiers-for-emc-testing/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/02/DB2.08.0G5656AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/48c2f8f404f883184cb341de71410cc88f9299bc83ee9665d66d6d527d6fe9f5.pdf",
+        "sha256": "48c2f8f404f883184cb341de71410cc88f9299bc83ee9665d66d6d527d6fe9f5",
+        "bytes": 282238,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7361,10 +7361,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2022/06/DB200400M5656ACEliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/2e463b84d5f8b94f26fa850e74fe441c2c1557cf88ecf7de1524aa2b59b05e92.pdf",
+        "sha256": "2e463b84d5f8b94f26fa850e74fe441c2c1557cf88ecf7de1524aa2b59b05e92",
+        "bytes": 328049,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7440,10 +7440,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/08/DB4.0010G4343AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e3286cf902c9d077e1d9ab627cafc8eb6ce05610e1aca93e535b50ba0cc3dc92.pdf",
+        "sha256": "e3286cf902c9d077e1d9ab627cafc8eb6ce05610e1aca93e535b50ba0cc3dc92",
+        "bytes": 248964,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7507,10 +7507,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2022/06/DB7073G5148ACEliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/8b65fbc18d306ee7b00dcc5fe32d3ff7417a0e653328079d82065d51001d5500.pdf",
+        "sha256": "8b65fbc18d306ee7b00dcc5fe32d3ff7417a0e653328079d82065d51001d5500",
+        "bytes": 317215,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7534,10 +7534,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/01/DP8.0018G6363AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/6bd5962f3aeffaacc0f95b8989a4c30bd2d2e3f27b552c52bedb3a052ed47320.pdf",
+        "sha256": "6bd5962f3aeffaacc0f95b8989a4c30bd2d2e3f27b552c52bedb3a052ed47320",
+        "bytes": 310237,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7561,10 +7561,10 @@
       "productUrl": "https://eliterfllc.com/product/high-power-rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/03/HP2.73.1G7270AC-A.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/a2e03b2f5badc1c265c9556a5eab3b6484fae61a1e0f0b4db23564b75a96f7fd.pdf",
+        "sha256": "a2e03b2f5badc1c265c9556a5eab3b6484fae61a1e0f0b4db23564b75a96f7fd",
+        "bytes": 1882684,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7588,10 +7588,10 @@
       "productUrl": "https://eliterfllc.com/product/high-power-rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/04/HP2.73.1G7370AC-A2.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/1969c2b03fcdc876e1183b39f0db93e9509bf451cf41ef77c5e8890135dae9cb.pdf",
+        "sha256": "1969c2b03fcdc876e1183b39f0db93e9509bf451cf41ef77c5e8890135dae9cb",
+        "bytes": 3750321,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7634,10 +7634,10 @@
       "productUrl": "https://eliterfllc.com/product/high-power-rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/04/HP5.55.7G7070AC-A.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/24bd5d7a8430cd1e9b6eb6d1ca981329d225dc40f2c9deb8e222582892879b37.pdf",
+        "sha256": "24bd5d7a8430cd1e9b6eb6d1ca981329d225dc40f2c9deb8e222582892879b37",
+        "bytes": 1995624,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7661,10 +7661,10 @@
       "productUrl": "https://eliterfllc.com/product/high-power-rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/04/HP5.55.7G7070AC-W.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/9bc0f28aa42518d12a09f159f81b04b48b1a6e87ed0564d51ca6fa52d58848b4.pdf",
+        "sha256": "9bc0f28aa42518d12a09f159f81b04b48b1a6e87ed0564d51ca6fa52d58848b4",
+        "bytes": 3160763,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7707,10 +7707,10 @@
       "productUrl": "https://eliterfllc.com/product/high-power-rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/03/HP5.65.7G7070AC-W.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/f617d66d5b26b7647b0c1783dde7099fa3fbecc2486f9d8e3518c375b0fe15cc.pdf",
+        "sha256": "f617d66d5b26b7647b0c1783dde7099fa3fbecc2486f9d8e3518c375b0fe15cc",
+        "bytes": 354256,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7734,10 +7734,10 @@
       "productUrl": "https://eliterfllc.com/product/high-power-rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/04/HPG5.75.9G5860AC-W.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/5e01eab7341e48979c43e0f524547548d6182aa2497c211ad6ee7b3deb9f6adc.pdf",
+        "sha256": "5e01eab7341e48979c43e0f524547548d6182aa2497c211ad6ee7b3deb9f6adc",
+        "bytes": 5233200,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7761,10 +7761,10 @@
       "productUrl": "https://eliterfllc.com/product/high-power-rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/05/HS.501.6M6768AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/8839f3d3fe16a6bfb7858884ee913948c69117ef5799ea8e28c3f5fce34c7235.pdf",
+        "sha256": "8839f3d3fe16a6bfb7858884ee913948c69117ef5799ea8e28c3f5fce34c7235",
+        "bytes": 607726,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7788,10 +7788,10 @@
       "productUrl": "https://eliterfllc.com/product/high-power-rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/05/HS.501.6M7068AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/9637942b49bb753e3393a5a8469d3a21daa9bfbebf14ecdb2fb44eff8b273a79.pdf",
+        "sha256": "9637942b49bb753e3393a5a8469d3a21daa9bfbebf14ecdb2fb44eff8b273a79",
+        "bytes": 555100,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7815,10 +7815,10 @@
       "productUrl": "https://eliterfllc.com/product/high-power-rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/05/HS1.6030M6368AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/7add9798c2e4d84d1ff4ae84aac4da32a36c38437b7ea754a8fb46ca80523a89.pdf",
+        "sha256": "7add9798c2e4d84d1ff4ae84aac4da32a36c38437b7ea754a8fb46ca80523a89",
+        "bytes": 644684,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7842,10 +7842,10 @@
       "productUrl": "https://eliterfllc.com/product/high-power-rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/05/HS1.6030M6768AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e40c083b8f240dde016958cd17fd21e8867dead59ef83a7ff9e3200a65994c17.pdf",
+        "sha256": "e40c083b8f240dde016958cd17fd21e8867dead59ef83a7ff9e3200a65994c17",
+        "bytes": 584833,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7869,10 +7869,10 @@
       "productUrl": "https://eliterfllc.com/product/high-power-rf-amplifier-systems/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/05/HS1.6030M7068AC.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/a91fd6526e05528ffe8af886ff5d9c1f95a383dec4bd82663d1649abeef09b84.pdf",
+        "sha256": "a91fd6526e05528ffe8af886ff5d9c1f95a383dec4bd82663d1649abeef09b84",
+        "bytes": 888691,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7896,10 +7896,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/08/MA.081.0G535328.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/29c1e3e11574d18495c79ef6f645e549aac5cb97eaa4a9c1aab6133accb1eed2.pdf",
+        "sha256": "29c1e3e11574d18495c79ef6f645e549aac5cb97eaa4a9c1aab6133accb1eed2",
+        "bytes": 635569,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7923,10 +7923,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/04/MA020500M505050.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/abb9e612a975d6751692a7fb0cc141d8a25493e6499dae2813f181221d0c403d.pdf",
+        "sha256": "abb9e612a975d6751692a7fb0cc141d8a25493e6499dae2813f181221d0c403d",
+        "bytes": 7582176,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7950,10 +7950,10 @@
       "productUrl": "https://eliterfllc.com/product/30-mhz-512-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MA030512M474850EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/3ae94995e7cfe0d3cb576fc03f13537e6666e60cae3497e945ad746870e05671.pdf",
+        "sha256": "3ae94995e7cfe0d3cb576fc03f13537e6666e60cae3497e945ad746870e05671",
+        "bytes": 297711,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -7977,10 +7977,10 @@
       "productUrl": "https://eliterfllc.com/product/1-0-ghz-6-0-ghz-rf-poweramplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/01/MA1.06.0G474828.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/5ae7f257a212efa6ed72d4b6913d7fc53f9752da2dc2307e86f11f7f98496c09.pdf",
+        "sha256": "5ae7f257a212efa6ed72d4b6913d7fc53f9752da2dc2307e86f11f7f98496c09",
+        "bytes": 432275,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8004,10 +8004,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/01/MA9K100M555548.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/671f3243370078e8fa6a7fa0340929599baf7ac39009efde6b9bed81372343b4.pdf",
+        "sha256": "671f3243370078e8fa6a7fa0340929599baf7ac39009efde6b9bed81372343b4",
+        "bytes": 624076,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8031,10 +8031,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/04/MA9K400M535348.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/5cf4632c07e8911088f41c8da6ffa0c3fb96b895c754b328711e65cf6edd6deb.pdf",
+        "sha256": "5cf4632c07e8911088f41c8da6ffa0c3fb96b895c754b328711e65cf6edd6deb",
+        "bytes": 753793,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8058,10 +8058,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MB0210G404228.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/1ae9299088c4fc0f91fe3472e8e96d35e43ed09c66570ddb328a7dc4f14d0f66.pdf",
+        "sha256": "1ae9299088c4fc0f91fe3472e8e96d35e43ed09c66570ddb328a7dc4f14d0f66",
+        "bytes": 211976,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8085,10 +8085,10 @@
       "productUrl": "https://eliterfllc.com/product/20-mhz-6000-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/mb-026-0g333228.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/ff0de8e85a3b55c20c6d0c6610bf97b4bc15567b7507e4d5dc0ab2214d3fc3ad.pdf",
+        "sha256": "ff0de8e85a3b55c20c6d0c6610bf97b4bc15567b7507e4d5dc0ab2214d3fc3ad",
+        "bytes": 321072,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8112,10 +8112,10 @@
       "productUrl": "https://eliterfllc.com/product/20-mhz-6000-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MB0260G363228EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/9d0c4628e394f4df405bd19c9bc4e1c451a2be2433eef95d3961b5113e5d8539.pdf",
+        "sha256": "9d0c4628e394f4df405bd19c9bc4e1c451a2be2433eef95d3961b5113e5d8539",
+        "bytes": 227465,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8139,10 +8139,10 @@
       "productUrl": "https://eliterfllc.com/product/20-mhz-6000-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MB.026.0G404050.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/3ec8f45e90d6ba827aeabfbda6cd760764583a3df344e64d3024a7992dd84699.pdf",
+        "sha256": "3ec8f45e90d6ba827aeabfbda6cd760764583a3df344e64d3024a7992dd84699",
+        "bytes": 480599,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8166,10 +8166,10 @@
       "productUrl": "https://eliterfllc.com/product/20-mhz-6000-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/mb-026-0g434850-2.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/f250fd52ad165dc4254d4820174fc8e55775b43d1ef6aab099fd0f6e416810a4.pdf",
+        "sha256": "f250fd52ad165dc4254d4820174fc8e55775b43d1ef6aab099fd0f6e416810a4",
+        "bytes": 504821,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8193,10 +8193,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MB0327G403728EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/92c03da1552142bcf60ac077a495cd31fdbd2dd039015fac817eb48f2d7a9c8a.pdf",
+        "sha256": "92c03da1552142bcf60ac077a495cd31fdbd2dd039015fac817eb48f2d7a9c8a",
+        "bytes": 303962,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8220,10 +8220,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MB0510G374828EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/5608512048fd465262374d8f5a94273e19540702b61d9870bfa8db2a3fee45e8.pdf",
+        "sha256": "5608512048fd465262374d8f5a94273e19540702b61d9870bfa8db2a3fee45e8",
+        "bytes": 285181,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8247,10 +8247,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MB1060G404050EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/47947b2778b044e4997f08ea7ca5160cb81a391d9f99f908be67c214a758a132.pdf",
+        "sha256": "47947b2778b044e4997f08ea7ca5160cb81a391d9f99f908be67c214a758a132",
+        "bytes": 269325,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8274,10 +8274,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MB4060G363228EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/5de0af8743470b481b8c3b2ad02c4102fe22452463cf149f7b05c643c89b9b0f.pdf",
+        "sha256": "5de0af8743470b481b8c3b2ad02c4102fe22452463cf149f7b05c643c89b9b0f",
+        "bytes": 297946,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8320,10 +8320,10 @@
       "productUrl": "https://eliterfllc.com/product/500-mhz-2500-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MB.502.5G504828-rev-2.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/36f0ba1a8f6daae57208b8268d50616cfcb209085504fafddde293e074a5fc76.pdf",
+        "sha256": "36f0ba1a8f6daae57208b8268d50616cfcb209085504fafddde293e074a5fc76",
+        "bytes": 282778,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8347,10 +8347,10 @@
       "productUrl": "https://eliterfllc.com/product/500-mhz-2500-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MB5025G504850EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/fa98f5d5e5fd0ef211018f5d61749ac5eb4880403311443e4e402b7078464874.pdf",
+        "sha256": "fa98f5d5e5fd0ef211018f5d61749ac5eb4880403311443e4e402b7078464874",
+        "bytes": 1524561,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8374,10 +8374,10 @@
       "productUrl": "https://eliterfllc.com/product/500-mhz-2500-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/mb5025g534850-2.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/7722a910e8b68c4689f1ca6123d06c4579020dc573e16ca168f138686108226e.pdf",
+        "sha256": "7722a910e8b68c4689f1ca6123d06c4579020dc573e16ca168f138686108226e",
+        "bytes": 587226,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8401,10 +8401,10 @@
       "productUrl": "https://eliterfllc.com/product/500-mhz-2500-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/01/MB.502.7G434028.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/f9a6da7626835fa1e06e465d4d54d0e655442b6006a81ade7e671972498798d2.pdf",
+        "sha256": "f9a6da7626835fa1e06e465d4d54d0e655442b6006a81ade7e671972498798d2",
+        "bytes": 248915,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8428,10 +8428,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MB5060G434850EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/c8304e3796132c90f6dd9e3202c85430c13a24c659b2296351ec2a5f72b7df25.pdf",
+        "sha256": "c8304e3796132c90f6dd9e3202c85430c13a24c659b2296351ec2a5f72b7df25",
+        "bytes": 238708,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8455,10 +8455,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MB5080G434850EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/3688552d3189acbfa7549c65f88a909c3fe94e591da49e55359f0ea93f86c78e.pdf",
+        "sha256": "3688552d3189acbfa7549c65f88a909c3fe94e591da49e55359f0ea93f86c78e",
+        "bytes": 327477,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8482,10 +8482,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/04/MB.706.0G444828.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/efe22a52c3009783a9186ae40da32d359e2c65f22db265779d2adb31454765d3.pdf",
+        "sha256": "efe22a52c3009783a9186ae40da32d359e2c65f22db265779d2adb31454765d3",
+        "bytes": 5480736,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8528,10 +8528,10 @@
       "productUrl": "https://eliterfllc.com/product/k-band-rf-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/05/MB018026G434420.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/90afd0cc171ba9ddd4dc0e8eda30c58fc6a63b5061a5e152756d1737b96c59d9.pdf",
+        "sha256": "90afd0cc171ba9ddd4dc0e8eda30c58fc6a63b5061a5e152756d1737b96c59d9",
+        "bytes": 4174063,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8574,10 +8574,10 @@
       "productUrl": "https://eliterfllc.com/product/k-band-rf-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/01/MB025028G535320.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/3c4fb3b5473c70d80305abff1f29b9366d786800222ecd832fa64afaf2d6c975.pdf",
+        "sha256": "3c4fb3b5473c70d80305abff1f29b9366d786800222ecd832fa64afaf2d6c975",
+        "bytes": 1219012,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8601,10 +8601,10 @@
       "productUrl": "https://eliterfllc.com/product/ka-band-rf-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/05/MB026040G434420.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/9e8f6dcfd63d5f7283b632e4ffe1111106dfb0fb1e0755fbc9219e7b6974e97b.pdf",
+        "sha256": "9e8f6dcfd63d5f7283b632e4ffe1111106dfb0fb1e0755fbc9219e7b6974e97b",
+        "bytes": 3965859,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8628,10 +8628,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MB030100M475024.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/501adfa54a04f48adc24a7d4ec99d552ef98e3d885a7cdde30311cb67d6f54aa.pdf",
+        "sha256": "501adfa54a04f48adc24a7d4ec99d552ef98e3d885a7cdde30311cb67d6f54aa",
+        "bytes": 175035,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8655,10 +8655,10 @@
       "productUrl": "https://eliterfllc.com/product/30-mhz-512-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MB030512M494024EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/c81fd87cd7f6dc7e890ff1fd6a864ef3b8c5cf3653e665e082ca47d323404bed.pdf",
+        "sha256": "c81fd87cd7f6dc7e890ff1fd6a864ef3b8c5cf3653e665e082ca47d323404bed",
+        "bytes": 277600,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8682,10 +8682,10 @@
       "productUrl": "https://eliterfllc.com/product/30-mhz-512-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MB030512M504850EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/0678e6ed4b31104339a240f2b1c254d4a66009ed6ffb5a66e19e2c5890104d0b.pdf",
+        "sha256": "0678e6ed4b31104339a240f2b1c254d4a66009ed6ffb5a66e19e2c5890104d0b",
+        "bytes": 276851,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8709,10 +8709,10 @@
       "productUrl": "https://eliterfllc.com/product/30-mhz-512-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MB030512M534828-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/344d0ac6da94fada22a707ac17db4ef5325970dffd38961c02967a73ed5b99f2.pdf",
+        "sha256": "344d0ac6da94fada22a707ac17db4ef5325970dffd38961c02967a73ed5b99f2",
+        "bytes": 277225,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8736,10 +8736,10 @@
       "productUrl": "https://eliterfllc.com/product/30-mhz-512-mhz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/02/MB030512M565050.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/037541faa9def0345e95988ec8b7a57107d156ab9a019d76f1b2a0af780edb3f.pdf",
+        "sha256": "037541faa9def0345e95988ec8b7a57107d156ab9a019d76f1b2a0af780edb3f",
+        "bytes": 2558667,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8763,10 +8763,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MB075140M521848.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e0b3d7cb8d33bad56b48115811ad7b545cbf48d023450f79e59bea443d83be79.pdf",
+        "sha256": "e0b3d7cb8d33bad56b48115811ad7b545cbf48d023450f79e59bea443d83be79",
+        "bytes": 358481,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8790,10 +8790,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MB10030M494024EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/b3c496741420dbc581d656e806391fc717bf3ce950fc2d667fc9ec00f9d54999.pdf",
+        "sha256": "b3c496741420dbc581d656e806391fc717bf3ce950fc2d667fc9ec00f9d54999",
+        "bytes": 275641,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8817,10 +8817,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/09/MB.1.01.6G505028-.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/5e94b49c06fcc37f8c02faba855e500af17f8c0be4595f99bb0289431bda5761.pdf",
+        "sha256": "5e94b49c06fcc37f8c02faba855e500af17f8c0be4595f99bb0289431bda5761",
+        "bytes": 249933,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8844,10 +8844,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/10/MB1.02.0G534850.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/d9050efa26177caaa4128777f5307ff2be93cd9ea4d3e874c0b352b787d7e4e7.pdf",
+        "sha256": "d9050efa26177caaa4128777f5307ff2be93cd9ea4d3e874c0b352b787d7e4e7",
+        "bytes": 1882175,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8871,10 +8871,10 @@
       "productUrl": "https://eliterfllc.com/product/1-0-ghz-6-0-ghz-rf-poweramplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/03/MB1.06.0G464828.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/cc95d798a1cf45f32ef5ef370c9fb5a23ce28953bc28f910bfe445150561ce59.pdf",
+        "sha256": "cc95d798a1cf45f32ef5ef370c9fb5a23ce28953bc28f910bfe445150561ce59",
+        "bytes": 5872564,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8917,10 +8917,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/mb1-08-0g404828.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/ce14383fc44b3b3fcd294e2050c9d4db2746b06fd9782357e31f1478e0235a67.pdf",
+        "sha256": "ce14383fc44b3b3fcd294e2050c9d4db2746b06fd9782357e31f1478e0235a67",
+        "bytes": 239052,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8944,10 +8944,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/mb1-11-7g504850.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/46422285ea981b82628521765d658dfaf3c28efd1e0cd6a839118b853ef1a1ee.pdf",
+        "sha256": "46422285ea981b82628521765d658dfaf3c28efd1e0cd6a839118b853ef1a1ee",
+        "bytes": 566601,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8971,10 +8971,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/mb1-21-4g474850-2-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/96ffe44b78e9e1541e0696a2eb2eaa78a7e690a24656e28eb5f0bbae140e9460.pdf",
+        "sha256": "96ffe44b78e9e1541e0696a2eb2eaa78a7e690a24656e28eb5f0bbae140e9460",
+        "bytes": 162875,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -8998,10 +8998,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/mb1-21-4g564850.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/cf000734026c3da99c7bc5fcacf6bc38a5d2247c3d2b418239daed6b53c1fb0a.pdf",
+        "sha256": "cf000734026c3da99c7bc5fcacf6bc38a5d2247c3d2b418239daed6b53c1fb0a",
+        "bytes": 121471,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9025,10 +9025,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/mb1-21-4g474850-2.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/b31c411e22ec39ed3789f1203aac9ba58dcd1632f0ef69c35380c0df58193661.pdf",
+        "sha256": "b31c411e22ec39ed3789f1203aac9ba58dcd1632f0ef69c35380c0df58193661",
+        "bytes": 162875,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9052,10 +9052,10 @@
       "productUrl": "https://eliterfllc.com/product/2-0-ghz-18-0-ghz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MB2.0018G333024.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/6c2a1251b2299709c4f7cadb6f2125fba58abdaa103f5da5f04143ae91eae340.pdf",
+        "sha256": "6c2a1251b2299709c4f7cadb6f2125fba58abdaa103f5da5f04143ae91eae340",
+        "bytes": 297967,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9079,10 +9079,10 @@
       "productUrl": "https://eliterfllc.com/product/2-0-ghz-18-0-ghz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MB2.0018G364824.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/2e2a2930b509285c313d839ac5f0f94699a9b0abcb1130953a1c738bb3262814.pdf",
+        "sha256": "2e2a2930b509285c313d839ac5f0f94699a9b0abcb1130953a1c738bb3262814",
+        "bytes": 300503,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9106,10 +9106,10 @@
       "productUrl": "https://eliterfllc.com/product/2-0-ghz-18-0-ghz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/mb20018g374822.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e46891ce2929335cf1de85b76f48860b0ba5cd66e4dc0af864d5625a7d6915e2.pdf",
+        "sha256": "e46891ce2929335cf1de85b76f48860b0ba5cd66e4dc0af864d5625a7d6915e2",
+        "bytes": 1327630,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9133,10 +9133,10 @@
       "productUrl": "https://eliterfllc.com/product/2-0-ghz-18-0-ghz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/mb2-0018g434822-2.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/e23cd7fad9a9e35dd8ab3c842be7c3846d04d2967db74c86fd66ba0645048a74.pdf",
+        "sha256": "e23cd7fad9a9e35dd8ab3c842be7c3846d04d2967db74c86fd66ba0645048a74",
+        "bytes": 260028,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9160,10 +9160,10 @@
       "productUrl": "https://eliterfllc.com/product/2-0-ghz-18-0-ghz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/05/MB2.0018G444428.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/233d8439464364e264950a01677e4648e9f3a210ff52fcaabcdb0639f08d98b4.pdf",
+        "sha256": "233d8439464364e264950a01677e4648e9f3a210ff52fcaabcdb0639f08d98b4",
+        "bytes": 699125,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9206,10 +9206,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/mb2-0030m463028-2.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/68faa0ffd8af558c0cf3cee9cf757f4a2046932cd09ca1a8210a5158dfb47427.pdf",
+        "sha256": "68faa0ffd8af558c0cf3cee9cf757f4a2046932cd09ca1a8210a5158dfb47427",
+        "bytes": 244724,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9233,10 +9233,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MB2.0100M505028.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/bb366dd115b5dd3231f32107bab1db1880b8a3cc697de2280fc524a5c39d5477.pdf",
+        "sha256": "bb366dd115b5dd3231f32107bab1db1880b8a3cc697de2280fc524a5c39d5477",
+        "bytes": 222625,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9260,10 +9260,10 @@
       "productUrl": "https://eliterfllc.com/product/2-0-ghz-6-0-ghz-rf-poweramplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/10/MB2.06.0G404028.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/5c423dba1f508260322f37de6e0fb702c3c874bf9177ecc59fbe2de7b7923c23.pdf",
+        "sha256": "5c423dba1f508260322f37de6e0fb702c3c874bf9177ecc59fbe2de7b7923c23",
+        "bytes": 730960,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9287,10 +9287,10 @@
       "productUrl": "https://eliterfllc.com/product/2-0-ghz-6-0-ghz-rf-poweramplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MB2060G444828.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/916d6b40eba3723d0640e68a56150e302bb4455bbece415753fa81562ff5a558.pdf",
+        "sha256": "916d6b40eba3723d0640e68a56150e302bb4455bbece415753fa81562ff5a558",
+        "bytes": 5556771,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9314,10 +9314,10 @@
       "productUrl": "https://eliterfllc.com/product/2-0-ghz-6-0-ghz-rf-poweramplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/05/MB2.06.0G474728.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/6b0ea53e0ecf613947bde948cf8784cba23ef310f5565d504b451004f9250a7e.pdf",
+        "sha256": "6b0ea53e0ecf613947bde948cf8784cba23ef310f5565d504b451004f9250a7e",
+        "bytes": 457864,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9341,10 +9341,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/05/MB2.08.0G474728.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/5753c9a1055d0a5bf3cc9d94dc6706f99f6406f3fffbc000a8589975ce10788a.pdf",
+        "sha256": "5753c9a1055d0a5bf3cc9d94dc6706f99f6406f3fffbc000a8589975ce10788a",
+        "bytes": 282519,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9368,10 +9368,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MB3136G504830.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/7c552f136c586f77258163dcd80950849363ac744964c016e5eaffdeed7bb668.pdf",
+        "sha256": "7c552f136c586f77258163dcd80950849363ac744964c016e5eaffdeed7bb668",
+        "bytes": 222267,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9395,10 +9395,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MB320360M444050EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/23a9f860132b803b5b4205607393102fa7d9c0021f7ba3a2759212fd44fd87c0.pdf",
+        "sha256": "23a9f860132b803b5b4205607393102fa7d9c0021f7ba3a2759212fd44fd87c0",
+        "bytes": 259826,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9441,10 +9441,10 @@
       "productUrl": "https://eliterfllc.com/product/ism-band-rf-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/12/MB5.06.0G494850.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/15ffeb5d9f5d5212045cf7c3e4a41ab6ca41d8aaa0a0258c29404371e7e86e16.pdf",
+        "sha256": "15ffeb5d9f5d5212045cf7c3e4a41ab6ca41d8aaa0a0258c29404371e7e86e16",
+        "bytes": 326842,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9468,10 +9468,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/mb5-55-7g444512-2.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/7fc58bf5f79681e6548eb823ddc9112a2ea31122408d70d7e2b2521692be4f9f.pdf",
+        "sha256": "7fc58bf5f79681e6548eb823ddc9112a2ea31122408d70d7e2b2521692be4f9f",
+        "bytes": 293139,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9495,10 +9495,10 @@
       "productUrl": "https://eliterfllc.com/product/6-0-ghz-12-0-ghz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MB60012G444820.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/b02b9d4a77ca43ac02dbb4f6b6d8a3b8402dcabbf6a2d267773d960cee4338c8.pdf",
+        "sha256": "b02b9d4a77ca43ac02dbb4f6b6d8a3b8402dcabbf6a2d267773d960cee4338c8",
+        "bytes": 164455,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9522,10 +9522,10 @@
       "productUrl": "https://eliterfllc.com/product/6-0-ghz-18-0-ghz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/mb6-0018g434820-2.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/7d0e478701c52f16ebd4810c3e81301f6f1edd5468d47f8d5e19bb326a92b0ba.pdf",
+        "sha256": "7d0e478701c52f16ebd4810c3e81301f6f1edd5468d47f8d5e19bb326a92b0ba",
+        "bytes": 327959,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9549,10 +9549,10 @@
       "productUrl": "https://eliterfllc.com/product/6-0-ghz-18-0-ghz-rf-power-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MB6.0018G454822.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/25eb1e48c221d5f97416502ff9519b0280f197ffda6fe14efaad4c49663c79d4.pdf",
+        "sha256": "25eb1e48c221d5f97416502ff9519b0280f197ffda6fe14efaad4c49663c79d4",
+        "bytes": 300885,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9633,10 +9633,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MB800900M484828.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/88f82de2eac961819cd2561acea361f88ea9798e9ce3f640ab4487baa4c7cdec.pdf",
+        "sha256": "88f82de2eac961819cd2561acea361f88ea9798e9ce3f640ab4487baa4c7cdec",
+        "bytes": 172360,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9687,10 +9687,10 @@
       "productUrl": "https://eliterfllc.com/product/low-noise-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/ml0-3014g112415-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/3f0f5c33e56884c85f643e677ecb35715fb5a171c01c1010142704ea85b9a423.pdf",
+        "sha256": "3f0f5c33e56884c85f643e677ecb35715fb5a171c01c1010142704ea85b9a423",
+        "bytes": 264240,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9714,10 +9714,10 @@
       "productUrl": "https://eliterfllc.com/product/low-noise-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/ML0260G202815.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/d1f26d3ab4bbfadaabee13f3f8eaf626ac31ee0e5a81a89f1b085f2b208b284c.pdf",
+        "sha256": "d1f26d3ab4bbfadaabee13f3f8eaf626ac31ee0e5a81a89f1b085f2b208b284c",
+        "bytes": 245771,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9741,10 +9741,10 @@
       "productUrl": "https://eliterfllc.com/product/low-noise-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/ML03014G112415EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/9efe026540642ee551b38545577dbf96cc3c89cfdf4888c650b3457ac6c7982a.pdf",
+        "sha256": "9efe026540642ee551b38545577dbf96cc3c89cfdf4888c650b3457ac6c7982a",
+        "bytes": 393630,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9768,10 +9768,10 @@
       "productUrl": "https://eliterfllc.com/product/low-noise-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/ML0430G183315EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/9c58498d5169a69b4f0ba0546ebb32556ab2a13e306a8bb6aa6e04edd671e8b8.pdf",
+        "sha256": "9c58498d5169a69b4f0ba0546ebb32556ab2a13e306a8bb6aa6e04edd671e8b8",
+        "bytes": 244270,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9795,10 +9795,10 @@
       "productUrl": "https://eliterfllc.com/product/low-noise-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/ML0430G222615EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/6485bdf58056664568f7944491bebbd6c0036d4264962e18d582210378c34f72.pdf",
+        "sha256": "6485bdf58056664568f7944491bebbd6c0036d4264962e18d582210378c34f72",
+        "bytes": 224633,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9822,10 +9822,10 @@
       "productUrl": "https://eliterfllc.com/product/low-noise-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/ML4580G214415.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/c7adc31c602e8827bf3e4a6028a0ce2b09b5e2b17b184c339eacbb5a7db33900.pdf",
+        "sha256": "c7adc31c602e8827bf3e4a6028a0ce2b09b5e2b17b184c339eacbb5a7db33900",
+        "bytes": 278496,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9849,10 +9849,10 @@
       "productUrl": "https://eliterfllc.com/product/low-noise-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/ML.458.0G214424.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/8c7b418faf73f4511ad0f849f6693ecc5cc3f0ce6b7a019c13c7c91830160c0e.pdf",
+        "sha256": "8c7b418faf73f4511ad0f849f6693ecc5cc3f0ce6b7a019c13c7c91830160c0e",
+        "bytes": 193864,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9876,10 +9876,10 @@
       "productUrl": "https://eliterfllc.com/product/low-noise-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/ml-752-4g243415-2.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/318c5b4d6d7be068034fc240458693d44986e15a38c59a24053f1befe49e02c8.pdf",
+        "sha256": "318c5b4d6d7be068034fc240458693d44986e15a38c59a24053f1befe49e02c8",
+        "bytes": 179099,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9903,10 +9903,10 @@
       "productUrl": "https://eliterfllc.com/product/low-noise-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/ml0-1018g272715.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/468c44b75e3d14934899160844e90b6e9cd806aad8b04db42aaa0e1fe7f6eb50.pdf",
+        "sha256": "468c44b75e3d14934899160844e90b6e9cd806aad8b04db42aaa0e1fe7f6eb50",
+        "bytes": 215846,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9930,10 +9930,10 @@
       "productUrl": "https://eliterfllc.com/product/low-noise-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/05/ml5-0020g184815-2.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/6cc9204c47f324e516807b294d87fb72c09e7cd126fcad4244614ea43bcc4c11.pdf",
+        "sha256": "6cc9204c47f324e516807b294d87fb72c09e7cd126fcad4244614ea43bcc4c11",
+        "bytes": 345700,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -9957,10 +9957,10 @@
       "productUrl": "https://eliterfllc.com/product/low-noise-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/ML59018G185515EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/cb764a9ff9b637377770e0d6245a118d7cefa467ae7efcb459152d4b05b3507c.pdf",
+        "sha256": "cb764a9ff9b637377770e0d6245a118d7cefa467ae7efcb459152d4b05b3507c",
+        "bytes": 366521,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -10308,10 +10308,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MP1214G575050EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/f3d61e74db039efea18dcc925f1091f87cecf4add7c23ecdc6b4b726802aed66.pdf",
+        "sha256": "f3d61e74db039efea18dcc925f1091f87cecf4add7c23ecdc6b4b726802aed66",
+        "bytes": 310168,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -10335,10 +10335,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MP100300M593050EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/82b1d3daead05188a7a19ebdcad7b4a57fb9ff09b8ff244e1f89738adfae64b7.pdf",
+        "sha256": "82b1d3daead05188a7a19ebdcad7b4a57fb9ff09b8ff244e1f89738adfae64b7",
+        "bytes": 308384,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -10362,10 +10362,10 @@
       "productUrl": "https://eliterfllc.com/product/ism-band-rf-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2023/01/mp2-42-5g535032.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/80222fd2cc2891eb2d896bc4ca0a7b4488fc84e87b7d1d9f419ef9f7723f84f1.pdf",
+        "sha256": "80222fd2cc2891eb2d896bc4ca0a7b4488fc84e87b7d1d9f419ef9f7723f84f1",
+        "bytes": 301023,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -10389,10 +10389,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MP2731G575050EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/6cfd1cd235a0f0ca98f98ad7b80df96f15a7c140c27726f57f72b30e3a42dcc5.pdf",
+        "sha256": "6cfd1cd235a0f0ca98f98ad7b80df96f15a7c140c27726f57f72b30e3a42dcc5",
+        "bytes": 324207,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -10416,10 +10416,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MP2935G575050EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/0a4ac0558f4137e3ad9ce6208a0adf15f976b7a3144e9b3617084e6500aec859.pdf",
+        "sha256": "0a4ac0558f4137e3ad9ce6208a0adf15f976b7a3144e9b3617084e6500aec859",
+        "bytes": 283231,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -10443,10 +10443,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MP2937G585050EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/f66f60785670fb02c2b98ff0197cf9bf1cab33326562b8144e3fd4e3b812a322.pdf",
+        "sha256": "f66f60785670fb02c2b98ff0197cf9bf1cab33326562b8144e3fd4e3b812a322",
+        "bytes": 311823,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -10470,10 +10470,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MP3337G575050EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/43416c61de78868b3ef54a00bb742ef18ab2599394ce1a96bcb046fe539ab1b2.pdf",
+        "sha256": "43416c61de78868b3ef54a00bb742ef18ab2599394ce1a96bcb046fe539ab1b2",
+        "bytes": 338754,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -10497,10 +10497,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MP300500M593050EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/1edd8a68887001e5ba22afae524a85396dcf95626dae336a75dee44c93295a14.pdf",
+        "sha256": "1edd8a68887001e5ba22afae524a85396dcf95626dae336a75dee44c93295a14",
+        "bytes": 337065,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -10524,10 +10524,10 @@
       "productUrl": "https://eliterfllc.com/product/ism-band-rf-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MP5259G474850EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/87a32a391ddb9f267837d7736b3da9712e6a113398ad80083332a02f4c876914.pdf",
+        "sha256": "87a32a391ddb9f267837d7736b3da9712e6a113398ad80083332a02f4c876914",
+        "bytes": 320494,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -10551,10 +10551,10 @@
       "productUrl": "https://eliterfllc.com/product/ism-band-rf-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MP5259G544850EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/ad3d861ee26f1b2f8b0e792197ae9d70119837368069d65191090c0204e8411f.pdf",
+        "sha256": "ad3d861ee26f1b2f8b0e792197ae9d70119837368069d65191090c0204e8411f",
+        "bytes": 311282,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -10578,10 +10578,10 @@
       "productUrl": "https://eliterfllc.com/product/rf-amplifier-modules/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MP7996G474840EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/0fc7e832494c6db8c395996607524cf4d26f517143339725e9e05849addc580f.pdf",
+        "sha256": "0fc7e832494c6db8c395996607524cf4d26f517143339725e9e05849addc580f",
+        "bytes": 308589,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -10605,10 +10605,10 @@
       "productUrl": "https://eliterfllc.com/product/x-band-rf-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MP80011G504828EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/61f7ef3ba523f8a9a7365cd0ba5468adc8c86523a5089ed3613d13c3741a15e2.pdf",
+        "sha256": "61f7ef3ba523f8a9a7365cd0ba5468adc8c86523a5089ed3613d13c3741a15e2",
+        "bytes": 308596,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -10632,10 +10632,10 @@
       "productUrl": "https://eliterfllc.com/product/x-band-rf-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2024/06/MP80011G534828EliteRF.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/243fbe5f2adbb53ce575667bdcea79ea382964cd54fdc721049df66e75d7752c.pdf",
+        "sha256": "243fbe5f2adbb53ce575667bdcea79ea382964cd54fdc721049df66e75d7752c",
+        "bytes": 257924,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -10659,10 +10659,10 @@
       "productUrl": "https://eliterfllc.com/product/x-band-rf-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/03/MP9.29.7G504828-.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/2a5cefd88c05b352a551fbc3cf21c8eff3c96cd691decda6cde47b3180a9fefb.pdf",
+        "sha256": "2a5cefd88c05b352a551fbc3cf21c8eff3c96cd691decda6cde47b3180a9fefb",
+        "bytes": 2074660,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -10686,10 +10686,10 @@
       "productUrl": "https://eliterfllc.com/product/x-band-rf-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/03/MP9.29.7G534828-.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/afcf6173b2ec1752047f7f9097aad5f5e358d07358c64d7d77389e784973cf10.pdf",
+        "sha256": "afcf6173b2ec1752047f7f9097aad5f5e358d07358c64d7d77389e784973cf10",
+        "bytes": 337846,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -10713,10 +10713,10 @@
       "productUrl": "https://eliterfllc.com/product/x-band-rf-amplifiers/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/05/MP9.59.6G575750.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/5868c27b1de3324d49be31820f30e4ea38e3a25642c4fcdf63f0e1fe41be3870.pdf",
+        "sha256": "5868c27b1de3324d49be31820f30e4ea38e3a25642c4fcdf63f0e1fe41be3870",
+        "bytes": 1416100,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -81491,10 +81491,10 @@
       "productUrl": "https://eliterfllc.com/product/test-equipment/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2022/06/SSeriesBrochure.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/ae537b2923d0ed08e6b344c7720a9c398cb7b0b77aad77a5045c8b9d68735a86.pdf",
+        "sha256": "ae537b2923d0ed08e6b344c7720a9c398cb7b0b77aad77a5045c8b9d68735a86",
+        "bytes": 2488880,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -81513,10 +81513,10 @@
       "productUrl": "https://eliterfllc.com/product/test-equipment/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2022/06/SSeriesBrochure.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/ae537b2923d0ed08e6b344c7720a9c398cb7b0b77aad77a5045c8b9d68735a86.pdf",
+        "sha256": "ae537b2923d0ed08e6b344c7720a9c398cb7b0b77aad77a5045c8b9d68735a86",
+        "bytes": 2488880,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -81533,10 +81533,10 @@
       "productUrl": "https://eliterfllc.com/product/test-equipment/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2022/06/SSeriesPro.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/a09447d9c16363c0b5ddd2216175df5910dbbdf58f322cc1b5c8510319ef0048.pdf",
+        "sha256": "a09447d9c16363c0b5ddd2216175df5910dbbdf58f322cc1b5c8510319ef0048",
+        "bytes": 3052178,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -81553,10 +81553,10 @@
       "productUrl": "https://eliterfllc.com/product/test-equipment/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2022/06/SSeriesPro.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/a09447d9c16363c0b5ddd2216175df5910dbbdf58f322cc1b5c8510319ef0048.pdf",
+        "sha256": "a09447d9c16363c0b5ddd2216175df5910dbbdf58f322cc1b5c8510319ef0048",
+        "bytes": 3052178,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -81573,10 +81573,10 @@
       "productUrl": "https://eliterfllc.com/product/test-equipment/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2022/06/SSeriesPro.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/a09447d9c16363c0b5ddd2216175df5910dbbdf58f322cc1b5c8510319ef0048.pdf",
+        "sha256": "a09447d9c16363c0b5ddd2216175df5910dbbdf58f322cc1b5c8510319ef0048",
+        "bytes": 3052178,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -81593,10 +81593,10 @@
       "productUrl": "https://eliterfllc.com/product/test-equipment/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2022/06/SSeriesPro.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/a09447d9c16363c0b5ddd2216175df5910dbbdf58f322cc1b5c8510319ef0048.pdf",
+        "sha256": "a09447d9c16363c0b5ddd2216175df5910dbbdf58f322cc1b5c8510319ef0048",
+        "bytes": 3052178,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -81615,10 +81615,10 @@
       "productUrl": "https://eliterfllc.com/product/test-equipment/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2022/06/SSeriesBrochure.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/ae537b2923d0ed08e6b344c7720a9c398cb7b0b77aad77a5045c8b9d68735a86.pdf",
+        "sha256": "ae537b2923d0ed08e6b344c7720a9c398cb7b0b77aad77a5045c8b9d68735a86",
+        "bytes": 2488880,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -81637,10 +81637,10 @@
       "productUrl": "https://eliterfllc.com/product/test-equipment/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2022/06/SSeriesBrochure.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/ae537b2923d0ed08e6b344c7720a9c398cb7b0b77aad77a5045c8b9d68735a86.pdf",
+        "sha256": "ae537b2923d0ed08e6b344c7720a9c398cb7b0b77aad77a5045c8b9d68735a86",
+        "bytes": 2488880,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -103243,10 +103243,10 @@
       "productUrl": "https://www.ums-rf.com/products/chk9013-99f/",
       "datasheet": {
         "sourceUrl": "https://www.ums-rf.com/wp-content/uploads/2017/01/CHK9013-99F-Full-0301.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/05a13e6c6c681c5eb4efb909b7d665159b6c1a5d02ce513d949362979e478415.pdf",
+        "sha256": "05a13e6c6c681c5eb4efb909b7d665159b6c1a5d02ce513d949362979e478415",
+        "bytes": 704004,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -103552,10 +103552,10 @@
       "productUrl": "https://eliterfllc.com/2450mhz-solid-state-microwave-generators/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/02/HPG2.4512KW.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/14c238ca0ab5126dad9c7a1cb0b7358d2f64a772bcfe107f156f4acd29081992.pdf",
+        "sha256": "14c238ca0ab5126dad9c7a1cb0b7358d2f64a772bcfe107f156f4acd29081992",
+        "bytes": 2230673,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -103576,10 +103576,10 @@
       "productUrl": "https://eliterfllc.com/2450mhz-solid-state-microwave-generators/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/02/HPG2.456KW.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/b4d09409ea1f6493f4b4694487e75c01ca1e744f5f9a44d300dd86ed3bb979ae.pdf",
+        "sha256": "b4d09409ea1f6493f4b4694487e75c01ca1e744f5f9a44d300dd86ed3bb979ae",
+        "bytes": 1528506,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -103650,10 +103650,10 @@
       "productUrl": "https://eliterfllc.com/27-12mhz-microwave-generator/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/09/HPG27.12M2KW-1.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/64dffbe744a28faff43c26ac4abd4d57a724ef3ce820d68bbc2d096d7c7fcd68.pdf",
+        "sha256": "64dffbe744a28faff43c26ac4abd4d57a724ef3ce820d68bbc2d096d7c7fcd68",
+        "bytes": 4662093,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -103674,10 +103674,10 @@
       "productUrl": "https://eliterfllc.com/27-12mhz-microwave-generator/",
       "datasheet": {
         "sourceUrl": "https://eliterfllc.com/wp-content/uploads/2025/09/HPG27.12M5KW.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/b927301051e2d04edc45eb047f3a611eee0d9dd3745b58223a0d943266a4cf54.pdf",
+        "sha256": "b927301051e2d04edc45eb047f3a611eee0d9dd3745b58223a0d943266a4cf54",
+        "bytes": 3429923,
+        "updated": "2026-12-02",
         "changed": null
       }
     }
