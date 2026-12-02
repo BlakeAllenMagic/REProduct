@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-12-02T04:26:23Z",
+  "dataVersion": "2026-12-02T04:29:15Z",
   "groups": [
     "RF",
     "Power",
@@ -114286,19 +114286,19 @@
       "category": "microprocessor",
       "manufacturer": "Teledyne e2v",
       "mpn": "LS1046-Space",
-      "description": "Rad-tolerant quad-core Arm Cortex-A72 processor, 1.8 GHz, for space",
+      "description": "Rad-tolerant 4-core Arm Cortex-A72 processor, 1.8 GHz, for space",
       "specs": {
         "family": "Layerscape",
         "core": "Cortex-A72",
         "cores": 4,
         "freq_max_mhz": 1800,
-        "memory_interface": "DDR4-2100, 64-bit, ECC",
+        "memory_interface": "1 x DDR4-2100, ECC",
         "interfaces": "10 GbE, PCIe Gen3, SATA, USB 3.0",
         "temp_range": "-40/+105 or -55/+125 °C",
         "grade": "NASA L1-L3, ECSS Class 1-3, X1",
         "tid_krad": 100,
         "see": "SEL-free to 62.5 MeV·cm²/mg",
-        "package": "780 FC-PBGA, 23 x 23 mm, SnPb",
+        "package": "780 FC-PBGA, 23 x 23 mm",
         "notes": "2 MB L2; 9.4 W typ"
       },
       "productUrl": "https://semiconductors.teledyne-e2v.com/products/qorlq-layerscape-series/?model=LS1046-Space",
@@ -114316,13 +114316,13 @@
       "category": "microprocessor",
       "manufacturer": "Teledyne e2v",
       "mpn": "LS1046A",
-      "description": "Military-grade quad-core Arm Cortex-A72 processor, 1.8 GHz",
+      "description": "Military-grade 4-core Arm Cortex-A72 processor, 1.8 GHz",
       "specs": {
         "family": "Layerscape",
         "core": "Cortex-A72",
         "cores": 4,
         "freq_max_mhz": 1800,
-        "memory_interface": "DDR4-2100, 64-bit, ECC",
+        "memory_interface": "1 x DDR4-2100, ECC",
         "interfaces": "10 GbE, PCIe Gen3, SATA, USB 3.0",
         "temp_range": "-40/+105, -40/+125 or -55/+125 °C",
         "grade": "Military",
@@ -114402,7 +114402,7 @@
       "category": "microprocessor",
       "manufacturer": "Teledyne e2v",
       "mpn": "QLS1046",
-      "description": "Rad-tolerant module: quad-core Arm Cortex-A72 (LS1046, 1.8 GHz) + 4 GB DDR4, for space",
+      "description": "Rad-tolerant module: 4-core Arm Cortex-A72 (LS1046, 1.8 GHz) + 4 GB DDR4, for space",
       "specs": {
         "family": "Qormino",
         "core": "Cortex-A72",
@@ -114432,7 +114432,7 @@
       "category": "microprocessor",
       "manufacturer": "Teledyne e2v",
       "mpn": "QLS1046-16GB",
-      "description": "Rad-tolerant module: quad-core Arm Cortex-A72 (LS1046, 1.8 GHz) + 16 GB DDR4, for space",
+      "description": "Rad-tolerant module: 4-core Arm Cortex-A72 (LS1046, 1.8 GHz) + 16 GB DDR4, for space",
       "specs": {
         "family": "Qormino",
         "core": "Cortex-A72",
@@ -114460,7 +114460,7 @@
       "category": "microprocessor",
       "manufacturer": "Teledyne e2v",
       "mpn": "QLS1046-8GB",
-      "description": "Rad-tolerant module: quad-core Arm Cortex-A72 (LS1046, 1.8 GHz) + 8 GB DDR4, for space",
+      "description": "Rad-tolerant module: 4-core Arm Cortex-A72 (LS1046, 1.8 GHz) + 8 GB DDR4, for space",
       "specs": {
         "family": "Qormino",
         "core": "Cortex-A72",
