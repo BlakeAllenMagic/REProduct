@@ -10,6 +10,7 @@ import { downloadParts } from '../ui/download-actions.js';
 import { button, el } from '../ui/dom.js';
 import { showError } from '../ui/errors.js';
 import { getTheme, setTheme, THEMES } from '../ui/theme.js';
+import { getForceLandscape, setForceLandscape } from '../ui/landscape.js';
 import {
   canPromptInstall,
   installInstructions,
@@ -67,7 +68,11 @@ class SettingsScreen {
     this.renderAppearance();
   }
 
-  /** Night mode: Automatic / Light / Dark (src/ui/theme.js). */
+  /**
+   * Night mode: Automatic / Light / Dark (src/ui/theme.js), and how full
+   * screen (tables and the diagram) behaves on an upright screen
+   * (src/ui/landscape.js).
+   */
   renderAppearance() {
     const current = getTheme();
     const choices = el(
@@ -80,10 +85,31 @@ class SettingsScreen {
         }, { class: 'btn filter-chip', 'aria-pressed': String(theme.id === current) }),
       ),
     );
+    const landscape = getForceLandscape();
+    const fullChoices = el(
+      'div',
+      { class: 'theme-choices', role: 'group', 'aria-labelledby': 'h-fullscreen' },
+      [
+        { on: false, label: 'Follow the device' },
+        { on: true, label: 'Force landscape' },
+      ].map((choice) =>
+        button(choice.label, () => {
+          setForceLandscape(choice.on);
+          this.renderAppearance();
+        }, { class: 'btn filter-chip', 'aria-pressed': String(choice.on === landscape) }),
+      ),
+    );
     this.sections.appearance.replaceChildren(
       el('h2', { id: 'h-appearance' }, 'Appearance'),
       choices,
       el('p', { class: 'message-note' }, 'Automatic follows the light or dark setting of this device. Datasheets always show as printed.'),
+      el('h3', { id: 'h-fullscreen', class: 'settings-subhead' }, 'Full screen (tables and diagram)'),
+      fullChoices,
+      el(
+        'p',
+        { class: 'message-note' },
+        'Force landscape: on an upright screen, full screen turns the table or diagram sideways, so turning the iPad to the left shows it the wide way, even with Rotation Lock on.',
+      ),
     );
   }
 

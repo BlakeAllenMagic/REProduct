@@ -435,3 +435,72 @@ a.product-type:active {
 .block-chooser-cancel {
   width: 100%;
 }
+
+/* ---- Full-screen diagram (src/ui/fullscreen.js): only the drawing, filling
+   the screen; a corner button brings the rest back. ---- */
+
+/* The enter button sits in the card's bottom-right corner, small like Reset
+   zoom, with an invisible margin that keeps the tap area 44 px. */
+.diagram-fullscreen-enter {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  z-index: 2;
+  min-width: 34px;
+  min-height: 34px;
+  padding: 0;
+  background: var(--surface);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+}
+
+.diagram-fullscreen-enter::before {
+  content: '';
+  position: absolute;
+  inset: -5px;
+}
+
+html.diagram-fullscreen,
+html.diagram-fullscreen body {
+  overflow: hidden;
+}
+
+html.diagram-fullscreen .topbar,
+html.diagram-fullscreen .banners,
+html.diagram-fullscreen .view[data-view='home'] > :not(.diagram-frame),
+html.diagram-fullscreen .diagram-fullscreen-enter {
+  display: none;
+}
+
+html.diagram-fullscreen .diagram-frame {
+  position: fixed;
+  inset: 0;
+  z-index: 15;
+  max-width: none;
+  margin: 0;
+  padding: calc(8px + var(--safe-top)) calc(8px + var(--safe-right)) calc(8px + var(--safe-bottom))
+    calc(8px + var(--safe-left));
+  background: var(--bg);
+}
+
+/* The card fills the screen; the drawing is centred in it while it fits
+   (auto margins in a flex box, which drop to 0 once the zoomed drawing is
+   bigger than the card, so scrolling still reaches every edge). */
+html.diagram-fullscreen .diagram {
+  display: flex;
+  flex-direction: column;
+  max-width: none;
+  height: 100%;
+  box-sizing: border-box;
+  overflow: auto;
+}
+
+html.diagram-fullscreen .diagram-svg {
+  flex: none;
+  margin: auto;
+}
+
+/* Reset zoom moves left of the exit button. */
+html.diagram-fullscreen .diagram-zoom-reset {
+  top: calc(16px + var(--safe-top));
+  right: calc(70px + var(--safe-right));
+}

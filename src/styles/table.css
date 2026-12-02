@@ -385,7 +385,7 @@
   inset: -6px 0;
 }
 
-/* ---- Full-screen table (src/ui/table-fullscreen.js): only the table and
+/* ---- Full-screen table (src/ui/fullscreen.js): only the table and
    its header row; a corner button brings the rest back. ---- */
 
 html.table-fullscreen .topbar,
@@ -406,7 +406,7 @@ html.table-fullscreen .table-scroll {
   margin-bottom: 0;
 }
 
-.table-fullscreen-exit {
+.fullscreen-exit {
   position: fixed;
   top: calc(12px + var(--safe-top));
   right: calc(12px + var(--safe-right));

@@ -477,3 +477,44 @@ html[data-nav='back']::view-transition-new(content) {
     transform: translateX(-16%);
   }
 }
+
+/* ---- Force landscape (Settings > Appearance; src/ui/landscape.js and
+   src/ui/fullscreen.js). While a table or the diagram is full screen and
+   the screen is upright, its content is laid out as if the screen were
+   sideways (width = the screen's height) and turned 90° clockwise, top
+   toward the right edge: turn the iPad to the left to read it.
+   translateX(100vw) then rotate(90deg) about the top-left corner puts the
+   turned box exactly over the screen. ---- */
+@media (orientation: portrait) {
+  html.force-landscape.table-fullscreen .view[data-view='category'],
+  html.force-landscape.diagram-fullscreen .diagram-frame {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 15;
+    width: 100vh;
+    width: 100dvh;
+    height: 100vw;
+    max-width: none;
+    margin: 0;
+    /* Turned, the content's left edge is the screen's top (status bar)
+       and its right edge the screen's bottom (Home indicator). */
+    padding: 8px calc(8px + var(--safe-bottom)) 8px calc(8px + var(--safe-top));
+    box-sizing: border-box;
+    background: var(--bg);
+    transform-origin: 0 0;
+    transform: translateX(100vw) rotate(90deg);
+  }
+
+  html.force-landscape.table-fullscreen,
+  html.force-landscape.table-fullscreen body {
+    overflow: hidden;
+  }
+
+  /* Inside the turned box, "fixed" is relative to the box, so the exit
+     button turns with it; keep it clear of the Home indicator. */
+  html.force-landscape .fullscreen-exit {
+    top: 12px;
+    right: calc(12px + var(--safe-bottom));
+  }
+}

@@ -11,8 +11,13 @@
 // - At 1× the drawing fits the screen: as wide as its card allows, but no
 //   taller than the space left below it, so no scrolling is needed to see it
 //   all (fitWidth). Pinching zooms in from there.
+// - Full screen (src/ui/fullscreen.js): the card fills the screen, so the
+//   fit uses the card's own height. With "force landscape" the card may be
+//   drawn turned 90°: finger positions are converted to its own layout
+//   coordinates before zooming around them.
 
 import { attachPinch } from '../pdf/pinch.js';
+import { isTurned, toTurned } from './landscape.js';
 
 export const DIAGRAM_ZOOM = { min: 1, max: 3 };
 
@@ -22,13 +27,15 @@ export function clampZoom(scale) {
 
 /**
  * Where to scroll so the drawing point under the fingers stays under them.
- * scroll0: scroll offset when the pinch started; pad: the card's padding
- * (the drawing starts there); point: finger position inside the card's box;
- * from / to: zoom before and after. One axis at a time.
+ * scroll0: scroll offset when the pinch started; pad: where the drawing
+ * started inside the card (its padding, plus any centring margin); point:
+ * finger position inside the card's box; from / to: zoom before and after;
+ * padAfter: where the drawing starts at the new zoom (centring shrinks as it
+ * grows). One axis at a time.
  */
-export function scrollToKeep(scroll0, pad, point, from, to) {
+export function scrollToKeep(scroll0, pad, point, from, to, padAfter = pad) {
   const drawingUnits = (scroll0 + point - pad) / from;
-  return pad + drawingUnits * to - point;
+  return padAfter + drawingUnits * to - point;
 }
 
 /** Drawings are designed on a 1000-unit-wide grid; narrower ones (Power) keep the same scale. */
@@ -49,7 +56,8 @@ export function fitWidth({ viewBoxWidth, viewBoxHeight, innerWidth, availableHei
 
 /**
  * card: the scrolling box (.diagram) holding one <svg>; reset: the button.
- * Returns a function that removes the listeners.
+ * Returns a function that removes the listeners; its .refit() starts over at
+ * 1× (call it when full screen turns on or off).
  */
 export function attachDiagramZoom(card, reset) {
   const svg = card.querySelector('svg');
@@ -64,14 +72,29 @@ export function attachDiagramZoom(card, reset) {
     const box = svg.viewBox.baseVal;
     const top = card.getBoundingClientRect().top + window.scrollY;
     fitTop = top;
+    const full = document.documentElement.classList.contains('diagram-fullscreen');
     baseWidth = fitWidth({
       viewBoxWidth: box.width,
       viewBoxHeight: box.height,
       innerWidth: card.clientWidth - pad('paddingLeft', 'paddingRight'),
-      availableHeight: window.innerHeight - top - pad('paddingTop', 'paddingBottom') - card.clientTop * 2 - 12,
+      // Full screen: the card already fills the screen, so fit inside it.
+      availableHeight: full
+        ? card.clientHeight - pad('paddingTop', 'paddingBottom')
+        : window.innerHeight - top - pad('paddingTop', 'paddingBottom') - card.clientTop * 2 - 12,
     });
     svg.style.width = `${baseWidth}px`;
     svg.style.minWidth = '0';
+  };
+
+  // Where the drawing's top-left corner sits inside the card's padding box:
+  // the padding plus its centring margin (browsers report "auto" margins in
+  // px). Layout values, so the same whether or not the card is turned.
+  const drawingAt = () => {
+    const c = getComputedStyle(card), d = getComputedStyle(svg);
+    return {
+      offLeft: parseFloat(c.paddingLeft) + (parseFloat(d.marginLeft) || 0),
+      offTop: parseFloat(c.paddingTop) + (parseFloat(d.marginTop) || 0),
+    };
   };
 
   const setZoom = (next, clientX, clientY, from = start) => {
@@ -81,16 +104,26 @@ export function attachDiagramZoom(card, reset) {
       card.style.height = `${card.offsetHeight}px`;
       card.classList.add('is-zoomed');
     }
-    const rect = card.getBoundingClientRect();
     const style = getComputedStyle(card);
-    const x = clientX - rect.left - card.clientLeft;
-    const y = clientY - rect.top - card.clientTop;
-    const origin = from ?? { zoom, left: card.scrollLeft, top: card.scrollTop };
+    let x, y;
+    if (isTurned()) {
+      // The frame fills the screen turned 90°; the card sits inside it.
+      const p = toTurned(clientX, clientY);
+      const frame = card.offsetParent;
+      x = p.x - (frame ? card.offsetLeft : 0) - card.clientLeft;
+      y = p.y - (frame ? card.offsetTop : 0) - card.clientTop;
+    } else {
+      const rect = card.getBoundingClientRect();
+      x = clientX - rect.left - card.clientLeft;
+      y = clientY - rect.top - card.clientTop;
+    }
+    const origin = from ?? { zoom, left: card.scrollLeft, top: card.scrollTop, ...drawingAt() };
     zoom = next;
     svg.style.width = `${baseWidth * zoom}px`;
     svg.style.minWidth = '0';
-    card.scrollLeft = scrollToKeep(origin.left, parseFloat(style.paddingLeft), x, origin.zoom, zoom);
-    card.scrollTop = scrollToKeep(origin.top, parseFloat(style.paddingTop), y, origin.zoom, zoom);
+    const now = drawingAt();
+    card.scrollLeft = scrollToKeep(origin.left, origin.offLeft ?? parseFloat(style.paddingLeft), x, origin.zoom, zoom, now.offLeft);
+    card.scrollTop = scrollToKeep(origin.top, origin.offTop ?? parseFloat(style.paddingTop), y, origin.zoom, zoom, now.offTop);
     reset.hidden = false;
   };
 
@@ -107,7 +140,7 @@ export function attachDiagramZoom(card, reset) {
 
   const detachPinch = attachPinch(card, {
     onChange(scale, x, y) {
-      start ??= { zoom, left: card.scrollLeft, top: card.scrollTop };
+      start ??= { zoom, left: card.scrollLeft, top: card.scrollTop, ...drawingAt() };
       setZoom(start.zoom * scale, x, y);
     },
     onEnd() {
@@ -140,6 +173,7 @@ export function attachDiagramZoom(card, reset) {
     cancelAnimationFrame(frame);
     frame = requestAnimationFrame(() => {
       if (zoom !== 1 || !card.isConnected) return;
+      if (document.documentElement.classList.contains('diagram-fullscreen')) return; // fits the card, not the page
       const top = card.getBoundingClientRect().top + window.scrollY;
       if (fitTop === null || Math.abs(top - fitTop) > 1) applyFit();
     });
@@ -147,11 +181,15 @@ export function attachDiagramZoom(card, reset) {
   watcher.observe(document.body);
   resetZoom();
 
-  return () => {
+  const detach = () => {
     watcher.disconnect();
     cancelAnimationFrame(frame);
     detachPinch();
     reset.removeEventListener('click', resetZoom);
     window.removeEventListener('resize', onResize);
   };
+  detach.refit = () => {
+    if (card.isConnected) resetZoom();
+  };
+  return detach;
 }

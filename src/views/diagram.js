@@ -16,6 +16,7 @@ import { openBlockChooser } from '../ui/block-chooser.js';
 import { attachDiagramZoom } from '../ui/diagram-zoom.js';
 import { browseSection } from './browse.js';
 import { blockPinch } from '../ui/block-pinch.js';
+import { fullscreenMode } from '../ui/fullscreen.js';
 
 const DRAWINGS = { rf: rfSvg, digital: digitalSvg, power: powerSvg };
 const TAB_NAMES = { rf: 'RF', digital: 'Digital', power: 'Power' };
@@ -43,7 +44,15 @@ export function renderDiagram(container, ctx, route = {}) {
   reset.textContent = 'Reset zoom';
   const frame = document.createElement('div');
   frame.className = 'diagram-frame';
-  frame.append(wrap, reset);
+  // Full screen: only the drawing, filling the screen (and turned to
+  // landscape on an upright screen if Settings asks; src/ui/fullscreen.js).
+  // The drawing is refitted to the new space either way.
+  const fullscreen = fullscreenMode({
+    name: 'diagram',
+    enterLabel: 'Full-screen diagram',
+    onChange: () => detachZoom?.refit(),
+  });
+  frame.append(wrap, reset, fullscreen.enter, fullscreen.exit);
   container.append(frame);
   const detachZoom = attachDiagramZoom(wrap, reset);
   const detachPagePinch = blockPinch(document);
@@ -59,6 +68,7 @@ export function renderDiagram(container, ctx, route = {}) {
     title: 'G2CMI Line Card',
     logo: { alt: 'G2CMI', text: 'Line Card' },
     destroy() {
+      fullscreen.off();
       detachZoom();
       detachPagePinch();
       document.documentElement.classList.remove('no-page-zoom');

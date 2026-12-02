@@ -590,6 +590,106 @@ test('full-screen table: hides the top bar, toolbar and footer for more rows; th
   await expect(page.locator('.topbar')).toBeVisible();
 });
 
+/** The angle (degrees) an element is drawn turned by, from its computed transform. */
+const turnedBy = (locator) =>
+  locator.evaluate((e) => {
+    const m = new DOMMatrix(getComputedStyle(e).transform);
+    return Math.round((Math.atan2(m.b, m.a) * 180) / Math.PI);
+  });
+
+test('full-screen diagram: only the drawing, blocks still open, the corner button brings the rest back', async ({ page }) => {
+  await page.setViewportSize({ width: 1180, height: 820 });
+  await page.goto('#/');
+  await press(page, page.getByRole('button', { name: 'Full-screen diagram' }));
+  await expect(page.locator('.topbar')).toBeHidden();
+  await expect(page.locator('.diagram-tabs').first()).toBeHidden();
+  await expect(page.locator('.product-types')).toBeHidden();
+  const svg = await page.locator('.diagram-svg').boundingBox();
+  expect(svg.width).toBeGreaterThan(1000); // fills the screen's width
+  expect(await turnedBy(page.locator('.diagram-frame'))).toBe(0); // landscape screen, setting off: not turned
+  await press(page, page.getByRole('button', { name: 'Exit full screen' }));
+  await expect(page.locator('.topbar')).toBeVisible();
+  await expect(page.locator('.product-types')).toBeVisible();
+
+  // Leaving the diagram (opening a block) always turns full screen off.
+  await press(page, page.getByRole('button', { name: 'Full-screen diagram' }));
+  await press(page, page.locator('[data-block="lna"]'));
+  await expect(page).toHaveURL(/#\/category\/lna/);
+  await expect(page.locator('.topbar')).toBeVisible();
+});
+
+test('force landscape: full screen turns the diagram and tables sideways on an upright screen only', async ({ page }) => {
+  await page.setViewportSize({ width: 768, height: 1024 }); // an upright iPad
+  await page.goto('#/settings');
+  const force = page.getByRole('button', { name: 'Force landscape' });
+  await press(page, force);
+  await expect(force).toHaveAttribute('aria-pressed', 'true');
+
+  // Diagram: turned 90° (top toward the right edge) and covering the screen.
+  await page.goto('#/');
+  await press(page, page.getByRole('button', { name: 'Full-screen diagram' }));
+  const frame = page.locator('.diagram-frame');
+  expect(await turnedBy(frame)).toBe(90);
+  const box = await frame.boundingBox();
+  expect(Math.round(box.x)).toBe(0);
+  expect(Math.round(box.y)).toBe(0);
+  expect(Math.round(box.width)).toBe(768);
+  expect(Math.round(box.height)).toBe(1024);
+  const svg = await page.locator('.diagram-svg').boundingBox();
+  expect(svg.height).toBeGreaterThan(900); // the drawing runs along the long side
+  await press(page, page.locator('[data-block="lna"]')); // taps still land on the right block
+  await expect(page).toHaveURL(/#\/category\/lna/);
+
+  // Table: turned too; the header row runs down the right edge.
+  await page.goto('#/category/filter');
+  await expect(page.locator('.part-row').first()).toBeVisible();
+  await press(page, page.getByRole('button', { name: 'Full-screen table' }));
+  const view = page.locator('.view');
+  expect(await turnedBy(view)).toBe(90);
+  const header = await page.locator('.parts-table thead th').first().boundingBox();
+  expect(header.x).toBeGreaterThan(600);
+  await press(page, page.getByRole('button', { name: 'Exit full screen' }));
+  expect(await turnedBy(view)).toBe(0);
+  await expect(page.locator('.topbar')).toBeVisible();
+
+  // A screen that's already landscape isn't turned.
+  await page.setViewportSize({ width: 1024, height: 768 });
+  await press(page, page.getByRole('button', { name: 'Full-screen table' }));
+  expect(await turnedBy(view)).toBe(0);
+
+  // Back to "Follow the device": an upright screen stays upright.
+  await page.goto('#/settings');
+  await press(page, page.getByRole('button', { name: 'Follow the device' }));
+  await page.setViewportSize({ width: 768, height: 1024 });
+  await page.goto('#/category/filter');
+  await press(page, page.getByRole('button', { name: 'Full-screen table' }));
+  expect(await turnedBy(view)).toBe(0);
+});
+
+test('force landscape: pinching the turned diagram zooms it around the fingers', async ({ page, browserName, context }) => {
+  test.skip(browserName !== 'chromium', 'multi-touch simulation is Chromium-only');
+  await page.setViewportSize({ width: 768, height: 1024 });
+  await page.addInitScript(() => localStorage.setItem('linecard.forceLandscape', '1'));
+  await page.goto('#/');
+  await press(page, page.getByRole('button', { name: 'Full-screen diagram' }));
+  const lna = page.locator('[data-block="lna"]');
+  const before = await lna.boundingBox();
+  const cx = before.x + before.width / 2, cy = before.y + before.height / 2;
+  const cdp = await context.newCDPSession(page);
+  const touch = (type, points) =>
+    cdp.send('Input.dispatchTouchEvent', { type, touchPoints: points.map(([x, y], id) => ({ x, y, id })) });
+  // Fingers spread along the screen's vertical, the turned drawing's horizontal.
+  await touch('touchStart', [[cx, cy - 40], [cx, cy + 40]]);
+  for (let d = 50; d <= 110; d += 10) await touch('touchMove', [[cx, cy - d], [cx, cy + d]]);
+  await touch('touchEnd', []);
+  await expect(page.getByRole('button', { name: 'Reset zoom' })).toBeVisible();
+  const after = await lna.boundingBox();
+  expect(after.height).toBeGreaterThan(before.height * 1.5); // bigger
+  // ...and still under the fingers (within a block's size).
+  expect(Math.abs(after.x + after.width / 2 - cx)).toBeLessThan(before.width);
+  expect(Math.abs(after.y + after.height / 2 - cy)).toBeLessThan(before.height);
+});
+
 test('page zoomed in from the diagram: pinches on a table zoom the page, not the table', async ({ page, browserName, context }) => {
   test.skip(browserName !== 'chromium', 'page zoom and multi-touch simulation are Chromium-only');
   await page.setViewportSize({ width: 820, height: 1180 });

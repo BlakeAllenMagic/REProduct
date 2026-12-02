@@ -5,7 +5,7 @@ import { specHeader, specValue, MISSING } from '../format.js';
 import { downloads, getSavedHashes, itemsForParts } from '../offline/downloads.js';
 import { isRecentlyUpdated } from '../offline/update-plan.js';
 import { blockPinch } from '../ui/block-pinch.js';
-import { tableFullscreen } from '../ui/table-fullscreen.js';
+import { tableFullscreen } from '../ui/fullscreen.js';
 import { starButton, watchStars } from '../ui/star-button.js';
 import { hrefFor } from '../router.js';
 import { activeCount, filtersFor, matches } from '../table-filter.js';
@@ -119,7 +119,7 @@ export function renderPartsTable(container, ctx, route) {
   // Count, Filter and A− / A+ (and the open filter panel) at the top, the
   // download button at the bottom; only the table scrolls between them, and
   // its header row stays put (src/styles/table.css).
-  // Full screen: hides the top bar, this toolbar and the footer (src/ui/table-fullscreen.js).
+  // Full screen: hides the top bar, this toolbar and the footer (src/ui/fullscreen.js).
   const fullscreen = tableFullscreen();
   const toolbar = el('div', { class: 'table-toolbar' }, count, filterButton, sizer.element, fullscreen.enter);
   // One manufacturer only: say so, with a way to see everyone's parts.
