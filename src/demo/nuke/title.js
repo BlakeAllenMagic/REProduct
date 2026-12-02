@@ -200,6 +200,7 @@ export function createTitle(renderer) {
   scene.add(capLight, capLight.target, dustLight, dustLight.target, hemi);
 
   const target = new THREE.WebGLRenderTarget(1, 1, { type: THREE.HalfFloatType, samples: 4 });
+  let cleared = false; // the target holds no title
   const plane = new THREE.Vector4(); // the text's plane, for the volume pass
   const groundPoint = new THREE.Vector3(); // where it breaks through the ground
 
@@ -254,9 +255,14 @@ export function createTitle(renderer) {
     groundPoint,
     update,
     setSize(w, h) {
+      if (w !== target.width || h !== target.height) cleared = false; // resized: contents undefined
       target.setSize(w, h);
     },
     render(view) {
+      // Nothing to draw and already clear: skip (clearing a full-screen
+      // multisampled target every frame costs GPU time for nothing).
+      if (!title.visible && cleared) return;
+      cleared = !title.visible;
       const prev = renderer.getClearAlpha();
       const prevColor = renderer.getClearColor(new THREE.Color());
       renderer.setRenderTarget(target);

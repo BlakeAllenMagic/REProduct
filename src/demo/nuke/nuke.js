@@ -21,6 +21,7 @@ import { compositeFrag, fullscreenVert, gradeFrag, handoffFrag, volumeFrag } fro
 import { createTitle } from './title.js';
 import { createParticles } from './particles.js';
 import { createFragments, handoffParams } from './handoff.js';
+import { noteFrame, setGLInfo, setPhase, timed } from './debug.js';
 
 export const DURATION = 14; // the title rises at 10 s and holds for 3 s
 
@@ -68,19 +69,26 @@ export function params(t) {
   };
 }
 
-export function createNuke(canvas, { pixelCap = 1920 } = {}) {
-  const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, powerPreference: 'high-performance' });
+/**
+ * noiseData: the noise texture's bytes, built in a worker beforehand
+ * (buildNoiseData() in noise.js); without it they're built here, which
+ * blocks the page for about 0.3 s.
+ */
+export function createNuke(canvas, { pixelCap = 1920, noiseData } = {}) {
+  const renderer = timed('webgl-context', () => new THREE.WebGLRenderer({ canvas, antialias: false, powerPreference: 'high-performance' }));
+  renderer.info.autoReset = false; // counted per frame (the composer renders several times per frame)
+  setGLInfo(renderer.extensions.has('KHR_parallel_shader_compile'));
   renderer.toneMapping = THREE.ACESFilmicToneMapping; // filmic highlight roll-off (OutputPass applies it)
   renderer.outputColorSpace = THREE.SRGBColorSpace;
 
-  const noise = makeNoiseTexture();
+  const noise = timed('noise-texture', () => makeNoiseTexture(noiseData));
   const quad = new THREE.PlaneGeometry(2, 2);
   const camera = new THREE.Camera(); // the shaders build their own rays
   // A real perspective camera matching the shader's rays, for the meshes
   // (title, particles). base: unshaken, for the title's layout.
   const view = new THREE.PerspectiveCamera(46, 16 / 9, 0.05, 100);
   const base = new THREE.PerspectiveCamera(46, 16 / 9, 0.05, 100);
-  const title = createTitle(renderer);
+  const title = timed('title-setup', () => createTitle(renderer));
   const particles = createParticles();
 
   const volumeMat = new THREE.ShaderMaterial({
@@ -150,7 +158,8 @@ export function createNuke(canvas, { pixelCap = 1920 } = {}) {
   composer.addPass(sparks);
   const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), 0.85, 0.55, 1.0); // strength, radius, threshold
   composer.addPass(bloom);
-  composer.addPass(new OutputPass()); // ACES tone mapping + sRGB
+  const outputPass = new OutputPass(); // ACES tone mapping + sRGB
+  composer.addPass(outputPass);
   const grade = new ShaderPass(
     new THREE.ShaderMaterial({
       glslVersion: THREE.GLSL3,
@@ -203,17 +212,22 @@ export function createNuke(canvas, { pixelCap = 1920 } = {}) {
   composer.addPass(fragPass);
   composer.addPass(grade);
   let handoff = null; // set by setHandoff()
+  let warming = false; // warmUp(): draw everything, hidden or not
   let fragments = null;
   // Where the detonation point sits on screen in the opening shot (UV, y
   // up): the logo's centre when coming from the intro, else the middle.
   const opening = new THREE.Vector2(0.5, 0.5);
 
-  let width = 1, height = 1, scale = 0.5;
+  let width = 1, height = 1, scale = 0.5, sized = false;
   function resize() {
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
     const w = Math.max(1, Math.round(canvas.clientWidth * dpr));
     const h = Math.max(1, Math.round(canvas.clientHeight * dpr));
     const k = Math.min(1, pixelCap / Math.max(w, h)); // cap at about 1080p
+    // Unchanged: nothing to do. (Setting a canvas's width, even to the same
+    // value, throws its drawing buffer away and allocates a new one.)
+    if (Math.round(w * k) === width && Math.round(h * k) === height && sized) return;
+    sized = true;
     width = Math.round(w * k);
     height = Math.round(h * k);
     renderer.setPixelRatio(1);
@@ -232,8 +246,16 @@ export function createNuke(canvas, { pixelCap = 1920 } = {}) {
     }
   }
 
+  // Reused every frame (no garbage for the collector to clean up mid-shot).
   const fw = new THREE.Vector3(), right = new THREE.Vector3(), up = new THREE.Vector3();
+  const pos = new THREE.Vector3(0, 0.12, CAM_DIST);
+  const target = new THREE.Vector3(), tmp = new THREE.Vector3(), tmp2 = new THREE.Vector3();
+  const WORLD_UP = new THREE.Vector3(0, 1, 0);
+  const BURST = new THREE.Vector3(0, 0.75, 0), MAIN = new THREE.Vector3(0, 4.3, 0);
   function renderAt(clock, seed = clock) {
+    const js0 = performance.now();
+    renderer.info.reset();
+    setPhase(clock < 0 ? 'transition' : 'explosion');
     // clock < 0: the handover before the detonation; the explosion itself
     // starts at 0 (and is hidden under the logo layer until then).
     const t = Math.max(clock, 0);
@@ -252,27 +274,26 @@ export function createNuke(canvas, { pixelCap = 1920 } = {}) {
 
     // Camera: fixed position, aimed at the cloud; shake = a small, decaying
     // random rotation (deterministic in t, so captured frames repeat).
-    const pos = new THREE.Vector3(0, 0.12, CAM_DIST);
     // Opening shot: aimed so the detonation point is where the logo was,
     // then a slow tilt up to the main framing as the fireball rises (one
     // continuous camera move, no cut).
     const aspect = u.uAspect.value;
     const tanH = u.uTanHalf.value;
-    const toBurst = new THREE.Vector3(0, 0.75, 0).sub(pos).normalize();
+    const toBurst = tmp.subVectors(BURST, pos).normalize();
     const yawB = Math.atan2(toBurst.x, -toBurst.z), pitchB = Math.asin(toBurst.y);
     const yaw0 = yawB - Math.atan((opening.x * 2 - 1) * aspect * tanH);
     const pitch0 = pitchB - Math.atan((opening.y * 2 - 1) * tanH);
-    const toMain = new THREE.Vector3(0, 4.3, 0).sub(pos).normalize();
+    const toMain = tmp.subVectors(MAIN, pos).normalize();
     const yaw1 = Math.atan2(toMain.x, -toMain.z), pitch1 = Math.asin(toMain.y);
     const k = smooth(0.35, 3.4, t);
     const yaw = yaw0 + (yaw1 - yaw0) * k, pitch = pitch0 + (pitch1 - pitch0) * k;
-    const target = pos.clone().add(new THREE.Vector3(Math.sin(yaw) * Math.cos(pitch), Math.sin(pitch), -Math.cos(yaw) * Math.cos(pitch)).multiplyScalar(CAM_DIST));
+    target.set(Math.sin(yaw) * Math.cos(pitch), Math.sin(pitch), -Math.cos(yaw) * Math.cos(pitch)).multiplyScalar(CAM_DIST).add(pos);
     const jx = Math.sin(t * 71.3) * 0.6 + Math.sin(t * 37.1 + 1.7) * 0.4;
     const jy = Math.sin(t * 63.7 + 0.5) * 0.6 + Math.sin(t * 29.3 + 2.9) * 0.4;
     target.x += jx * p.shake * CAM_DIST;
     target.y += jy * p.shake * CAM_DIST;
     fw.subVectors(target, pos).normalize();
-    right.crossVectors(fw, new THREE.Vector3(0, 1, 0)).normalize();
+    right.crossVectors(fw, WORLD_UP).normalize();
     up.crossVectors(right, fw);
     u.uCamPos.value.copy(pos);
     u.uCamFw.value.copy(fw);
@@ -281,19 +302,19 @@ export function createNuke(canvas, { pixelCap = 1920 } = {}) {
     view.position.copy(pos);
     view.lookAt(target);
     base.position.copy(pos);
-    base.lookAt(0, 4.3, 0);
+    base.lookAt(MAIN);
     view.updateMatrixWorld();
     base.updateMatrixWorld();
 
     // Fireball's position on screen, for the heat shimmer mask.
-    const b = new THREE.Vector3(...p.ball.slice(0, 3)).sub(pos);
+    const b = tmp.set(p.ball[0], p.ball[1], p.ball[2]).sub(pos);
     const z = b.dot(fw);
     const tanHalf = u.uTanHalf.value;
     const sx = b.dot(right) / (z * tanHalf * u.uAspect.value), sy = b.dot(up) / (z * tanHalf);
     composite.uniforms.uBallScreen.value.set(sx * 0.5 + 0.5, sy * 0.5 + 0.5, (Math.max(p.ball[3], p.torus[0] + p.torus[1]) / (z * tanHalf)) * 0.5);
     composite.uniforms.uShimmer.value = p.shimmer;
     // Shock front on screen: the burst point and the shock sphere's radius.
-    const burst = new THREE.Vector3(0, 0.5, 0).sub(pos);
+    const burst = tmp.set(0, 0.5, 0).sub(pos);
     const zb = burst.dot(fw);
     composite.uniforms.uShockScreen.value.set(
       (burst.dot(right) / (zb * tanHalf * u.uAspect.value)) * 0.5 + 0.5,
@@ -313,8 +334,8 @@ export function createNuke(canvas, { pixelCap = 1920 } = {}) {
       u.uTextPlane.value.copy(title.plane);
       const g = title.groundPoint;
       u.uTextRing.value.set(g.x, g.z, tp.ring, tp.ringStrength);
-      const gs = g.clone().project(view);
-      const zg = g.clone().sub(pos).dot(fw);
+      const gs = tmp.copy(g).project(view);
+      const zg = tmp2.copy(g).sub(pos).dot(fw);
       composite.uniforms.uRipple2.value.set(gs.x * 0.5 + 0.5, gs.y * 0.5 + 0.5, (tp.ring / (zg * tanHalf)) * 0.5, tp.ringStrength);
     } else {
       u.uTextPlane.value.set(0, 0, 1, 1e5);
@@ -326,6 +347,11 @@ export function createNuke(canvas, { pixelCap = 1920 } = {}) {
     // The handover from the logo (only when coming from the intro).
     const hp = handoffParams(clock);
     handoffPass.enabled = !!handoff && hp.on;
+    // While the logo layer still covers the whole frame, the explosion
+    // behind it can't be seen: skip it (the ray-march, title and every pass
+    // before the handover). Only the logo layer and the grade are drawn.
+    const hidden = handoffPass.enabled && hp.cover >= 0.999 && !warming;
+    for (const pass of [composite, sparks, bloom, outputPass]) pass.enabled = !hidden;
     fragPass.enabled = !!fragments && clock >= 0 && clock < 0.8;
     grade.uniforms.uStrength.value = handoff ? hp.grade : 1;
     if (handoffPass.enabled) {
@@ -348,11 +374,20 @@ export function createNuke(canvas, { pixelCap = 1920 } = {}) {
       fu.uPx.value = Math.max(2, height / 240);
     }
 
-    renderer.setRenderTarget(volumeTarget);
-    renderer.render(volumeScene, camera);
-    title.render(view);
-    renderer.setRenderTarget(null);
+    if (!hidden) {
+      renderer.setRenderTarget(volumeTarget);
+      renderer.render(volumeScene, camera);
+      title.render(view);
+      renderer.setRenderTarget(null);
+    }
     composer.render();
+    noteFrame({
+      js: performance.now() - js0,
+      calls: renderer.info.render.calls,
+      programs: renderer.info.programs?.length ?? 0,
+      // GPU load stand-in: volume pixels x ray-march steps
+      samples: hidden ? 0 : volumeTarget.width * volumeTarget.height * volumeMat.uniforms.uSteps.value,
+    });
   }
 
   // Dynamic resolution: if frames take longer than a 60 fps budget, render the
@@ -391,6 +426,40 @@ export function createNuke(canvas, { pixelCap = 1920 } = {}) {
     pixelSize() {
       resize();
       return [width, height];
+    },
+    /** The pixel size a canvas of this CSS size will get (same rule as resize). */
+    pixelSizeFor(cssWidth, cssHeight) {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const w = Math.max(1, Math.round(cssWidth * dpr)), h = Math.max(1, Math.round(cssHeight * dpr));
+      const k = Math.min(1, pixelCap / Math.max(w, h));
+      return [Math.round(w * k), Math.round(h * k)];
+    },
+    /**
+     * Compile every shader and upload every texture now, by drawing one
+     * frame of each kind (handover, explosion with embers, title) while the
+     * canvas is still off the page, so only 1 x 1 pixel: the shaders and
+     * the GPU's pipeline state get built, but there's almost no drawing
+     * work queued on the GPU. Called while the intro's logo is held still.
+     */
+    warmUp() {
+      resize();
+      warming = true;
+      try {
+        for (const t of handoff ? [-0.5, 0.2, 10.5] : [0.2, 10.5]) renderAt(t);
+      } finally {
+        warming = false;
+      }
+    },
+    /**
+     * Once the (hidden) canvas is on the page: size everything for the
+     * screen and allocate the full-size render targets now, without
+     * drawing into them, so the first visible frames don't stop for it.
+     */
+    allocate() {
+      resize();
+      for (const t of [volumeTarget, title.target, composer.renderTarget1, composer.renderTarget2, bloom.renderTargetBright, ...bloom.renderTargetsHorizontal, ...bloom.renderTargetsVertical]) {
+        renderer.initRenderTarget(t);
+      }
     },
     /** h: from prepareHandoff (handoff.js), or null for no handover. */
     setHandoff(h) {

@@ -706,3 +706,66 @@ counter on a real device: `demo/nuke.html` shows it.
 - **Upright iPad (768 x 1024):** the fireball forms on the logo's centre.
 - **Main frames:** no regressions. The 0.1 s and 1 s frames are now framed on the detonation point.
 - **Real-time playback:** runs from the logo with no errors.
+
+---
+
+# Part 4: the logo intro stutters (measured, then fixed)
+
+**Tools:**
+- **`?debug` mode** (`src/demo/nuke/debug.js`): open the app as `/?debug#/`. It shows an on-screen frame-time graph from the intro's start, and at the end downloads `frametimes.csv`.
+  - **One row per frame:** timestamp, frame ms, JS ms, draw calls, shader programs, volume samples and phase.
+  - **Event rows:** setup steps, new shader programs, WebGL compile stalls and long tasks.
+  - **DevTools:** the same steps appear as performance marks and measures named `nuke:...`.
+- **`demo/perf-intro.mjs`:** runs that in Playwright and prints a report.
+  - **Caveat:** this machine has a software GPU (SwiftShader), so GPU-heavy frames are far slower than on an iPad. Here, frame times only show *where* stalls are. The real findings are main-thread numbers: JS time, setup steps, shader programs, long tasks and allocations.
+
+## What the measurements showed (before)
+
+| Finding | Measured |
+|---|---|
+| One main-thread freeze while the logo animates | 634 ms, at 0.17 to 0.8 s into the intro |
+| Inside it: noise texture built in JS | 280 ms |
+| Inside it: warm-up render at full size (shader compiles plus a full raymarch frame) | 248 ms |
+| Inside it: title environment map (PMREM) | 70 ms |
+| Inside it: WebGL context | 11 ms |
+| Shader compiled on first use at the handover (handoff pass) | +1 program |
+| Shader compiled on first use at the detonation (ember fragments) | +1 program |
+| Title and particles compiled on first use at about 10 s | 46 ms |
+| Transition frames still rendering the hidden explosion | 20 draw calls and a full raymarch per frame, behind a fully opaque logo layer |
+| Allocations | 14.5 KB per frame (debug off) |
+| `KHR_parallel_shader_compile` | not available in this browser; Safari support unknown |
+
+**Why the logo stutters:** the logo is a CSS animation of SVG parts. Browsers run SVG animations on the main thread, so any main-thread work stops them. The blend made it worse: the canvas was attached at full size during the logo animation, so its warm-up drew a full-resolution frame instead of a 1 x 1 one.
+
+## Fixes
+
+1. **Noise texture in a worker** (`noise-data.js`, `noise-worker.js`): the 0.3 s of math runs off the main thread, and the bytes are handed back without copying.
+2. **The logo waits at its first frame** (an empty card) until everything is ready, at most 3 s. Then it plays exactly as designed. `intro.js` pauses its CSS animations with the Web Animations API and resumes them when told.
+   - **Why:** shader compiling can't be moved off the main thread without `KHR_parallel_shader_compile`, so the only stall-free place for it is while nothing moves.
+   - **Cost:** the card sits still for about 0.3 to 0.7 s before the logo starts.
+3. **Precompile at 1 x 1 px** (`warmUp`): with the canvas off the page, one frame of each kind is drawn (handover, explosion with embers, title). That compiles every shader, builds the GPU pipeline states and uploads every texture, while queuing almost no GPU work.
+   - **Tried and dropped:** warming up at full size. Its queued GPU work then had to finish before the canvas could appear, a 607 ms stall at the handover.
+4. **Full-size buffers before the handover** (`allocate`): the hidden canvas is attached, its render targets are allocated with `initRenderTarget` (no drawing), and the first handover frame is drawn into it. Showing it is then just an opacity change.
+5. **No hidden rendering:** while the logo layer covers the frame (cover = 1), the raymarch, title, composite, sparks, bloom and output passes are skipped. Only the handover layer and the grade are drawn: 2 draw calls.
+6. **Small fixes:**
+   - `resize()` does nothing when the size is unchanged. Setting a canvas's width, even to the same value, reallocates its buffer.
+   - The title's multisampled target is no longer cleared every frame while there's no title.
+   - The camera maths reuses its vectors instead of making about 10 new ones each frame.
+
+## After
+
+| Measure | Before | After |
+|---|---|---|
+| Logo animating: avg / p95 / max frame | 22.5 / 16.8 / 616.7 ms | 16.7 / 16.8 / 16.8 ms |
+| Logo animating: frames over 20 ms | 2 (one 617 ms freeze) | 0 |
+| Shader programs created after the logo starts | at handover, detonation and title | none (18 programs throughout) |
+| Transition: draw calls / volume samples per frame | 20 / 3.9 M | 2 / 0 |
+| Transition: JS per frame | 5.9 ms avg | 0.4 ms avg |
+| Explosion: JS per frame | 9.0 ms avg | 1.0 ms avg |
+| Title's first frame: JS | 46 ms (compile) | under 3 ms |
+| Allocations per frame (debug off) | 14.5 KB | 12.8 KB (mostly Three.js internals) |
+
+**Frame-time notes:**
+- **"Over 16.7 ms" frames on the logo:** the remaining ones are 16.8 ms, which is the test browser's timer granularity, not dropped frames.
+- **One transition frame still runs 33 to 50 ms here:** a Chrome trace shows it's the headless software compositor reading the WebGL canvas back (`GLES2::ReadPixels` on every commit, 66 ms the first time). Hardware-composited browsers don't do that readback.
+- **Explosion frames (150 to 230 ms here):** the software GPU running the raymarch. This is what the `?debug` run on real hardware needs to show.

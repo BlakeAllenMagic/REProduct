@@ -14,6 +14,7 @@
 
 import * as THREE from 'three';
 import logoSvg from '../../brand/logo-animated.svg?raw';
+import { timed } from './debug.js';
 
 /** Seconds of transition before the detonation (t = 0): the logo heating up. */
 export const PRE = 0.6;
@@ -78,6 +79,10 @@ export async function prepareHandoff(box, pixelWidth, pixelHeight) {
   const plate = px(plateRect);
   const logo = px(logoRect);
   const img = await loadSvg(Math.round(logo.w), Math.round(logo.h));
+  return timed('prepare-draw', () => drawHandoff(box, img, plate, logo, s, pixelWidth, pixelHeight));
+}
+
+function drawHandoff(box, img, plate, logo, s, pixelWidth, pixelHeight) {
 
   // The whole screen, as the intro shows it. Canvas shadowBlur 30 is the
   // same Gaussian as CSS's 30px box-shadow blur (sigma = 15 px both ways).
@@ -106,7 +111,7 @@ export async function prepareHandoff(box, pixelWidth, pixelHeight) {
   inkCanvas.getContext('2d').drawImage(img, m, m, logo.w, logo.h);
 
   // Fragment start points: a grid over the logo's ink.
-  const data = inkCanvas.getContext('2d').getImageData(0, 0, inkCanvas.width, inkCanvas.height).data;
+  const data = timed('prepare-getImageData', () => inkCanvas.getContext('2d').getImageData(0, 0, inkCanvas.width, inkCanvas.height).data);
   const step = Math.max(2, Math.round(logo.w / 170));
   const points = [];
   for (let y = 0; y < inkCanvas.height; y += step) {
