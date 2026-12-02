@@ -1,6 +1,7 @@
 // App entry: load the data, then show whichever view the URL asks for.
 
 import { config } from './config.js';
+import { BRANCH, IS_TEST_BUILD } from './build-info.js';
 import { indexLinecard } from './data.js';
 import { startRouter } from './router.js';
 import { registerServiceWorker } from './offline/register-sw.js';
@@ -105,6 +106,11 @@ async function swapScreen(ctx, route) {
 }
 
 async function start() {
+  if (IS_TEST_BUILD) {
+    // A test build (any branch but main): a corner label, see base.css.
+    document.documentElement.classList.add('test-build');
+    document.body.dataset.branch = BRANCH;
+  }
   playIntro(); // the animated logo; the app loads underneath meanwhile
   installErrorHandling(document.getElementById('errors'));
   installTopbarFit(document.querySelector('.topbar'));

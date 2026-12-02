@@ -518,3 +518,21 @@ html[data-nav='back']::view-transition-new(content) {
     right: calc(12px + var(--safe-bottom));
   }
 }
+
+/* ---- Test build label (src/build-info.js): any branch but main. Fixed in
+   the bottom-left corner, out of the layout and not tappable. ---- */
+html.test-build body::after {
+  content: 'TEST · ' attr(data-branch);
+  position: fixed;
+  left: calc(8px + var(--safe-left));
+  bottom: calc(8px + var(--safe-bottom));
+  z-index: 1000;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #c62828;
+  color: #fff;
+  font: 600 11px/1.6 var(--font);
+  letter-spacing: 0.04em;
+  pointer-events: none;
+  opacity: 0.85;
+}

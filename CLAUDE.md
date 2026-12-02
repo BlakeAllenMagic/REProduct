@@ -176,7 +176,10 @@ Use two separate caches with different lifecycles:
 
 ## Hosting
 
-- **App:** Cloudflare Pages, free tier, connected to GitHub. Every push to `main` publishes it.
+- **App:** Cloudflare Pages, free tier, connected to GitHub. Two branches:
+  - `main` is **production**: every push to it publishes the live app the rep and his customers see.
+  - `dev` is for **testing**: Cloudflare builds it as a preview at its own address (`dev.<project>.pages.dev`), so nothing on it reaches the client. It's a different web address, so it has its own storage, offline copy and datasheet downloads; installing it to the Home Screen gives a second, separate app. Builds from any branch but `main` show a red "TEST · dev" label in the corner and a line in Settings > About (`src/build-info.js`, from Cloudflare's `CF_PAGES_BRANCH`).
+  - The scheduled "Update line card" workflow runs on `main` only, so new parts data lands in production directly (the Google Sheet is the same for both). `dev` picks it up when `main` is merged into it.
 - **Datasheets:** a second Cloudflare Pages project, free tier, used only for the PDFs (e.g. `rf-datasheets.pages.dev`). It is a Direct Upload project, not connected to Git: the weekly GitHub Action uploads to it with Wrangler. A `_headers` file in the upload sets CORS so the app's origin may download the PDFs.
   - Chosen over R2 because it needs no payment card and no domain for a single user. Free-plan limits: 20,000 files per site and 25 MiB per file. A datasheet over 25 MiB is not uploaded; the app falls back to the manufacturer link for it, and the sync report lists it.
   - Revisit R2 (with a custom domain) if the line card outgrows these limits.
@@ -267,7 +270,10 @@ Do one phase at a time, and don't start the next until the current one's "done w
 - Make small, reviewable changes. After each step, tell me how to test it.
 - If a requirement here conflicts with what I ask for in a prompt, point out the conflict instead of quietly choosing one.
 - If you're unsure about a browser API's support in Safari, say so and suggest a quick test rather than guessing.
-- Push straight to `main`. Cloudflare Pages publishes every push to `main` to the live app, so run `npm test` and `npm run test:e2e` before each push and don't push if anything fails. Before pushing a change to how datasheets or caches are stored (service worker, cache names, download manager), say what changes so I can stop it.
+- Work on `dev`, not `main`. Before starting, merge `main` into `dev` (the workflow commits new data to `main` every 2 hours; on a `public/linecard.json` conflict, rebuild it with `tools/build_linecard.py`). Run `npm test` and `npm run test:e2e` before each push and don't push if anything fails. After pushing, tell me how to test it on the dev preview.
+- Release to production only when I say so ("release", "ship it", "push to production"): merge `dev` into `main`, run both test suites again, then push `main`. Cloudflare Pages publishes it to the live app.
+- A change to `data/categories.yaml` on `dev` doesn't start the workflow (it only runs for `main`): rebuild `public/linecard.json` with `tools/build_linecard.py` on `dev`; the workflow runs once it's released.
+- Before pushing a change to how datasheets or caches are stored (service worker, cache names, download manager), say what changes so I can stop it. It matters most on release: that's when it reaches the rep's installed app.
 
 ## Out of scope for now
 

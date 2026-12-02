@@ -10,6 +10,7 @@ import { downloadParts } from '../ui/download-actions.js';
 import { button, el } from '../ui/dom.js';
 import { showError } from '../ui/errors.js';
 import { getTheme, setTheme, THEMES } from '../ui/theme.js';
+import { BRANCH, IS_TEST_BUILD } from '../build-info.js';
 import { getForceLandscape, setForceLandscape } from '../ui/landscape.js';
 import {
   canPromptInstall,
@@ -389,6 +390,7 @@ class SettingsScreen {
     this.sections.about.replaceChildren(
       el('h2', { id: 'h-about' }, 'About'),
       el('p', {}, appLine),
+      ...(IS_TEST_BUILD ? [el('p', {}, `Test build from the "${BRANCH}" branch (not what the client sees).`)] : []),
       el('p', {}, `Line card data: ${Number.isNaN(date.getTime()) ? version : date.toLocaleString()}`),
       el('p', {}, `${this.ctx.linecard.parts.length} parts in ${this.ctx.categories.size} categories`),
     );

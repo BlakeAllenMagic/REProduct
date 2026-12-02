@@ -74,6 +74,8 @@ function devDatasheets() {
 export default defineConfig({
   // Relative asset paths, so the built app works from any folder or host.
   base: './',
+  // The git branch Cloudflare Pages is building (src/build-info.js).
+  define: { __APP_BRANCH__: JSON.stringify(process.env.CF_PAGES_BRANCH ?? '') },
   plugins: [devDatasheets(), linecardOverride(), serviceWorker()],
   build: {
     target: 'safari18',
