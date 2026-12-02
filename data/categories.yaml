@@ -28,17 +28,17 @@ categories:
     blocks: [lna, if_amp, tx_if_amp, tx_pa]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
       - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
       - { key: gain_db, label: "Gain", unit: "dB", type: number, sort: desc }
-      - { key: nf_db, label: "NF", unit: "dB", type: number, sort: asc }
-      - { key: op1db_dbm, label: "OP1dB", unit: "dBm", type: number, sort: desc }
       - { key: psat_dbm, label: "Psat", unit: "dBm", type: number, sort: desc }
       - { key: psat_w, label: "Psat", unit: "W", type: number, sort: desc }
+      - { key: nf_db, label: "NF", unit: "dB", type: number, sort: asc }
+      - { key: op1db_dbm, label: "OP1dB", unit: "dBm", type: number, sort: desc }
       - { key: oip3_dbm, label: "OIP3", unit: "dBm", type: number, sort: desc }
       - { key: voltage, label: "Supply (V)", type: text }
       - { key: current, label: "Current (mA)", type: text }
+      - { key: package, label: "Package", type: text }
       - { key: case, label: "Case", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
@@ -49,26 +49,26 @@ categories:
     blocks: [rx_atten]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: impedance, label: "Impedance", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
       - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
       - { key: attenuation_db, label: "Attenuation", unit: "dB", type: number }
       - { key: attenuation_range, label: "Atten Range (dB)", type: text }
-      - { key: bits, label: "Bits", type: number }
       - { key: step_db, label: "Step (dB)", type: text }
-      - { key: control, label: "Control", type: text }
-      - { key: power_w, label: "Power", unit: "W", type: number, sort: desc }
-      - { key: max_power_dbm, label: "Max Power", unit: "dBm", type: number, sort: desc }
+      - { key: bits, label: "Bits", type: number }
       - { key: insertion_loss_db, label: "IL", unit: "dB", type: number, sort: asc }
-      - { key: iip3_dbm, label: "IIP3", unit: "dBm", type: number, sort: desc }
-      - { key: supply_v, label: "Supply (V)", type: text }
       - { key: accuracy_db, label: "Accuracy", unit: "dB", type: number, sort: asc }
       - { key: return_loss_db, label: "Return Loss", unit: "dB", type: number, sort: desc }
+      - { key: power_w, label: "Power", unit: "W", type: number, sort: desc }
+      - { key: max_power_dbm, label: "Max Power", unit: "dBm", type: number, sort: desc }
+      - { key: iip3_dbm, label: "IIP3", unit: "dBm", type: number, sort: desc }
+      - { key: impedance, label: "Impedance", type: text }
+      - { key: package, label: "Package", type: text }
+      - { key: case, label: "Case", type: text }
       - { key: waveguide_band, label: "Waveguide Band", type: text }
       - { key: flange, label: "Flange", type: text }
+      - { key: control, label: "Control", type: text }
+      - { key: supply_v, label: "Supply (V)", type: text }
       - { key: note, label: "Note", type: text }
-      - { key: case, label: "Case", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
   - id: balun
@@ -77,7 +77,6 @@ categories:
     blocks: [rf_converter]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
       - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
       - { key: ratio, label: "Ratio", type: text }
@@ -85,14 +84,15 @@ categories:
       - { key: gain_db, label: "Gain", unit: "dB", type: number, sort: desc }
       - { key: amp_bal_db, label: "Amp Bal", unit: "dB", type: number, sort: asc }
       - { key: phase_bal_deg, label: "Phase Bal", unit: "°", type: number, sort: asc }
-      - { key: isolation_db, label: "Isolation", unit: "dB", type: number, sort: desc }
       - { key: cmrr_db, label: "CMRR", unit: "dB", type: number, sort: desc }
+      - { key: isolation_db, label: "Isolation", unit: "dB", type: number, sort: desc }
       - { key: hd2_dbc, label: "HD2", unit: "dBc", type: number, sort: asc }
       - { key: hd3_dbc, label: "HD3", unit: "dBc", type: number, sort: asc }
       - { key: rise_fall_ps, label: "Rise/Fall", unit: "ps", type: number, sort: asc }
+      - { key: package, label: "Package", type: text }
+      - { key: case, label: "Case", type: text }
       - { key: voltage, label: "Supply (V)", type: text }
       - { key: current, label: "Current (mA)", type: text }
-      - { key: case, label: "Case", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
   - id: bias_tee
@@ -101,8 +101,6 @@ categories:
     blocks: [rx_limiter]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
-      - { key: impedance, label: "Impedance", type: text }
       - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
       - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
       - { key: insertion_loss_db, label: "Loss", unit: "dB", type: number, sort: asc }
@@ -111,6 +109,8 @@ categories:
       - { key: dc_isolation_db, label: "DC Port Isolation", unit: "dB", type: number, sort: desc }
       - { key: rise_time_ps, label: "Rise Time", unit: "ps", type: number, sort: asc }
       - { key: group_delay_ps, label: "Group Delay", unit: "ps", type: number, sort: asc }
+      - { key: impedance, label: "Impedance", type: text }
+      - { key: package, label: "Package", type: text }
       - { key: case, label: "Case", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
@@ -121,23 +121,23 @@ categories:
     blocks: [tx_coupler]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
       - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
       - { key: coupling_db, label: "Coupling", unit: "dB", type: number }
       - { key: directivity_db, label: "Directivity", unit: "dB", type: number, sort: desc }
-      - { key: flatness_db, label: "Flatness", unit: "dB", type: number, sort: asc }
-      - { key: vswr, label: "VSWR", type: number, sort: asc }
       - { key: insertion_loss_db, label: "Loss", unit: "dB", type: number, sort: asc }
+      - { key: flatness_db, label: "Flatness", unit: "dB", type: number, sort: asc }
+      - { key: power_w, label: "Avg Power", unit: "W", type: number, sort: desc }
+      - { key: vswr, label: "VSWR", type: number, sort: asc }
+      - { key: return_loss_db, label: "Return Loss", unit: "dB", type: number, sort: desc }
+      - { key: isolation_db, label: "Isolation", unit: "dB", type: number, sort: desc }
       - { key: pickoff_loss_db, label: "Pick-Off Loss", unit: "dB", type: number, sort: asc }
       - { key: amp_bal_db, label: "Amp Bal", unit: "dB", type: number, sort: asc }
       - { key: phase_bal_deg, label: "Phase Bal", unit: "°", type: number, sort: asc }
-      - { key: isolation_db, label: "Isolation", unit: "dB", type: number, sort: desc }
-      - { key: return_loss_db, label: "Return Loss", unit: "dB", type: number, sort: desc }
-      - { key: power_w, label: "Avg Power", unit: "W", type: number, sort: desc }
+      - { key: package, label: "Package", type: text }
+      - { key: case, label: "Case", type: text }
       - { key: waveguide_band, label: "Waveguide Band", type: text }
       - { key: flange, label: "Flange", type: text }
-      - { key: case, label: "Case", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
@@ -147,13 +147,13 @@ categories:
     blocks: [fe_switch]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: kind, label: "Type", type: text }
       - { key: low_min_ghz, label: "Low Band Min", unit: "GHz", type: number }
       - { key: low_max_ghz, label: "Low Band Max", unit: "GHz", type: number }
       - { key: high_min_ghz, label: "High Band Min", unit: "GHz", type: number }
       - { key: high_max_ghz, label: "High Band Max", unit: "GHz", type: number }
       - { key: isolation_db, label: "Isolation", unit: "dB", type: number, sort: desc }
+      - { key: package, label: "Package", type: text }
       - { key: case, label: "Case", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
@@ -164,11 +164,11 @@ categories:
     blocks: [tx_equalizer]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
       - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
       - { key: low_freq_atten_db, label: "Low Freq Atten", unit: "dB", type: number }
       - { key: return_loss_db, label: "Return Loss", unit: "dB", type: number, sort: desc }
+      - { key: package, label: "Package", type: text }
       - { key: case, label: "Case", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
@@ -179,25 +179,25 @@ categories:
     blocks: [rf_filter]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: pass_min_ghz, label: "Pass Min", unit: "GHz", type: number }
       - { key: pass_max_ghz, label: "Pass Max", unit: "GHz", type: number }
       - { key: fc_ghz, label: "Fc", unit: "GHz", type: number }
       - { key: insertion_loss_db, label: "IL", unit: "dB", type: number, sort: asc }
+      - { key: rejection_db, label: "Rejection", unit: "dB", type: number, sort: desc }
       - { key: return_loss_db, label: "Return Loss", unit: "dB", type: number, sort: desc }
-      - { key: f30_low_ghz, label: "30 dB Low", unit: "GHz", type: number }
       - { key: f3_low_ghz, label: "3 dB Low", unit: "GHz", type: number }
+      - { key: f3_high_ghz, label: "3 dB High", unit: "GHz", type: number }
       - { key: f1_low_ghz, label: "1 dB Low", unit: "GHz", type: number }
       - { key: f1_high_ghz, label: "1 dB High", unit: "GHz", type: number }
-      - { key: f3_high_ghz, label: "3 dB High", unit: "GHz", type: number }
+      - { key: f30_low_ghz, label: "30 dB Low", unit: "GHz", type: number }
       - { key: f30_high_ghz, label: "30 dB High", unit: "GHz", type: number }
       - { key: tune_min_ghz, label: "Tune Min", unit: "GHz", type: number }
       - { key: tune_max_ghz, label: "Tune Max", unit: "GHz", type: number }
-      - { key: rejection_db, label: "Rejection", unit: "dB", type: number, sort: desc }
-      - { key: oip3_dbm, label: "OIP3", unit: "dBm", type: number, sort: desc }
       - { key: bands, label: "Bands", type: number }
       - { key: channel_bw_ghz, label: "Channel BW", unit: "GHz", type: number }
       - { key: isolation_db, label: "Isolation", unit: "dB", type: number, sort: desc }
+      - { key: oip3_dbm, label: "OIP3", unit: "dBm", type: number, sort: desc }
+      - { key: package, label: "Package", type: text }
       - { key: case, label: "Case", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
@@ -207,14 +207,14 @@ categories:
     blocks: [rx_limiter]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
       - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
-      - { key: insertion_loss_db, label: "Loss", unit: "dB", type: number, sort: asc }
-      - { key: flat_leakage, label: "Flat Leakage (dBm)", type: text }
       - { key: cw_power_w, label: "CW Power", unit: "W", type: number, sort: desc }
       - { key: peak_power_w, label: "Peak Power", unit: "W", type: number, sort: desc }
+      - { key: flat_leakage, label: "Flat Leakage (dBm)", type: text }
+      - { key: insertion_loss_db, label: "Loss", unit: "dB", type: number, sort: asc }
       - { key: p1db_dbm, label: "P1dB", unit: "dBm", type: number, sort: desc }
+      - { key: package, label: "Package", type: text }
       - { key: case, label: "Case", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
@@ -225,18 +225,18 @@ categories:
     blocks: [mixer, tx_mixer]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: rf_lo_min_ghz, label: "RF/LO Min", unit: "GHz", type: number }
       - { key: rf_lo_max_ghz, label: "RF/LO Max", unit: "GHz", type: number }
       - { key: if_min_ghz, label: "IF Min", unit: "GHz", type: number }
       - { key: if_max_ghz, label: "IF Max", unit: "GHz", type: number }
+      - { key: conv_loss_db, label: "Conv Loss", unit: "dB", type: number, sort: asc }
       - { key: conv_gain_db, label: "Conv Gain", unit: "dB", type: number, sort: desc }
       - { key: nf_db, label: "NF", unit: "dB", type: number, sort: asc }
-      - { key: conv_loss_db, label: "Conv Loss", unit: "dB", type: number, sort: asc }
       - { key: iip3_dbm, label: "IIP3", unit: "dBm", type: number, sort: desc }
       - { key: lo_drive_dbm, label: "LO Drive", unit: "dBm", type: number }
-      - { key: image_rej_dbc, label: "Image Rej", unit: "dBc", type: number, sort: desc }
       - { key: lr_isolation_db, label: "L-R Isolation", unit: "dB", type: number, sort: desc }
+      - { key: image_rej_dbc, label: "Image Rej", unit: "dBc", type: number, sort: desc }
+      - { key: package, label: "Package", type: text }
       - { key: case, label: "Case", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
@@ -247,17 +247,17 @@ categories:
     blocks: [lo_synth]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: kind, label: "Type", type: text }
       - { key: input_min_ghz, label: "Input Min", unit: "GHz", type: number }
       - { key: input_max_ghz, label: "Input Max", unit: "GHz", type: number }
       - { key: output_min_ghz, label: "Output Min", unit: "GHz", type: number }
       - { key: output_max_ghz, label: "Output Max", unit: "GHz", type: number }
+      - { key: output_dbm, label: "Output Power", unit: "dBm", type: number, sort: desc }
       - { key: conv_loss_db, label: "Conv Loss", unit: "dB", type: number, sort: asc }
       - { key: f1_supp_dbc, label: "1F Supp", unit: "dBc", type: number, sort: desc }
       - { key: f3_supp_dbc, label: "3F Supp", unit: "dBc", type: number, sort: desc }
-      - { key: output_dbm, label: "Output Power", unit: "dBm", type: number, sort: desc }
       - { key: bias, label: "Bias", type: text }
+      - { key: package, label: "Package", type: text }
       - { key: case, label: "Case", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
@@ -268,14 +268,14 @@ categories:
     blocks: [lo_synth, dg_clock]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: freq_ghz, label: "Freq", unit: "GHz", type: number }
+      - { key: tuning_bw_ghz, label: "Tuning BW", unit: "GHz", type: number, sort: desc }
       - { key: output_power_dbm, label: "Output Power", unit: "dBm", type: number, sort: desc }
-      - { key: pn_1k_dbc_hz, label: "PN @ 1 kHz", unit: "dBc/Hz", type: number, sort: asc }
       - { key: pn_10k_dbc_hz, label: "PN @ 10 kHz", unit: "dBc/Hz", type: number, sort: asc }
       - { key: pn_100k_dbc_hz, label: "PN @ 100 kHz", unit: "dBc/Hz", type: number, sort: asc }
+      - { key: pn_1k_dbc_hz, label: "PN @ 1 kHz", unit: "dBc/Hz", type: number, sort: asc }
       - { key: pn_1m_dbc_hz, label: "PN @ 1 MHz", unit: "dBc/Hz", type: number, sort: asc }
-      - { key: tuning_bw_ghz, label: "Tuning BW", unit: "GHz", type: number, sort: desc }
+      - { key: package, label: "Package", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
@@ -285,17 +285,17 @@ categories:
     blocks: [lo_split]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: kind, label: "Type", type: text }
       - { key: ways, label: "Ways", type: number }
-      - { key: impedance, label: "Impedance", type: text }
       - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
       - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
       - { key: insertion_loss_db, label: "Loss", unit: "dB", type: number, sort: asc }
+      - { key: isolation_db, label: "Isolation", unit: "dB", type: number, sort: desc }
       - { key: amp_bal_db, label: "Amp Bal", unit: "dB", type: number, sort: asc }
       - { key: phase_bal_deg, label: "Phase Bal", unit: "°", type: number, sort: asc }
-      - { key: isolation_db, label: "Isolation", unit: "dB", type: number, sort: desc }
       - { key: power_w, label: "Power", unit: "W", type: number, sort: desc }
+      - { key: impedance, label: "Impedance", type: text }
+      - { key: package, label: "Package", type: text }
       - { key: case, label: "Case", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
@@ -307,20 +307,20 @@ categories:
     specs:
       - { key: family, label: "Family", type: text }
       - { key: configuration, label: "Configuration", type: text }
-      - { key: impedance, label: "Impedance", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
       - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
       - { key: insertion_loss_db, label: "IL", unit: "dB", type: number, sort: asc }
       - { key: isolation_db, label: "Isolation", unit: "dB", type: number, sort: desc }
-      - { key: rise_fall_ns, label: "Rise/Fall", unit: "ns", type: number, sort: asc }
       - { key: switching_ns, label: "Switching Time", unit: "ns", type: number, sort: asc }
+      - { key: rise_fall_ns, label: "Rise/Fall", unit: "ns", type: number, sort: asc }
       - { key: power_w, label: "Power", unit: "W", type: number, sort: desc }
       - { key: max_power_dbm, label: "Max Power", unit: "dBm", type: number, sort: desc }
       - { key: iip3_dbm, label: "IIP3", unit: "dBm", type: number, sort: desc }
-      - { key: supply_v, label: "Supply (V)", type: text }
-      - { key: control, label: "Control", type: text }
+      - { key: impedance, label: "Impedance", type: text }
+      - { key: package, label: "Package", type: text }
       - { key: case, label: "Case", type: text }
+      - { key: control, label: "Control", type: text }
+      - { key: supply_v, label: "Supply (V)", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
@@ -330,11 +330,11 @@ categories:
     blocks: [tx_coupler]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
       - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
       - { key: sensitivity_v_mw, label: "Sensitivity", unit: "V/mW", type: number, sort: desc }
       - { key: operating_range, label: "Range (dBm)", type: text }
+      - { key: package, label: "Package", type: text }
       - { key: flange, label: "Flange", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
@@ -345,12 +345,12 @@ categories:
     blocks: [tx_isolator]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
       - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
       - { key: isolation_db, label: "Isolation", unit: "dB", type: number, sort: desc }
       - { key: insertion_loss_db, label: "IL", unit: "dB", type: number, sort: asc }
       - { key: return_loss_db, label: "Return Loss", unit: "dB", type: number, sort: desc }
+      - { key: package, label: "Package", type: text }
       - { key: waveguide_band, label: "Waveguide Band", type: text }
       - { key: flange, label: "Flange", type: text }
       - { key: eccn, label: "ECCN", type: text }
@@ -361,12 +361,12 @@ categories:
     blocks: [tx_isolator]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
       - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
-      - { key: impedance_ohm, label: "Impedance", unit: "Ω", type: number }
-      - { key: return_loss_db, label: "Return Loss", unit: "dB", type: number, sort: desc }
       - { key: power_w, label: "Power", unit: "W", type: number, sort: desc }
+      - { key: return_loss_db, label: "Return Loss", unit: "dB", type: number, sort: desc }
+      - { key: impedance_ohm, label: "Impedance", unit: "Ω", type: number }
+      - { key: package, label: "Package", type: text }
       - { key: waveguide_band, label: "Waveguide Band", type: text }
       - { key: flange, label: "Flange", type: text }
       - { key: notes, label: "Notes", type: text }
@@ -378,11 +378,11 @@ categories:
     blocks: []
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
-      - { key: impedance, label: "Impedance", type: text }
       - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
       - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
       - { key: vswr, label: "VSWR", type: number, sort: asc }
+      - { key: impedance, label: "Impedance", type: text }
+      - { key: package, label: "Package", type: text }
       - { key: details, label: "Details", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
@@ -393,15 +393,15 @@ categories:
     specs:
       - { key: family, label: "Family", type: text }
       - { key: configuration, label: "Configuration", type: text }
-      - { key: impedance, label: "Impedance", type: text }
-      - { key: package, label: "RF Connectors", type: text }
       - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
       - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
       - { key: attenuation_db, label: "Attenuation", unit: "dB", type: number, sort: desc }
       - { key: step_db, label: "Step (dB)", type: text }
       - { key: switching_ns, label: "Switching Time", unit: "ns", type: number, sort: asc }
-      - { key: control, label: "Control", type: text }
+      - { key: impedance, label: "Impedance", type: text }
+      - { key: package, label: "RF Connectors", type: text }
       - { key: enclosure, label: "Enclosure", type: text }
+      - { key: control, label: "Control", type: text }
       - { key: notes, label: "Notes", type: text }
 
 
@@ -411,11 +411,11 @@ categories:
     blocks: []
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
       - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
       - { key: angle, label: "Angle", type: text }
       - { key: length_in, label: "Length", unit: "in", type: number }
+      - { key: package, label: "Package", type: text }
       - { key: flange, label: "Flange", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
@@ -427,15 +427,15 @@ categories:
     blocks: [pw_fet]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: technology, label: "Technology", type: text }
       - { key: vds_max_v, label: "Vds Max", unit: "V", type: number, sort: desc }
-      - { key: rds_on_mohm, label: "Rds(on)", unit: "mΩ", type: number, sort: asc }
       - { key: id_max_a, label: "Id Max", unit: "A", type: number, sort: desc }
+      - { key: rds_on_mohm, label: "Rds(on)", unit: "mΩ", type: number, sort: asc }
       - { key: qg_nc, label: "Qg", unit: "nC", type: number, sort: asc }
+      - { key: package, label: "Package", type: text }
+      - { key: case, label: "Case", type: text }
       - { key: grade, label: "Grade", type: text }
       - { key: status, label: "Status", type: text }
-      - { key: case, label: "Case", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
@@ -445,20 +445,20 @@ categories:
     blocks: [pw_dcdc]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: topology, label: "Topology", type: text }
       - { key: vin_min_v, label: "Vin Min", unit: "V", type: number }
       - { key: vin_max_v, label: "Vin Max", unit: "V", type: number }
       - { key: vout_min_v, label: "Vout Min", unit: "V", type: number }
       - { key: vout_max_v, label: "Vout Max", unit: "V", type: number }
-      - { key: iout_max_a, label: "Iout Max", unit: "A", type: number, sort: desc }
       - { key: power_w, label: "Power", unit: "W", type: number, sort: desc }
+      - { key: iout_max_a, label: "Iout Max", unit: "A", type: number, sort: desc }
       - { key: isolation, label: "Isolation", type: text }
       - { key: efficiency_pct, label: "Efficiency", unit: "%", type: number, sort: desc }
       - { key: fsw_khz, label: "Switching Freq (kHz)", type: text }
+      - { key: package, label: "Package", type: text }
+      - { key: case, label: "Case", type: text }
       - { key: grade, label: "Grade", type: text }
       - { key: status, label: "Status", type: text }
-      - { key: case, label: "Case", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
@@ -469,16 +469,16 @@ categories:
     blocks: [pw_acdc]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
+      - { key: input_type, label: "Input", type: text }
       - { key: vin_min_v, label: "Vin Min", unit: "V", type: number }
       - { key: vin_max_v, label: "Vin Max", unit: "V", type: number }
-      - { key: input_type, label: "Input", type: text }
       - { key: vout_min_v, label: "Vout Min", unit: "V", type: number }
       - { key: vout_max_v, label: "Vout Max", unit: "V", type: number }
-      - { key: iout_max_a, label: "Iout Max", unit: "A", type: number, sort: desc }
       - { key: power_w, label: "Power", unit: "W", type: number, sort: desc }
+      - { key: iout_max_a, label: "Iout Max", unit: "A", type: number, sort: desc }
       - { key: isolation, label: "Isolation", type: text }
       - { key: temp_range, label: "Temp Range", type: text }
+      - { key: package, label: "Package", type: text }
       - { key: case, label: "Case", type: text }
       - { key: notes, label: "Notes", type: text }
 
@@ -488,7 +488,6 @@ categories:
     blocks: [pw_load_switch, pw_ldo]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: kind, label: "Type", type: text }
       - { key: vin_min_v, label: "Vin Min", unit: "V", type: number }
       - { key: vin_max_v, label: "Vin Max", unit: "V", type: number }
@@ -498,9 +497,10 @@ categories:
       - { key: dropout_mv, label: "Dropout", unit: "mV", type: number, sort: asc }
       - { key: noise_uvrms, label: "Noise", unit: "µVrms", type: number, sort: asc }
       - { key: rds_on_mohm, label: "Rds(on)", unit: "mΩ", type: number, sort: asc }
+      - { key: package, label: "Package", type: text }
+      - { key: case, label: "Case", type: text }
       - { key: grade, label: "Grade", type: text }
       - { key: status, label: "Status", type: text }
-      - { key: case, label: "Case", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
@@ -510,16 +510,16 @@ categories:
     blocks: [pw_gate_driver]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
-      - { key: supply_min_v, label: "Supply Min", unit: "V", type: number }
-      - { key: supply_max_v, label: "Supply Max", unit: "V", type: number }
+      - { key: channels, label: "Channels", type: number }
       - { key: peak_source_a, label: "Peak Source", unit: "A", type: number, sort: desc }
       - { key: peak_sink_a, label: "Peak Sink", unit: "A", type: number, sort: desc }
       - { key: prop_delay_ns, label: "Prop Delay", unit: "ns", type: number, sort: asc }
-      - { key: channels, label: "Channels", type: number }
+      - { key: supply_min_v, label: "Supply Min", unit: "V", type: number }
+      - { key: supply_max_v, label: "Supply Max", unit: "V", type: number }
+      - { key: package, label: "Package", type: text }
+      - { key: case, label: "Case", type: text }
       - { key: grade, label: "Grade", type: text }
       - { key: status, label: "Status", type: text }
-      - { key: case, label: "Case", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
@@ -531,9 +531,10 @@ categories:
     blocks: [pw_ssr]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: relay_config, label: "Configuration", type: text }
       - { key: channels, label: "Channels", type: text }
+      - { key: package, label: "Package", type: text }
+      - { key: case, label: "Case", type: text }
       - { key: lead_finish, label: "Lead Finish", type: text }
       - { key: grade, label: "Grade", type: text }
       - { key: screening, label: "Screening", type: text }
@@ -541,7 +542,6 @@ categories:
       - { key: radiation, label: "Radiation Tolerant", type: text }
       - { key: qml, label: "QML", type: text }
       - { key: cross_ref, label: "Cross-Reference", type: text }
-      - { key: case, label: "Case", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
@@ -551,21 +551,21 @@ categories:
     blocks: [pw_opto]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: channels, label: "Channels", type: number }
       - { key: output_type, label: "Output Type", type: text }
       - { key: isolation_kv, label: "Isolation", unit: "kV", type: number, sort: desc }
-      - { key: forward_voltage, label: "Forward Voltage", type: text }
       - { key: ic_on, label: "Ic(on) min at If", type: text }
+      - { key: forward_voltage, label: "Forward Voltage", type: text }
       - { key: collector, label: "Collector", type: text }
       - { key: op_temp, label: "Operating Temp", type: text }
+      - { key: package, label: "Package", type: text }
+      - { key: case, label: "Case", type: text }
       - { key: grade, label: "Grade", type: text }
       - { key: screening, label: "Screening", type: text }
       - { key: space, label: "Space Qualified", type: text }
       - { key: radiation, label: "Radiation Tolerant", type: text }
       - { key: qml, label: "QML", type: text }
       - { key: cross_ref, label: "Cross-Reference", type: text }
-      - { key: case, label: "Case", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
@@ -575,19 +575,19 @@ categories:
     blocks: []
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: color, label: "Color", type: text }
-      - { key: lens, label: "Lens", type: text }
-      - { key: power_mw, label: "Power Dissipation", unit: "mW", type: number }
       - { key: character_type, label: "Character Type", type: text }
       - { key: character_height, label: "Character Height", type: text }
+      - { key: lens, label: "Lens", type: text }
+      - { key: power_mw, label: "Power Dissipation", unit: "mW", type: number, sort: asc }
+      - { key: package, label: "Package", type: text }
+      - { key: case, label: "Case", type: text }
       - { key: grade, label: "Grade", type: text }
       - { key: screening, label: "Screening", type: text }
       - { key: space, label: "Space Qualified", type: text }
       - { key: radiation, label: "Radiation Tolerant", type: text }
       - { key: qml, label: "QML", type: text }
       - { key: cross_ref, label: "Cross-Reference", type: text }
-      - { key: case, label: "Case", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
@@ -597,17 +597,17 @@ categories:
     blocks: []
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: kind, label: "Type", type: text }
-      - { key: power_mw, label: "Power Dissipation", unit: "mW", type: number }
+      - { key: power_mw, label: "Power Dissipation", unit: "mW", type: number, sort: asc }
       - { key: op_temp, label: "Operating Temp", type: text }
+      - { key: package, label: "Package", type: text }
+      - { key: case, label: "Case", type: text }
       - { key: grade, label: "Grade", type: text }
       - { key: screening, label: "Screening", type: text }
       - { key: space, label: "Space Qualified", type: text }
       - { key: radiation, label: "Radiation Tolerant", type: text }
       - { key: qml, label: "QML", type: text }
       - { key: cross_ref, label: "Cross-Reference", type: text }
-      - { key: case, label: "Case", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
@@ -617,21 +617,21 @@ categories:
     blocks: [dg_fiber]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: kind, label: "Type", type: text }
-      - { key: wavelength_nm, label: "Peak Wavelength", unit: "nm", type: number }
       - { key: data_rate, label: "Data Rate", type: text }
+      - { key: wavelength_nm, label: "Peak Wavelength", unit: "nm", type: number }
       - { key: optical_power, label: "Optical Power", type: text }
       - { key: rise_time_ns, label: "Rise Time", unit: "ns", type: number, sort: asc }
-      - { key: reverse_v, label: "Reverse Voltage", unit: "V", type: number }
       - { key: fiber, label: "Fiber", type: text }
+      - { key: reverse_v, label: "Reverse Voltage", unit: "V", type: number }
+      - { key: package, label: "Package", type: text }
+      - { key: case, label: "Case", type: text }
       - { key: grade, label: "Grade", type: text }
       - { key: screening, label: "Screening", type: text }
       - { key: space, label: "Space Qualified", type: text }
       - { key: radiation, label: "Radiation Tolerant", type: text }
       - { key: qml, label: "QML", type: text }
       - { key: cross_ref, label: "Cross-Reference", type: text }
-      - { key: case, label: "Case", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
@@ -641,19 +641,19 @@ categories:
     blocks: []
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: output_type, label: "Output Type", type: text }
+      - { key: magnetic, label: "Operate / Release / Hysteresis", type: text }
       - { key: supply_voltage, label: "Supply Voltage", type: text }
       - { key: supply_current_ma, label: "Supply Current", unit: "mA", type: number, sort: asc }
-      - { key: magnetic, label: "Operate / Release / Hysteresis", type: text }
       - { key: op_temp, label: "Operating Temp", type: text }
+      - { key: package, label: "Package", type: text }
+      - { key: case, label: "Case", type: text }
       - { key: grade, label: "Grade", type: text }
       - { key: screening, label: "Screening", type: text }
       - { key: space, label: "Space Qualified", type: text }
       - { key: radiation, label: "Radiation Tolerant", type: text }
       - { key: qml, label: "QML", type: text }
       - { key: cross_ref, label: "Cross-Reference", type: text }
-      - { key: case, label: "Case", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
@@ -663,18 +663,18 @@ categories:
     blocks: [pw_temp]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
-      - { key: operating_v, label: "Operating Voltage", unit: "V", type: number }
       - { key: power_w, label: "Power", unit: "W", type: number, sort: desc }
+      - { key: operating_v, label: "Operating Voltage", unit: "V", type: number }
       - { key: operating_current, label: "Operating Current", type: text }
-      - { key: status, label: "Status", type: text }
+      - { key: package, label: "Package", type: text }
+      - { key: case, label: "Case", type: text }
       - { key: grade, label: "Grade", type: text }
       - { key: screening, label: "Screening", type: text }
       - { key: space, label: "Space Qualified", type: text }
       - { key: radiation, label: "Radiation Tolerant", type: text }
       - { key: qml, label: "QML", type: text }
       - { key: cross_ref, label: "Cross-Reference", type: text }
-      - { key: case, label: "Case", type: text }
+      - { key: status, label: "Status", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
@@ -686,15 +686,15 @@ categories:
     blocks: [lo_synth, dg_clock]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: kind, label: "Type", type: text }
       - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
       - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
       - { key: fom_dbc_hz, label: "Phase Noise FOM", unit: "dBc/Hz", type: number, sort: asc }
-      - { key: prescaler, label: "Prescaler", type: text }
       - { key: ref_max_mhz, label: "Max Reference", unit: "MHz", type: number }
-      - { key: grade, label: "Grade", type: text }
+      - { key: prescaler, label: "Prescaler", type: text }
+      - { key: package, label: "Package", type: text }
       - { key: case, label: "Case", type: text }
+      - { key: grade, label: "Grade", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
@@ -704,12 +704,12 @@ categories:
     blocks: [lo_synth]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: divide_by, label: "Divide By", type: number }
       - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
       - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
-      - { key: grade, label: "Grade", type: text }
+      - { key: package, label: "Package", type: text }
       - { key: case, label: "Case", type: text }
+      - { key: grade, label: "Grade", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
@@ -720,8 +720,8 @@ categories:
     specs:
       - { key: resolution_bits, label: "Resolution", unit: "bit", type: number, sort: desc }
       - { key: rate_gsps, label: "Rate", unit: "GSps", type: number, sort: desc }
-      - { key: channels, label: "Channels", type: number }
       - { key: bandwidth_ghz, label: "Output Bandwidth", unit: "GHz", type: number, sort: desc }
+      - { key: channels, label: "Channels", type: number }
       - { key: mux, label: "MUX", type: text }
       - { key: power_w, label: "Power", unit: "W", type: number, sort: asc }
       - { key: package, label: "Package", type: text }
@@ -737,13 +737,13 @@ categories:
     specs:
       - { key: resolution_bits, label: "Resolution", unit: "bit", type: number, sort: desc }
       - { key: rate_gsps, label: "Max Rate", unit: "GSps", type: number, sort: desc }
-      - { key: status, label: "Status", type: text }
-      - { key: channels, label: "Channels", type: text }
       - { key: bandwidth_ghz, label: "Input Bandwidth", unit: "GHz", type: number, sort: desc }
+      - { key: channels, label: "Channels", type: text }
       - { key: power_w, label: "Power", unit: "W", type: number, sort: asc }
       - { key: package, label: "Package", type: text }
       - { key: temp_range, label: "Temperature Range", type: text }
       - { key: grade, label: "Grade", type: text }
+      - { key: status, label: "Status", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
@@ -755,11 +755,11 @@ categories:
       - { key: resolution_bits, label: "Resolution", unit: "bit", type: number, sort: desc }
       - { key: rate_gsps, label: "Rate", unit: "GSps", type: number, sort: desc }
       - { key: channels, label: "Channels", type: text }
-      - { key: status, label: "Status", type: text }
       - { key: power_w, label: "Power", unit: "W", type: number, sort: asc }
       - { key: package, label: "Package", type: text }
       - { key: temp_range, label: "Temperature Range", type: text }
       - { key: grade, label: "Grade", type: text }
+      - { key: status, label: "Status", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
@@ -769,18 +769,18 @@ categories:
     blocks: []
     specs:
       - { key: kind, label: "Type", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
       - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
       - { key: phase_range_deg, label: "Phase Range", unit: "deg", type: number, sort: desc }
       - { key: phase_step_deg, label: "Phase Step", unit: "deg", type: number, sort: asc }
       - { key: bits, label: "Bits", type: number }
-      - { key: attenuation, label: "Attenuation (range / step / bits)", type: text }
-      - { key: insertion_loss_db, label: "IL", unit: "dB", type: number, sort: asc }
-      - { key: iip3_dbm, label: "IIP3", unit: "dBm", type: number, sort: desc }
       - { key: rms_phase_error_deg, label: "RMS Phase Error", unit: "deg", type: number, sort: asc }
-      - { key: supply_v, label: "Supply (V)", type: text }
+      - { key: insertion_loss_db, label: "IL", unit: "dB", type: number, sort: asc }
+      - { key: attenuation, label: "Attenuation (range / step / bits)", type: text }
+      - { key: iip3_dbm, label: "IIP3", unit: "dBm", type: number, sort: desc }
+      - { key: package, label: "Package", type: text }
       - { key: case, label: "Case", type: text }
+      - { key: supply_v, label: "Supply (V)", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
@@ -789,18 +789,18 @@ categories:
     group: RF
     blocks: []
     specs:
-      - { key: package, label: "Package", type: text }
       - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
       - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
       - { key: c_min_pf, label: "C Min", unit: "pF", type: number }
       - { key: c_max_pf, label: "C Max", unit: "pF", type: number }
-      - { key: tuning_ratio, label: "Tuning Ratio", type: text }
+      - { key: tuning_ratio, label: "Tuning Ratio", type: text, sort: desc }
       - { key: bits, label: "Bits", type: number }
       - { key: q_cmin, label: "Q at C Min", type: number, sort: desc }
       - { key: peak_rf_vpk, label: "Peak RF Voltage", unit: "Vpk", type: number, sort: desc }
+      - { key: package, label: "Package", type: text }
+      - { key: case, label: "Case", type: text }
       - { key: control, label: "Control", type: text }
       - { key: supply_v, label: "Supply (V)", type: text }
-      - { key: case, label: "Case", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
 
@@ -810,14 +810,14 @@ categories:
     blocks: []
     specs:
       - { key: kind, label: "Type", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
       - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
-      - { key: tx_gain_db, label: "TX Gain", unit: "dB", type: number, sort: desc }
-      - { key: rx_gain_db, label: "RX Gain", unit: "dB", type: number, sort: desc }
       - { key: tx_pout_dbm, label: "TX Pout", unit: "dBm", type: number, sort: desc }
+      - { key: tx_gain_db, label: "TX Gain", unit: "dB", type: number, sort: desc }
       - { key: rx_nf_db, label: "RX NF", unit: "dB", type: number, sort: asc }
+      - { key: rx_gain_db, label: "RX Gain", unit: "dB", type: number, sort: desc }
       - { key: bypass_loss_db, label: "Bypass Loss", unit: "dB", type: number, sort: asc }
+      - { key: package, label: "Package", type: text }
       - { key: case, label: "Case", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
@@ -828,7 +828,6 @@ categories:
     blocks: [tx_pa]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
       - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
       - { key: power_w, label: "Power", unit: "W", type: number, sort: desc }
@@ -836,6 +835,7 @@ categories:
       - { key: pae_pct, label: "PAE", unit: "%", type: number, sort: desc }
       - { key: nf_db, label: "NF", unit: "dB", type: number, sort: asc }
       - { key: bias_v, label: "Bias", type: text }
+      - { key: package, label: "Package", type: text }
       - { key: notes, label: "Notes", type: text }
 
   # Solid-state microwave generators (eliteRF): no place in the RF chain.
@@ -860,11 +860,11 @@ categories:
     blocks: [rf_antenna]
     specs:
       - { key: family, label: "Family", type: text }
-      - { key: package, label: "Package", type: text }
       - { key: freq_min_ghz, label: "Freq Min", unit: "GHz", type: number }
       - { key: freq_max_ghz, label: "Freq Max", unit: "GHz", type: number }
       - { key: gain_dbi, label: "Gain", unit: "dBi", type: number, sort: desc }
       - { key: polarization, label: "Polarization", type: text }
+      - { key: package, label: "Package", type: text }
       - { key: case, label: "Size", type: text }
       - { key: notes, label: "Notes", type: text }
 
@@ -879,17 +879,17 @@ categories:
       - { key: cores, label: "Cores", type: number, sort: desc }
       - { key: freq_max_mhz, label: "Core Freq", unit: "MHz", type: number, sort: desc }
       - { key: data_bits, label: "Data Width", unit: "bit", type: number, sort: desc }
-      - { key: cache, label: "Cache", type: text }
-      - { key: flash, label: "On-chip Flash", type: text }
-      - { key: ram, label: "On-chip RAM", type: text }
       - { key: memory_interface, label: "Memory Interface", type: text }
       - { key: interfaces, label: "Interfaces", type: text }
-      - { key: supply_v, label: "Supply (V)", type: text }
+      - { key: cache, label: "Cache", type: text }
+      - { key: ram, label: "On-chip RAM", type: text }
+      - { key: flash, label: "On-chip Flash", type: text }
       - { key: power_w, label: "Power", unit: "W", type: number, sort: asc }
-      - { key: temp_range, label: "Temp Range", type: text }
-      - { key: grade, label: "Grade", type: text }
+      - { key: supply_v, label: "Supply (V)", type: text }
       - { key: tid_krad, label: "TID", unit: "krad", type: number, sort: desc }
       - { key: see, label: "SEE", type: text }
+      - { key: temp_range, label: "Temp Range", type: text }
+      - { key: grade, label: "Grade", type: text }
       - { key: package, label: "Package", type: text }
       - { key: status, label: "Status", type: text }
       - { key: notes, label: "Notes", type: text }
@@ -908,12 +908,12 @@ categories:
       - { key: clock_mhz, label: "Clock", unit: "MHz", type: number, sort: desc }
       - { key: access_ns, label: "Access Time", unit: "ns", type: number, sort: asc }
       - { key: supply_v, label: "Supply (V)", type: text }
+      - { key: tid_krad, label: "TID", unit: "krad", type: number, sort: desc }
+      - { key: see, label: "SEE", type: text }
       - { key: endurance, label: "Endurance", type: text }
       - { key: retention, label: "Data Retention", type: text }
       - { key: temp_range, label: "Temp Range", type: text }
       - { key: grade, label: "Grade", type: text }
-      - { key: tid_krad, label: "TID", unit: "krad", type: number, sort: desc }
-      - { key: see, label: "SEE", type: text }
       - { key: package, label: "Package", type: text }
       - { key: status, label: "Status", type: text }
       - { key: notes, label: "Notes", type: text }
@@ -929,16 +929,16 @@ categories:
       - { key: family, label: "Type", type: text }
       - { key: resolution_mp, label: "Resolution", unit: "MP", type: number, sort: desc }
       - { key: pixels, label: "Pixels", type: text }
+      - { key: frame_rate_fps, label: "Frame Rate", unit: "fps", type: number, sort: desc }
       - { key: pixel_um, label: "Pixel Size", unit: "µm", type: number }
       - { key: optical_format, label: "Optical Format", type: text }
-      - { key: frame_rate_fps, label: "Frame Rate", unit: "fps", type: number, sort: desc }
       - { key: bit_depth, label: "Bit Depth", type: text }
       - { key: output, label: "Output", type: text }
       - { key: power_w, label: "Power", unit: "W", type: number, sort: asc }
-      - { key: temp_range, label: "Temp Range", type: text }
-      - { key: grade, label: "Grade", type: text }
       - { key: tid_krad, label: "TID", unit: "krad", type: number, sort: desc }
       - { key: see, label: "SEE", type: text }
+      - { key: temp_range, label: "Temp Range", type: text }
+      - { key: grade, label: "Grade", type: text }
       - { key: package, label: "Package", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
