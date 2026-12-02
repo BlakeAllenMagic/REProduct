@@ -60,7 +60,7 @@ class Converting(unittest.TestCase):
         self.assertEqual((r["vout_min_v"], r["vout_max_v"], r["iout_max_a"], r["power_w"]), ("5", "48", "6.5", "60"))
         self.assertEqual((r["isolation"], r["temp_range"], r["case"]), ("4,000 VAC", "-40 to +70 °C", "3.648 x 2.047 x 2.283 in"))
         self.assertTrue(r["datasheet_url"].endswith("MDR-60SC.pdf"))  # not the certificate
-        self.assertIn("Models: MDR-60SC-05, MDR-60SC-48", r["description"])
+        self.assertEqual(r["description"], "60 W AC-DC power supply, 85–264 VAC in, 5 to 48 V out")  # no model list
 
     def test_dc_dc_series_with_units_in_the_heading(self) -> None:
         r = self.find("dc_dc", "MD100")

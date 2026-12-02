@@ -7,8 +7,8 @@ type). Each series page has a spec table (Parameter / Min / Typ / Max / Units),
 a model table (Model No., input, output voltage and current) and a datasheet
 PDF.
 
-- One row per series. The model numbers go in the description, so searching
-  for a model number finds its series.
+- One row per series. The description gives the specs the series' models
+  share (power, input range, output range), not the individual models.
 - Vin is the series' input range (VAC for AC-DC), Vout the lowest and highest
   output voltage across its models (sign ignored), Iout the highest output
   current, power the "Up to N W" in its key features.
@@ -256,11 +256,6 @@ def datasheet(page: str) -> str:
     return best[0] if best else ""
 
 
-def short_models(names: list[str]) -> str:
-    """Full model numbers, so each one can be searched."""
-    return ", ".join(dict.fromkeys(names))
-
-
 def convert(products: list[dict[str, Any]], types: dict[int, str], pages: dict[str, str]) -> tuple[dict[str, list[dict[str, str]]], list[list[str]]]:
     rows: dict[str, list[dict[str, str]]] = {}
     review: list[list[str]] = []
@@ -323,8 +318,6 @@ def convert(products: list[dict[str, Any]], types: dict[int, str], pages: dict[s
             desc += f", {fmt(vin_lo)}–{fmt(vin_hi)} {vin_unit} in"
         if vo and type_id != "gate_driver":
             desc += f", {vo} out"
-        if names:
-            desc += f". Models: {short_models(names)}"
         r: dict[str, str] = {"manufacturer": MANUFACTURER, "mpn": series, "description": desc,
                              "datasheet_url": datasheet(page), "product_url": p["link"], "family": family}
         if type_id == "gate_driver":

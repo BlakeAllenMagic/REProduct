@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-12-02T04:29:15Z",
+  "dataVersion": "2026-12-02T04:31:52Z",
   "groups": [
     "RF",
     "Power",
@@ -92016,7 +92016,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "IG480RW-12W",
-      "description": "8 W IGBT gate-drive supply, 12–24 VDC in, 8 to 15 V out. Models: IG480-12W, IG480-24W",
+      "description": "8 W IGBT gate-drive supply, 12–24 VDC in, 8 to 15 V out",
       "specs": {
         "family": "IGBT gate-drive supply",
         "topology": "Isolated",
@@ -92045,7 +92045,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "IG480RW-24W",
-      "description": "8 W IGBT gate-drive supply, 12–24 VDC in, 8 to 15 V out. Models: IG480-12W, IG480-24W",
+      "description": "8 W IGBT gate-drive supply, 12–24 VDC in, 8 to 15 V out",
       "specs": {
         "family": "IGBT gate-drive supply",
         "topology": "Isolated",
@@ -92074,7 +92074,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "IGBT-IG120-12",
-      "description": "IGBT gate-drive supply, 12–24 VDC in, 8 to 17 V out. Models: IG100-09, IG100-09D, IG120-12, IG120-12W, IG120-15, IG136-15, IG120-24",
+      "description": "IGBT gate-drive supply, 12–24 VDC in, 8 to 17 V out",
       "specs": {
         "family": "IGBT gate-drive supply",
         "topology": "Isolated",
@@ -92102,7 +92102,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "IGP200CS",
-      "description": "IGBT gate-drive supply, 4.5–26.4 VDC in, 3 to 20 V out. Models: IGP205-1505CS, IGP205-1509CS, IGP205-1803CS, IGP205-2004CS, IGP212-1504CS, IGP212-1509CS, IGP212-1803CS, IGP212-2005CS, IGP212-1508CS, IGP215-1504CS, IGP215-1509CS, IGP215-1803CS, IGP215-2005CS, IGP224-1504CS, IGP224-1509CS, IGP224-1509CS-V0, IGP224-1803CS, IGP224-2005CS, IGP224-1508CS",
+      "description": "IGBT gate-drive supply, 4.5–26.4 VDC in, 3 to 20 V out",
       "specs": {
         "family": "IGBT gate-drive supply",
         "topology": "Isolated",
@@ -92130,7 +92130,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "LF100BI",
-      "description": "1 W isolated DC-DC converter, 4.5–5.5 VDC in, 3.3 to 24 V out. Models: LF105S-03BI, LF105S-05BI, LF105S-09BI, LF105S-12BI, LF105S-15BI, LF105S-24IB, LF105D-03BI, LF105D-05BI, LF105D-09BI, LF105D-12BI, LF105D-15BI, LF105D-24BI",
+      "description": "1 W isolated DC-DC converter, 4.5–5.5 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SMD",
@@ -92160,7 +92160,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "LF100C",
-      "description": "1 W isolated DC-DC converter, 4.5–5.5 VDC in, 3.3 to 15 V out. Models: LF105S-03C, LF105S-05C, LF105S-09C, LF105S-12C, LF105S-15C",
+      "description": "1 W isolated DC-DC converter, 4.5–5.5 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SMD",
@@ -92190,7 +92190,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "LF100CI",
-      "description": "1 W isolated DC-DC converter, 4.5–5.5 VDC in, 3.3 to 24 V out. Models: LF105S-03CI, LF105S-05CI, LF105S-09CI, LF105S-12CI, LF105S-15CI, LF105S-24CI, LF105D-03CI, LF105D-05CI, LF105D-09CI, LF105D-12CI, LF105D-15CI, LF105D-24CI",
+      "description": "1 W isolated DC-DC converter, 4.5–5.5 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SMD",
@@ -92220,7 +92220,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MA1000RU",
-      "description": "10 W isolated DC-DC converter, 9–36 VDC in, 3.3 to 24 V out. Models: MA1024S-03RU, MA1024S-05RU, MA1024S-12RU, MA1024S-15RU, MA1024S-24RU, MA1024D-12RU, MA1024D-15RU, MA1048S-03RU, MA1048S-05RU, MA1048S-12RU, MA1048S-15RU, MA1048S-24RU, MA1048D-12RU, MA1048D-15RU",
+      "description": "10 W isolated DC-DC converter, 9–36 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -92249,7 +92249,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MA1000RW",
-      "description": "10 W isolated DC-DC converter, 9–18 VDC in, 2.5 to 15 V out. Models: MA1012S-02RW, MA1012S-03RW, MA1012S-05RW, MA1012S-12RW, MA1012S-15RW, MA1012D-12RW, MA1012D-15RW, MA1024S-02RW, MA1024S-03RW, MA1024S-05RW, MA1024S-12RW, MA1024S-15RW, MA1024D-12RW, MA1024D-15RW, MA1048S-02RW, MA1048S-03RW, MA1048S-05RW, MA1048S-12RW, MA1048S-15RW, MA1048D-12RW, MA1048D-15RW",
+      "description": "10 W isolated DC-DC converter, 9–18 VDC in, 2.5 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -92278,7 +92278,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MA1200RU",
-      "description": "12 W isolated DC-DC converter, 9–36 VDC in, 3.3 to 15 V out. Models: MA1224S-03RU, MA1224S-05RU, MA1224S-12RU, MA1224S-15RU, MA1224D-05RU, MA1224D-12RU, MA1224D-15RU, MA1248S-03RU, MA1248S-05RU, MA1248S-12RU, MA1248S-15RU, MA1248D-15RU, MA1248D-12RU",
+      "description": "12 W isolated DC-DC converter, 9–36 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -92308,7 +92308,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MA1200RW",
-      "description": "12 W isolated DC-DC converter, 9–18 VDC in, 2.5 to 15 V out. Models: MA1212S-02RW, MA1212S-03RW, MA1212S-05RW, MA1212S-12RW, MA1212S-15RW, MA1212D-12RW, MA1212D-15RW, MA1224S-02RW, MA1224S-03RW, MA1224S-05RW, MA1224S-12RW, MA1224S-15RW, MA1224D-12RW, MA1224D-15RW, MA1248S-02RW, MA1248S-03RW, MA1248S-05RW, MA1248S-12RW, MA1248S-15RW, MA1248D-12RW, MA1248D-15RW",
+      "description": "12 W isolated DC-DC converter, 9–18 VDC in, 2.5 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -92337,7 +92337,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MA1500RU",
-      "description": "15 W isolated DC-DC converter, 9–36 VDC in, 3.3 to 15 V out. Models: MA1524S-03RU, MA1524S-051RU, MA1524S-12RU, MA1524S-15RU, MA1524D-05RU, MA1524D-12RU, MA1524D-15RU, MA1548S-03RU, MA1548S-051RU, MA1548S-12RU, MA1548S-15RU, MA1548D-05RU, MA1548D-12RU, MA1548D-15RU",
+      "description": "15 W isolated DC-DC converter, 9–36 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -92367,7 +92367,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MA1500RW",
-      "description": "15 W isolated DC-DC converter, 9–18 VDC in, 3.3 to 15 V out. Models: MA1512S-03RW, MA1512S-051RW, MA1512S-12RW, MA1512S-15RW, MA1512D-05RW, MA1512D-12RW, MA1512D-15RW, MA1524S-03RW, MA1524S-051RW, MA1524S-12RW, MA1524S-15RW, MA1524D-05RW, MA1524D-12RW, MA1524D-15RW, MA1548S-03RW, MA1548S-051RW, MA1548S-12RW, MA1548S-15RW, MA1548D-05RW, MA1548D-12RW, MA1548D-15RW",
+      "description": "15 W isolated DC-DC converter, 9–18 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -92397,7 +92397,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MA300MRURI4",
-      "description": "3 W medical DC-DC, 4.5–9 VDC in, 5 to 15 V out. Models: MA324SMRU-05RI4, MA324SMRU-12RI4, MA324DMRU-12RI4, MA324DMRU-15RI4, MA348SMRU-05RI4, MA348SMRU-12RI4, MA348DMRU-12RI4, MA348DMRU-15RI4, MA3110SMRU-05RI4, MA3110SMRU-12RI4, MA3110DMRU-12RI4, MA3110DMRU-15RI4",
+      "description": "3 W medical DC-DC, 4.5–9 VDC in, 5 to 15 V out",
       "specs": {
         "family": "Medical DC-DC",
         "topology": "Isolated",
@@ -92426,7 +92426,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MA300MRWRI5",
-      "description": "3 W medical DC-DC, 4.5–9 VDC in, 5 to 15 V out. Models: MA305SMRW-05RI5, MA305SMRW-12RI5, MA305SMRW-15RI5, MA305DMRW-12RI5, MA305DMRW-15RI5, MA312SMRW-05RI5, MA312SMRW-12RI5, MA312SMRW-15RI5, MA312DMRW-12RI5, MA312DMRW-15RI5, MA324SMRW-05RI5, MA324SMRW-12RI5, MA324SMRW-15RI5, MA324DMRW-12RI5, MA324DMRW-15RI5, MA348SMRW-05RI5, MA348SMRW-12RI5, MA348SMRW-15RI5, MA348DMRW-12RI5, MA348DMRW-15RI5",
+      "description": "3 W medical DC-DC, 4.5–9 VDC in, 5 to 15 V out",
       "specs": {
         "family": "Medical DC-DC",
         "topology": "Isolated",
@@ -92455,7 +92455,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MA300R",
-      "description": "3 W isolated DC-DC converter, 4.5–26.4 VDC in, 5 to 15 V out. Models: MA305S-05R, MA305S-12R, MA305S-15R, MA305D-12R, MA305D-15R, MA312S-05R, MA312S-12R, MA312S-15R, MA312D-12R, MA312D-15R, MA324S-05R, MA324S-12R, MA324S-15R, MA324D-12R, MA324D-15R",
+      "description": "3 W isolated DC-DC converter, 4.5–26.4 VDC in, 5 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -92485,7 +92485,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MA300RU(I)",
-      "description": "3 W isolated DC-DC converter, 9–36 VDC in, 3.3 to 24 V out. Models: MA324S-03RU(I), MA324S-05RU(I), MA324S-12RU(I), MA324S-15RU(I), MA324S-24RU(I), MA324D-05RU(I), MA324D-12RU(I), MA324D-15RU(I), MA348S-03RU(I), MA348S-05RU(I), MA348S-12RU(I), MA348S-15RU(I), MA348S-24RU(I), MA348D-05RU(I), MA348D-12RU(I), MA348D-15RU(I)",
+      "description": "3 W isolated DC-DC converter, 9–36 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -92514,7 +92514,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MA300RW(I)",
-      "description": "3 W isolated DC-DC converter, 18–36 VDC in, 3.3 to 24 V out. Models: MA305S-03RW(I), MA305S-05RW(I), MA305S-12RW(I), MA305S-15RW(I), MA305S-24RW(I), MA305D-05RW(I), MA305D-12RW(I), MA305D-15RW(I), MA312S-03RW(I), MA312S-05RW(I), MA312S-12RW(I), MA312S-15RW(I), MA312S-24RW(I), MA312D-05RW(I), MA312D-12RW(I), MA312D-15RW(I), MA324S-03RW(I), MA324S-05RW(I), MA324S-12RW(I), MA324S-15RW(I), MA324S-24RW(I), MA324D-05RW(I), MA324D-12RW(I), MA324D-15RW(I), MA348S-03RW(I), MA348S-05RW(I), MA348S-12RW(I), MA348S-15RW(I), MA348S-24RW(I), MA348D-05RW(I), MA348D-12RW(I), MA348D-15RW(I)",
+      "description": "3 W isolated DC-DC converter, 18–36 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -92543,7 +92543,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MA600BRU",
-      "description": "6 W isolated DC-DC converter, 18–75 VDC in, 3 to 24 V out. Models: MA624S-03BRU, MA624S-05BRU, MA624S-09BRU, MA624S-12BRU, MA624S-15BRU, MA624S-24BRU, MA624D-05BRU, MA624D-09BRU, MA624D-12BRU, MA624D-15BRU, MA624D-24BRU, MA648S-03BRU, MA648S-05BRU, MA648S-09BRU, MA648S-12BRU, MA648S-15BRU, MA648S-24BRU, MA648D-05BRU, MA648D-12BRU, MA648D-15BRU",
+      "description": "6 W isolated DC-DC converter, 18–75 VDC in, 3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -92573,7 +92573,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MA600BRUI",
-      "description": "6 W isolated DC-DC converter, 18–75 VDC in, 3.3 to 24 V out. Models: MA624S-03BRUI, MA624S-05BRUI, MA624S-09BRUI, MA624S-12BRUI, MA624S-15BRUI, MA624S-24BRUI, MA624D-05BRUI, MA624D-12BRUI, MA624D-15BRUI, MA648S-03BRUI, MA648S-05BRUI, MA648S-12BRUI, MA648S-15BRUI, MA648S-24BRUI",
+      "description": "6 W isolated DC-DC converter, 18–75 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -92603,7 +92603,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MA600CRU",
-      "description": "6 W isolated DC-DC converter, 18–75 VDC in, 3.3 to 24 V out. Models: MA624S-03CRU, MA624S-05CRU, MA624S-09CRU, MA624S-12CRU, MA624S-15CRU, MA624S-24CRU, MA624D-05CRU, MA624D-09CRU, MA624D-12CRU, MA624D-15CRU, MA624D-24CRU",
+      "description": "6 W isolated DC-DC converter, 18–75 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -92633,7 +92633,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MA600MRWRI5",
-      "description": "6 W medical DC-DC, 9–18 VDC in, 5 to 15 V out. Models: MA612SMRW-05RI5, MA612SMRW-12RI5, MA612SMRW-15RI5, MA612DMRW-12RI5, MA612DMRW-15RI5, MA624SMRW-05RI5, MA624SMRW-12RI5, MA624SMRW-15RI5, MA624DMRW-12RI5, MA624DMRW-15RI5, MA648SMRW-05RI5, MA648SMRW-12RI5, MA648SMRW-15RI5, MA648DMRW-12RI5, MA648DMRW-15RI5",
+      "description": "6 W medical DC-DC, 9–18 VDC in, 5 to 15 V out",
       "specs": {
         "family": "Medical DC-DC",
         "topology": "Isolated",
@@ -92662,7 +92662,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MA600RU(I)",
-      "description": "6 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out. Models: MA624S-03RU(I), MA624S-05RU(I), MA624S-12RU(I), MA624S-15RU(I), MA624S-24RU(I), MA624D-05RU(I), MA624D-12RU(I), MA624D-15RU(I), MA648S-03RU(I), MA648S-05RU(I), MA648S-12RU(I), MA648S-15RU(I), MA648S-24RU(I), MA648D-05RU(I), MA648D-12RU(I), MA648D-15RU(I)",
+      "description": "6 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -92692,7 +92692,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MA600RW(I)",
-      "description": "6 W isolated DC-DC converter, 9–18 VDC in, 3.3 to 24 V out. Models: MA612S-03RW, MA612S-05RW, MA612S-12RW, MA612S-15RW, MA612S-24RW, MA612D-05RW, MA612D-12RW, MA612D-15RW, MA624S-03RW, MA624S-05RW, MA624S-12RW, MA624S-15RW, MA624S-24RW, MA624D-05RW, MA624D-12RW, MA624D-15RW, MA648S-03RW, MA648S-05RW, MA648S-12RW, MA648S-15RW, MA648S-24RW, MA648D-05RW, MA648D-12RW, MA648D-15RW",
+      "description": "6 W isolated DC-DC converter, 9–18 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -92721,7 +92721,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MA800RU",
-      "description": "8 W isolated DC-DC converter, 9–48 VDC in, 3.3 to 15 V out. Models: MA824S-03RU, MA824S-05RU, MA824S-12RU, MA824S-15RU, MA824D-05RU, MA824D-12RU, MA824D-15RU, MA848S-03RU, MA848S-05RU, MA848S-12RU, MA848S-15RU, MA848D-05RU, MA848D-12RU, MA848D-15RU",
+      "description": "8 W isolated DC-DC converter, 9–48 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -92751,7 +92751,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MA800RW",
-      "description": "8 W isolated DC-DC converter, 9–18 VDC in, 3.3 to 24 V out. Models: MG812S-03RW, MG812S-05RW, MG812S-12RW, MG812S-15RW, MG812S-24RW, MG812D-12RW, MG812D-15RW, MG824S-03RW, MG824S-05RW, MG824S-12RW, MG824S-15RW, MG824S-24RW, MG824D-12RW, MG824D-15RW, MG848S-03RW, MG848S-05RW, MG848S-12RW, MG848S-15RW, MG848S-24RW, MG848D-12RW, MG848D-15RW",
+      "description": "8 W isolated DC-DC converter, 9–18 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -92781,7 +92781,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MB1000MRWRI4",
-      "description": "10 W medical DC-DC, 9–18 VDC in, 5 to 15 V out. Models: MB1012MS-05RWHI, MB1012MS-051RWHI, MB1012MS-12RWHI, MB1012MD-12RWHI, MB1012MD-15RWHI, MB1024MS-05RWHI, MB1024MS-051RWHI, MB1024MS-12RWHI, MB1024MD-12RWHI, MB1024MD-15RWHI, MB1048MS-05RWHI, MB1048MS-051RWHI, MB1048MS-12RWHI, MB1048MD-12RWHI, MB1048MD-15RWHI",
+      "description": "10 W medical DC-DC, 9–18 VDC in, 5 to 15 V out",
       "specs": {
         "family": "Medical DC-DC",
         "topology": "Isolated",
@@ -92810,7 +92810,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MB1500BRU",
-      "description": "15 W isolated DC-DC converter, 9–75 VDC in, 3 to 24 V out. Models: MB1524S-03BRU, MB1524S-05BRU, MB1524S-09BRU, MB1524S-12BRU, MB1524S-15BRU, MB1524S-24BRU, MB1524D-05BRU, MB1524D-09BRU, MB1524D-12BRU, MB1524D-15BRU, MB1548S-03BRU, MB1548S-05BRU, MB1548S-09BRU, MB1548S-12BRU, MB1548S-15BRU, MB1548S-24BRU, MB1548D-05BRU, MB1548D-12BRU, MB1548D-15BRU",
+      "description": "15 W isolated DC-DC converter, 9–75 VDC in, 3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -92840,7 +92840,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MB1500MRWRI4",
-      "description": "15 W medical DC-DC, 9–18 VDC in, 5 to 24 V out. Models: MB1512SMRW-05RI4, MB1512SMRW-12RI4, MB1512SMRW-15RI4, MB1512SMRW-24RI4, MB1512DMRW-12RI4, MB1524SMRW-05RI4, MB1524SMRW-12RI4, MB1524SMRW-15RI4, MB1524SMRW-24RI4, MB1524DMRW-12RI4, MB1548SMRW-05RI4, MB1548SMRW-12RI4, MB1548SMRW-15RI4, MB1548SMRW-24RI4, MB1548DMRW-12RI4",
+      "description": "15 W medical DC-DC, 9–18 VDC in, 5 to 24 V out",
       "specs": {
         "family": "Medical DC-DC",
         "topology": "Isolated",
@@ -92869,7 +92869,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MB2000BRU",
-      "description": "20 W isolated DC-DC converter, 9–80 VDC in, 3 to 24 V out. Models: MB2024S-03BRU, MB2024S-05BRU, MB2024S-09BRU, MB2024S-12BRU, MB2024S-15BRU, MB2024S-24BRU, MB2024D-05BRU, MB2024D-09BRU, MB2024D-12BRU, MB2024D-15BRU, MB2048S-03BRU, MB2048S-05BRU, MB2048S-09BRU, MB2048S-12BRU, MB2048S-15BRU, MB2048S-24BRU, MB2048D-05BRU, MB2048D-12BRU, MB2048D-15BRU",
+      "description": "20 W isolated DC-DC converter, 9–80 VDC in, 3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -92899,7 +92899,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MB2000CRU",
-      "description": "20 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out. Models: MB2024S-03CRU, MB2024S-05CRU, MB2024S-09CRU, MB2024S-12CRU, MB2024S-15CRU, MB2024S-24CRU, MB2024D-05CRU, MB2024D-09CRU, MB2024D-12CRU, MB2024D-15CRU, MB2048S-03CRU, MB2048S-05CRU, MB2048S-09CRU, MB2048S-12CRU, MB2048S-15CRU, MB2048S-24CRU, MB2048D-05CRU, MB2048D-12CRU, MB2048D-15CRU",
+      "description": "20 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -92929,7 +92929,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MB2000MRWRI4",
-      "description": "20 W medical DC-DC, 9–18 VDC in, 5 to 24 V out. Models: MB2012SMRW-05RI4, MB2012SMRW-12RI4, MB2012SMRW-15RI4, MB2012SMRW-24RI4, MB2012DMRW-12RI4, MB2012DMRW-15RI4, MB2024SMRW-05RI4, MB2024SMRW-12RI4, MB2024SMRW-15RI4, MB2024SMRW-24RI4, MB2024DMRW-12RI4, MB2024DMRW-15RI4, MB2048SMRW-05RI4, MB2048SMRW-12RI4, MB2048SMRW-15RI4, MB2048SMRW-24RI4, MB2048DMRW-12RI4, MB2048DMRW-15RI4",
+      "description": "20 W medical DC-DC, 9–18 VDC in, 5 to 24 V out",
       "specs": {
         "family": "Medical DC-DC",
         "topology": "Isolated",
@@ -92958,7 +92958,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MB3000BRU",
-      "description": "30 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out. Models: MB3024S-03BRU, MB3024S-05BRU, MB3024S-09BRU, MB3024S-12BRU, MB3024S-15BRU, MB3024S-24BRU, MB3024D-05BRU, MB3024D-12BRU, MB3024D-15BRU, MB3024D-24BRU, MB3048S-03BRU, MB3048S-05BRU, MB3048S-12BRU, MB3048S-15BRU, MB3048S-24BRU, MB3048D-05BRU, MB3048D-12BRU, MB3048D-15BRU",
+      "description": "30 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -92988,7 +92988,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MB3000CRU",
-      "description": "30 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out. Models: MB3024S-03CRU, MB3024S-05CRU, MB3024S-09CRU, MB3024S-12CRU, MB3024S-15CRU, MB3024S-24CRU, MB3024D-05CRU, MB3024D-12CRU, MB3024D-15CRU, MB3024D-24CRU, MB3048S-03CRU, MB3048S-05CRU, MB3048S-12CRU, MB3048S-15CRU, MB3048S-24CRU, MB3048D-05CRU, MB3048D-12CRU, MB3048D-15CRU",
+      "description": "30 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -93018,7 +93018,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MB4000BRU",
-      "description": "40 W isolated DC-DC converter, 9–75 VDC in, 5 to 24 V out. Models: MB4024S-05BRU, MB4024S-09BRU, MB4024S-12BRU, MB4024S-15BRU, MB4024S-24BRU, MB4024D-12BRU, MB4024D-15BRU, MB4024D-24BRU, MB4048S-05BRU, MB4048S-12BRU, MB4048S-15BRU, MB4048S-24BRU, MB4048D-12BRU, MB4048D-15BRU, MB4048D-24BRU",
+      "description": "40 W isolated DC-DC converter, 9–75 VDC in, 5 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -93048,7 +93048,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MB4000CRU",
-      "description": "Isolated DC-DC converter, 9–36 VDC in, 5 to 24 V out. Models: MB4024S-05CRU, MB4024S-12CRU, MB4024S-15CRU, MB4024S-24CRU, MB4024D-12CRU, MB4024D-15CRU, MB4024D-24CRU",
+      "description": "Isolated DC-DC converter, 9–36 VDC in, 5 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -93077,7 +93077,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MB4000RU",
-      "description": "40 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out. Models: MB4024S-03RU, MB4024S-05RU, MB4024S-12RU, MB4024S-15RU, MB4024S-24RU, MB4024D-12RU, MB4024D-15RU, MB4048S-03RU, MB4048S-05RU, MB4048S-12RU, MB4048S-15RU, MB4048S-24RU, MB4048D-12RU, MB4048D-15RU",
+      "description": "40 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -93107,7 +93107,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MB4000RW",
-      "description": "40 W isolated DC-DC converter, 9–18 VDC in, 3.3 to 24 V out. Models: MB4012S-03RW, MB4012S-05RW, MB4012S-12RW, MB4012S-15RW, MB4012S-24RW, MB4012D-12RW, MB4012D-15RW, MB4024S-03RW, MB4024S-05RW, MB4024S-12RW, MB4024S-15RW, MB4024S-24RW, MB4024D-12RW, MB4024D-15RW, MB4048S-03RW, MB4048S-05RW, MB4048S-12RW, MB4048S-15RW, MB4048S-24RW, MB4048D-12RW, MB4048D-15RW",
+      "description": "40 W isolated DC-DC converter, 9–18 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -93136,7 +93136,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MB5000RU",
-      "description": "50 W isolated DC-DC converter, 9–36 VDC in, 3.3 to 24 V out. Models: MB5024S-03RU, MB5024S-05RU, MB5024S-12RU, MB5024S-15RU, MB5024S-24RU, MB5048S-03RU, MB5048S-05RU, MB5048S-12RU, MB5048S-15RU, MB5048S-24RU",
+      "description": "50 W isolated DC-DC converter, 9–36 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -93165,7 +93165,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MB5000RW",
-      "description": "50 W isolated DC-DC converter, 9–18 VDC in, 3.3 to 24 V out. Models: MB5012S-03RW, MB5012S-05RW, MB5012S-12RW, MB5012S-15RW, MB5012S-24RW, MB5024S-03RW, MB5024S-05RW, MB5024S-12RW, MB5024S-15RW, MB5024S-24RW, MB5048S-03RW, MB5048S-05RW, MB5048S-12RW, MB5048S-15RW, MB5048S-24RW",
+      "description": "50 W isolated DC-DC converter, 9–18 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -93194,7 +93194,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MB6000BRU",
-      "description": "60 W isolated DC-DC converter, 9–80 VDC in, 5 to 28 V out. Models: MB6024S-05BRU, MB6024S-12BRU, MB6024S-15BRU, MB6024S-24BRU, MB6024S-28BRU, MB6048S-05BRU, MB6048S-12BRU, MB6048S-15BRU, MB6048S-24BRU",
+      "description": "60 W isolated DC-DC converter, 9–80 VDC in, 5 to 28 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -93224,7 +93224,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MB6000CRU",
-      "description": "60 W isolated DC-DC converter, 9–75 VDC in, 5 to 24 V out. Models: MB6024S-05CRU, MB6024S-12CRU, MB6024S-15CRU, MB6024S-24CRU, MB6048S-05CRU, MB6048S-12CRU, MB6048S-15CRU, MB6048S-24CRU",
+      "description": "60 W isolated DC-DC converter, 9–75 VDC in, 5 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -93254,7 +93254,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MB6000RU",
-      "description": "60 W isolated DC-DC converter, 9–75 VDC in, 5 to 15 V out. Models: MB6024S-05RU, MB6024S-12RU, MB6024S-15RU, MB6024D-12RU, MB6024D-15RU, MB6048S-05RU, MB6048S-12RU, MB6048S-15RU, MB6048D-12RU, MB6048D-15RU",
+      "description": "60 W isolated DC-DC converter, 9–75 VDC in, 5 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -93284,7 +93284,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD100(X)",
-      "description": "1 W isolated DC-DC converter, 2.97–3.63 VDC in, 3.3 to 24 V out. Models: MD103S-03xx, MD103S-05xx, MD103S-07xx, MD103S-09xx, MD103S-12xx, MD103S-15xx, MD103S-18xx, MD103S-24xx, MD103D-03xx, MD103D-05xx, MD103D-07xx, MD103D-09xx, MD103D-12xx, MD103D-15xx, MD103D-18xx, MD103D-24xx, MD105S-03xx, MD105S-05xx, MD105S-07xx, MD105S-09xx, MD105S-12xx, MD105S-15xx, MD105S-18xx, MD105S-24xx, MD105D-03xx, MD105D-05xx, MD105D-07xx, MD105D-09xx, MD105D-12xx, MD105D-15xx, MD105D-18xx, MD105D-24xx, MD112S-03xx, MD112S-05xx, MD112S-07xx, MD112S-09xx, MD112S-12xx, MD112S-15xx, MD112S-18xx, MD112S-24xx, MD112D-03xx, MD112D-05xx, MD112D-07xx, MD112D-09xx, MD112D-12xx, MD112D-15xx, MD112D-18xx, MD112D-24xx, MD115S-03xx, MD115S-05xx, MD115S-07xx, MD115S-09xx, MD115S-12xx, MD115S-15xx, MD115S-18xx, MD115S-24xx, MD115D-03xx, MD115D-05xx, MD115D-07xx, MD115D-09xx, MD115D-12xx, MD115D-15xx, MD115D-18xx, MD115D-24xx, MD124S-03xx, MD124S-05xx, MD124S-07xx, MD124S-09xx, MD124S-12xx, MD124S-15xx, MD124S-18xx, MD124S-24xx, MD124D-03xx, MD124D-05xx, MD124D-07xx, MD124D-09xx, MD124D-12xx, MD124D-15xx, MD124D-18xx, MD124D-24xx, MD148S-03xx, MD148S-05xx, MD148S-07xx, MD148S-09xx, MD148S-12xx, MD148S-15xx, MD148S-18xx, MD148S-24xx, MD148D-03xx, MD148D-05xx, MD148D-07xx, MD148D-09xx, MD148D-12xx, MD148D-15xx, MD148D-18xx, MD148D-24xx",
+      "description": "1 W isolated DC-DC converter, 2.97–3.63 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -93313,7 +93313,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD100B",
-      "description": "Isolated DC-DC converter, 4.5–26.4 VDC in, 3 to 24 V out. Models: MD103S-03B, MD103S-05B, MD103S-09B, MD103S-12B, MD105S-03B, MD105S-05B, MD105S-09B, MD105S-12B, MD105S-15B, MD105S-24B, MD105D-05B, MD105D-09B, MD105D-12B, MD105D-15B, MD112S-03B, MD112S-05B, MD112S-09B, MD112S-12B, MD112S-15B, MD112S-24B, MD112D-03B, MD112D-05B, MD112D-09B, MD112D-12B, MD115S-03B, MD115S-05B, MD115S-09B, MD115S-12B, MD115S-15B, MD115D-05B, MD115D-12B, MD115D-15B, MD124S-03B, MD124S-05B, MD124S-09B, MD124S-12B, MD124S-15B, MD124S-24B, MD124D-05B, MD124D-09B, MD124D-12B, MD124D-15B",
+      "description": "Isolated DC-DC converter, 4.5–26.4 VDC in, 3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -93342,7 +93342,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD100BI",
-      "description": "1 W isolated DC-DC converter, 2.97–26.4 VDC in, 3 to 24 V out. Models: MD103S-03BI, MD103S-05BI, MD103S-09BI, MD103S-12BI, MD105S-03BI, MD105S-05BI, MD105S-09BI, MD105S-12BI, MD105S-15BI, MD105S-24BI, MD105D-03BI, MD105D-05BI, MD105D-09BI, MD105D-12BI, MD105D-15BI, MD112S-03BI, MD112S-05BI, MD112S-09BI, MD112S-12BI, MD112S-15BI, MD112S-24BI, MD112D-03BI, MD112D-05BI, MD112D-09BI, MD112D-12BI, MD112D-15BI, MD115S-05BI, MD115S-09BI, MD115S-12BI, MD115S-15BI, MD115D-05BI, MD115D-12BI, MD115D-15BI, MD124S-03BI, MD124S-05BI, MD124S-09BI, MD124S-12BI, MD124S-15BI, MD124S-24BI, MD124D-05BI, MD124D-09BI, MD124D-12BI, MD124D-15BI",
+      "description": "1 W isolated DC-DC converter, 2.97–26.4 VDC in, 3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -93371,7 +93371,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD100BR",
-      "description": "1 W isolated DC-DC converter, 4.75–25.2 VDC in, 3.3 to 24 V out. Models: MD105S-03BR, MD105S-05BR, MD105S-12BR, MD105S-15BR, MD105S-24BR, MD112S-03BR, MD112S-05BR, MD112S-12BR, MD124S-03BR, MD124S-05BR, MD124S-12BR",
+      "description": "1 W isolated DC-DC converter, 4.75–25.2 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -93400,7 +93400,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD100BRI",
-      "description": "1 W isolated DC-DC converter, 4.75–25.2 VDC in, 3.3 to 15 V out. Models: MD105S-03BRI, MD105S-05BRI, MD105S-12BRI, MD105S-15BRI, MD112S-03BRI, MD112S-05BRI, MD112S-12BRI, MD124S-03BRI, MD124S-05BRI, MD124S-12BRI",
+      "description": "1 W isolated DC-DC converter, 4.75–25.2 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -93430,7 +93430,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD100BRU",
-      "description": "1 W isolated DC-DC converter, 4.5–75 VDC in, 3.3 to 24 V out. Models: MD112S-03BRU, MD112S-05BRU, MD112S-09BRU, MD112S-12BRU, MD112S-15BRU, MD112S-24BRU, MD112D-05BRU, MD112D-12BRU, MD112D-15BRU, MD124S-03BRU, MD124S-05BRU, MD124S-12BRU, MD124S-15BRU, MD124S-24BRU, MD124D-05BRU, MD124D-12BRU, MD124D-15BRU, MD148S-03BRU, MD148S-05BRU, MD148S-12BRU, MD148S-15BRU, MD148D-05BRU, MD148D-12BRU, MD148D-15BRU",
+      "description": "1 W isolated DC-DC converter, 4.5–75 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -93460,7 +93460,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD100CHI",
-      "description": "1 W isolated DC-DC converter, 4.5–26.4 VDC in, 3.3 to 24 V out. Models: MD105S-05CHI, MD105S-09CHI, MD105S-12CHI, MD105S-15CHI, MD105S-24CHI, MD105D-03CHI, MD105D-05CHI, MD105D-09CHI, MD105D-12CHI, MD105D-15CHI, MD112S-03CHI, MD112S-05CHI, MD112S-09CHI, MD112S-12CHI, MD112S-15CHI, MD112S-24CHI, MD112D-05CHI, MD112D-09CHI, MD112D-12CHI, MD112D-15CHI, MD115D-05CHI, MD115D-12CHI, MD115D-15CHI, MD124S-05CHI, MD124S-09CHI, MD124S-12CHI, MD124S-15CHI, MD124S-24CHI, MD124D-05CHI, MD124D-09CHI, MD124D-12CHI, MD124D-15CHI",
+      "description": "1 W isolated DC-DC converter, 4.5–26.4 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -93490,7 +93490,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD100CI",
-      "description": "1 W isolated DC-DC converter, 2.97–26.4 VDC in, 3.3 to 24 V out. Models: MD103S-03CI, MD103S-05CI, MD103S-09CI, MD103S-12CI, MD103S-15CI, MD103S-24CI, MD103D-03CI, MD103D-05CI, MD103D-09CI, MD103D-12CI, MD103D-15CI, MD103D-24CI, MD105S-03CI, MD105S-05CI, MD105S-09CI, MD105S-12CI, MD105S-15CI, MD105S-24CI, MD105D-03CI, MD105D-05CI, MD105D-09CI, MD105D-12CI, MD105D-15CI, MD105D-24CI, MD109S-09CI, MD112S-03CI, MD112S-05CI, MD112S-09CI, MD112S-12CI, MD112S-15CI, MD112S-24CI, MD112D-03CI, MD112D-05CI, MD112D-09CI, MD112D-12CI, MD112D-15CI, MD112D-24CI, MD115S-05CI, MD115S-09CI, MD115S-12CI, MD115S-15CI, MD115S-24CI, MD115D-05CI, MD115D-09CI, MD115D-12CI, MD115D-15CI, MD115D-24CI, MD124S-03CI, MD124S-05CI, MD124S-07CI, MD124S-09CI, MD124S-12CI, MD124S-15CI, MD124S-24CI, MD124D-03CI, MD124D-05CI, MD124D-09CI, MD124D-12CI, MD124D-15CI, MD124D-24CI",
+      "description": "1 W isolated DC-DC converter, 2.97–26.4 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -93520,7 +93520,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD100CR",
-      "description": "1 W isolated DC-DC converter, 4.75–25.2 VDC in, 3.3 to 24 V out. Models: MD105S-03CR, MD105S-05CR, MD105S-09CR, MD105S-12CR, MD105S-15CR, MD105S-24CR, MD112S-05CR, MD112S-09CR, MD112S-12CR, MD112S-15CR, MD124S-03CR, MD124S-05CR, MD124S-09CR, MD124S-12CR, MD124S-15CR",
+      "description": "1 W isolated DC-DC converter, 4.75–25.2 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -93550,7 +93550,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD100CRL",
-      "description": "1 W isolated DC-DC converter, 2.97–26.4 VDC in, 3.3 to 24 V out. Models: MD103S-03CRL, MD103S-05CRL, MD103S-09CRL, MD103S-12CRL, MD103S-15CRL, MD103S-24CRL, MD105S-03CRL, MD105S-05CRL, MD105S-09CRL, MD105S-12CRL, MD105S-15CRL, MD105S-24CRL, MD112S-03CRL, MD112S-05CRL, MD112S-09CRL, MD112S-12CRL, MD112S-15CRL, MD112S-24CRL, MD115S-05CRL, MD115S-09CRL, MD115S-12CRL, MD115S-15CRL, MD115S-24CRL, MD124S-03CRL, MD124S-05CRL, MD124S-09CRL, MD124S-12CRL, MD124S-15CRL, MD124S-24CRL",
+      "description": "1 W isolated DC-DC converter, 2.97–26.4 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -93580,7 +93580,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD100CRW",
-      "description": "1 W isolated DC-DC converter, 4.5–75 VDC in, 3.3 to 24 V out. Models: MD105S-03CRW, MD105S-05CRW, MD105S-12CRW, MD105S-15CRW, MD105S-24CRW, MD105D-05CRW, MD105D-12CRW, MD105D-15CRW, MD112S-03CRW, MD112S-05CRW, MD112S-09CRW, MD112S-12CRW, MD112S-15CRW, MD112S-24CRW, MD112D-05CRW, MD112D-12CRW, MD112D-15CRW, MD124S-03CRW, MD124S-05CRW, MD124S-12CRW, MD124S-15CRW, MD124S-24CRW, MD124D-05CRW, MD124D-09CRW, MD124D-12CRW, MD124D-15CRW, MD148S-03CRW, MD148S-05CRW, MD148S-12CRW, MD148S-15CRW, MD148D-05CRW, MD148D-12CRW, MD148D-15CRW",
+      "description": "1 W isolated DC-DC converter, 4.5–75 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -93610,7 +93610,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD100MHI",
-      "description": "1 W medical DC-DC, 4.5–13.2 VDC in, 5 to 15 V out. Models: MD105MS-05HI, MD105MS-12HI, MD105MS-15HI, MD105MD-05HI, MD105MD-12HI, MD105MD-15HI, MD112MS-05HI, MD112MS-12HI, MD112MS-15HI, MD112MD-05HI, MD112MD-12HI, MD112MD-15HI",
+      "description": "1 W medical DC-DC, 4.5–13.2 VDC in, 5 to 15 V out",
       "specs": {
         "family": "Medical DC-DC",
         "package": "SIP",
@@ -93640,7 +93640,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD100RW",
-      "description": "1 W isolated DC-DC converter, 4.5–75 VDC in, 5 to 24 V out. Models: MD105S-05RW, MD105S-12RW, MD105S-15RW, MD105S-24RW, MD105D-12RW, MD105D-15RW, MD112S-05RW, MD112S-12RW, MD112S-15RW, MD112S-24RW, MD112D-12RW, MD112D-15RW, MD124S-05RW, MD124S-12RW, MD124S-15RW, MD124S-24RW, MD124D-12RW, MD124D-15RW, MD148S-05RW, MD148S-12RW, MD148S-15RW, MD148S-24RW, MD148D-12RW, MD148D-15RW",
+      "description": "1 W isolated DC-DC converter, 4.5–75 VDC in, 5 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -93670,7 +93670,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD100T",
-      "description": "1 W isolated DC-DC converter, 4.5–26.4 VDC in, 5 to 15 V out. Models: MD105S-05T(I), MD105S-12T(I), MD105S-15T(I), MD105D-05T(I), MD105D-12T(I), MD105D-15T(I), MD112S-05T(I), MD112S-12T(I), MD112S-15T(I), MD112D-05T(I), MD112D-12T(I), MD112D-15T(I), MD124S-05T(I), MD124S-12T(I), MD124S-15T(I), MD124D-05T(I), MD124D-12T(I), MD124D-15T(I)",
+      "description": "1 W isolated DC-DC converter, 4.5–26.4 VDC in, 5 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -93700,7 +93700,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD100T(I)",
-      "description": "1 W isolated DC-DC converter, 4.5–26.4 VDC in, 5 to 15 V out. Models: MD105S-05T(I), MD105S-12T(I), MD105S-15T(I), MD105D-05T(I), MD105D-12T(I), MD105D-15T(I), MD112S-05T(I), MD112S-12T(I), MD112S-15T(I), MD112D-05T(I), MD112D-12T(I), MD112D-15T(I), MD124S-05T(I), MD124S-12T(I), MD124S-15T(I), MD124D-05T(I), MD124D-12T(I), MD124D-15T(I)",
+      "description": "1 W isolated DC-DC converter, 4.5–26.4 VDC in, 5 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -93730,7 +93730,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD200(X)",
-      "description": "2 W isolated DC-DC converter, 2.97–26.4 VDC in, 3.3 to 24 V out. Models: MD203S-03xx, MD203S-05xx, MD203S-07xx, MD203S-09xx, MD203S-12xx, MD203S-15xx, MD203S-18xx, MD203S-24xx, MD203D-03xx, MD203D-05xx, MD203D-07xx, MD203D-09xx, MD203D-12xx, MD203D-15xx, MD203D-18xx, MD203D-24xx, MD205S-03xx, MD205S-05xx, MD205S-07xx, MD205S-09xx, MD205S-12xx, MD205S-15xx, MD205S-18xx, MD205S-24xx, MD205D-03xx, MD205D-05xx, MD205D-07xx, MD205D-09xx, MD205D-12xx, MD205D-15xx, MD205D-18xx, MD205D-24xx, MD212S-03xx, MD212S-05xx, MD212S-07xx, MD212S-09xx, MD212S-12xx, MD212S-15xx, MD212S-18xx, MD212S-24xx, MD212D-03xx, MD212D-05xx, MD212D-07xx, MD212D-09xx, MD212D-12xx, MD212D-15xx, MD212D-18xx, MD212D-24xx, MD224S-03xx, MD224S-05xx, MD224S-07xx, MD224S-09xx, MD224S-12xx, MD224S-15xx, MD224S-18xx, MD224S-24xx, MD224D-03xx, MD224D-05xx, MD224D-07xx, MD224D-09xx, MD224D-12xx, MD224D-15xx, MD224D-18xx, MD224D-24xx, MD248S-03xx, MD248S-05xx, MD248S-07xx, MD248S-09xx, MD248S-12xx, MD248S-15xx, MD248S-18xx, MD248S-24xx, MD248D-03xx, MD248D-05xx, MD248D-07xx, MD248D-09xx, MD248D-12xx, MD248D-15xx, MD248D-18xx, MD248D-24xx",
+      "description": "2 W isolated DC-DC converter, 2.97–26.4 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -93760,7 +93760,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD200B",
-      "description": "2 W isolated DC-DC converter, 2.97–26.4 VDC in, 3 to 24 V out. Models: MD203S-03B, MD203S-05B, MD203S-09B, MD203S-12B, MD205S-03B, MD205S-05B, MD205S-09B, MD205S-12B, MD205S-15B, MD205S-24B, MD205D-03B, MD205D-05B, MD205D-09B, MD205D-12B, MD205D-15B, MD212S-03B, MD212S-05B, MD212S-09B, MD212S-12B, MD212S-15B, MD212S-24B, MD212D-03B, MD212D-05B, MD212D-09B, MD212D-12B, MD212D-15B, MD215S-03B, MD215S-05B, MD215S-09B, MD215S-12B, MD215S-15B, MD215S-24B, MD215D-03B, MD215D-05B, MD215D-09B, MD215D-12B, MD215D-15B, MD224S-03B, MD224S-05B, MD224S-09B, MD224S-12B, MD224S-15B, MD224S-24B, MD224D-03B, MD224D-05B, MD224D-09B, MD224D-12B, MD224D-15B",
+      "description": "2 W isolated DC-DC converter, 2.97–26.4 VDC in, 3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -93789,7 +93789,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD200BI",
-      "description": "2 W isolated DC-DC converter, 4.5–26.4 VDC in, 3.3 to 24 V out. Models: MD205S-03BI, MD205S-05BI, MD205S-09BI, MD205S-12BI, MD205S-15BI, MD205S-24BI, MD205D-03BI, MD205D-05BI, MD205D-09BI, MD205D-12BI, MD205D-15BI, MD212S-03BI, MD212S-05BI, MD212S-09BI, MD212S-12BI, MD212S-15BI, MD212S-24BI, MD212D-03BI, MD212D-05BI, MD212D-09BI, MD212D-12BI, MD212D-15BI, MD215S-05BI, MD215S-09BI, MD215S-12BI, MD215S-15BI, MD215S-24BI, MD215D-05BI, MD215D-09BI, MD215D-12BI, MD215D-15BI, MD224S-03BI, MD224S-05BI, MD224S-09BI, MD224S-12BI, MD224S-15BI, MD224S-24BI, MD224D-03BI, MD224D-05BI, MD224D-09BI, MD224D-12BI, MD224D-15BI",
+      "description": "2 W isolated DC-DC converter, 4.5–26.4 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -93819,7 +93819,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD200C(I)",
-      "description": "2 W isolated DC-DC converter, 4.5–26.4 VDC in, 3.3 to 24 V out. Models: MD205S-03C(I), MD205S-05C(I), MD205S-07C(I), MD205S-09C(I), MD205S-12C(I), MD205S-15C(I), MD205S-24C(I), MD205D-03C(I), MD205D-05C(I), MD205D-09C(I), MD205D-12C(I), MD205D-15C(I), MD205D-24C(I), MD212S-03C, MD212S-05C(I), MD212S-06CI, MD212S-09C(I), MD212S-12C(I), MD212S-15C(I), MD212S-24C(I), MD212D-03C(I), MD212D-05C(I), MD212D-07C(I), MD212D-09C(I), MD212D-12C(I), MD212D-15C(I), MD212D-24C(I), MD215S-05C(I), MD215S-09CI, MD215S-12CI, MD215S-15C(I), MD215S-24C(I), MD215D-05C(I), MD215D-15C(I), MD224S-03C(I), MD224S-05C(I), MD224S-07CI, MD224S-09C(I), MD224S-12C(I), MD224S-15C(I), MD224S-18CI, MD224S-24C(I), MD224D-03C(I), MD224D-05C(I), MD224D-07C(I), MD224D-09C(I), MD224D-12C(I), MD224D-15C(I), MD224D-24C(I)",
+      "description": "2 W isolated DC-DC converter, 4.5–26.4 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -93849,7 +93849,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD200CHI",
-      "description": "2 W isolated DC-DC converter, 10.8–26.4 VDC in, 5 to 24 V out. Models: MD212S-05CHI, MD212S-09CHI, MD212S-12CHI, MD212S-15CHI, MD212D-05CHI, MD212D-09CHI, MD212D-12CHI, MD212D-15CHI, MD215D-05CHI, MD215D-09CHI, MD215D-15CHI, MD224S-05CHI, MD224S-09CHI, MD224S-12CHI, MD224S-15CHI, MD224S-24CHI, MD224D-05CHI, MD224D-09CHI, MD224D-12CHI, MD224D-15CHI",
+      "description": "2 W isolated DC-DC converter, 10.8–26.4 VDC in, 5 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -93879,7 +93879,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD200RU",
-      "description": "2 W isolated DC-DC converter, 4.5–75 VDC in, 3.3 to 15 V out. Models: MD212S-03RU, MD212S-05RU, MD212S-12RU, MD212S-15RU, MD212D-05RU, MD212D-12RU, MD212D-15RU, MD224S-03RU, MD224S-05RU, MD224S-12RU, MD224S-15RU, MD224D-05RU, MD224D-12RU, MD224D-15RU, MD248S-03RU, MD248S-05RU, MD248S-12RU, MD248S-15RU, MD248D-05RU, MD248D-12RU, MD248D-15RU",
+      "description": "2 W isolated DC-DC converter, 4.5–75 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -93909,7 +93909,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD200RWI",
-      "description": "2 W isolated DC-DC converter, 4.5–72 VDC in, 3.3 to 24 V out. Models: MD205S-03RW(I)(-R), MD205S-05RW(I)(-R), MD205S-09RW(I)(-R), MD205S-12RW(I)(-R), MD205S-15RW(I)(-R), MD205S-24RW(I)(-R), MD205D-03RW(I)(-R), MD205D-05RW(I)(-R), MD205D-09RW(I)(-R), MD205D-12RW(I)(-R), MD205D-15RW(I)(-R), MD205D-24RW(I)(-R), MD212S-03RW(I)(-R), MD212S-05RW(I)(-R), MD212S-09RW(I)(-R), MD212S-12RW(I)(-R), MD212S-15RW(I)(-R), MD212S-24RW(I)(-R), MD212D-03RW(I)(-R), MD212D-05RW(I)(-R), MD212D-09RW(I)(-R), MD212D-12RW(I)(-R), MD212D-15RW(I)(-R), MD212D-24RW(I)(-R), MD224S-03RW(I)(-R), MD224S-05RW(I)(-R), MD224S-09RW(I)(-R), MD224S-12RW(I)(-R), MD224S-15RW(I)(-R), MD224S-24RW(I)(-R), MD224D-03RW(I)(-R), MD224D-05RW(I)(-R), MD224D-09RW(I)(-R), MD224D-12RW(I)(-R), MD224D-15RW(I)(-R), MD224D-24RW(I)(-R), MD248S-03RW(I)(-R), MD248S-05RW(I)(-R), MD248S-09RW(I)(-R), MD248S-12RW(I)(-R), MD248S-15RW(I)(-R), MD248S-24RW(I)(-R), MD248D-03RW(I)(-R), MD248D-05RW(I)(-R), MD248D-09RW(I)(-R), MD248D-12RW(I)(-R), MD248D-15RW(I)(-R), MD248D-24RW(I)(-R)",
+      "description": "2 W isolated DC-DC converter, 4.5–72 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -93939,7 +93939,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD300BRU",
-      "description": "3 W isolated DC-DC converter, 4.5–75 VDC in, 3.3 to 24 V out. Models: MD312S-03BRU, MD312S-05BRU, MD312S-12BRU, MD312S-15BRU, MD312D-05BRU, MD312D-12BRU, MD312D-15BRU, MD324S-03BRU, MD324S-05BRU, MD324S-09BRU, MD324S-12BRU, MD324S-15BRU, MD324S-24BRU, MD324D-05BRU, MD324D-12BRU, MD324D-15BRU, MD348S-03BRU, MD348S-05BRU, MD348S-12BRU, MD348S-15BRU, MD348S-24BRU, MD348D-05BRU, MD348D-12BRU, MD348D-15BRU",
+      "description": "3 W isolated DC-DC converter, 4.5–75 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -93969,7 +93969,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD300CRW",
-      "description": "3 W isolated DC-DC converter, 4.5–75 VDC in, 3.3 to 24 V out. Models: MD305S-03CRW, MD305S-05CRW, MD305S-09CRW, MD305S-12CRW, MD305S-15CRW, MD305S-24CRW, MD305D-05CRW, MD305D-12CRW, MD305D-15CRW, MD305D-24CRW, MD312S-03CRW, MD312S-05CRW, MD312S-09CRW, MD312S-12CRW, MD312S-15CRW, MD312S-24CRW, MD312D-05CRW, MD312D-09CRW, MD312D-12CRW, MD312D-15CRW, MD324S-03CRW, MD324S-05CRW, MD324S-09CRW, MD324S-12CRW, MD324S-15CRW, MD324S-24CRW, MD324D-05CRW, MD324D-09CRW, MD324D-12CRW, MD324D-15CRW, MD348S-03CRW, MD348S-05CRW, MD348S-12CRW, MD348S-15CRW, MD348S-24CRW, MD348D-05CRW, MD348D-12CRW, MD348D-15CRW",
+      "description": "3 W isolated DC-DC converter, 4.5–75 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -93998,7 +93998,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD300R(X)",
-      "description": "3 W isolated DC-DC converter, 4.5–26.4 VDC in, 3.3 to 24 V out. Models: MD305S-03R(IX), MD305S-05R(IX), MD305S-07R(IX), MD305S-09R(IX), MD305S-12R(IX), MD305S-15R(IX), MD305S-18R(IX), MD305S-24R(IX), MD312S-03R(IX), MD312S-05R(IX), MD312S-07R(IX), MD312S-09R(IX), MD312S-12R(IX), MD312S-15R(IX), MD312S-18R(IX), MD312S-24R(IX), MD324S-03R(IX), MD324S-05R(IX), MD324S-07R(IX), MD324S-09R(IX), MD324S-12R(IX), MD324S-15R(IX), MD324S-18R(IX), MD324S-24R(IX)",
+      "description": "3 W isolated DC-DC converter, 4.5–26.4 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -94028,7 +94028,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD300RW",
-      "description": "Isolated DC-DC converter, 4.5–72 VDC in, 3.3 to 15 V out. Models: MD305S-03RW(C), MD305S-05RW(C), MD305S-12RW(C), MD305S-15RW(C), MD305D-05RW(C), MD305D-12RW(C), MD305D-15RW(C), MD312S-03RW(C), MD312S-05RW(C), MD312S-12RW(C), MD312S-15RW(C), MD312D-05RW(C), MD312D-12RW(C), MD312D-15RW(C), MD324S-03RW(C), MD324S-05RW(C), MD324S-12RW(C), MD324-15RW(C), MD324D-05RW(C), MD324D-12RW(C), MD324D-15RW(C), MD348S-03RW(C), MD348S-05RW(C), MD348S-12RW(C), MD348S-15RW(C), MD348D-05RW(C), MD348D-12RW(C), MD348D-15RW(C)",
+      "description": "Isolated DC-DC converter, 4.5–72 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -94056,7 +94056,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD300S",
-      "description": "3 W isolated DC-DC converter, 4.5–26.4 VDC in, 5 to 15 V out. Models: MD305S-05, MD305S-09, MD305S-12, MD305S-15, MD312S-05, MD312S-09, MD312S-12, MD312S-15, MD324S-05, MD324S-09, MD324S-12, MD324S-15",
+      "description": "3 W isolated DC-DC converter, 4.5–26.4 VDC in, 5 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -94086,7 +94086,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD600BRU",
-      "description": "6 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out. Models: MD624S-03BRU, MD624S-05BRU, MD624S-06BRU, MD624S-09BRU, MD624S-12BRU, MD624S-15BRU, MD624S-24BRU, MD624D-05BRU, MD624D-09BRU, MD624D-12BRU, MD624D-15BRU, MD624D-24BRU, MD648S-12BRU, MD648S-15BRU, MD648S-24BRU, MD648D-05BRU, MD648D-12BRU, MD648D-15BRU",
+      "description": "6 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -94116,7 +94116,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD600CRU",
-      "description": "Isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out. Models: MD624S-03CRU, MD624S-05CRU, MD624S-09CRU, MD624S-12CRU, MD624S-15CRU, MD624S-24CRU, MD624D-05CRU, MD624D-09CRU, MD624D-12CRU, MD624D-15CRU, MD624D-24CRU, MD648S-03CRU, MD648S-05CRU, MD648S-09CRU, MD648S-12CRU, MD648S-15CRU, MD648S-24CRU, MD648D-15CRU",
+      "description": "Isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -94145,7 +94145,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD600RU(i)",
-      "description": "6 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out. Models: MD624S-03RU(I), MD624S-05RU(I), MD624S-09RU(I), MD624S-12RU(I), MD624S-15RU(I), MD624S-24RU(I), MD624D-05RU(I), MD624D-12RU(I), MD624D-15RU(I), MD648S-03RU(I), MD648S-05RU(I), MD648S-09RU(I), MD648S-12RU(I), MD648S-15RU(I), MD648S-24RU(I), MD648D-05RU(I), MD648D-12RU(I), MD648D-15RU(I)",
+      "description": "6 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -94175,7 +94175,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD600RW(i)",
-      "description": "1 W isolated DC-DC converter, 4.5–9 VDC in, 3.3 to 24 V out. Models: MD605S-03RW(I), MD605S-05RW(I), MD605S-09RW(I), MD605S-12RW(I), MD605S-15RW(I), MD605S-24RW(I), MD605D-05RW(I), MD605D-12RW(I), MD605D-15RW(I), MD612S-03RW(I), MD612S-05RW(I), MD612S-09RW(I), MD612S-12RW(I), MD612S-15RW(I), MD612S-24RW(I), MD612D-05RW(I), MD612D-12RW(I), MD612D-15RW(I), MD624S-03RW(I), MD624S-05RW(I), MD624S-09RW(I), MD624S-12RW(I), MD624S-15RW(I), MD624S-24RW(I), MD624D-05RW(I), MD624D-12RW(I), MD624D-15RW(I), MD648S-03RW(I), MD648S-05RW(I), MD648S-09RW(I), MD648S-12RW(I), MD648S-15RW(I), MD648S-24RW(I), MD648D-05RW(I), MD648D-12RW(I), MD648D-15RW(I)",
+      "description": "1 W isolated DC-DC converter, 4.5–9 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -94203,7 +94203,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD900RU",
-      "description": "9 W isolated DC-DC converter, 18–75 VDC in, 3 to 24 V out. Models: MD924S-03RU, MD924S-05RU, MD924S-09RU, MD924S-12RU, MD924S-15RU, MD924S-24RU, MD924D-05RU, MD924D-12RU, MD924D-15RU, MD948S-03RU, MD948S-05RU, MD948S-09RU, MD948S-12RU, MD948S-15RU, MD948S-24RU, MD948D-05RU, MD948D-12RU, MD948D-15RU",
+      "description": "9 W isolated DC-DC converter, 18–75 VDC in, 3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -94233,7 +94233,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MD900RW",
-      "description": "9 W isolated DC-DC converter, 9–75 VDC in, 3 to 24 V out. Models: MD912S-03RW, MD912S-05RW, MD912S-09RW, MD912S-12RW, MD912S-15RW, MD912S-24RW, MD912D-05RW, MD912D-12RW, MD912D-15RW, MD924S-03RW, MD924S-05RW, MD924S-09RW, MD924S-12RW, MD924S-15RW, MD924S-24RW, MD924D-05RW, MD924D-12RW, MD924D-15RW, MD948S-03RW, MD948S-05RW, MD948S-09RW, MD948S-12RW, MD948S-15RW, MD948S-24RW, MD948D-05RW, MD948D-12RW, MD948D-15RW",
+      "description": "9 W isolated DC-DC converter, 9–75 VDC in, 3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -94262,7 +94262,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDP15015CE2",
-      "description": "150 W photovoltaic DC-DC, 250–1500 VDC in, 12 to 48 V out. Models: MDP15015-12CE2, MDP15015-24CE2, MDP15015-28CE2, MDP15015-32CE2, MDP15015-36CE2, MDP15015-48CE2",
+      "description": "150 W photovoltaic DC-DC, 250–1500 VDC in, 12 to 48 V out",
       "specs": {
         "family": "Photovoltaic DC-DC",
         "package": "Module",
@@ -94292,7 +94292,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDP1515CP",
-      "description": "15 W isolated DC-DC converter, 200–1600 VDC in, 5 to 24 V out. Models: MDP1515-05CP, MDP1515-12CP, MDP1515-15CP, MDP1515-24CP",
+      "description": "15 W isolated DC-DC converter, 200–1600 VDC in, 5 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -94322,7 +94322,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDP20010CE",
-      "description": "200 W photovoltaic DC-DC, 200–1000 VDC in, 12 to 48 V out. Models: MDP20010-12CE, MDP20010-15CE, MDP20010-24CE, MDP20010-26CE, MDP20010-48CE",
+      "description": "200 W photovoltaic DC-DC, 200–1000 VDC in, 12 to 48 V out",
       "specs": {
         "family": "Photovoltaic DC-DC",
         "package": "Module",
@@ -94352,7 +94352,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDP2007RU",
-      "description": "20 W isolated DC-DC converter, 60–750 VDC in, 12 to 24 V out. Models: MDP2007-12RU, MDP2007-24RU",
+      "description": "20 W isolated DC-DC converter, 60–750 VDC in, 12 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -94382,7 +94382,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDP350010CDN",
-      "description": "500 W photovoltaic DC-DC, 350–1000 VDC in, 24 to 48 V out. Models: MDP350010-24CDN, MDP350010-48CDN",
+      "description": "500 W photovoltaic DC-DC, 350–1000 VDC in, 24 to 48 V out",
       "specs": {
         "family": "Photovoltaic DC-DC",
         "package": "Module",
@@ -94412,7 +94412,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDP35015CE2",
-      "description": "350 W photovoltaic DC-DC, 300–1500 VDC in, 12 to 48 V out. Models: MDP35015-12CE2, MDP35015-24CE2, MDP35015-28CE2, MDP35015-48CE2",
+      "description": "350 W photovoltaic DC-DC, 300–1500 VDC in, 12 to 48 V out",
       "specs": {
         "family": "Photovoltaic DC-DC",
         "package": "Module",
@@ -94442,7 +94442,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDP4015RU",
-      "description": "40 W isolated DC-DC converter, 250–1700 VDC in, 12 to 48 V out. Models: MDP4015-12RU, MDP4015-24RU, MDP4015-28RU, MDP4015-48RU",
+      "description": "40 W isolated DC-DC converter, 250–1700 VDC in, 12 to 48 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -94472,7 +94472,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDP7510CE",
-      "description": "75 W photovoltaic DC-DC, 80–1000 VDC in, 12 to 24 V out. Models: MDP7510-12CE, MDP7510-15CE, MDP7510-24CE",
+      "description": "75 W photovoltaic DC-DC, 80–1000 VDC in, 12 to 24 V out",
       "specs": {
         "family": "Photovoltaic DC-DC",
         "package": "Module",
@@ -94502,7 +94502,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "ME02S(I)",
-      "description": "0.25 W isolated DC-DC converter, 2.97–26.4 VDC in, 3.3 to 24 V out. Models: ME0203S-03(I), ME0203S-05(I), ME0203S-07(I), ME0203S-09(I), ME0203S-12(I), ME0203S-15(I), ME0203S-18(I), ME0203S-24(I), ME0205S-03(I), ME0205S-05(I), ME0205S-07(I), ME0205S-09(I), ME0205S-12(I), ME0205S-15(I), ME0205S-18(I), ME0205S-24(I), ME0212S-03(I), ME0212S-05(I), ME0212S-07(I), ME0212S-09(I), ME0212S-12(I), ME0212S-15(I), ME0212S-18(I), ME0212S-24(I), ME0215S-03(I), ME0215S-05(I), ME0215S-07(I), ME0215S-09(I), ME0215S-12(I), ME0215S-15(I), ME0215S-18(I), ME0215S-24(I), ME0224S-03(I), ME0224S-05(I), ME0224S-07(I), ME0224S-09(I), ME0224S-12(I), ME0224S-15(I), ME0224S-18(I), ME0224S-24(I)",
+      "description": "0.25 W isolated DC-DC converter, 2.97–26.4 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -94532,7 +94532,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "ME05S(I)",
-      "description": "0.5 W isolated DC-DC converter, 2.97–3.63 VDC in, 3.3 to 24 V out. Models: ME0503S-03(I), ME0503S-05(I), ME0503S-07(I), ME0503S-09(I), ME0503S-12(I), ME0503S-15(I), ME0503S-18(I), ME0503S-24(I), ME0505S-03(I), ME0505S-05(I), ME0505S-07(I), ME0505S-09(I), ME0505S-12(I), ME0505S-15(I), ME0505S-18(I), ME0505S-24(I), ME0512S-03(I), ME0512S-05(I), ME0512S-09(I), ME0512S-12(I), ME0512S-15(I), ME0512S-18(I), ME0512S-24(I), ME0515S-03(I), ME0515S-05(I), ME0515S-07(I), ME0515S-09(I), ME0515S-12(I), ME0515S-15(I), ME0515S-18(I), ME0515S-24(I), ME0524S-03(I), ME0524S-05(I), ME0524S-07(I), ME0524S-09(I), ME0524S-12(I), ME0524S-15(I), ME0524S-18(I), ME0524S-24(I), ME0548S-03(I), ME0548S-05(I), ME0548S-07(I), ME0548S-09(I), ME0548S-12(I), ME0548S-15(I), ME0548S-18(I), ME0548S-24(I)",
+      "description": "0.5 W isolated DC-DC converter, 2.97–3.63 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -94561,7 +94561,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "ME100B",
-      "description": "1 W isolated DC-DC converter, 2.97–26.4 VDC in, 3.3 to 24 V out. Models: ME103S-03B, ME103S-05B, ME103S-09B, ME103S-12B, ME105S-03B, ME105S-05B, ME105S-09B, ME105S-12B, ME105S-15B, ME105S-24B, ME112S-03B, ME112S-05B, ME112S-09B, ME112S-12B, ME112S-15B, ME112S-24B, ME115S-03B, ME115S-05B, ME115S-09B, ME115S-12B, ME115S-15B, ME124S-03B, ME124S-05B, ME124S-09B, ME124S-12B, ME124S-15B, ME124S-24B",
+      "description": "1 W isolated DC-DC converter, 2.97–26.4 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -94590,7 +94590,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "ME100C",
-      "description": "Isolated DC-DC converter, 2.97–26.4 VDC in, 3.3 to 24 V out. Models: ME103S-03C, ME103S-05C, ME103S-09C, ME103S-12C, ME103S-15C, ME103S-24C, ME105S-03C, ME105S-05C, ME105S-09C, ME105S-12C, ME105S-15C, ME105S-24C, ME112S-03C, ME112S-05C, ME112S-09C, ME112S-12C, ME112S-15C, ME112S-24C, ME115S-05C, ME115S-09C, ME115S-12C, ME115S-15C, ME115S-24C, ME124S-03C, ME124S-05C, ME124S-09C, ME124S-12C, ME124S-15C, ME124S-24C",
+      "description": "Isolated DC-DC converter, 2.97–26.4 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -94619,7 +94619,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "ME100S(I)",
-      "description": "1 W isolated DC-DC converter, 2.97–26.4 VDC in, 3.3 to 24 V out. Models: ME103S-03, ME103S-05, ME103S-07, ME103S-09, ME103S-12, ME103S-15, ME103S-18, ME103S-24, ME105S-03, ME105S-05, ME105S-07, ME105S-09, ME105S-12, ME105S-15, ME105S-18, ME105S-24, ME112S-03, ME112S-05, ME112S-07, ME112S-09, ME112S-12, ME112S-15, ME112S-18, ME112S-24, ME124S-03, ME124S-05, ME124S-07, ME124S-09, ME124S-12, ME124S-15, ME124S-18, ME124S-24, ME148S-03, ME148S-05, ME148S-07, ME148S-09, ME148S-12, ME148S-15, ME148S-18, ME148S-24",
+      "description": "1 W isolated DC-DC converter, 2.97–26.4 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -94649,7 +94649,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "ME200B",
-      "description": "2 W isolated DC-DC converter, 4.5–13.2 VDC in, 5 to 24 V out. Models: ME205S-05B, ME205S-09B, ME205S-12B, ME205S-15B, ME205S-24B, ME212S-09B",
+      "description": "2 W isolated DC-DC converter, 4.5–13.2 VDC in, 5 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -94678,7 +94678,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "ME200S(I)",
-      "description": "2 W isolated DC-DC converter, 4.5–26.4 VDC in, 3.3 to 24 V out. Models: ME205S-03x, ME205S-05x, ME205S-07x, ME205S-09x, ME205S-12x, ME205S-15x, ME205S-24x, ME212S-03x, ME212S-05x, ME212S-07x, ME212S-09x, ME212S-12x, ME212S-15x, ME212S-24x, ME215S-03x, ME215S-05x, ME215S-07x, ME215S-09x, ME215S-12x, ME215S-15x, ME215S-24x, ME224S-03x, ME224S-05x, ME224S-07x, ME224S-09x, ME224S-12x, ME224S-15x, ME224S-24x",
+      "description": "2 W isolated DC-DC converter, 4.5–26.4 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -94708,7 +94708,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "ME300RU",
-      "description": "3 W isolated DC-DC converter, 4.5–18 VDC in, 3.3 to 15 V out. Models: ME312S-03RU, ME312S-05RU, ME312S-12RU, ME312S-15RU, ME312D-05RU, ME312D-12RU, ME312D-15RU, ME324S-03RU, ME324S-05RU, ME324S-12RU, ME324S-15RU, ME324D-05RU, ME324D-12RU, ME324D-15RU, ME348S-03RU, ME348S-05RU, ME348S-12RU, ME348S-15RU, ME348D-05RU, ME348D-12RU, ME348D-15RU",
+      "description": "3 W isolated DC-DC converter, 4.5–18 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SIP",
@@ -94738,7 +94738,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MG100(I)",
-      "description": "1 W isolated DC-DC converter, 2.97–3.63 VDC in, 3.3 to 24 V out. Models: MG103S-03xx, MG103S-05xx, MG103S-07xx, MG103S-09xx, MG103S-12xx, MG103S-15xx, MG103S-18xx, MG103S-24xx, MG103D-03xx, MG103D-05xx, MG103D-07xx, MG103D-09xx, MG103D-12xx, MG103D-15xx, MG103D-18xx, MG103D-24xx, MG105S-03xx, MG105S-05xx, MG105S-07xx, MG105S-09xx, MG105S-12xx, MG105S-15xx, MG105S-18xx, MG105S-24xx, MG105D-03xx, MG105D-05xx, MG105D-07xx, MG105D-09xx, MG105D-12xx, MG105D-15xx, MG105D-18xx, MG105D-24xx, MG112S-03xx, MG112S-05xx, MG112S-07xx, MG112S-09xx, MG112S-12xx, MG112S-15xx, MG112S-18xx, MG112S-24xx, MG112D-03xx, MG112D-05xx, MG112D-07xx, MG112D-09xx, MG112D-12xx, MG112D-15xx, MG112D-18xx, MG112D-24xx, MG115S-03xx, MG115S-05xx, MG115S-07xx, MG115S-09xx, MG115S-12xx, MG115S-15xx, MG115S-18xx, MG115S-24xx, MG115D-03xx, MG115D-05xx, MG115D-07xx, MG115D-09xx, MG115D-12xx, MG115D-15xx, MG115D-18xx, MG115D-24xx, MG124S-03xx, MG124S-05xx, MG124S-07xx, MG124S-09xx, MG124S-12xx, MG124S-15xx, MG124S-18xx, MG124S-24xx, MG124D-03xx, MG124D-05xx, MG124D-07xx, MG124D-09xx, MG124D-12xx, MG124D-15xx, MG124D-18xx, MG124D-24xx",
+      "description": "1 W isolated DC-DC converter, 2.97–3.63 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -94767,7 +94767,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MG1000RU",
-      "description": "10 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out. Models: MG1024S-03RU, MG1024S-05RU, MG1024-051RU, MG1024S-12RU, MG1024S-15RU, MG1024S-24RU, MG1024D-12RU, MG1024D-15RU, MG1048S-03RU, MG1048S-05RU, MG1048-051RU, MG1048S-12RU, MG1048S-15RU, MG1048S-24RU, MG1048D-12RU, MG1048D-15RU",
+      "description": "10 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -94797,7 +94797,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MG1000RW",
-      "description": "10 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out. Models: MG1012S-03RW, MG1012S-05RW, MG1012S-051RW, MG1012S-12RW, MG1012S-15RW, MG1012S-24RW, MG1012D-12RW, MG1012D-15RW, MG1024S-03RW, MG1024S-05RW, MG1024S-051RW, MG1024S-12RW, MG1024S-15RW, MG1024S-24RW, MG1024D-12RW, MG1024D-15RW, MG1048S-03RW, MG1048S-05RW, MG1048S-051RW, MG1048S-12RW, MG1048S-15RW, MG1048S-24RW, MG1048D-12RW, MG1048D-15RW",
+      "description": "10 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -94827,7 +94827,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MG1200RU",
-      "description": "12 W isolated DC-DC converter, 9–75 VDC in, 5 to 24 V out. Models: MG1224S-05RU, MG1224S-051RU, MG1224S-12RU, MG1224S-15RU, MG1224S-24RU, MG1224D-12RU, MG1224D-15RU, MG1248S-05RU, MG1248S-051RU, MG1248S-12RU, MG1248S-15RU, MG1248S-24RU, MG1248D-12RU, MG1248D-15RU",
+      "description": "12 W isolated DC-DC converter, 9–75 VDC in, 5 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -94857,7 +94857,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MG1500RU",
-      "description": "15 W isolated DC-DC converter, 9–75 VDC in, 5.1 to 24 V out. Models: MG1524S-051RU, MG1524S-12RU, MG1524S-15RU, MG1524S-24RU, MG1524D-12RU, MG1524D-15RU, MG1548S-051RU, MG1548S-12RU, MG1548S-15RU, MG1548S-24RU, MG1548D-12RU, MG1548D-15RU",
+      "description": "15 W isolated DC-DC converter, 9–75 VDC in, 5.1 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -94887,7 +94887,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MG200(X)",
-      "description": "2 W isolated DC-DC converter, 2.97–26.4 VDC in, 3.3 to 24 V out. Models: MG203S-03xx, MG203S-05xx, MG203S-07xx, MG203S-09xx, MG203S-12xx, MG203S-15xx, MG203S-18xx, MG203S-24xx, MG203D-03xx, MG203D-05xx, MG203D-07xx, MG203D-09xx, MG203D-12xx, MG203D-15xx, MG203D-18xx, MG203D-24xx, MG205S-03xx, MG205S-05xx, MG205S-07xx, MG205S-09xx, MG205S-12xx, MG205S-15xx, MG205S-18xx, MG205S-24xx, MG205D-03xx, MG205D-05xx, MG205D-07xx, MG205D-09xx, MG205D-12xx, MG205D-15xx, MG205D-18xx, MG205D-24xx, MG212S-03xx, MG212S-05xx, MG212S-07xx, MG212S-09xx, MG212S-12xx, MG212S-15xx, MG212S-18xx, MG212S-24xx, MG212D-03xx, MG212D-05xx, MG212D-07xx, MG212D-09xx, MG212D-12xx, MG212D-15xx, MG212D-18xx, MG212D-24xx, MG224S-03xx, MG224S-05xx, MG224S-07xx, MG224S-09xx, MG224S-12xx, MG224S-15xx, MG224S-18xx, MG224S-24xx, MG224D-03xx, MG224D-05xx, MG224D-07xx, MG224D-09xx, MG224D-12xx, MG224D-15xx, MG224D-18xx, MG224D-24xx",
+      "description": "2 W isolated DC-DC converter, 2.97–26.4 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -94917,7 +94917,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MG200BI",
-      "description": "2 W isolated DC-DC converter, 2.97–26.4 VDC in, 3.3 to 24 V out. Models: MG203S-03BI, MG203S-05BI, MG203S-09BI, MG203S-12BI, MG205S-03BI, MG205S-05BI, MG205S-09BI, MG205S-12BI, MG205S-15BI, MG205S-24BI, MG205D-03BI, MG205D-05BI, MG205D-09BI, MG205D-12BI, MG205D-15BI, MG212S-03BI, MG212S-5BI, MG212S-9BI, MG212S-12BI, MG212S-15BI, MG212S-24BI, MG212D-03BI, MG212D-05BI, MG212D-09BI, MG212D-12BI, MG212D-15BI, MG215S-03BI, MG215S-05BI, MG215S-09BI, MG215S-12BI, MG215S-15BI, MG215S-24BI, MG215D-03BI, MG215D-05BI, MG215D-09BI, MG215D-12BI, MG215D-15BI, MG224S-03BI, MG224S-05BI, MG224S-09BI, MG224S-12BI, MG224S-15BI, MG224S-24BI, MG224D-03BI, MG224D-05IB, MG224D-09BI, MG224D-12BI, MG224D-15BI",
+      "description": "2 W isolated DC-DC converter, 2.97–26.4 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -94947,7 +94947,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MG200MRRI4",
-      "description": "2 W medical DC-DC, 4.5–5.5 VDC in, 5 to 15 V out. Models: MG205SMR-05RI4, MG205SMR-12RI4, MG205SMR-15RI4, MG205DMR-12RI4, MG205DMR-15RI4, MG212SMR-05RI4, MG212SMR-12RI4, MG212SMR-15RI4, MG212DMR-12RI4, MG212DMR-15RI4, MG224SMR-05RI4, MG224SMR-12RI4, MG224SMR-15RI4, MG224DMR-12RI4, MG244DMR-15RI4",
+      "description": "2 W medical DC-DC, 4.5–5.5 VDC in, 5 to 15 V out",
       "specs": {
         "family": "Medical DC-DC",
         "topology": "Isolated",
@@ -94976,7 +94976,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MG600RU",
-      "description": "6 W isolated DC-DC converter, 9–36 VDC in, 3.3 to 24 V out. Models: MG624S-03RU, MG624S-05RU, MG624S-12RU, MG624S-15RU, MG624S-24RU, MG624D-12RU, MG624D-15RU, MG648S-03RU, MG648S-05RU, MG648S-12RU, MG648S-15RU, MG648S-24RU, MG648D-12RU, MG648D-15RU",
+      "description": "6 W isolated DC-DC converter, 9–36 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -95006,7 +95006,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MG800RU",
-      "description": "8 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out. Models: MG824S-03RU, MG824S-05RU, MG824S-12RU, MG824S-15RU, MG824S-24RU, MG824D-12RU, MG824D-15RU, MG848S-03RU, MG848S-05RU, MG848S-12RU, MG848S-15RU, MG848S-24RU, MG848D-12RU, MG848D-15RU",
+      "description": "8 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -95036,7 +95036,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MG800RW",
-      "description": "8 W isolated DC-DC converter, 9–18 VDC in, 3.3 to 24 V out. Models: MG812S-03RW, MG812S-05RW, MG812S-12RW, MG812S-15RW, MG812S-24RW, MG812D-12RW, MG812D-15RW, MG824S-03RW, MG824S-05RW, MG824S-12RW, MG824S-15RW, MG824S-24RW, MG824D-12RW, MG824D-15RW, MG848S-03RW, MG848S-05RW, MG848S-12RW, MG848S-15RW, MG848S-24RW, MG848D-12RW, MG848D-15RW",
+      "description": "8 W isolated DC-DC converter, 9–18 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -95066,7 +95066,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MH02S(I)",
-      "description": "0.25 W isolated DC-DC converter, 2.97–3.63 VDC in, 3.3 to 24 V out. Models: MH0203S-03(I), MH0203S-05(I), MH0203S-07(I), MH0203S-09(I), MH0203S-12(I), MH0203S-15(I), MH0203S-18(I), MH0203S-24(I), MH0205S-03(I), MH0205S-05(I), MH0205S-07(I), MH0205S-09(I), MH0205S-12(I), MH0205S-15(I), MH0205S-18(I), MH0205S-24(I), MH0212S-03(I), MH0212S-05(I), MH0212S-07(I), MH0212S-09(I), MH0212S-12(I), MH0212S-15(I), MH0212S-18(I), MH0212S-24(I), MH0215S-03(I), MH0215S-05(I), MH0215S-07(I), MH0215S-09(I), MH0215S-12(I), MH0215S-15(I), MH0215S-18(I), MH0215S-24(I), MH0224S-03(I), MH0224S-05(I), MH0224S-07(I), MH0224S-09(I), MH0224S-12(I), MH0224S-15(I), MH0224S-18(I), MH0224S-24(I)",
+      "description": "0.25 W isolated DC-DC converter, 2.97–3.63 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -95096,7 +95096,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MH05S(I)",
-      "description": "0.5 W isolated DC-DC converter, 2.97–3.63 VDC in, 3.3 to 24 V out. Models: MH0503S-03(I), MH0503S-05(I), MH0503S-07(I), MH0503S-09(I), MH0503S-12(I), MH0503S-15(I), MH0503S-18(I), MH0503S-24(I), MH0505S-03(I), MH0505S-05(I), MH0505S-07(I), MH0505S-09(I), MH0505S-12(I), MH0505S-15(I), MH0505S-18(I), MH0505S-24(I), MH0512S-03(I), MH0512S-05(I), MH0512S-09(I), MH0512S-12(I), MH0512S-15(I), MH0512S-18(I), MH0512S-24(I), MH0515S-03(I), MH0515S-05(I), MH0515S-07(I), MH0515S-09(I), MH0515S-12(I), MH0515S-15(I), MH0515S-18(I), MH0515S-24(I), MH0524S-03(I), MH0524S-05(I), MH0524S-07(I), MH0524S-09(I), MH0524S-12(I), MH0524S-15(I), MH0524S-18(I), MH0524S-24(I)",
+      "description": "0.5 W isolated DC-DC converter, 2.97–3.63 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -95126,7 +95126,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MH100S(I)",
-      "description": "1 W isolated DC-DC converter, 2.97–3.63 VDC in, 3.3 to 24 V out. Models: MH103S-03(I), MH103S-05(I), MH103S-09(I), MH103S-07(I), MH103S-12(I), MH103S-15(I), MH103S-18(I), MH103S-24(I), MH105S-03(I), MH105S-05(I), MH105S-07(I), MH105S-09(I), MH105S-12(I), MH105S-15(I), MH105S-18(I), MH105S-24(I), MH112S-03(I), MH112S-05(I), MH112S-07(I), MH112S-09(I), MH112S-12(I), MH112S-15(I), MH112S-18(I), MH112S-24(I), MH115S-03(I), MH115S-05(I), MH115S-07(I), MH115S-09(I), MH115S-12(I), MH115S-15(I), MH115S-18(I), MH115S-24(I), MH124S-03(I), MH124S-05(I), MH124S-07(I), MH124S-09(I), MH124S-12(I), MH124S-15(I), MH124S-18(I), MH124S-24(I), * For 3.0 kVDC Isolation, Add \"I\" To The Model Number (i.e. MH124S-12I )",
+      "description": "1 W isolated DC-DC converter, 2.97–3.63 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -95156,7 +95156,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MH200RW",
-      "description": "2 W isolated DC-DC converter, 4.5–75 VDC in, 3.3 to 15 V out. Models: MH205S-03RW, MH205S-05RW, MH205S-12RW, MH205S-15RW, MH205D-05RW, MH205D-12RW, MH205D-15RW, MH212S-03RW, MH212S-05RW, MH212S-12RW, MH212S-15RW, MH212D-05RW, MH212D-12RW, MH212D-15RW, MH224S-03RW, MH224S-05RW, MH224S-12RW, MH224S-15RW, MH224D-05RW, MH224D-12RW, MH248S-03RW, MH248S-05RW, MH248S-12RW, MH248S-15RW, MH248D-05RW, MH248D-12RW, MH248D-15RW",
+      "description": "2 W isolated DC-DC converter, 4.5–75 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -95186,7 +95186,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MH300RW",
-      "description": "3 W isolated DC-DC converter, 4.5–75 VDC in, 3.3 to 15 V out. Models: MH305S-03RW, MH305S-05RW, MH305S-12RW, MH305S-15RW, MH305D-05RW, MH305D-12RW, MH305D-15RW, MH312S-03RW, MH312S-05RW, MH312S-12RW, MH312S-15RW, MH312D-05RW, MH312D-12RW, MH312D-15RW, MH324S-03RW, MH324S-05RW, MH324S-12RW, MH324S-15RW, MH324D-05RW, MH324D-12RW, MH324D-15RW, MH348S-03RW, MH348S-05RW, MH348S-12RW, MH348S-15RW, MH348D-05RW, MH348D-12RW, MH348D-15RW",
+      "description": "3 W isolated DC-DC converter, 4.5–75 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -95216,7 +95216,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MH600RU",
-      "description": "6 W isolated DC-DC converter, 9–36 VDC in, 3.3 to 24 V out. Models: MH624S-03RU, MH624S-05RU, MH624S-12RU, MH624S-15RU, MH624S-24RU, MH624D-05RU, MH624D-12RU, MH624D-15RU, MH648S-03RU, MH648S-05RU, MH648S-12RU, MH648S-15RU, MH648S-24RU, MH648D-05RU, MH648D-12RU, MH648D-15RU",
+      "description": "6 W isolated DC-DC converter, 9–36 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "DIP",
@@ -95246,7 +95246,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MHB400SRU",
-      "description": "400 W isolated DC-DC converter, 290–17921 mA in, 12 to 48 V out. Models: MHB400S-12RU, MHB400S-15RU, MHB400S-24RU, MHB400S-28RU, MHB400S-48RU",
+      "description": "400 W isolated DC-DC converter, 290–17921 mA in, 12 to 48 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -95276,7 +95276,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MI1000BRU",
-      "description": "10 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out. Models: MI1024S-03BRU, MI1024S-05BRU, MI1024S-09BRU, MI1024S-12BRU, MI1024S-15BRU, MI1024S-24BRU, MI1024D-05BRU, MI1024D-09BRU, MI1024D-12BRU, MI1024D-15BRU, MI1024D-24BRU, MI1048S-03BRU, MI1048S-05BRU, MI1048S-12BRU, MI1048S-15BRU, MI1048S-24BRU, MI1048D-05BRU, MI1048D-12BRU, MI1048D-15BRU, MI1048D-24BRU",
+      "description": "10 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -95305,7 +95305,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MI1000CRU",
-      "description": "10 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out. Models: MI1024S-03CRU, MI1024S-05CRU, MI1024S-09CRU, MI1024S-12CRU, MI1024S-15CRU, MI1024S-24CRU, MI1024D-05CRU, MI1024D-09CRU, MI1024D-12CRU, MI1024D-15CRU, MI1024D-24CRU, MI1048S-03CRU, MI1048S-05CRU, MI1048S-12CRU, MI1048S-15CRU, MI1048S-24CRU, MI1048D-05CRU, MI1048D-12CRU, MI1048D-15CRU, MI1048D-24CRU",
+      "description": "10 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -95335,7 +95335,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MI1000RW",
-      "description": "10 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 15 V out. Models: MI1012S-03RW, MI1012S-05RW, MI1012S-051RW, MI1012S-12RW, MI1012S-15RW, MI1012D-05RW, MI1012D-12RW, MI1012D-15RW, MI1024S-03RW, MI1024S-05RW, MI1024S-051RW, MI1024S-12RW, MI1024S-15RW, MI1024D-05RW, MI1024D-12RW, MI1024D-15RW, MI1048S-03RW, MI1048S-05RW, MI1048-051RW, MI1048S-12RW, MI1048S-15RW, MI1048D-05RW, MI1048D-12RW, MI1048D-15RW",
+      "description": "10 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -95365,7 +95365,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MI1500BRU",
-      "description": "15 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out. Models: MI1524S-03BRU, MI1524S-05BRU, MI1524S-12BRU, MI1524S-15BRU, MI1524S-24BRU, MI1524D-05BRU, MI1524D-12BRU, MI1524D-15BRU, MI1524D-24BRU, MI1548S-03BRU, MI1548S-05BRU, MI1548S-12BRU, MI1548S-15BRU, MI1548S-24BRU, MI1548D-05BRU, MI1548D-12BRU, MI1548D-15BRU, MI1548D-24BRU",
+      "description": "15 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -95395,7 +95395,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MI1500CRU",
-      "description": "15 W isolated DC-DC converter, 9–36 VDC in, 3.3 to 24 V out. Models: MI1524S-03CRU, MI1524S-05CRU, MI1524S-12CRU, MI1524S-15CRU, MI1524S-24CRU, MI1548S-03CRU, MI1548S-05CRU, MI1548S-12CRU, MI1548S-15CRU, MI1548S-24CRU, MI1524D-05CRU, MI1524D-12CRU, MI1524D-15CRU, MI1524D-24CRU, MI1548D-05CRU, MI1548D-12CRU, MI1548D-15CRU, MI1548D-24CRU",
+      "description": "15 W isolated DC-DC converter, 9–36 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -95425,7 +95425,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MI1500RW",
-      "description": "15 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out. Models: MI1512S-03RW, MI1512S-05RW, MI1512S-12RW, MI1512S-15RW, MI1512S-24RW, MI1512D-12RW, MI1512D-15RW, MI1524S-03RW, MI1524S-05RW, MI1524S-12RW, MI1524S-15RW, MI1524S-24RW, MI1524D-12RW, MI1524D-15RW, MI1548S-03RW, MI1548S-05RW, MI1548S-12RW, MI1548S-15RW, MI1548S-24RW, MI1548D-12RW, MI1548D-15RW",
+      "description": "15 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -95455,7 +95455,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MI2000BRU",
-      "description": "20 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out. Models: MI2024S-03BRU, MI2024S-05BRU, MI2024S-06BRU, MI2024S-12BRU, MI2024S-15BRU, MI2024S-24BRU, MI2024D-05BRU, MI2024D-12BRU, MI2024D-15BRU, MI2024D-24BRU, MI2048S-03BRU, MI2048S-05BRU, MI2048S-12BRU, MI2048S-15BRU, MI2048S-24BRU, MI2048D-05BRU, MI2048D-12BRU, MI2048D-15BRU, MI2048D-24BRU",
+      "description": "20 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -95485,7 +95485,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MI2000CRU",
-      "description": "20 W isolated DC-DC converter, 9–36 VDC in, 3.3 to 24 V out. Models: MI2024S-03CRU, MI2024S-05CRU, MI2024S-06CRU, MI2024S-12CRU, MI2024S-15CRU, MI2024S-24CRU, MI2048S-03CRU, MI2048S-05CRU, MI2048S-12CRU, MI2048S-15CRU, MI2048S-24CRU, MI2024D-05CRU, MI2024D-12CRU, MI2024D-15CRU, MI2024D-24CRU",
+      "description": "20 W isolated DC-DC converter, 9–36 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -95515,7 +95515,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MI2500RU",
-      "description": "25 W isolated DC-DC converter, 9–36 VDC in, 3.3 to 15 V out. Models: MI2524S-03RU, MI2524S-05RU, MI2524S-12RU, MI2524S-15RU, MI2524D-12RU, MI2524D-15RU, MI2548S-03RU, MI2548S-05RU, MI2548S-12RU, MI2548S-15RU, MI2548D-12RU, MI2548D-15RU",
+      "description": "25 W isolated DC-DC converter, 9–36 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -95544,7 +95544,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MI2500RW",
-      "description": "25 W isolated DC-DC converter, 9–18 VDC in, 3.3 to 15 V out. Models: MI2512S-03RW, MI2512S-05RW, MI2512S-12RW, MI2512S-15RW, MI2512D-12RW, MI2512D-15RW, MI2524S-03RW, MI2524S-05RW, MI2524S-12RW, MI2524S-15RW, MI2524D-12RW, MI2524D-15RW, MI2548S-03RW, MI2548S-05RW, MI2548S-12RW, MI2548S-15RW, MI2548D-12RW, MI2548D-15RW",
+      "description": "25 W isolated DC-DC converter, 9–18 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -95573,7 +95573,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MI3000BRU",
-      "description": "30 W isolated DC-DC converter, 9–80 VDC in, 3.3 to 24 V out. Models: MI3024S-03BRU, MI3024S-05BRU, MI3024S-12BRU, MI3024S-15BRU, MI3024S-24BRU, MI3048S-03BRU, MI3048S-05BRU, MI3048S-12BRU, MI3048S-15BRU, MI3048S-24BRU",
+      "description": "30 W isolated DC-DC converter, 9–80 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -95603,7 +95603,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MI3000CRU",
-      "description": "30 W isolated DC-DC converter, 735–735 mA in, 5 to 24 V out. Models: MI3048S-05CRU, MI3048S-12CRU, MI3048S-15CRU, MI3048S-24CRU",
+      "description": "30 W isolated DC-DC converter, 735–735 mA in, 5 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -95633,7 +95633,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MI3000RU",
-      "description": "30 W isolated DC-DC converter, 9–36 VDC in, 3.3 to 15 V out. Models: MI3024S-03RU, MI3024S-05RU, MI3024S-12RU, MI3024S-15RU, MI3024D-12RU, MI3024D-15RU, MI3048S-03RU, MI3048S-05RU, MI3048S-12RU, MI3048S-15RU, MI3048D-12RU, MI3048D-15RU",
+      "description": "30 W isolated DC-DC converter, 9–36 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -95662,7 +95662,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MI3000RW",
-      "description": "30 W isolated DC-DC converter, 9–18 VDC in, 3.3 to 15 V out. Models: MI3012S-03RW, MI3012S-05RW, MI3012S-12RW, MI3012S-15RW, MI3012D-12RW, MI3012D-15RW, MI3024S-03RW, MI3024S-05RW, MI3024S-12RW, MI3024S-15RW, MI3024D-12RW, MI3024D-15RW, MI3048S-03RW, MI3048S-05RW, MI3048S-12RW, MI3048S-15RW, MI3048D-12RW, MI3048D-15RW",
+      "description": "30 W isolated DC-DC converter, 9–18 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -95692,7 +95692,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MI4000BRU",
-      "description": "40 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 28 V out. Models: MI4024S-03BRU, MI4024S-05BRU, MI4024S-12BRU, MI4024S-15BRU, MI4024S-24BRU, MI4048S-03BRU, MI4048S-05BRU, MI4048S-12BRU, MI4048S-15BRU, MI4048S-24BRU, MI4048S-28BRU",
+      "description": "40 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 28 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -95721,7 +95721,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MI4000RU",
-      "description": "40 W isolated DC-DC converter, 9–75 VDC in, 5 to 54 V out. Models: MI4024S-05RU(-H), MI4024S-12RU(-H), MI4024S-15RU(-H), MI4024S-24RU(-H), MI4024S-48RU(-H), MI4024S-54RU(-H), MI4024D-12RU(-H), MI4024D-15RU(-H), MI4048S-05RU(-H), MI4048S-12RU(-H), MI4048S-15RU(-H), MI4048S-24RU(-H), MI4048S-48RU(-H), MI4048S-54RU(-H), MI4048D-12RU(-H), MI4048D-15RU(-H)",
+      "description": "40 W isolated DC-DC converter, 9–75 VDC in, 5 to 54 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -95751,7 +95751,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MI600BRU",
-      "description": "6 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out. Models: MI624S-03BRU, MI624S-05BRU, MI624S-09BRU, MI624S-12BRU, MI624S-15BRU, MI624S-24BRU, MI624D-05BRU, MI624D-12BRU, MI624D-15BRU, MI624D-24BRU, MI648S-03BRU, MI648S-05BRU, MI648S-12BRU, MI648S-15BRU, MI648S-24BRU, MI648D-05BRU, MI648D-12BRU, MI648D-15BRU",
+      "description": "6 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -95780,7 +95780,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MI600CRU",
-      "description": "6 W isolated DC-DC converter, 18–75 VDC in, 3 to 24 V out. Models: MI624S-03CRU, MI624S-05CRU, MI624S-09CRU, MI624S-12CRU, MI624S-15CRU, MI624S-24CRU, MI624D-05CRU, MI624D-12CRU, MI624D-15CRU, MI624D-24CRU, MI648S-03CRU, MI648S-05CRU, MI648S-12CRU, MI648S-15CRU, MI648S-24CRU, MI648D-05CRU, MI648D-12CRU, MI648D-15CRU",
+      "description": "6 W isolated DC-DC converter, 18–75 VDC in, 3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -95810,7 +95810,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MIG120",
-      "description": "IGBT gate-drive supply, 4.5–26.4 VDC in, 15 V out. Models: MIG120-05(N), MIG120-12(N), MIG120-15(N), MIG120-24(N)",
+      "description": "IGBT gate-drive supply, 4.5–26.4 VDC in, 15 V out",
       "specs": {
         "family": "IGBT gate-drive supply",
         "topology": "Isolated",
@@ -95837,7 +95837,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "ML100",
-      "description": "1 W isolated DC-DC converter, 4.5–5.5 VDC in, 3.3 to 15 V out. Models: ML105S-03, ML105S-05, ML105S-09, ML105S-12, ML105S-15, ML105D-05, ML105D-12, ML105D-15, ML112S-03, ML112S-05, ML112S-09, ML112S-12, ML112S-15, ML112D-05, ML112D-12, ML112D-15, ML115S-12, ML115S-15, ML124S-03, ML124S-05, ML124S-09, ML124S-12, ML124S-15, ML124D-05, ML124D-12, ML124D-15",
+      "description": "1 W isolated DC-DC converter, 4.5–5.5 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SMD",
@@ -95866,7 +95866,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "ML100B",
-      "description": "1 W isolated DC-DC converter, 4.5–26.4 VDC in, 3.3 to 24 V out. Models: ML103S-03B, ML103S-05B, ML103S-09B, ML103S-12B, ML105S-03B, ML105S-05B, ML105S-09B, ML105S-12B, ML105S-15B, ML105S-24B, ML112S-03B, ML112S-05B, ML112S-09B, ML112S-12B, ML112S-15B, ML112S-24B, ML115S-05B, ML115S-12B, ML115S-15B, ML124S-03B, ML124S-05B, ML124S-09B, ML124S-12B, ML124S-15B, ML124S-24B",
+      "description": "1 W isolated DC-DC converter, 4.5–26.4 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SMD",
@@ -95896,7 +95896,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "ML100BI",
-      "description": "1 W isolated DC-DC converter, 4.5–26.4 VDC in, 3.3 to 24 V out. Models: ML103S-03BI, ML103S-05BI, ML103S-09BI, ML103S-12BI, ML105S-03BI, ML105S-05BI, ML105S-09BI, ML105S-12BI, ML105S-15BI, ML105S-24BI, ML112S-03BI, ML112S-05BI, ML112S-09BI, ML112S-12BI, ML112S-15BI, ML112S-24BI, ML115S-05BI, ML115S-12BI, ML115S-15BI, ML124S-03BI, ML124S-05BI, ML124S-09BI, ML124S-12BI, ML124S-15BI, ML124S-24BI",
+      "description": "1 W isolated DC-DC converter, 4.5–26.4 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SMD",
@@ -95926,7 +95926,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "ML100DC",
-      "description": "1 W isolated DC-DC converter, 2.97–26.4 VDC in, 3.3 to 24 V out. Models: ML103D-03C, ML103D-05C, ML103D-09C, ML103D-12C, ML103D-15C, ML103D-24C, ML105D-03C, ML105D-05C, ML105D-09C, ML105D-12C, ML105D-15C, ML105D-24C, ML112D-05C, ML112D-07C, ML112D-09C, ML112D-12C, ML112D-15C, ML112D-24C, ML115D-15C, ML124D-05C, ML124D-09C, ML124D-12C, ML124D-15C, ML124D-24C",
+      "description": "1 W isolated DC-DC converter, 2.97–26.4 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SMD",
@@ -95956,7 +95956,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "ML100DCI",
-      "description": "1 W isolated DC-DC converter, 2.97–26.4 VDC in, 3.3 to 24 V out. Models: ML103D-03CI, ML103D-05CI, ML103D-09CI, ML103D-12CI, ML103D-15CI, ML103D-24CI, ML105D-03CI, ML105D-05CI, ML105D-09CI, ML105D-12CI, ML105D-15CI, ML105D-24CI, ML112D-05CI, ML112D-07CI, ML112D-09CI, ML112D-12CI, ML112D-15CI, ML112D-24CI, ML115D-15CI, ML124D-05CI, ML124D-09CI, ML124D-12CI, ML124D-15CI, ML124D-24CI",
+      "description": "1 W isolated DC-DC converter, 2.97–26.4 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SMD",
@@ -95986,7 +95986,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "ML100I",
-      "description": "1 W isolated DC-DC converter, 4.5–26.4 VDC in, 3.3 to 15 V out. Models: ML105S-03I, ML105S-05I, ML105S-12I, ML105S-15I, ML105D-05I, ML105D-12I, ML105D-15, ML112S-03I, ML112S-05I, ML112S-12I, ML112S-15I, ML112D-05I, ML112D-12I, ML112D-15I, ML124S-03I, ML124S-05I, ML124S-12I, ML124S-15I, ML124D-05I, ML124D-12I, ML124D-15I",
+      "description": "1 W isolated DC-DC converter, 4.5–26.4 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SMD",
@@ -96015,7 +96015,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "ML100MRI4",
-      "description": "1 W medical DC-DC, 4.5–5.5 VDC in, 5 to 15 V out. Models: ML105SM-05RI4, ML105SM-12RI4, ML105SM-15RI4, ML105DM-12RI4, ML105DM-15RI4, ML112SM-05RI4, ML112SM-12RI4, ML112SM-15RI4, ML112DM-12RI4, ML112DM-15RI4, ML124SM-05RI4, ML124SM-12RI4, ML124SM-15RI4, ML124DM-12RI4, ML124DM-15RI4",
+      "description": "1 W medical DC-DC, 4.5–5.5 VDC in, 5 to 15 V out",
       "specs": {
         "family": "Medical DC-DC",
         "topology": "Isolated",
@@ -96044,7 +96044,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "ML100RW",
-      "description": "1 W isolated DC-DC converter, 4.5–9 VDC in, 5 to 15 V out. Models: ML105S-05RW, ML105S-12RW, ML105S-15RW, ML105D-12RW, ML105D-15RW, ML112S-05RW, ML112S-12RW, ML112S-15RW, ML112D-12RW, ML112D-15RW, ML124S-05RW, ML124S-12RW, ML124S-15RW, ML124D-12RW, ML124D-15RW, ML148S-05RW, ML148S-12RW, ML148S-15RW, ML148D-12RW, ML148D-15RW",
+      "description": "1 W isolated DC-DC converter, 4.5–9 VDC in, 5 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SMD",
@@ -96074,7 +96074,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "ML100SC",
-      "description": "1 W isolated DC-DC converter, 2.97–26.4 VDC in, 3.3 to 24 V out. Models: ML103S-03C, ML103S-05C, ML103S-09C, ML103S-12C, ML103S-15C, ML103S-24C, ML105S-03C, ML105S-05C, ML105S-09C, ML105S-12C, ML105S-15C, ML105S-24C, ML112S-03C, ML112S-05C, ML112S-09C, ML112S-12C, ML112S-15C, ML112S-24C, ML115S-05C, ML115S-09C, ML115S-15C, ML124S-03C, ML124S-05C, ML124S-09C, ML124S-12C, ML124S-15C, ML124S-24C",
+      "description": "1 W isolated DC-DC converter, 2.97–26.4 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SMD",
@@ -96104,7 +96104,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "ML100SCI",
-      "description": "1 W isolated DC-DC converter, 2.97–26.4 VDC in, 3.3 to 24 V out. Models: ML103S-03CI, ML103S-05CI, ML103S-09CI, ML103S-12CI, ML103S-15CI, ML103S-24CI, ML105S-03CI, ML105S-05CI, ML105S-09CI, ML105S-12CI, ML105S-15CI, ML105S-24CI, ML112S-03CI, ML112S-05CI, ML112S-09CI, ML112S-12CI, ML112S-15CI, ML112S-24CI, ML115S-05CI, ML115S-09CI, ML115S-15CI, ML124S-03CI, ML124S-05CI, ML124S-09CI, ML124S-12CI, ML124S-15CI, ML124S-24CI",
+      "description": "1 W isolated DC-DC converter, 2.97–26.4 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SMD",
@@ -96133,7 +96133,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "ML100SRI",
-      "description": "1 W isolated DC-DC converter, 2.97–3.63 VDC in, 3.3 to 5 V out. Models: ML103S-03SRI(TR), ML103S-05SRI(TR), ML103D-03SRI(TR), ML103D-05SRI(TR), ML105S-03SRI(TR), ML105S-05SRI(TR), ML105D-03SRI(TR), ML105D-05SRI(TR)",
+      "description": "1 W isolated DC-DC converter, 2.97–3.63 VDC in, 3.3 to 5 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SMD",
@@ -96163,7 +96163,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "ML200",
-      "description": "2 W isolated DC-DC converter, 4.5–5.5 VDC in, 3.3 to 15 V out. Models: ML205S-03, ML205S-05, ML205S-12, ML205D-05, ML205D-12, ML205D-15, ML212S-03, ML212S-05, ML212S-12, ML212D-12, ML212D-15, ML224S-03, ML224S-05, ML224S-12, ML224D-12, ML224D-15",
+      "description": "2 W isolated DC-DC converter, 4.5–5.5 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SMD",
@@ -96192,7 +96192,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "ML200B",
-      "description": "2 W isolated DC-DC converter, 4.5–16.5 VDC in, 5 to 15 V out. Models: ML205S-05B, ML205S-12B, ML205S-15B, ML212S-05B, ML212S-12B, ML212S-15B, ML215S-05B, ML215S-12B, ML215S-15B",
+      "description": "2 W isolated DC-DC converter, 4.5–16.5 VDC in, 5 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SMD",
@@ -96221,7 +96221,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "ML200BI",
-      "description": "2 W isolated DC-DC converter, 4.5–16.5 VDC in, 5 to 15 V out. Models: ML205S-05BI, ML205S-09BI, ML205S-12BI, ML205S-15BI, ML212S-05BI, ML212S-09BI, ML212S-12BI, ML212S-15BI, ML215S-05BI, ML215S-09BI, ML215S-12BI, ML215S-15BI",
+      "description": "2 W isolated DC-DC converter, 4.5–16.5 VDC in, 5 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SMD",
@@ -96250,7 +96250,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "ML200MRRI4",
-      "description": "2 W medical DC-DC, 4.5–26.4 VDC in, 5 to 15 V out. Models: ML205SMR-05RI4, ML205SMR-12RI4, ML205SMR-15RI4, ML205DMR-12RI4, ML205DMR-15RI4, ML212SMR-05RI4, ML212SMR-12RI4, ML212SMR-15RI4, ML212DMR-12RI4, ML212DMR-15RI4, ML224SMR-05RI4, ML224SMR-12RI4, ML224SMR-15RI4, ML224DMR-12RI4, ML224DMR-15RI4",
+      "description": "2 W medical DC-DC, 4.5–26.4 VDC in, 5 to 15 V out",
       "specs": {
         "family": "Medical DC-DC",
         "topology": "Isolated",
@@ -96278,7 +96278,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "ML300RU",
-      "description": "3 W isolated DC-DC converter, 4.5–75 VDC in, 5 to 24 V out. Models: ML305S-05RU, ML305S-12RU, ML305S-15RU, ML305S-24RU, ML305D-12RU, ML305D-15RU, ML324S-05RU, ML324S-12RU, ML324S-15RU, ML324S-24RU, ML324D-12RU, ML324D-15RU, ML348S-05RU, ML348S-12RU, ML348S-15RU, ML348S-24RU, ML348D-12RU, ML348D-15RU",
+      "description": "3 W isolated DC-DC converter, 4.5–75 VDC in, 5 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SMD",
@@ -96308,7 +96308,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "ML600RU",
-      "description": "6 W isolated DC-DC converter, 9–36 VDC in, 3.3 to 24 V out. Models: ML624S-03RU, ML624S-05RU, ML624S-12RU, ML624S-15RU, ML624S-24RU, ML624D-05RU, ML624D-12RU, ML624D-15RU, ML648S-03RU, ML648S-05RU, ML648S-12RU, ML648S-15RU, ML648S-24RU, ML648D-05RU, ML648D-12RU, ML648D-15RU",
+      "description": "6 W isolated DC-DC converter, 9–36 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "SMD",
@@ -96338,7 +96338,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MLSR050C",
-      "description": "POL regulator, 4.5–36 VDC in, 3.3 to 15 V out. Models: MLSR0524-033C, MLSR0524-05C, MLSR0524-065C, MLSR0524-09C, MLSR0524-12C, MLSR0524-15C",
+      "description": "POL regulator, 4.5–36 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "POL regulator",
         "package": "Board mount",
@@ -96366,7 +96366,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MLSR100",
-      "description": "POL regulator, 3.5–36 VDC in, 1.2 to 15 V out. Models: MLSR105S-012(TR), MLSR105S-015(TR), MLSR105S-018(TR), MLSR105S-02(TR), MLSR124S-012W(TR), MLSR124S-015W(TR), MLSR124S-018W(TR), MLSR124S-02W(TR), MLSR124S-03W(TR), MLSR124S-05W(TR), MLSR124S-06W(TR), MLSR124S-09W(TR), MLSR124S-12W(TR), MLSR124S-15W(TR)",
+      "description": "POL regulator, 3.5–36 VDC in, 1.2 to 15 V out",
       "specs": {
         "family": "POL regulator",
         "package": "Board mount",
@@ -96395,7 +96395,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MLSR100C",
-      "description": "1 W POL regulator, 4.75–36 VDC in, 3.3 to 15 V out. Models: MLSR124-033C, MLSR124-05C, MLSR124-065C, MLSR124-09C, MLSR124-12C, MLSR124-15C",
+      "description": "1 W POL regulator, 4.75–36 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "POL regulator",
         "package": "Board mount",
@@ -96424,7 +96424,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MLSR7805CM",
-      "description": "POL regulator, 4.75–36 VDC in, 3.3 to 15 V out. Models: MLSR7805-3.3CM, MLSR7805-05CM, MLSR7805-09CM, MLSR7805-12CM, MLSR7805-15CM",
+      "description": "POL regulator, 4.75–36 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "POL regulator",
         "package": "Board mount",
@@ -96453,7 +96453,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MQB20000CRUI",
-      "description": "200 W isolated DC-DC converter, 18–75 VDC in, 5 to 48 V out. Models: MQB2048S-05CRUI, MQB2048S-12CRUI, MQB2048S-15CRUI, MQB2048S-24CRUI, MQB2048S-36CRUI, MQB2048S-48CRUI",
+      "description": "200 W isolated DC-DC converter, 18–75 VDC in, 5 to 48 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -96483,7 +96483,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MR08xxRUI",
-      "description": "8 W railway DC-DC, 13–70 VDC in, 3.3 to 15 V out. Models: MR0802S-03RUI, MR0802S-05RUI, MR0802S-12RUI, MR0802S-15RUI, MR0802D-05RUI, MR0802D-12RUI, MR0802D-15RUI, MR0811S-03RUI, MR0811S-05RUI, MR0811S-12RUI, MR0811S-15RUI, MR0811D-05RUI, MR0811D-12RUI, MR0811D-15RUI",
+      "description": "8 W railway DC-DC, 13–70 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "Railway DC-DC",
         "package": "Module",
@@ -96513,7 +96513,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MR50CRU",
-      "description": "50 W railway DC-DC, 14–160 VDC in, 3.3 to 54 V out. Models: MR50-110S3.3CRU, MR50-110S05CRU, MR50-110S12CRU, MR50-110S15CRU, MR50-110S24CRU, MR50-110S48CRU, MR50-110S54CRU",
+      "description": "50 W railway DC-DC, 14–160 VDC in, 3.3 to 54 V out",
       "specs": {
         "family": "Railway DC-DC",
         "package": "Module",
@@ -96543,7 +96543,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MR50SRW",
-      "description": "50 W railway DC-DC, 43–160 VDC in, 5 to 24 V out. Models: MR50-72S05RW(-H), MR50-72S12RW(-H), MR50-72S15RW(-H), MR50-72S24RW(-H), MR50-110S05RW(-H), MR50-110S12RW(-H), MR50-110S15RW(-H), MR50-110S24RW(-H)",
+      "description": "50 W railway DC-DC, 43–160 VDC in, 5 to 24 V out",
       "specs": {
         "family": "Railway DC-DC",
         "package": "Module",
@@ -96573,7 +96573,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MR75SRW",
-      "description": "Railway DC-DC, 43–160 VDC in, 5 to 24 V out. Models: MR75-72S05RW(-H), MR75-72S12RW(-H), MR75-72S15RW(-H), MR75-72S24RW(-H), MR75-110S05RW(-H), MR75-110S12RW(-H), MR75-110S15RW(-H), MR75-110S24RW(-H)",
+      "description": "Railway DC-DC, 43–160 VDC in, 5 to 24 V out",
       "specs": {
         "family": "Railway DC-DC",
         "package": "Module",
@@ -96602,7 +96602,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MSB200",
-      "description": "2 W IGBT gate-drive supply, 4.5–26.4 VDC in, 2.5 to 20 V out. Models: MSB205-2005, MSB212-1503, MSB212-1504, MSB212-2004, MSB212-2005, MSB215-152R5, MSB215-1504, MSB215-1803, MSB215-2004, MSB215-2005, MSB215-1508, MSB215-1509, MSB224-1508, MSB224-1509, MSB224-2004",
+      "description": "2 W IGBT gate-drive supply, 4.5–26.4 VDC in, 2.5 to 20 V out",
       "specs": {
         "family": "IGBT gate-drive supply",
         "topology": "Isolated",
@@ -96631,7 +96631,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MSR7805BW",
-      "description": "POL regulator, 4.75–36 VDC in, 3.3 to 15 V out. Models: MSR7805-033BW, MSR7805-05BW, MSR7805-09BW, MSR7805-12BW, MSR7805-15BW",
+      "description": "POL regulator, 4.75–36 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "POL regulator",
         "package": "Board mount",
@@ -96657,7 +96657,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MSR7805CU",
-      "description": "POL regulator, 9–90 VDC in, 3.3 to 24 V out. Models: MSR7805-3.3CU, MSR7805-05CU, MSR7805-06.5CU, MSR7805-09CU, MSR7805-12CU, MSR7805-15CU, MSR7805-24CU",
+      "description": "POL regulator, 9–90 VDC in, 3.3 to 24 V out",
       "specs": {
         "family": "POL regulator",
         "package": "Board mount",
@@ -96686,7 +96686,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MSR7805CW",
-      "description": "POL regulator, 4.75–36 VDC in, 3.3 to 15 V out. Models: MSR7805-03.3CW, MSR7805-05CW, MSR7805-09CW, MSR7805-12CW, MSR7805-15CW",
+      "description": "POL regulator, 4.75–36 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "POL regulator",
         "package": "Board mount",
@@ -96715,7 +96715,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MSR7805CWUP",
-      "description": "POL regulator, 4.75–36 VDC in, 3.3 to 15 V out. Models: MSR7805-03.3CWUP, MSR7805-05CWUP, MSR7805-12CWUP, MSR7805-15CWUP",
+      "description": "POL regulator, 4.75–36 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "POL regulator",
         "package": "Board mount",
@@ -96744,7 +96744,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MSR7805H",
-      "description": "POL regulator, 9–72 VDC in, 3.3 to 15 V out. Models: MSR7805-03H, MSR7805-05H, MSR7805-06H, MSR7805-07H, MSR7805-09H, MSR7805-12H, MSR7805-15H",
+      "description": "POL regulator, 9–72 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "POL regulator",
         "package": "Board mount",
@@ -96773,7 +96773,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MSR7805M",
-      "description": "POL regulator, 4.75–34 VDC in, 1.5 to 15 V out. Models: MSR7805-01.5M, MSR7805-01.8M, MSR7805-02.5M, MSR7805-03.3M, MSR7805-05M, MSR7805-6.5M, MSR7805-7.2M, MSR7805-09M, MSR7805-12M, MSR7805-15M",
+      "description": "POL regulator, 4.75–34 VDC in, 1.5 to 15 V out",
       "specs": {
         "family": "POL regulator",
         "package": "Board mount",
@@ -96801,7 +96801,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MSR7810BW",
-      "description": "POL regulator, 6–36 VDC in, 3.3 to 15 V out. Models: MSR7820-03.3CW, MSR7820-05CW, MSR7820-09CW, MSR7820-12CW, MSR7820-15CW",
+      "description": "POL regulator, 6–36 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "POL regulator",
         "package": "Board mount",
@@ -96829,7 +96829,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MSR7810CM",
-      "description": "POL regulator, 6–36 VDC in, 3.3 to 15 V out. Models: MSR7810-3.3CM, MSR7810-05CM, MSR7810-6.5CM, MSR7810-09CM, MSR7810-12CM, MSR7810-15CM",
+      "description": "POL regulator, 6–36 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "POL regulator",
         "package": "Board mount",
@@ -96858,7 +96858,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MSR7810CW",
-      "description": "POL regulator, 6–36 VDC in, 3.3 to 15 V out. Models: MSR7810-3.3CW, MSR7810-05CW, MSR7810-06.5CW, MSR7810-09CW, MSR7810-12CW, MSR7810-15CW",
+      "description": "POL regulator, 6–36 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "POL regulator",
         "package": "Board mount",
@@ -96887,7 +96887,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MSR7810M",
-      "description": "POL regulator, 4.75–18 VDC in, 1.5 to 5 V out. Models: MSR7810-01.5M, MSR7810-01.8M, MSR7810-02.5M, MSR7810-03.3M, MSR7810-05M",
+      "description": "POL regulator, 4.75–18 VDC in, 1.5 to 5 V out",
       "specs": {
         "family": "POL regulator",
         "package": "Board mount",
@@ -96916,7 +96916,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MSR7810MW",
-      "description": "POL regulator, 7–28 VDC in, 1.5 V out. Models: MSR7810-03.3MW, MSR7810-05MW",
+      "description": "POL regulator, 7–28 VDC in, 1.5 V out",
       "specs": {
         "family": "POL regulator",
         "package": "Board mount",
@@ -96945,7 +96945,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MSR7820CW",
-      "description": "POL regulator, 6–36 VDC in, 3.3 to 15 V out. Models: MSR7820-033CW, MSR7820-05CW, MSR7820-09CW, MSR7820-12CW, MSR7820-15CW",
+      "description": "POL regulator, 6–36 VDC in, 3.3 to 15 V out",
       "specs": {
         "family": "POL regulator",
         "package": "Board mount",
@@ -96973,7 +96973,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MX2500RW",
-      "description": "25 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 5 V out. Models: MX2512S-03RW, MX2512S-05RW, MX2524S-03RW, MX2524S-05RW, MX2548S-03RW, MX2548S-05RW",
+      "description": "25 W isolated DC-DC converter, 9–75 VDC in, 3.3 to 5 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -97003,7 +97003,7 @@
       "category": "dc_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MX3000RW",
-      "description": "30 W isolated DC-DC converter, 9–75 VDC in, 12 to 15 V out. Models: MX3012S-12RW, MX3012S-15RW, MX3012D-12RW, MX3012D-15RW, MX3024S-12RW, MX3024S-15RW, MX3024D-12RW, MX3024D-15RW, MX3048S-12RW, MX3048S-15RW, MX3048D-12RW, MX3048D-15RW",
+      "description": "30 W isolated DC-DC converter, 9–75 VDC in, 12 to 15 V out",
       "specs": {
         "family": "Isolated DC-DC",
         "package": "Module",
@@ -97818,7 +97818,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDR-100LY",
-      "description": "96 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out. Models: MDR-100LY-12, MDR-100LY-24, MDR-100LY-48",
+      "description": "96 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out",
       "specs": {
         "family": "DIN rail",
         "package": "DIN rail",
@@ -97848,7 +97848,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDR-100SC",
-      "description": "100 W AC-DC power supply, 85–264 VAC in, 12 to 48 V out. Models: MDR-100SC-12, MDR-100SC-15, MDR-100SC-24, MDR-100SC-48",
+      "description": "100 W AC-DC power supply, 85–264 VAC in, 12 to 48 V out",
       "specs": {
         "family": "DIN rail",
         "package": "DIN rail",
@@ -97878,7 +97878,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDR-100SY",
-      "description": "100 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out. Models: MDR-100SY-12, MDR-100SY-15A, MDR-100SY-15, MDR-100SY-24A, MDR-100SY-24, MDR-100SY-48A, MDR-100SY-48",
+      "description": "100 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out",
       "specs": {
         "family": "DIN rail",
         "package": "DIN rail",
@@ -97908,7 +97908,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDR-10LY",
-      "description": "10 W AC-DC power supply, 90–264 VAC in, 5 to 24 V out. Models: MDR-10LY-05, MDR-10LY-12, MDR-10LY-15, MDR-10LY-24",
+      "description": "10 W AC-DC power supply, 90–264 VAC in, 5 to 24 V out",
       "specs": {
         "family": "DIN rail",
         "package": "DIN rail",
@@ -97938,7 +97938,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDR-120HY",
-      "description": "120 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out. Models: MDR-120HY-12, MDR-120HY-24, MDR-120HY-48",
+      "description": "120 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out",
       "specs": {
         "family": "DIN rail",
         "package": "DIN rail",
@@ -97968,7 +97968,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDR-120SNY",
-      "description": "120 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out. Models: MDR-120SNY-12, MDR-120SNY-24, MDR-120SNY-48",
+      "description": "120 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out",
       "specs": {
         "family": "DIN rail",
         "package": "DIN rail",
@@ -97998,7 +97998,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDR-120WY",
-      "description": "120 W AC-DC power supply, 180–550 VAC in, 12 to 48 V out. Models: MDR-120WY-12, MDR-120WY-24, MDR-120WY-48",
+      "description": "120 W AC-DC power supply, 180–550 VAC in, 12 to 48 V out",
       "specs": {
         "family": "DIN rail",
         "package": "DIN rail",
@@ -98028,7 +98028,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDR-150SY",
-      "description": "150 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out. Models: MDR-150SY-12, MDR-150SY-15, MDR-150SY-24, MDR-150SY-48",
+      "description": "150 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out",
       "specs": {
         "family": "DIN rail",
         "package": "DIN rail",
@@ -98058,7 +98058,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDR-15SY",
-      "description": "15 W AC-DC power supply, 90–264 VAC in, 5 to 48 V out. Models: MDR-15SY-05, MDR-15SY-12, MDR-15SY-15, MDR-15SY-24, MDR-15SY-48",
+      "description": "15 W AC-DC power supply, 90–264 VAC in, 5 to 48 V out",
       "specs": {
         "family": "DIN rail",
         "package": "DIN rail",
@@ -98088,7 +98088,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDR-20LY",
-      "description": "24 W AC-DC power supply, 90–264 VAC in, 5 to 24 V out. Models: MDR-20LY-05, MDR-20LY-12, MDR-20LY-15, MDR-20LY-24",
+      "description": "24 W AC-DC power supply, 90–264 VAC in, 5 to 24 V out",
       "specs": {
         "family": "DIN rail",
         "package": "DIN rail",
@@ -98118,7 +98118,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDR-240HY",
-      "description": "240 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out. Models: MDR-240HY-12, MDR-240HY-24, MDR-240HY-48",
+      "description": "240 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out",
       "specs": {
         "family": "DIN rail",
         "package": "DIN rail",
@@ -98148,7 +98148,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDR-240SNY",
-      "description": "240 W AC-DC power supply, 90–264 VAC in, 24 to 48 V out. Models: MDR-240SNY-24, MDR-240SNY-48",
+      "description": "240 W AC-DC power supply, 90–264 VAC in, 24 to 48 V out",
       "specs": {
         "family": "DIN rail",
         "package": "DIN rail",
@@ -98178,7 +98178,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDR-240TY",
-      "description": "240 W AC-DC power supply, 340–550 VAC in, 24 to 48 V out. Models: MDR-240TY-24, MDR-240TY-48",
+      "description": "240 W AC-DC power supply, 340–550 VAC in, 24 to 48 V out",
       "specs": {
         "family": "DIN rail",
         "package": "DIN rail",
@@ -98208,7 +98208,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDR-240WC",
-      "description": "240 W AC-DC power supply, 180–550 VAC in, 24 to 48 V out. Models: MDR-240WC-24, MDR-240WC-48",
+      "description": "240 W AC-DC power supply, 180–550 VAC in, 24 to 48 V out",
       "specs": {
         "family": "DIN rail",
         "package": "DIN rail",
@@ -98238,7 +98238,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDR-240WY",
-      "description": "240 W AC-DC power supply, 180–550 VAC in, 24 to 48 V out. Models: MDR-240WY-24, MDR-240WY-48",
+      "description": "240 W AC-DC power supply, 180–550 VAC in, 24 to 48 V out",
       "specs": {
         "family": "DIN rail",
         "package": "DIN rail",
@@ -98268,7 +98268,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDR-30SY",
-      "description": "30 W AC-DC power supply, 90–264 VAC in, 5 to 48 V out. Models: MDR-30SY-05, MDR-30SY-12, MDR-30SY-15, MDR-30SY-24, MDR-30SY-48",
+      "description": "30 W AC-DC power supply, 90–264 VAC in, 5 to 48 V out",
       "specs": {
         "family": "DIN rail",
         "package": "DIN rail",
@@ -98298,7 +98298,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDR-40LY",
-      "description": "40 W AC-DC power supply, 90–264 VAC in, 5 to 48 V out. Models: MDR-40LY-05, MDR-40LY-12, MDR-40LY-24, MDR-40LY-48",
+      "description": "40 W AC-DC power supply, 90–264 VAC in, 5 to 48 V out",
       "specs": {
         "family": "DIN rail",
         "package": "DIN rail",
@@ -98328,7 +98328,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDR-480HY",
-      "description": "480 W AC-DC power supply, 90–264 VAC in, 24 to 48 V out. Models: MDR-480HY-24, MDR-480HY-48",
+      "description": "480 W AC-DC power supply, 90–264 VAC in, 24 to 48 V out",
       "specs": {
         "family": "DIN rail",
         "package": "DIN rail",
@@ -98358,7 +98358,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDR-480SNY",
-      "description": "480 W AC-DC power supply, 90–264 VAC in, 24 to 48 V out. Models: MDR-480SNY-24, MDR-480SNY-48",
+      "description": "480 W AC-DC power supply, 90–264 VAC in, 24 to 48 V out",
       "specs": {
         "family": "DIN rail",
         "package": "DIN rail",
@@ -98388,7 +98388,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDR-480TY",
-      "description": "480 W AC-DC power supply, 340–550 VAC in, 24 to 48 V out. Models: MDR-480TY-24, MDR-480TY-48",
+      "description": "480 W AC-DC power supply, 340–550 VAC in, 24 to 48 V out",
       "specs": {
         "family": "DIN rail",
         "package": "DIN rail",
@@ -98418,7 +98418,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDR-480WY",
-      "description": "480 W AC-DC power supply, 180–550 VAC in, 24 to 48 V out. Models: MDR-480WY-24, MDR-480WY-48",
+      "description": "480 W AC-DC power supply, 180–550 VAC in, 24 to 48 V out",
       "specs": {
         "family": "DIN rail",
         "package": "DIN rail",
@@ -98448,7 +98448,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDR-60LC",
-      "description": "60 W AC-DC power supply, 85–264 VAC in, 5 to 48 V out. Models: MDR-60LC-05, MDR-60LC-12, MDR-60LC-24, MDR-60LC-48",
+      "description": "60 W AC-DC power supply, 85–264 VAC in, 5 to 48 V out",
       "specs": {
         "family": "DIN rail",
         "package": "DIN rail",
@@ -98478,7 +98478,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDR-60LY",
-      "description": "60 W AC-DC power supply, 90–264 VAC in, 5 to 48 V out. Models: MDR-60LY-05, MDR-60LY-12, MDR-60LY-24, MDR-60LY-48",
+      "description": "60 W AC-DC power supply, 90–264 VAC in, 5 to 48 V out",
       "specs": {
         "family": "DIN rail",
         "package": "DIN rail",
@@ -98508,7 +98508,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDR-60SC",
-      "description": "60 W AC-DC power supply, 85–264 VAC in, 5 to 48 V out. Models: MDR-60SC-05, MDR-60SC-12, MDR-60SC-15, MDR-60SC-24, MDR-60SC-48",
+      "description": "60 W AC-DC power supply, 85–264 VAC in, 5 to 48 V out",
       "specs": {
         "family": "DIN rail",
         "package": "DIN rail",
@@ -98538,7 +98538,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDR-60SY",
-      "description": "60 W AC-DC power supply, 90–264 VAC in, 5 to 48 V out. Models: MDR-60SY-05, MDR-60SY-12, MDR-60SY-15, MDR-60SY-24, MDR-60SY-48",
+      "description": "60 W AC-DC power supply, 90–264 VAC in, 5 to 48 V out",
       "specs": {
         "family": "DIN rail",
         "package": "DIN rail",
@@ -98568,7 +98568,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDR-60WY",
-      "description": "60 W AC-DC power supply, 180–550 VAC in, 5 to 48 V out. Models: MDR-60WY-5, MDR-60WY-12, MDR-60WY-24, MDR-60WY-48",
+      "description": "60 W AC-DC power supply, 180–550 VAC in, 5 to 48 V out",
       "specs": {
         "family": "DIN rail",
         "package": "DIN rail",
@@ -98598,7 +98598,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDR-75SNY",
-      "description": "75 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out. Models: MDR-75SNY-12, MDR-75SNY-24, MDR-75SNY-48",
+      "description": "75 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out",
       "specs": {
         "family": "DIN rail",
         "package": "DIN rail",
@@ -98628,7 +98628,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MDR-960HY",
-      "description": "960 W AC-DC power supply, 90–264 VAC in, 24 to 48 V out. Models: MDR-960HY-24, MDR-960HY-48",
+      "description": "960 W AC-DC power supply, 90–264 VAC in, 24 to 48 V out",
       "specs": {
         "family": "DIN rail",
         "package": "DIN rail",
@@ -98658,7 +98658,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPE-1000CM",
-      "description": "1000 W AC-DC power supply, 90–264 VAC in, 12 to 54 V out. Models: MPE-1000CM-12, MPE-1000CM-15, MPE-1000CM-24, MPE-1000CM-27, MPE-1000CM-36, MPE-1000CM-48, MPE-1000CM-54",
+      "description": "1000 W AC-DC power supply, 90–264 VAC in, 12 to 54 V out",
       "specs": {
         "family": "Enclosed",
         "package": "Enclosed",
@@ -98688,7 +98688,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPE-1000CMU",
-      "description": "1000 W AC-DC power supply, 85–305 VAC in, 12 to 48 V out. Models: MPE-1000CMU-12, MPE-1000CMU-24, MPE-1000CMU-36, MPE-1000CMU-48",
+      "description": "1000 W AC-DC power supply, 85–305 VAC in, 12 to 48 V out",
       "specs": {
         "family": "Enclosed",
         "package": "Enclosed",
@@ -98718,7 +98718,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPE-1000SAR",
-      "description": "1000 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out. Models: MPE-1000SAR-12, MPE-1000SAR-24, MPE-1000SAR-48",
+      "description": "1000 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out",
       "specs": {
         "family": "Enclosed",
         "package": "Enclosed",
@@ -98748,7 +98748,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPE-100C",
-      "description": "100 W AC-DC power supply, 85–264 VAC in, 5 to 48 V out. Models: MPE-100C-05, MPE-100C-12, MPE-100C-15, MPE-100C-24, MPE-100C-36, MPE-100C-48",
+      "description": "100 W AC-DC power supply, 85–264 VAC in, 5 to 48 V out",
       "specs": {
         "family": "Enclosed",
         "package": "Enclosed",
@@ -98778,7 +98778,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPE-1500CM",
-      "description": "500 W AC-DC power supply, 85–264 VAC in, 12 to 54 V out. Models: MPE-1500CM-12, MPE-1500CM-15, MPE-1500CM-24, MPE-1500CM-27, MPE-1500CM-36, MPE-1500CM-48, MPE-1500CM-54",
+      "description": "500 W AC-DC power supply, 85–264 VAC in, 12 to 54 V out",
       "specs": {
         "family": "Medical",
         "package": "Enclosed",
@@ -98809,7 +98809,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPE-150C",
-      "description": "150 W AC-DC power supply, 85–264 VAC in, 12 to 48 V out. Models: MPE-150C-12, MPE-150C-15, MPE-150C-24, MPE-150C-36, MPE-150C-48",
+      "description": "150 W AC-DC power supply, 85–264 VAC in, 12 to 48 V out",
       "specs": {
         "family": "Enclosed",
         "package": "Enclosed",
@@ -98839,7 +98839,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPE-200C",
-      "description": "200 W AC-DC power supply, 90–264 VAC in, 5 to 48 V out. Models: MPE-200C-05, MPE-200C-12, MPE-200C-15, MPE-200C-24, MPE-200C-36, MPE-200C-48",
+      "description": "200 W AC-DC power supply, 90–264 VAC in, 5 to 48 V out",
       "specs": {
         "family": "Enclosed",
         "package": "Enclosed",
@@ -98869,7 +98869,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPE-200CMU",
-      "description": "200 W AC-DC power supply, 85–305 VAC in, 5 to 54 V out. Models: MPE-200CMU-05, MPE-200CMU-12, MPE-200CMU-24, MPE-200CMU-28, MPE-200CMU-36, MPE-200CMU-48, MPE-200CMU-54",
+      "description": "200 W AC-DC power supply, 85–305 VAC in, 5 to 54 V out",
       "specs": {
         "family": "Enclosed",
         "package": "Enclosed",
@@ -98899,7 +98899,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPE-3000CM",
-      "description": "3000 W AC-DC power supply, 85–277 VAC in, 12 to 48 V out. Models: MPE-3000CM-12, MPE-3000CM-24, MPE-3000CM-48",
+      "description": "3000 W AC-DC power supply, 85–277 VAC in, 12 to 48 V out",
       "specs": {
         "family": "Enclosed",
         "package": "Enclosed",
@@ -98929,7 +98929,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPE-320CM",
-      "description": "320 W AC-DC power supply, 85–305 VAC in, 4 to 48 V out. Models: MPE-320CM-04, MPE-320CM-05, MPE-320CM-12, MPE-320CM-15, MPE-320CM-24, MPE-320CM-27, MPE-320CM-36, MPE-320CM-48",
+      "description": "320 W AC-DC power supply, 85–305 VAC in, 4 to 48 V out",
       "specs": {
         "family": "Enclosed",
         "package": "Enclosed",
@@ -98959,7 +98959,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPE-350C",
-      "description": "350 W AC-DC power supply, 90–264 VAC in, 5 to 48 V out. Models: MPE-350C-05, MPE-350C-12, MPE-350C-15, MPE-350C-24, MPE-350C-36, MPE-350C-48",
+      "description": "350 W AC-DC power supply, 90–264 VAC in, 5 to 48 V out",
       "specs": {
         "family": "Enclosed",
         "package": "Enclosed",
@@ -98989,7 +98989,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPE-350CMU",
-      "description": "350 W AC-DC power supply, 85–305 VAC in, 5 to 54 V out. Models: MPE-350CMU-05, MPE-350CMU-12, MPE-350CMU-24, MPE-350CMU-28, MPE-350CMU-36, MPE-350CMU-48, MPE-350CMU-54",
+      "description": "350 W AC-DC power supply, 85–305 VAC in, 5 to 54 V out",
       "specs": {
         "family": "Enclosed",
         "package": "Enclosed",
@@ -99019,7 +99019,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPE-35C",
-      "description": "35 W AC-DC power supply, 85–264 VAC in, 5 to 24 V out. Models: MPE-35C-05, MPE-35C-12, MPE-35C-15, MPE-35C-24",
+      "description": "35 W AC-DC power supply, 85–264 VAC in, 5 to 24 V out",
       "specs": {
         "family": "Enclosed",
         "package": "Enclosed",
@@ -99049,7 +99049,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPE-450C",
-      "description": "450 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out. Models: MPE-450C-12, MPE-450C-15, MPE-450C-24, MPE-450C-27, MPE-450C-36, MPE-450C-42, MPE-450C-48",
+      "description": "450 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out",
       "specs": {
         "family": "Enclosed",
         "package": "Enclosed",
@@ -99079,7 +99079,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPE-5000CM",
-      "description": "5000 W AC-DC power supply, 196–305 VAC in, 24 to 48 V out. Models: MPE-5000CM-24, MPE-5000CM-36, MPE-5000CM-48",
+      "description": "5000 W AC-DC power supply, 196–305 VAC in, 24 to 48 V out",
       "specs": {
         "family": "Enclosed",
         "package": "Enclosed",
@@ -99109,7 +99109,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPE-500CMU",
-      "description": "500 W AC-DC power supply, 85–305 VAC in, 5 to 48 V out. Models: MPE-500CMU-05, MPE-500CMU-12, MPE-500CMU-15, MPE-500CMU-24, MPE-500CMU-36, MPE-500CMU-48",
+      "description": "500 W AC-DC power supply, 85–305 VAC in, 5 to 48 V out",
       "specs": {
         "family": "Enclosed",
         "package": "Enclosed",
@@ -99139,7 +99139,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPE-50C",
-      "description": "50 W AC-DC power supply, 85–264 VAC in, 5 to 48 V out. Models: MPE-50C-05, MPE-50C-12, MPE-50C-15, MPE-50C-24, MPE-50C-36, MPE-50C-48",
+      "description": "50 W AC-DC power supply, 85–264 VAC in, 5 to 48 V out",
       "specs": {
         "family": "Enclosed",
         "package": "Enclosed",
@@ -99169,7 +99169,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPE-600CM",
-      "description": "600 W AC-DC power supply, 85–277 VAC in, 12 to 48 V out. Models: MPE-600CM-12, MPE-600CM-15, MPE-600CM-24, MPE-600CM-27, MPE-600CM-36, MPE-600CM-48",
+      "description": "600 W AC-DC power supply, 85–277 VAC in, 12 to 48 V out",
       "specs": {
         "family": "Enclosed",
         "package": "Enclosed",
@@ -99199,7 +99199,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPE-700SAR",
-      "description": "700 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out. Models: MPE-700SAR-12, MPE-700SAR-15, MPE-700SAR-24, MPE-700SAR-28, MPE-700SAR-48",
+      "description": "700 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out",
       "specs": {
         "family": "Enclosed",
         "package": "Enclosed",
@@ -99229,7 +99229,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPE-750CMU",
-      "description": "750 W AC-DC power supply, 85–305 VAC in, 12 to 48 V out. Models: MPE-750CMU-12, MPE-750CMU-24, MPE-750CMU-28, MPE-750CMU-36, MPE-750CMU-48",
+      "description": "750 W AC-DC power supply, 85–305 VAC in, 12 to 48 V out",
       "specs": {
         "family": "Enclosed",
         "package": "Enclosed",
@@ -99259,7 +99259,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPE-75C",
-      "description": "75 W AC-DC power supply, 85–264 VAC in, 5 to 48 V out. Models: MPE-75C-05, MPE-75C-12, MPE-75C-15, MPE-75C-24, MPE-75C-36, MPE-75C-48",
+      "description": "75 W AC-DC power supply, 85–264 VAC in, 5 to 48 V out",
       "specs": {
         "family": "Enclosed",
         "package": "Enclosed",
@@ -99289,7 +99289,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPL-03SC",
-      "description": "3 W AC-DC power supply, 85–305 VAC in, 3.3 to 24 V out. Models: MPL-03SC-03, MPL-03SC-05, MPL-03SC-09, MPL-03SC-12, MPL-03SC-15, MPL-03SC-24",
+      "description": "3 W AC-DC power supply, 85–305 VAC in, 3.3 to 24 V out",
       "specs": {
         "family": "Open frame",
         "package": "Open frame",
@@ -99318,7 +99318,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPL-05SC",
-      "description": "5 W AC-DC power supply, 85–305 VAC in, 3.3 to 24 V out. Models: MPL-05SC-03, MPL-05SC-05, MPL-05SC-09, MPL-05SC-12, MPL-05SC-15, MPL-05SC-24",
+      "description": "5 W AC-DC power supply, 85–305 VAC in, 3.3 to 24 V out",
       "specs": {
         "family": "Open frame",
         "package": "Open frame",
@@ -99347,7 +99347,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPL-10SC",
-      "description": "10 W AC-DC power supply, 85–305 VAC in, 3.3 to 24 V out. Models: MPL-10SC-03, MPL-10SC-05, MPL-10SC-09, MPL-10SC-12, MPL-10SC-15, MPL-10SC-24",
+      "description": "10 W AC-DC power supply, 85–305 VAC in, 3.3 to 24 V out",
       "specs": {
         "family": "Open frame",
         "package": "Open frame",
@@ -99377,7 +99377,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPL-10SWC",
-      "description": "10 W AC-DC power supply, 85–528 VAC in, 3.3 to 24 V out. Models: MPL-10SWC-03, MPL-10SWC-05, MPL-10SWC-09, MPL-10SWC-12, MPL-10SWC-15, MPL-10SWC-24",
+      "description": "10 W AC-DC power supply, 85–528 VAC in, 3.3 to 24 V out",
       "specs": {
         "family": "Open frame",
         "package": "Open frame",
@@ -99407,7 +99407,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPL-15SC-C",
-      "description": "15 W AC-DC power supply, 85–305 VAC in, 3.3 to 24 V out. Models: MPL-15SC-03-C, MPL-15SC-05-C, MPL-15SC-09-C, MPL-15SC-12-C, MPL-15SC-15-C, MPL-15SC-24-C",
+      "description": "15 W AC-DC power supply, 85–305 VAC in, 3.3 to 24 V out",
       "specs": {
         "family": "Open frame",
         "package": "Open frame",
@@ -99436,7 +99436,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPL-15SVC",
-      "description": "15 W AC-DC power supply, 85–305 VAC in, 3.3 to 24 V out. Models: MPL-15SVC-03, MPL-15SVC-05, MPL-15SVC-09, MPL-15SVC-12, MPL-15SVC-15, MPL-15SVC-24",
+      "description": "15 W AC-DC power supply, 85–305 VAC in, 3.3 to 24 V out",
       "specs": {
         "family": "Open frame",
         "package": "Open frame",
@@ -99466,7 +99466,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-03C",
-      "description": "3 W AC-DC power supply, 85–305 VAC in, 3.3 to 24 V out. Models: MPM-03C-03, MPM-03C-05, MPM-03C-09, MPM-03C-12, MPM-03C-15, MPM-03C-24",
+      "description": "3 W AC-DC power supply, 85–305 VAC in, 3.3 to 24 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -99496,7 +99496,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-03MM",
-      "description": "3 W AC-DC power supply, 85–264 VAC in, 3.3 to 24 V out. Models: MPM-03S-03MM, MPM-03S-05MM, MPM-03S-09MM, MPM-03S-12MM, MPM-03S-15MM, MPM-03S-24MM",
+      "description": "3 W AC-DC power supply, 85–264 VAC in, 3.3 to 24 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -99526,7 +99526,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-04",
-      "description": "4 W AC-DC power supply, 90–264 VAC in, 3.3 to 24 V out. Models: MPM-04S-03, MPM-04S-05, MPM-04S-08, MPM-04S-09, MPM-04S-12, MPM-04S-14, MPM-04S-15, MPM-04S-24, MPM-04D-0503, MPM-04D-0805, MPM-04D-1205",
+      "description": "4 W AC-DC power supply, 90–264 VAC in, 3.3 to 24 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -99556,7 +99556,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-04V",
-      "description": "4 W AC-DC power supply, 90–305 VAC in, 3.3 to 24 V out. Models: MPM-04SV-03, MPM-04SV-05, MPM-04SV-08, MPM-04SV-09, MPM-04SV-12, MPM-04SV-14, MPM-04SV-15, MPM-04SV-24, MPM-04DV-0503, MPM-04DV-0805, MPM-04DV-1205",
+      "description": "4 W AC-DC power supply, 90–305 VAC in, 3.3 to 24 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -99586,7 +99586,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-05C",
-      "description": "5 W AC-DC power supply, 85–305 VAC in, 3.3 to 24 V out. Models: MPM-05C-03, MPM-05C-05, MPM-05C-09, MPM-05C-12, MPM-05C-15, MPM-05C-24",
+      "description": "5 W AC-DC power supply, 85–305 VAC in, 3.3 to 24 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -99616,7 +99616,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-05CL",
-      "description": "5 W AC-DC power supply, 85–305 VAC in, 3.3 to 24 V out. Models: MPM-05CL-03, MPM-05CL-05, MPM-05CL-09, MPM-05CL-12, MPM-05CL-15, MPM-05CL-24",
+      "description": "5 W AC-DC power supply, 85–305 VAC in, 3.3 to 24 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -99646,7 +99646,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-05MM",
-      "description": "5 W AC-DC power supply, 85–264 VAC in, 3.3 to 48 V out. Models: MPM-05S-03MM (C), MPM-05S-05MM (C), MPM-05S-09MM (C), MPM-05S-12MM (C), MPM-05S-15MM (C), MPM-05S-24MM (C), MPM-05S-48MM (C)",
+      "description": "5 W AC-DC power supply, 85–264 VAC in, 3.3 to 48 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -99675,7 +99675,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-05SV",
-      "description": "5 W AC-DC power supply, 90–305 VAC in, 5 to 24 V out. Models: MPM-05SV-05, MPM-05SV-12, MPM-05SV-15, MPM-05SV-24",
+      "description": "5 W AC-DC power supply, 90–305 VAC in, 5 to 24 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -99705,7 +99705,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-100SVI",
-      "description": "100 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out. Models: MPM-100SVI-12, MPM-100SVI-24, MPM-100SVI-48",
+      "description": "100 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -99735,7 +99735,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-10C",
-      "description": "10 W AC-DC power supply, 85–305 VAC in, 3.3 to 24 V out. Models: MPM-10C-03, MPM-10C-05, MPM-10C-09, MPM-10C-12, MPM-10C-15, MPM-10C-24",
+      "description": "10 W AC-DC power supply, 85–305 VAC in, 3.3 to 24 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -99764,7 +99764,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-10CL",
-      "description": "30 W AC-DC power supply, 85–305 VAC in, 5 to 48 V out. Models: MPM-30CL-05, MPM-30CL-12, MPM-30CL-15, MPM-30CL-24, MPM-30CL-48",
+      "description": "30 W AC-DC power supply, 85–305 VAC in, 5 to 48 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -99794,7 +99794,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-10CW",
-      "description": "10 W AC-DC power supply, 90–528 VAC in, 3.3 to 24 V out. Models: MPM-10CW-03, MPM-10CW-05, MPM-10CW-09, MPM-10CW-12, MPM-10CW-15, MPM-10CW-24",
+      "description": "10 W AC-DC power supply, 90–528 VAC in, 3.3 to 24 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -99824,7 +99824,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-10IS",
-      "description": "10 W AC-DC power supply, 85–265 VAC in, 3.3 to 24 V out. Models: MPM-10S-03IS, MPM-10S-05IS, MPM-10S-12IS, MPM-10S-15IS, MPM-10S-24IS, MPM-10D-12IS, MPM-10D-15IS",
+      "description": "10 W AC-DC power supply, 85–265 VAC in, 3.3 to 24 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -99854,7 +99854,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-10S",
-      "description": "10 W AC-DC power supply, 90–305 VAC in, 12 to 24 V out. Models: MPM-10S-05(-A2), MPM-10S-12(-A2), MPM-10S-15(-A2), MPM-10S-24(-A2)",
+      "description": "10 W AC-DC power supply, 90–305 VAC in, 12 to 24 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -99883,7 +99883,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-10SV",
-      "description": "10 W AC-DC power supply, 90–305 VAC in, 12 to 24 V out. Models: MPM-10SV-05, MPM-10SV-12, MPM-10SV-15, MPM-10SV-24",
+      "description": "10 W AC-DC power supply, 90–305 VAC in, 12 to 24 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -99912,7 +99912,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-150SVI",
-      "description": "150 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out. Models: MPM-150SVI-12, MPM-150SVI-24, MPM-150SVI-48",
+      "description": "150 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -99942,7 +99942,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-15C",
-      "description": "15 W AC-DC power supply, 85–305 VAC in, 3.3 to 24 V out. Models: MPM-15C-03, MPM-15C-05, MPM-15C-09, MPM-15C-12, MPM-15C-15, MPM-15C-24",
+      "description": "15 W AC-DC power supply, 85–305 VAC in, 3.3 to 24 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -99972,7 +99972,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-15CL",
-      "description": "15 W AC-DC power supply, 85–305 VAC in, 3.3 to 24 V out. Models: MPM-15CL-03, MPM-15CL-05, MPM-15CL-09, MPM-15CL-12, MPM-15CL-15, MPM-15CL-24",
+      "description": "15 W AC-DC power supply, 85–305 VAC in, 3.3 to 24 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -100002,7 +100002,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-15CM",
-      "description": "15 W AC-DC power supply, 85–265 VAC in, 5 to 48 V out. Models: MPM-15S-05CM, MPM-15S-12CM, MPM-15S-15CM, MPM-15S-24CM, MPM-15S-48CM, MPM-15D-12CM, MPM-15D-15CM, MPM-15T-0512CM, MPM-15T-0515CM",
+      "description": "15 W AC-DC power supply, 85–265 VAC in, 5 to 48 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -100032,7 +100032,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-15IS",
-      "description": "15 W AC-DC power supply, 85–265 VAC in, 5 to 48 V out. Models: MPM-15S-05IS, MPM-15S-12IS, MPM-15S-15IS, MPM-15S-24IS, MPM-15S-48IS, MPM-15D-12IS, MPM-15D-15IS, MPM-15T-0512IS, MPM-15T-0515IS",
+      "description": "15 W AC-DC power supply, 85–265 VAC in, 5 to 48 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -100062,7 +100062,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-20C",
-      "description": "20 W AC-DC power supply, 85–305 VAC in, 3.3 to 24 V out. Models: MPM-20C-03, MPM-20C-05, MPM-20C-09, MPM-20C-12, MPM-20C-15, MPM-20C-24",
+      "description": "20 W AC-DC power supply, 85–305 VAC in, 3.3 to 24 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -100092,7 +100092,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-20CW",
-      "description": "20 W AC-DC power supply, 90–528 VAC in, 3.3 to 24 V out. Models: MPM-20CW-03, MPM-20CW-05, MPM-20CW-09, MPM-20CW-12, MPM-20CW-15, MPM-20CW-24",
+      "description": "20 W AC-DC power supply, 90–528 VAC in, 3.3 to 24 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -100122,7 +100122,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-20SVI",
-      "description": "20 W AC-DC power supply, 90–305 VAC in, 5 to 24 V out. Models: MPM-20SVI-05, MPM-20SVI-12, MPM-20SVI-15, MPM-20SVI-24, MPM-20SVI-5/12, MPM-20SVI-12D, MPM-20SVI-15D",
+      "description": "20 W AC-DC power supply, 90–305 VAC in, 5 to 24 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -100152,7 +100152,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-24M",
-      "description": "24 W AC-DC power supply, 85–264 VAC in, 5 to 24 V out. Models: MPM-24MS-05xx, MPM-24MS-09xx, MPM-24MS-12xx, MPM-24MS-15xx, MPM-24MS-24xx, MPM-24MD-12xx, MPM24MD-15xx",
+      "description": "24 W AC-DC power supply, 85–264 VAC in, 5 to 24 V out",
       "specs": {
         "family": "Medical",
         "package": "Encapsulated module",
@@ -100183,7 +100183,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-25VPB",
-      "description": "25 W AC-DC power supply, 90–305 VAC in, 5.1 to 24 V out. Models: MPM-25SV-05PB, MPM-25SV-12PB, MPM-25SV-15PB, MPM-25SV-24PB",
+      "description": "25 W AC-DC power supply, 90–305 VAC in, 5.1 to 24 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -100213,7 +100213,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-30C",
-      "description": "20 W AC-DC power supply, 85–305 VAC in, 3.3 to 48 V out. Models: MPM-30C-03, MPM-30C-05, MPM-30C-09, MPM-30C-12, MPM-30C-15, MPM-30C-24, MPM-30C-48",
+      "description": "20 W AC-DC power supply, 85–305 VAC in, 3.3 to 48 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -100243,7 +100243,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-30CL",
-      "description": "30 W AC-DC power supply, 85–305 VAC in, 5 to 48 V out. Models: MPM-30CL-05, MPM-30CL-12, MPM-30CL-15, MPM-30CL-24, MPM-30CL-48",
+      "description": "30 W AC-DC power supply, 85–305 VAC in, 5 to 48 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -100273,7 +100273,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-30SV",
-      "description": "30 W AC-DC power supply, 90–305 VAC in, 5.1 to 24 V out. Models: MPM-30SV-05M, MPM-30SV-12M, MPM-30SV-15M, MPM-30SV-24M",
+      "description": "30 W AC-DC power supply, 90–305 VAC in, 5.1 to 24 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -100302,7 +100302,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-40",
-      "description": "40 W AC-DC power supply, 90–264 VAC in, 3.3 to 24 V out. Models: MPM-40S-03, MPM-40S-05, MPM-40S-09, MPM-40S-12, MPM-40S-15, MPM-40S-24, MPM-40D-05, MPM-40D-12, MPM-40D-15, MPM-40D-0512, MPM-40D-0524, MPM-40T-0512, MPM-40T-0515",
+      "description": "40 W AC-DC power supply, 90–264 VAC in, 3.3 to 24 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -100332,7 +100332,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-40C",
-      "description": "40 W AC-DC power supply, 85–305 VAC in, 5 to 48 V out. Models: MPM-40C-05, MPM-40C-12, MPM-40C-15, MPM-40C-24, MPM-40C-48",
+      "description": "40 W AC-DC power supply, 85–305 VAC in, 5 to 48 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -100362,7 +100362,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-40SVI",
-      "description": "40 W AC-DC power supply, 90–305 VAC in, 5 to 48 V out. Models: MPM-40SV-05M, MPM-40SV-12M, MPM-40SV-15M, MPM-40SV-24M, MPM-40SV-48M",
+      "description": "40 W AC-DC power supply, 90–305 VAC in, 5 to 48 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -100391,7 +100391,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-50S",
-      "description": "50 W AC-DC power supply, 90–264 VAC in, 5 to 48 V out. Models: MPM-50S-05, MPM-50S-12, MPM-50S-15, MPM-50S-24, MPM-50S-48",
+      "description": "50 W AC-DC power supply, 90–264 VAC in, 5 to 48 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -100421,7 +100421,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-50SV",
-      "description": "50 W AC-DC power supply, 90–305 VAC in, 12 to 24 V out. Models: MPM-50SV-12, MPM-50SV-15, MPM-50SV-24",
+      "description": "50 W AC-DC power supply, 90–305 VAC in, 12 to 24 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -100451,7 +100451,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-60C",
-      "description": "60 W AC-DC power supply, 85–305 VAC in, 5 to 55.5 V out. Models: MPM-60C-05, MPM-60C-12, MPM-60C-15, MPM-60C-24, MPM-60C-48, MPM-60C-55",
+      "description": "60 W AC-DC power supply, 85–305 VAC in, 5 to 55.5 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -100481,7 +100481,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-60PB",
-      "description": "60 W AC-DC power supply, 85–265 VAC in, 5 to 48 V out. Models: MPM-60S-05PB, MPM-60S-09PB, MPM-60S-12PB, MPM-60S-15PB, MPM-60S-24PB, MPM-60S-48PB",
+      "description": "60 W AC-DC power supply, 85–265 VAC in, 5 to 48 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -100511,7 +100511,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-60SVI",
-      "description": "60 W AC-DC power supply, 90–305 VAC in, 12 to 24 V out. Models: MPM-60SVI-12, MPM-60SVI-15, MPM-60SVI-24",
+      "description": "60 W AC-DC power supply, 90–305 VAC in, 12 to 24 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -100541,7 +100541,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPM-90C",
-      "description": "90 W AC-DC power supply, 85–305 VAC in, 12 to 48 V out. Models: MPM-90C-12, MPM-90C-15, MPM-90C-24, MPM-90C-48",
+      "description": "90 W AC-DC power supply, 85–305 VAC in, 12 to 48 V out",
       "specs": {
         "family": "Encapsulated module",
         "package": "Encapsulated module",
@@ -100571,7 +100571,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPO-120C",
-      "description": "120 W AC-DC power supply, 85–264 VAC in, 12 to 54 V out. Models: MPO-120C-12, MPO-120C-15, MPO-120C-19, MPO-120C-24, MPO-120C-27, MPO-120C-36, MPO-120C-48, MPO-120C-54",
+      "description": "120 W AC-DC power supply, 85–264 VAC in, 12 to 54 V out",
       "specs": {
         "family": "Open frame",
         "package": "Open frame",
@@ -100601,7 +100601,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPO-120S",
-      "description": "180 W AC-DC power supply, 90–264 VAC in, 5 to 48 V out. Models: MPO-120S-05, MPO-120S-12, MPO-120S-15, MPO-120S-24, MPO-120S-48",
+      "description": "180 W AC-DC power supply, 90–264 VAC in, 5 to 48 V out",
       "specs": {
         "family": "Open frame",
         "package": "Open frame",
@@ -100631,7 +100631,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPO-130SAR",
-      "description": "130 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out. Models: MPO-130SAR-12, MPO-130SAR-24, MPO-130SAR-48",
+      "description": "130 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out",
       "specs": {
         "family": "Open frame",
         "package": "Open frame",
@@ -100661,7 +100661,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPO-225C",
-      "description": "225 W AC-DC power supply, 85–264 VAC in, 12 to 54 V out. Models: MPO-225C-12, MPO-225C-15, MPO-225C-18, MPO-225C-19, MPO-225C-24, MPO-225C-27, MPO-225C-36, MPO-225C-48, MPO-225C-54",
+      "description": "225 W AC-DC power supply, 85–264 VAC in, 12 to 54 V out",
       "specs": {
         "family": "Open frame",
         "package": "Open frame",
@@ -100691,7 +100691,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPO-240SAR",
-      "description": "240 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out. Models: MPO-240SAR-12(A), MPO-240SAR-24(A), MPO-240SAR-48(A)",
+      "description": "240 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out",
       "specs": {
         "family": "Open frame",
         "package": "Open frame",
@@ -100720,7 +100720,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPO-350C",
-      "description": "350 W AC-DC power supply, 92–264 VAC in, 12 to 54 V out. Models: MPO-350C-12, MPO-350C-15, MPO-350C-18, MPO-350C-19, MPO-350C-24, MPO-350C-27, MPO-350C-36, MPO-350C-48, MPO-350C-54",
+      "description": "350 W AC-DC power supply, 92–264 VAC in, 12 to 54 V out",
       "specs": {
         "family": "Open frame",
         "package": "Open frame",
@@ -100750,7 +100750,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPO-40S",
-      "description": "40 W AC-DC power supply, 90–264 VAC in, 12 to 24 V out. Models: MPO-40S-12, MPO-40S-24",
+      "description": "40 W AC-DC power supply, 90–264 VAC in, 12 to 24 V out",
       "specs": {
         "family": "Open frame",
         "package": "Open frame",
@@ -100779,7 +100779,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPO-450C",
-      "description": "450 W AC-DC power supply, 90–264 VAC in, 12 to 54 V out. Models: MPO-450C-12, MPO-450C-15, MPO-450C-18, MPO-450C-19, MPO-450C-24, MPO-450C-27, MPO-450C-36, MPO-450C-48, MPO-450C-54",
+      "description": "450 W AC-DC power supply, 90–264 VAC in, 12 to 54 V out",
       "specs": {
         "family": "Open frame",
         "package": "Open frame",
@@ -100809,7 +100809,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPO-550C",
-      "description": "550 W AC-DC power supply, 90–264 VAC in, 12 to 54 V out. Models: MPO-550C-12, MPO-550C-15, MPO-550C-18, MPO-550C-19, MPO-550C-24, MPO-550C-27, MPO-550C-36, MPO-550C-48, MPO-550C-54",
+      "description": "550 W AC-DC power supply, 90–264 VAC in, 12 to 54 V out",
       "specs": {
         "family": "Open frame",
         "package": "Open frame",
@@ -100839,7 +100839,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPO-60S",
-      "description": "60 W AC-DC power supply, 90–264 VAC in, 5 to 48 V out. Models: MPO-60S-05T, MPO-60S-09T, MPO-60S-12T, MPO-60S-15T, MPO-60S-24T, MPO-60S-48T",
+      "description": "60 W AC-DC power supply, 90–264 VAC in, 5 to 48 V out",
       "specs": {
         "family": "Open frame",
         "package": "Open frame",
@@ -100869,7 +100869,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPO-65S",
-      "description": "65 W AC-DC power supply, 90–264 VAC in, 12 to 24 V out. Models: MPO-65S-12, MPO-65S-24",
+      "description": "65 W AC-DC power supply, 90–264 VAC in, 12 to 24 V out",
       "specs": {
         "family": "Open frame",
         "package": "Open frame",
@@ -100898,7 +100898,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPO-80S",
-      "description": "80 W AC-DC power supply, 90–264 VAC in, 12 to 24 V out. Models: MPO-40S-12, MPO-40S-24",
+      "description": "80 W AC-DC power supply, 90–264 VAC in, 12 to 24 V out",
       "specs": {
         "family": "Open frame",
         "package": "Open frame",
@@ -100927,7 +100927,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPU-120S",
-      "description": "180 W AC-DC power supply, 90–264 VAC in, 5 to 48 V out. Models: MPU-120S-05”Y”(C), MPU-120S-12”Y” (C), MPU-120S-15”Y” (C), MPU-120S-24”Y” (C), MPU-120S-48”Y” (C)",
+      "description": "180 W AC-DC power supply, 90–264 VAC in, 5 to 48 V out",
       "specs": {
         "family": "U-channel",
         "package": "U-channel",
@@ -100957,7 +100957,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPU-130SAR",
-      "description": "130 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out. Models: MPU-130SAR-12, MPU-130SAR-24, MPU-130SAR-48",
+      "description": "130 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out",
       "specs": {
         "family": "U-channel",
         "package": "U-channel",
@@ -100987,7 +100987,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPU-130SARC",
-      "description": "130 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out. Models: MPU-130SAR-12C, MPU-130SAR-24C, MPU-130SAR-48C",
+      "description": "130 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out",
       "specs": {
         "family": "Enclosed",
         "package": "Enclosed",
@@ -101017,7 +101017,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPU-240S",
-      "description": "AC-DC power supply, 90–264 VAC in, 5 to 48 V out. Models: MPU-240S-05, MPU-240S-12, MPU-240S-15, MPU-240S-24, MPU-240S-28, MPU-240S-32, MPU-240S-36, MPU-240S-48",
+      "description": "AC-DC power supply, 90–264 VAC in, 5 to 48 V out",
       "specs": {
         "family": "U-channel",
         "package": "U-channel",
@@ -101046,7 +101046,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPU-240SAR",
-      "description": "240 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out. Models: MPU-240SAR-12(A), MPU-240SAR-24(A), MPU-240SAR-48(A)",
+      "description": "240 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out",
       "specs": {
         "family": "U-channel",
         "package": "U-channel",
@@ -101076,7 +101076,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPU-240SARC",
-      "description": "240 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out. Models: MPU-240SAR-12C(A), MPU-240SAR-24C(A), MPU-240SAR-48C(A)",
+      "description": "240 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out",
       "specs": {
         "family": "Enclosed",
         "package": "Enclosed",
@@ -101106,7 +101106,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPU-250S",
-      "description": "250 W AC-DC power supply, 90–132 VAC in, 12 to 48 V out. Models: MPU-250S-12yz, MPU-250S-15yz, MPU-250S-24yz, MPU-250S-48yz, * With 16 CFM, For mechanical configurations",
+      "description": "250 W AC-DC power supply, 90–132 VAC in, 12 to 48 V out",
       "specs": {
         "family": "U-channel",
         "package": "U-channel",
@@ -101136,7 +101136,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPU-250SF",
-      "description": "250 W AC-DC power supply, 90–132 VAC in, 12 to 48 V out. Models: MPU-250S-12yF, MPU-250S-15yF, MPU-250S-24yF, MPU-250S-48yF",
+      "description": "250 W AC-DC power supply, 90–132 VAC in, 12 to 48 V out",
       "specs": {
         "family": "U-channel",
         "package": "U-channel",
@@ -101166,7 +101166,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPU-300D",
-      "description": "300 W AC-DC power supply, 90–132 VAC in, 5 to 12 V out. Models: MPU-300D-0512yz, 12 VDC, MPU-300D-0524yz, 24 VDC, MPU-300D-0548yz, 48 VDC, MPU-300D-1224yz",
+      "description": "300 W AC-DC power supply, 90–132 VAC in, 5 to 12 V out",
       "specs": {
         "family": "U-channel",
         "package": "U-channel",
@@ -101196,7 +101196,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPU-300S",
-      "description": "300 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out. Models: MPU-300S-12y, MPU-300S-15y, MPU-300S-24y, MPU-300S-48y",
+      "description": "300 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out",
       "specs": {
         "family": "U-channel",
         "package": "U-channel",
@@ -101226,7 +101226,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPU-400CS",
-      "description": "400 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out. Models: MPU-400CS-12yzI, MPU-400CS-24yzI, MPU-400CS-48yzI",
+      "description": "400 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out",
       "specs": {
         "family": "U-channel",
         "package": "U-channel",
@@ -101256,7 +101256,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPU-400D",
-      "description": "400 W AC-DC power supply, 90–264 VAC in, 5 to 12 V out. Models: MPU-400D-0512yz, +12 VDC, MPU-400D-0524yz, +24 VDC, MPU-400D-0548yz, MPU-400D-1224yz, +24.0 VDC",
+      "description": "400 W AC-DC power supply, 90–264 VAC in, 5 to 12 V out",
       "specs": {
         "family": "U-channel",
         "package": "U-channel",
@@ -101286,7 +101286,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPU-400S",
-      "description": "400 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out. Models: MPU-400S-12yyz, MPU-400S-24yyz, MPU-400S-48yyz, * With 26.85 CFM, For mechanical configurations",
+      "description": "400 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out",
       "specs": {
         "family": "U-channel",
         "package": "U-channel",
@@ -101316,7 +101316,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPU-500AS",
-      "description": "500 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out. Models: MPU-500AS-12, MPU-500AS-24, MPU-500AS-48",
+      "description": "500 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out",
       "specs": {
         "family": "U-channel",
         "package": "U-channel",
@@ -101346,7 +101346,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPU-500ASF",
-      "description": "500 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out. Models: MPU-500AS-12F, MPU-500AS-24F, MPU-500AS-48F",
+      "description": "500 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out",
       "specs": {
         "family": "U-channel",
         "package": "U-channel",
@@ -101376,7 +101376,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPU-500S",
-      "description": "500 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out. Models: MPU-500S-12, MPU-500S-24, MPU-500S-48",
+      "description": "500 W AC-DC power supply, 90–264 VAC in, 12 to 48 V out",
       "specs": {
         "family": "U-channel",
         "package": "U-channel",
@@ -101406,7 +101406,7 @@
       "category": "ac_dc",
       "manufacturer": "MicroPower Direct",
       "mpn": "MPU-60S",
-      "description": "60 W AC-DC power supply, 85–265 VAC in, 5 to 48 V out. Models: MPU-60S-05T(C), MPU-60S-09T(C), MPU-60S-12T(C), MPU-60S-15T(C), MPU-60S-24T(C), MPU-60S-48T(C)",
+      "description": "60 W AC-DC power supply, 85–265 VAC in, 5 to 48 V out",
       "specs": {
         "family": "U-channel",
         "package": "U-channel",
@@ -101461,7 +101461,7 @@
       "category": "gate_driver",
       "manufacturer": "MicroPower Direct",
       "mpn": "IGD962-8AC",
-      "description": "IGBT gate driver, 15–18 VDC in. Models: IGD962-8AC",
+      "description": "IGBT gate driver, 15–18 VDC in",
       "specs": {
         "family": "IGBT driver",
         "peak_source_a": 8,
