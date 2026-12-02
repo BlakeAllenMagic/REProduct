@@ -618,6 +618,23 @@ test('full-screen diagram: only the drawing, blocks still open, the corner butto
   await expect(page.locator('.topbar')).toBeVisible();
 });
 
+test('full-screen diagram on an upright screen: bigger than the screen, scrolls left and right', async ({ page }) => {
+  await page.setViewportSize({ width: 768, height: 1024 }); // an upright iPad, Force landscape off
+  await page.goto('#/rf');
+  const normal = await page.locator('.diagram-svg').boundingBox();
+  await press(page, page.getByRole('button', { name: 'Full-screen diagram' }));
+  const card = page.locator('.diagram');
+  const svg = await page.locator('.diagram-svg').boundingBox();
+  expect(svg.width).toBeGreaterThan(normal.width * 2); // much bigger than the normal fit
+  expect(svg.height).toBeLessThan(1024); // still fits the screen's height
+  const sizes = await card.evaluate((e) => ({ scroll: e.scrollWidth, client: e.clientWidth, scrollH: e.scrollHeight, clientH: e.clientHeight }));
+  expect(sizes.scroll).toBeGreaterThan(sizes.client * 1.5); // scrolls left and right
+  expect(sizes.scrollH).toBeLessThanOrEqual(sizes.clientH + 1); // but not up and down
+  await card.evaluate((e) => (e.scrollLeft = e.scrollWidth)); // scroll to the right end...
+  await press(page, page.locator('[data-block="tx_mixer"]')); // ...and a block there still opens
+  await expect(page).toHaveURL(/#\/category\/mixer/);
+});
+
 test('force landscape: full screen turns the diagram and tables sideways on an upright screen only', async ({ page }) => {
   await page.setViewportSize({ width: 768, height: 1024 }); // an upright iPad
   await page.goto('#/settings');
