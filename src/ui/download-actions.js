@@ -1,6 +1,6 @@
 // Starting downloads from a button: check there's room first, then go.
 
-import { downloads, getSavedHashes, itemsForParts } from '../offline/downloads.js';
+import { downloads, getSavedHashes, itemsForParts, thumbItemsForParts } from '../offline/downloads.js';
 import { checkSpace } from '../offline/storage.js';
 import { formatBytes } from '../format.js';
 import { showError } from './errors.js';
@@ -11,7 +11,8 @@ import { showError } from './errors.js';
  * Returns the run's promise, or null if the user said no.
  */
 export async function downloadParts(parts) {
-  const items = itemsForParts(parts);
+  // Their product thumbnails (newest parts only) come along: a few KB each.
+  const items = [...itemsForParts(parts), ...thumbItemsForParts(parts)];
   try {
     const saved = await getSavedHashes();
     const missing = new Map(items.filter((i) => !saved.has(i.sha)).map((i) => [i.sha, i]));

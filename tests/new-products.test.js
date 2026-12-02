@@ -49,3 +49,9 @@ test('nothing new: no dot', () => {
   const quiet = { scanned: 'x', manufacturers: [{ name: 'UMS', status: 'ok', newParts: [{ mpn: 'A', new: false }], newTypes: [] }] };
   assert.equal(hasUnseenNews(stillMissing(quiet, [])), false);
 });
+
+test('the update question names datasheets and product images', async () => {
+  const { describeOffer } = await import('../src/offline/updates.js');
+  assert.equal(describeOffer(2, 3), '2 new or updated datasheets and 3 product images');
+  assert.equal(describeOffer(0, 1), '1 new product image');
+});

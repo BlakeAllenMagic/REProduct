@@ -142,6 +142,13 @@ jobs:
           npx --yes wrangler@4 pages deploy build/datasheet-site
           --project-name=rf-datasheets --branch=main --commit-dirty=true
 
+      # Product photos for the newest parts (the app's NPI carousel), from
+      # their product pages; rebuilds linecard.json only if one changed.
+      # Parts checked in the last 30 days aren't asked again, so most runs
+      # make no requests. A problem here never stops the run.
+      - name: Find product thumbnails
+        run: python -u tools/find_thumbnails.py || echo "::warning::Thumbnails not updated this run"
+
       # Cloudflare publishes the app again when this lands on main.
       - name: Commit the changes
         run: |
@@ -149,9 +156,11 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # Add each file only if it exists: one missing path would make a
           # single `git add` stage nothing at all.
-          for path in data/parts data/datasheets.json data/datasheet-links.json data/part-history.json public/linecard.json public/import-status.json; do
+          for path in data/parts data/datasheets.json data/datasheet-links.json data/part-history.json data/thumbs.json public/linecard.json public/import-status.json; do
             if [ -e "$path" ]; then git add "$path"; fi
           done
+          # Thumbnails come and go with the newest parts (deletions too).
+          if [ -d public/thumbs ]; then git add -A -- public/thumbs; fi
           # Added when a run runs out of time, removed when one finishes:
           # stage either (git add -A also stages a deletion).
           if [ -e data/sync-pending.json ] || git ls-files --error-unmatch data/sync-pending.json >/dev/null 2>&1; then

@@ -85,6 +85,9 @@ export function renderNpi(container, ctx) {
   prev.addEventListener('click', () => go(current() - 1));
   next.addEventListener('click', () => go(current() + 1));
   track.addEventListener('scroll', update, { passive: true });
+  // A thumbnail that can't load (offline, not saved yet): no image rather than
+  // a broken one. "error" doesn't bubble, so it's caught on the way down.
+  track.addEventListener('error', (event) => event.target.matches?.('.npi-thumb') && event.target.remove(), true);
   track.addEventListener('keydown', (event) => {
     if (event.key === 'ArrowRight') go(current() + 1);
     else if (event.key === 'ArrowLeft') go(current() - 1);
@@ -132,7 +135,17 @@ function card(part, ctx, i, total) {
     'a',
     { class: 'npi-card', href: hrefFor('part', part.id), 'aria-label': `${i + 1} of ${total}: ${part.manufacturer} ${part.mpn}, ${category?.name ?? ''}` },
     el('p', { class: 'npi-maker' }, part.manufacturer),
-    el('p', { class: 'npi-mpn' }, part.mpn),
+    el(
+      'div',
+      { class: 'npi-title' },
+      // The product photo, when the build found one (tools/find_thumbnails.py).
+      // Served from the datasheet cache when saved (src/sw.js); one that can't
+      // load (offline and not saved) is removed, see the track's error handler.
+      part.thumb?.file
+        ? el('img', { class: 'npi-thumb', src: part.thumb.file, alt: '', width: 44, height: 44, decoding: 'async' })
+        : null,
+      el('p', { class: 'npi-mpn' }, part.mpn),
+    ),
     el('p', { class: 'npi-type' }, category?.name ?? '', Number.isFinite(added) ? ` · added ${dateFormat.format(added)}` : ''),
     chips.length ? el('div', { class: 'npi-chips' }, chips.map((c) => el('span', { class: 'key-spec' }, c.text))) : null,
     part.description ? el('p', { class: 'npi-desc' }, part.description) : null,

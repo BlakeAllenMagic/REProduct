@@ -4,7 +4,7 @@ import { formatBytes } from '../format.js';
 import { downloads, getSavedHashes, itemsForParts } from '../offline/downloads.js';
 import { getShellVersion } from '../offline/register-sw.js';
 import { getEstimate, getLastChecked, getLastSynced, isPersisted } from '../offline/storage.js';
-import { checkForUpdates } from '../offline/updates.js';
+import { checkForUpdates, describeOffer } from '../offline/updates.js';
 import { hrefFor } from '../router.js';
 import { downloadParts } from '../ui/download-actions.js';
 import { button, el } from '../ui/dom.js';
@@ -222,7 +222,7 @@ class SettingsScreen {
       // ask: show the "Download datasheets?" bar even after an earlier "Later".
       const outcome = await checkForUpdates({ fetchLinecard: true, ask: true });
       const found = () => {
-        const text = `${outcome.count} new or updated datasheet${outcome.count === 1 ? '' : 's'} (${formatBytes(outcome.bytes)}) to download.`;
+        const text = `${describeOffer(outcome.count, outcome.images)} (${formatBytes(outcome.bytes)}) to download.`;
         return outcome.waiting
           ? `${text} Reload for the update first; then the app asks about them.`
           : `${text} Tap Download in the bar at the top.`;

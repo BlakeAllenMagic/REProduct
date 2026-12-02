@@ -156,6 +156,10 @@ test('shortlist: star parts in a table and on a part page, then send all their d
   await expect(chip).toHaveText('★ 2');
   // And one from its part page.
   await page.goto('#/part/acme-amx0750');
+  // Let the datasheet finish opening first: PDF.js (1.8 MB) loads in the
+  // background, and the reload further down would cancel a load still in
+  // progress, which WebKit reports as "Importing a module script failed".
+  await expect(page.locator('.pdf-page[data-page="1"] canvas')).toHaveCount(1);
   await page.getByRole('button', { name: 'Add AMX-0750 to the shortlist' }).click();
   await expect(chip).toHaveText('★ 3');
 

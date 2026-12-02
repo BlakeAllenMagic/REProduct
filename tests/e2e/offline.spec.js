@@ -412,3 +412,33 @@ test('new datasheets: the app asks first, waits while an update is pending, and 
   await expect.poll(() => server.pdfLog, { timeout: 15_000 }).toEqual([newSha]);
   await server.goOffline();
 });
+
+test('product thumbnails are saved with the datasheets and show on NPI cards offline', async ({ page, context }) => {
+  // A part with a thumbnail (one of the real files in public/thumbs/, built into the app's site).
+  const thumbFile = (await import('node:fs')).readdirSync(join(BUILT, 'thumbs')).find((f) => f.endsWith('.webp'));
+  const thumbSha = thumbFile.slice(0, 64);
+  const card = JSON.parse(readFileSync(join(ROOT, 'tests/fixtures/linecard.json'), 'utf8'));
+  const part = card.parts.find((p) => p.id === 'acme-alm1234');
+  part.thumb = { file: `thumbs/${thumbSha}.webp`, sha256: thumbSha, bytes: statSync(join(BUILT, 'thumbs', thumbFile)).size };
+  const server = await startServer();
+  server.publish(card);
+  await openApp(page, `${server.url}#/`);
+  await downloadAll(page, server.url);
+  const saved = await page.evaluate(async () => (await (await caches.open('datasheets')).keys()).map((r) => r.url));
+  expect(saved.filter((u) => u.includes('/thumbs/'))).toEqual([`${server.url}thumbs/${thumbSha}.webp`]);
+  const shell = await page.evaluate(async () => {
+    const names = (await caches.keys()).filter((n) => n.startsWith('shell-'));
+    return (await (await caches.open(names[0])).keys()).some((r) => r.url.includes('/thumbs/'));
+  });
+  expect(shell).toBe(false); // not part of the app shell
+
+  await page.close();
+  await server.goOffline();
+  const reopened = await context.newPage();
+  await reopened.goto(`${server.url}#/npi`);
+  const thumb = reopened.locator('.npi-card.is-current .npi-thumb');
+  await expect(thumb).toHaveCount(1);
+  await expect.poll(() => thumb.evaluate((img) => img.complete && img.naturalWidth)).toBeGreaterThan(0);
+  // A part without one has no image (and no broken one).
+  await expect(reopened.locator('.npi-card:not(.npi-copy) .npi-thumb')).toHaveCount(1);
+});

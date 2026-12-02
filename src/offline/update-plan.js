@@ -31,7 +31,7 @@ export function partsToUpdate(parts, saved, savedParts, keepEverything) {
  * nothing to show (CLAUDE.md: never lose downloaded data).
  */
 export function filesToDelete(parts, saved, savedParts) {
-  const current = new Set(parts.map((p) => p.datasheet?.sha256).filter(Boolean));
+  const current = new Set(parts.flatMap((p) => [p.datasheet?.sha256, p.thumb?.sha256]).filter(Boolean));
   const stillNeeded = new Set();
   for (const part of parts) {
     const old = savedParts[part.id];
