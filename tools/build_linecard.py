@@ -285,6 +285,12 @@ def excel_damage_hint(key: str, text: str) -> str | None:
     return None
 
 
+def natural_key(text: str) -> list[Any]:
+    """Sort key that compares the numbers in a part number by value, so
+    QLS1046-4GB, -8GB, -16GB come in that order (plain text puts 16 before 4)."""
+    return [int(piece) if i % 2 else piece for i, piece in enumerate(re.split(r"(\d+)", text.casefold()))]
+
+
 def make_part_id(manufacturer: str, mpn: str) -> str:
     """'Acme RF' + 'ALM-1234' -> 'acme-alm1234' (first word of the maker + the MPN)."""
     maker = re.sub(r"[^a-z0-9]", "", manufacturer.split()[0].lower())
@@ -592,7 +598,7 @@ def build(data_dir: Path, data_version: str) -> tuple[dict[str, Any] | None, Rep
 
     order = {c["id"]: i for i, c in enumerate(categories)}
     parts.sort(
-        key=lambda p: (order[p["category"]], p["manufacturer"].casefold(), p["mpn"].casefold())
+        key=lambda p: (order[p["category"]], p["manufacturer"].casefold(), natural_key(p["mpn"]))
     )
     linecard = {
         "dataVersion": data_version,
