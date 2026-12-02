@@ -25,6 +25,15 @@ const sortByCategory = new Map(); // category id -> { key, dir }
 // Filters per category, kept the same way (reset when the app is closed).
 const filterByCategory = new Map(); // category id -> { state, open }
 
+/**
+ * Open a category's table with just these filters set and the Filter panel
+ * open (a key-spec chip on a part page: src/chip-filter.js). Replaces any
+ * filters set before, so the table shows exactly "parts like this one".
+ */
+export function presetTableFilter(categoryId, state) {
+  filterByCategory.set(categoryId, { state: { ...state }, open: true });
+}
+
 export function renderPartsTable(container, ctx, route) {
   const category = ctx.categories.get(route.id);
   const back = { href: hrefFor('home'), label: 'Diagram' };

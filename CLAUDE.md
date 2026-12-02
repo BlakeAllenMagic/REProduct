@@ -154,7 +154,7 @@ Use two separate caches with different lifecycles:
 - Use a locally vendored PDF.js (`pdfjs-dist`) build, included in the app shell, so viewing works offline and looks the same on iPad and Mac. Do not rely on opening blob URLs in a new tab, because that behaves inconsistently in iOS standalone mode.
 - Read the PDF from the datasheet cache, render with PDF.js, and support pinch zoom and page navigation.
 - On phones (under 700 px wide) the viewer toolbar is one row (Specs, page arrows, Fit): the − / % / + zoom buttons and the maker and description line are left out, since pinching zooms and the Specs list has the rest.
-- Every part page starts with its key specs as chips ("0.3–10.6 GHz", "IL 0.4 dB"; `keySpecs()` in `src/ui/spec-list.js`): a tap opens (or scrolls to) the full Specs list.
+- Every part page starts with its key specs as chips ("0.3–10.6 GHz", "IL 0.4 dB"; `keySpecs()` in `src/ui/spec-list.js`). A tap on a chip opens that product type's table with one filter set to parts like this one (`src/chip-filter.js`): a range finds parts covering the same range; a number finds parts at or better than it (the spec's `sort` in `categories.yaml`: asc = at most, desc = at least), or the same value when it has no better direction; text finds the same value. "All specs" at the end opens (or scrolls to) the full Specs list.
 - If a datasheet isn't downloaded yet, show "Not downloaded." Offer to download it when online, or show the manufacturer link when offline.
 
 ## Send datasheet (email)

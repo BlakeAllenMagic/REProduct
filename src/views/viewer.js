@@ -12,6 +12,8 @@ import { downloadParts } from '../ui/download-actions.js';
 import { button, el } from '../ui/dom.js';
 import { showError } from '../ui/errors.js';
 import { keySpecs, specList } from '../ui/spec-list.js';
+import { chipFilter } from '../chip-filter.js';
+import { presetTableFilter } from './parts-table.js';
 import { isPageZoomed, watchPageZoom } from '../ui/page-zoom.js';
 import { canShareFile, describeShareError, emailLink, makeDatasheetFile, sendDatasheet } from '../share/send.js';
 
@@ -30,7 +32,7 @@ export function renderViewer(container, ctx, route) {
     back: { href: hrefFor('category', part.category), label: category?.name ?? 'Back' },
   };
 
-  const viewer = new Viewer(container, part, ctx.manufacturerSites, category);
+  const viewer = new Viewer(container, part, ctx.manufacturerSites, category, ctx.partsByCategory.get(part.category) ?? []);
   // ☆ adds the part to the shortlist (src/shortlist.js), next to the send buttons.
   const star = starButton(part, 'star-in-topbar');
   const stopWatchingStars = watchStars(document.getElementById('actions') ?? document.body);
@@ -45,11 +47,12 @@ export function renderViewer(container, ctx, route) {
 }
 
 class Viewer {
-  constructor(container, part, sites, category) {
+  constructor(container, part, sites, category, categoryParts) {
     this.container = container;
     this.part = part;
     this.sites = sites;
     this.category = category;
+    this.categoryParts = categoryParts;
     this.destroyed = false;
     this.cleanups = [];
   }
@@ -254,19 +257,35 @@ class Viewer {
   /**
    * The part's headline numbers as chips above the datasheet ("0.3–10.6 GHz",
    * "IL 0.4 dB"...), so they're readable at a glance over the rep's shoulder.
-   * One row that scrolls sideways; a tap opens the full Specs list (or, on
-   * the "not downloaded" screens, scrolls to it).
+   * One row that scrolls sideways. A tap on a chip opens this product type's
+   * table filtered to parts like this one on that spec (src/chip-filter.js:
+   * the same range, at or better, or the same value); "All specs" at the end
+   * opens the full Specs list (or, on the "not downloaded" screens, scrolls
+   * to it).
    */
-  keySpecsStrip(onTap = () => this.toggleSpecs(this.specsToggle)) {
+  keySpecsStrip(onSpecs = () => this.toggleSpecs(this.specsToggle)) {
     const chips = keySpecs(this.part, this.category);
     if (chips.length === 0) return null;
-    const strip = el(
-      'div',
-      { class: 'key-specs', 'aria-label': `Key specs: ${chips.map((c) => c.text).join(', ')}` },
-      chips.map((c) => el('span', { class: 'key-spec' }, c.text)),
-    );
-    strip.addEventListener('click', onTap);
-    return strip;
+    const kind = this.category?.name?.toLowerCase() ?? 'parts';
+    const chipButton = (chip) => {
+      const filter = chipFilter(chip, this.category, this.categoryParts);
+      if (!filter) return el('span', { class: 'key-spec' }, chip.text);
+      return el(
+        'button',
+        {
+          type: 'button',
+          class: 'key-spec key-spec-link',
+          title: `Show ${kind} that ${chip.like.kind === 'range' ? chip.like.says : `have ${chip.like.says}`}`,
+          onclick: () => {
+            presetTableFilter(this.part.category, filter);
+            location.hash = hrefFor('category', this.part.category);
+          },
+        },
+        chip.text,
+      );
+    };
+    const all = el('button', { type: 'button', class: 'key-spec key-spec-all', onclick: onSpecs }, 'All specs');
+    return el('div', { class: 'key-specs', role: 'group', 'aria-label': 'Key specs: tap one to find similar parts' }, chips.map(chipButton), all);
   }
 
   toggleSpecs(toggle) {

@@ -288,10 +288,10 @@ test('a part page lists its specs, with or without a datasheet', async ({ page }
   await expect(page.locator('.viewer-label').first()).toHaveText('1 / 7');
   const panel = page.locator('.viewer-specs');
   await expect(panel).toBeHidden();
-  await press(page, page.getByRole('button', { name: 'Specs' }));
+  await press(page, page.getByRole('button', { name: 'Specs', exact: true }));
   await expect(panel).toBeVisible();
   await expect(panel).toContainText('NF (dB)');
-  await press(page, page.getByRole('button', { name: 'Specs' }));
+  await press(page, page.getByRole('button', { name: 'Specs', exact: true }));
   await expect(panel).toBeHidden();
 });
 
@@ -961,7 +961,7 @@ test('intro: a late start still plays to the end (the 5 s safety net is cancelle
 });
 
 
-test('part page: key specs as chips above the datasheet; a tap opens the full list', async ({ page }) => {
+test('part page: key specs as chips above the datasheet; "All specs" opens the full list', async ({ page }) => {
   await page.goto('#/settings');
   await page.getByRole('button', { name: 'Download all' }).click();
   await expect(page.locator('.big-stat')).toContainText('5 of 5');
@@ -970,13 +970,32 @@ test('part page: key specs as chips above the datasheet; a tap opens the full li
   await expect(strip).toBeVisible();
   await expect(strip.locator('.key-spec').first()).toContainText('GHz'); // a frequency range first
   await expect(page.locator('.viewer-specs')).toBeHidden();
-  await strip.click();
+  await press(page, strip.getByRole('button', { name: 'All specs' }));
   await expect(page.locator('.viewer-specs')).toBeVisible();
 
   // A part with no datasheet in the app shows the strip too.
   await page.goto('#/part/kestrel-kln4020');
   await expect(page.getByRole('heading', { name: 'No datasheet in the app' })).toBeVisible();
   await expect(page.locator('.key-specs .key-spec').first()).toBeVisible();
+});
+
+test('part page: a key-spec chip opens the table filtered to similar parts', async ({ page }) => {
+  await page.goto('#/part/acme-alm1234'); // ALM-1234: 0.5–6 GHz, NF 0.6 dB, gain 18 dB
+  const strip = page.locator('.key-specs');
+  // Gain: higher is better, so "18 dB or more": ALM-1234 (18), ALM-2280 (22), KLN-4020 (21); not NLA-0310 (17).
+  await press(page, strip.getByRole('button', { name: 'Gain 18 dB' }));
+  await expect(page).toHaveURL(/#\/category\/lna$/);
+  await expect(page.locator('.table-count')).toHaveText('3 of 4 parts');
+  await expect(page.getByRole('textbox', { name: /Gain.*at least/ })).toHaveValue('18');
+  await expect(page.locator('.part-row:visible')).toHaveCount(3);
+
+  // Back to the part; a range chip finds parts covering the same band.
+  await page.goBack();
+  await expect(page).toHaveURL(/#\/part\/acme-alm1234/);
+  await press(page, page.locator('.key-specs').getByRole('button', { name: '0.5–6 GHz' }));
+  await expect(page.locator('.table-count')).toHaveText('1 of 4 parts');
+  // The chip's filter replaced the earlier one.
+  await expect(page.getByRole('button', { name: 'Filter (1)' })).toBeVisible();
 });
 
 test('screen transitions: forward into a table, back out of it (Reduce Motion off)', async ({ page }) => {
