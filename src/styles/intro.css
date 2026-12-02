@@ -30,8 +30,12 @@
 
 /* A white card: the logo is navy and grey on white, also in night mode. */
 .intro-plate {
-  width: min(80vw, 520px);
-  padding: 4%;
+  /* The white border is 4% of the card's own width on every screen. (A
+     plain "padding: 4%" is 4% of the whole screen's width, so wide windows
+     got a much thicker border than phones.) */
+  --plate-w: min(80vw, 520px);
+  width: var(--plate-w);
+  padding: calc(var(--plate-w) * 0.04);
   border-radius: 16px;
   background: #ffffff;
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
