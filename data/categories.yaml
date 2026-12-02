@@ -867,3 +867,55 @@ categories:
       - { key: polarization, label: "Polarization", type: text }
       - { key: case, label: "Size", type: text }
       - { key: notes, label: "Notes", type: text }
+
+  # Filled in by hand in the Sheet (no catalog tool). Not on a diagram yet:
+  # the Digital tab's FPGA / DSP outline could become a block for them.
+  - id: microprocessor
+    name: "Microprocessors"
+    group: Digital
+    blocks: []
+    specs:
+      - { key: family, label: "Family", type: text }
+      - { key: core, label: "Core", type: text }
+      - { key: cores, label: "Cores", type: number, sort: desc }
+      - { key: freq_max_mhz, label: "Core Freq", unit: "MHz", type: number, sort: desc }
+      - { key: data_bits, label: "Data Width", unit: "bit", type: number, sort: desc }
+      - { key: cache, label: "Cache", type: text }
+      - { key: flash, label: "On-chip Flash", type: text }
+      - { key: ram, label: "On-chip RAM", type: text }
+      - { key: memory_interface, label: "Memory Interface", type: text }
+      - { key: interfaces, label: "Interfaces", type: text }
+      - { key: supply_v, label: "Supply (V)", type: text }
+      - { key: power_w, label: "Power", unit: "W", type: number, sort: asc }
+      - { key: temp_range, label: "Temp Range", type: text }
+      - { key: grade, label: "Grade", type: text }
+      - { key: tid_krad, label: "TID", unit: "krad", type: number, sort: desc }
+      - { key: see, label: "SEE", type: text }
+      - { key: package, label: "Package", type: text }
+      - { key: status, label: "Status", type: text }
+      - { key: notes, label: "Notes", type: text }
+      - { key: eccn, label: "ECCN", type: text }
+
+  - id: memory
+    name: "Memory"
+    group: Digital
+    blocks: []
+    specs:
+      - { key: family, label: "Type", type: text }
+      - { key: density, label: "Density", type: text }
+      - { key: organization, label: "Organization", type: text }
+      - { key: interface, label: "Interface", type: text }
+      - { key: speed_mtps, label: "Data Rate", unit: "MT/s", type: number, sort: desc }
+      - { key: clock_mhz, label: "Clock", unit: "MHz", type: number, sort: desc }
+      - { key: access_ns, label: "Access Time", unit: "ns", type: number, sort: asc }
+      - { key: supply_v, label: "Supply (V)", type: text }
+      - { key: endurance, label: "Endurance", type: text }
+      - { key: retention, label: "Data Retention", type: text }
+      - { key: temp_range, label: "Temp Range", type: text }
+      - { key: grade, label: "Grade", type: text }
+      - { key: tid_krad, label: "TID", unit: "krad", type: number, sort: desc }
+      - { key: see, label: "SEE", type: text }
+      - { key: package, label: "Package", type: text }
+      - { key: status, label: "Status", type: text }
+      - { key: notes, label: "Notes", type: text }
+      - { key: eccn, label: "ECCN", type: text }
