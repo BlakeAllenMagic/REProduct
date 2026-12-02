@@ -93,6 +93,20 @@ class GoodDataTests(BuildTestCase):
         self.assertEqual(history, added)  # saved back for next time
         self.assertNotIn("_history", card)
 
+    def test_thumbnails_are_published_and_bad_records_ignored(self) -> None:
+        sha = "ab" * 32
+        (self.data / "thumbs.json").write_text(json.dumps({
+            "acme-alm1234": {"sha256": sha, "bytes": 812, "page": "https://acme.example/"},
+            "acme-alm2280": {"note": "the product page names no photo"},
+            "acme-nla0310": {"sha256": "../../etc/passwd"},
+        }), encoding="utf-8")
+        code, _, err = self.run_tool()
+        self.assertEqual(code, 0, err)
+        parts = {p["id"]: p for p in json.loads(self.out.read_text(encoding="utf-8"))["parts"]}
+        self.assertEqual(parts["acme-alm1234"]["thumb"], {"file": f"thumbs/{sha}.webp", "sha256": sha, "bytes": 812})
+        self.assertNotIn("thumb", parts["acme-alm2280"])
+        self.assertFalse(any("thumb" in p for pid, p in parts.items() if pid != "acme-alm1234"))
+
     def test_part_shape_matches_claude_md(self) -> None:
         self.run_tool()
         card = json.loads(self.out.read_text(encoding="utf-8"))

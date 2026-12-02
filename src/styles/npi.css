@@ -185,3 +185,28 @@
   flex: none;
   white-space: nowrap;
 }
+
+/* The part number with its product photo (when there is one). The photo
+   sits on a white tile in both themes: product shots have white or
+   transparent backgrounds. */
+.npi-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.npi-thumb {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  padding: 2px;
+  box-sizing: border-box;
+  object-fit: contain;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.npi-title .npi-mpn {
+  min-width: 0;
+}

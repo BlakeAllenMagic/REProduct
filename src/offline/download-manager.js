@@ -25,8 +25,8 @@ export class DownloadManager extends EventTarget {
    * @param {object} deps
    * @param {(url: string, init: object) => Promise<Response>} deps.fetch
    * @param {() => Promise<Cache>} deps.openCache
-   * @param {(sha: string) => string} deps.urlFor where to download a file from
-   * @param {(sha: string) => string} [deps.keyFor] its key in the cache (default: urlFor)
+   * @param {(sha: string, item: object) => string} deps.urlFor where to download a file from
+   * @param {(sha: string, item: object) => string} [deps.keyFor] its key in the cache (default: urlFor)
    * @param {(buffer: ArrayBuffer) => Promise<string>} deps.sha256
    * @param {(ms: number, signal: AbortSignal) => Promise<void>} deps.sleep
    * @param {() => Promise<unknown>} deps.onFirstSave called once, after the first file is saved
@@ -177,7 +177,7 @@ export class DownloadManager extends EventTarget {
 
   /** One file, with retries. Returns its size in bytes. */
   async #downloadOne(cache, item) {
-    const url = this.deps.urlFor(item.sha);
+    const url = this.deps.urlFor(item.sha, item);
     const { signal } = this.abort;
     for (let attempt = 0; ; attempt++) {
       try {
@@ -189,10 +189,10 @@ export class DownloadManager extends EventTarget {
         if (actual !== item.sha) throw new Error('Download was damaged (checksum mismatch)');
 
         await cache.put(
-          this.deps.keyFor ? this.deps.keyFor(item.sha) : url,
+          this.deps.keyFor ? this.deps.keyFor(item.sha, item) : url,
           new Response(buffer, {
             headers: {
-              'Content-Type': 'application/pdf',
+              'Content-Type': item.type ?? 'application/pdf',
               'Content-Length': String(buffer.byteLength),
             },
           }),

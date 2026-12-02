@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-12-02T17:48:06Z",
+  "dataVersion": "2026-12-02T20:41:47Z",
   "groups": [
     "RF",
     "Digital",
@@ -40119,7 +40119,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/9005e88d4763e948250234200b21cbb46e9be87aa7b010cccc4a44028dc986ae.webp",
+        "sha256": "9005e88d4763e948250234200b21cbb46e9be87aa7b010cccc4a44028dc986ae",
+        "bytes": 4702
+      }
     },
     {
       "id": "nuvotronics-psc18h17s",
@@ -40144,7 +40149,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/a1127e4a753526afe2c6eb1b36fd54cf97444873f2489b37b7983151a233b0ce.webp",
+        "sha256": "a1127e4a753526afe2c6eb1b36fd54cf97444873f2489b37b7983151a233b0ce",
+        "bytes": 5428
+      }
     },
     {
       "id": "nuvotronics-psc50d07s",
@@ -40169,7 +40179,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/b3ced6200aab9c12e271dcd8a23269f9f020c15f1385d670c69ee41b4fcfc4b2.webp",
+        "sha256": "b3ced6200aab9c12e271dcd8a23269f9f020c15f1385d670c69ee41b4fcfc4b2",
+        "bytes": 6366
+      }
     },
     {
       "id": "nuvotronics-psc50h08s",
@@ -40194,7 +40209,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/908f037c0ab5021a1216e757c7c9f4237eb09a6d60cd414bfe7381abe7713a1c.webp",
+        "sha256": "908f037c0ab5021a1216e757c7c9f4237eb09a6d60cd414bfe7381abe7713a1c",
+        "bytes": 6736
+      }
     },
     {
       "id": "marki-dpx0r51",
@@ -41589,7 +41609,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/876def85270a07431b50dc827b5790f1d06c747707a37ba8c63d6539c3acce3f.webp",
+        "sha256": "876def85270a07431b50dc827b5790f1d06c747707a37ba8c63d6539c3acce3f",
+        "bytes": 6828
+      }
     },
     {
       "id": "nuvotronics-psd1840b2sv2",
@@ -41617,7 +41642,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/f3731e8fc95e3fbd71e94d0cdfa14270a8c284fc3a409331b7cd4d5a0d897bc8.webp",
+        "sha256": "f3731e8fc95e3fbd71e94d0cdfa14270a8c284fc3a409331b7cd4d5a0d897bc8",
+        "bytes": 6636
+      }
     },
     {
       "id": "nuvotronics-psm0206b3s",
@@ -41645,7 +41675,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/07e640737c83a3653e79a021327c14a8009f01e5a3405c67eabcfd4605886147.webp",
+        "sha256": "07e640737c83a3653e79a021327c14a8009f01e5a3405c67eabcfd4605886147",
+        "bytes": 3664
+      }
     },
     {
       "id": "nuvotronics-psm0218b5s",
@@ -41673,7 +41708,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/2e3935109db4e50b7eb5f226d0f6414a291e1f4e1f4b360fe134185b0875012c.webp",
+        "sha256": "2e3935109db4e50b7eb5f226d0f6414a291e1f4e1f4b360fe134185b0875012c",
+        "bytes": 8476
+      }
     },
     {
       "id": "nuvotronics-psm0640b4s",
@@ -41701,7 +41741,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/16488973e611a3c86e39d389cbd297fef411cfa4be22fb68b28f643fcbc435c5.webp",
+        "sha256": "16488973e611a3c86e39d389cbd297fef411cfa4be22fb68b28f643fcbc435c5",
+        "bytes": 6702
+      }
     },
     {
       "id": "marki-eq326",
@@ -57397,7 +57442,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/7786c308491c1902923818aef750f0690772b2b269aed0ad7f882e3ce0358dc1.webp",
+        "sha256": "7786c308491c1902923818aef750f0690772b2b269aed0ad7f882e3ce0358dc1",
+        "bytes": 2470
+      }
     },
     {
       "id": "nuvotronics-psf19b02s",
@@ -57422,7 +57472,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/f48d85e78eb738d123aa68e8b5b6fe6373d04b4e06c06ce6b344b56ad8ee7682.webp",
+        "sha256": "f48d85e78eb738d123aa68e8b5b6fe6373d04b4e06c06ce6b344b56ad8ee7682",
+        "bytes": 6196
+      }
     },
     {
       "id": "nuvotronics-psf19b02v3s",
@@ -57447,7 +57502,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/028af28643965a3960a8a07d83519d6cb89d437e05196f0b67e8336e6125abfd.webp",
+        "sha256": "028af28643965a3960a8a07d83519d6cb89d437e05196f0b67e8336e6125abfd",
+        "bytes": 6968
+      }
     },
     {
       "id": "nuvotronics-psf19b03s",
@@ -57472,7 +57532,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/2136474adf4bc36790841de9df83781546aa3709f8ba488c22ad8f16ba1ae5ac.webp",
+        "sha256": "2136474adf4bc36790841de9df83781546aa3709f8ba488c22ad8f16ba1ae5ac",
+        "bytes": 6386
+      }
     },
     {
       "id": "nuvotronics-psf28b01s",
@@ -57497,7 +57562,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/5656b0338d2d6b3a3a1c8e132400a0c42e02bc97ad8edef8f5adfd301ce7038b.webp",
+        "sha256": "5656b0338d2d6b3a3a1c8e132400a0c42e02bc97ad8edef8f5adfd301ce7038b",
+        "bytes": 6276
+      }
     },
     {
       "id": "nuvotronics-psf28b02s",
@@ -57522,7 +57592,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/fcb1b000c9fe4bc1ba822b125422586eaad6f35977c79d639e95cf15efc3ebd9.webp",
+        "sha256": "fcb1b000c9fe4bc1ba822b125422586eaad6f35977c79d639e95cf15efc3ebd9",
+        "bytes": 7230
+      }
     },
     {
       "id": "nuvotronics-psf29b01s",
@@ -57547,7 +57622,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/0ae8c50bee1b80c64062605c834431c8b165a29f1ea80ca2489b6eec778871a7.webp",
+        "sha256": "0ae8c50bee1b80c64062605c834431c8b165a29f1ea80ca2489b6eec778871a7",
+        "bytes": 5744
+      }
     },
     {
       "id": "nuvotronics-psf29b02s",
@@ -57572,7 +57652,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/0ae8c50bee1b80c64062605c834431c8b165a29f1ea80ca2489b6eec778871a7.webp",
+        "sha256": "0ae8c50bee1b80c64062605c834431c8b165a29f1ea80ca2489b6eec778871a7",
+        "bytes": 5744
+      }
     },
     {
       "id": "nuvotronics-psf29b03s",
@@ -57597,7 +57682,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/0b14ae59809ff987407ee6d807e08f3ea0a058e91a2f9934544fbb7a805dc2d4.webp",
+        "sha256": "0b14ae59809ff987407ee6d807e08f3ea0a058e91a2f9934544fbb7a805dc2d4",
+        "bytes": 6588
+      }
     },
     {
       "id": "nuvotronics-psf29b22s",
@@ -57622,7 +57712,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/0ae8c50bee1b80c64062605c834431c8b165a29f1ea80ca2489b6eec778871a7.webp",
+        "sha256": "0ae8c50bee1b80c64062605c834431c8b165a29f1ea80ca2489b6eec778871a7",
+        "bytes": 5744
+      }
     },
     {
       "id": "nuvotronics-psf30b01s",
@@ -57647,7 +57742,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/4993cf18e205cc4430bab775f7b52b475c0d927b08b56407d102ba2b481ed822.webp",
+        "sha256": "4993cf18e205cc4430bab775f7b52b475c0d927b08b56407d102ba2b481ed822",
+        "bytes": 6328
+      }
     },
     {
       "id": "nuvotronics-psf31b01s",
@@ -57672,7 +57772,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/8bd900433070c5a53eb8460e143ee5aea7e32cea6ce4f2c0f02f73378fa8ad8a.webp",
+        "sha256": "8bd900433070c5a53eb8460e143ee5aea7e32cea6ce4f2c0f02f73378fa8ad8a",
+        "bytes": 6406
+      }
     },
     {
       "id": "nuvotronics-psf32b01s",
@@ -57697,7 +57802,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/d951cc7f819a2906ccb312d5244f28a3cf93f73740606f59f7e3f159b936e399.webp",
+        "sha256": "d951cc7f819a2906ccb312d5244f28a3cf93f73740606f59f7e3f159b936e399",
+        "bytes": 6672
+      }
     },
     {
       "id": "nuvotronics-psf34b32s",
@@ -57722,7 +57832,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/0ae8c50bee1b80c64062605c834431c8b165a29f1ea80ca2489b6eec778871a7.webp",
+        "sha256": "0ae8c50bee1b80c64062605c834431c8b165a29f1ea80ca2489b6eec778871a7",
+        "bytes": 5744
+      }
     },
     {
       "id": "nuvotronics-psf40b05s",
@@ -57747,7 +57862,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/6a2f7c86236b0b0c9dde34ab7357bbcced8557822dfaf853acab25b257f45fff.webp",
+        "sha256": "6a2f7c86236b0b0c9dde34ab7357bbcced8557822dfaf853acab25b257f45fff",
+        "bytes": 6072
+      }
     },
     {
       "id": "nuvotronics-psf49b05s",
@@ -57772,7 +57892,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/60c114c946edfaff44a70a42cd9bfe716a019a82959504e7d181517e49ffc604.webp",
+        "sha256": "60c114c946edfaff44a70a42cd9bfe716a019a82959504e7d181517e49ffc604",
+        "bytes": 6048
+      }
     },
     {
       "id": "nuvotronics-psf1031352aa",
@@ -57797,7 +57922,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/68eaeb7ae013554bc81a77e12ba11c9fbf144585f1197f6c76741e12c85a3974.webp",
+        "sha256": "68eaeb7ae013554bc81a77e12ba11c9fbf144585f1197f6c76741e12c85a3974",
+        "bytes": 6186
+      }
     },
     {
       "id": "nuvotronics-psf1031353aa",
@@ -57822,7 +57952,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/1807c17c2e43b4b7a90dc950e56e35d6abbb9b1a782d9eeb0ab577d112a8e915.webp",
+        "sha256": "1807c17c2e43b4b7a90dc950e56e35d6abbb9b1a782d9eeb0ab577d112a8e915",
+        "bytes": 6120
+      }
     },
     {
       "id": "nuvotronics-psf1031354aa",
@@ -57847,7 +57982,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/1cf3a9a860590c8ca1e3697d5d8b50d9e9538bba66cea0c2afd461c0cf8ad21e.webp",
+        "sha256": "1cf3a9a860590c8ca1e3697d5d8b50d9e9538bba66cea0c2afd461c0cf8ad21e",
+        "bytes": 6764
+      }
     },
     {
       "id": "nuvotronics-psf1031355aa",
@@ -57872,7 +58012,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/9ce11b2c1f47c14cc62bc6e2fed05943d0b7505c5bbab92815a956446d1813c0.webp",
+        "sha256": "9ce11b2c1f47c14cc62bc6e2fed05943d0b7505c5bbab92815a956446d1813c0",
+        "bytes": 6596
+      }
     },
     {
       "id": "nuvotronics-psf1031356aa",
@@ -57897,7 +58042,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/e7e7f42d3bb2232f202eb72eb1505ef3c8261d3cd260c4f93f11b2635794c075.webp",
+        "sha256": "e7e7f42d3bb2232f202eb72eb1505ef3c8261d3cd260c4f93f11b2635794c075",
+        "bytes": 6322
+      }
     },
     {
       "id": "nuvotronics-psf1031758",
@@ -57922,7 +58072,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/ed637cddfca58b3d1839c1ed8b51eb75d28516c189ad8bdb6c974d0462bd4654.webp",
+        "sha256": "ed637cddfca58b3d1839c1ed8b51eb75d28516c189ad8bdb6c974d0462bd4654",
+        "bytes": 6786
+      }
     },
     {
       "id": "nuvotronics-psf1031759",
@@ -57947,7 +58102,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/5f6b811feb1b6787cd41c75fb9ce9050aeafe96caef4b1bf3a51ce27035ad113.webp",
+        "sha256": "5f6b811feb1b6787cd41c75fb9ce9050aeafe96caef4b1bf3a51ce27035ad113",
+        "bytes": 6512
+      }
     },
     {
       "id": "nuvotronics-psf1031760",
@@ -57972,7 +58132,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/e9fbb32de3ddc64a3a5e4f264c47e37bd778a70508fee52dca90449c1b90285e.webp",
+        "sha256": "e9fbb32de3ddc64a3a5e4f264c47e37bd778a70508fee52dca90449c1b90285e",
+        "bytes": 6514
+      }
     },
     {
       "id": "nuvotronics-psf1032049",
@@ -57997,7 +58162,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-01T23:53:22Z"
+      "added": "2026-12-01T23:53:22Z",
+      "thumb": {
+        "file": "thumbs/fc0963cd6b42a22862335cb7fa7434a9098b3e4766bae46ff9404265a2e30a72.webp",
+        "sha256": "fc0963cd6b42a22862335cb7fa7434a9098b3e4766bae46ff9404265a2e30a72",
+        "bytes": 6420
+      }
     },
     {
       "id": "nuvotronics-psf1032078",

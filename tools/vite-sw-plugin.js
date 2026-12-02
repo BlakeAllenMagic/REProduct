@@ -31,13 +31,15 @@ export function serviceWorker({ source = 'src/sw.js', output = 'sw.js' } = {}) {
     closeBundle() {
       const files = listFiles(outDir)
         .map((file) => relative(outDir, file).split(sep).join('/'))
-        // Not part of the offline app: source maps, datasheets, and the sample
-        // "manufacturer" PDFs that only the sync job downloads.
+        // Not part of the offline app: source maps, datasheets, the sample
+        // "manufacturer" PDFs that only the sync job downloads, and product
+        // thumbnails (saved with the datasheets instead, src/offline/downloads.js).
         .filter(
           (path) =>
             path !== output &&
             !path.endsWith('.map') &&
             !path.startsWith('datasheets/') &&
+            !path.startsWith('thumbs/') &&
             !path.startsWith('sample-upstream/'),
         )
         .sort();

@@ -23,6 +23,8 @@ const DATASHEET_CACHE = 'datasheets';
 const SHELL_CACHE = SHELL_CACHE_PREFIX + SHELL_VERSION;
 const LINECARD_TIMEOUT_MS = 3000;
 const DATASHEET_PATH = /\/datasheets\/[0-9a-f]{64}\.pdf$/;
+// Product thumbnails (public/thumbs/): saved in the datasheet cache too.
+const THUMB_PATH = /\/thumbs\/([0-9a-f]{64})\.webp$/;
 
 // ignoreVary: servers often send "Vary: Origin", which would make the cache
 // treat a script loaded with an Origin header as different from the saved
@@ -135,6 +137,13 @@ self.addEventListener('fetch', (event) => {
 
   if (url.origin !== self.location.origin) return; // other sites: not ours
 
+  // Product thumbnails: from the datasheet cache, else the network (never
+  // saved here: the download manager saves them with the datasheets).
+  if (THUMB_PATH.test(url.pathname)) {
+    event.respondWith(thumbResponse(request, THUMB_PATH.exec(url.pathname)[1]));
+    return;
+  }
+
   // linecard.json: network first, with a short timeout.
   if (url.pathname.endsWith('/linecard.json')) {
     const network = fetchLinecard();
@@ -181,6 +190,18 @@ async function datasheetResponse(request) {
       status: 503,
       headers: { 'Content-Type': 'text/plain' },
     });
+  }
+}
+
+/** A saved thumbnail, or the network, or an empty 404 (the card shows no image). */
+async function thumbResponse(request, sha) {
+  const cache = await caches.open(DATASHEET_CACHE);
+  const cached = await cache.match(scoped(`thumbs/${sha}.webp`), MATCH_OPTIONS);
+  if (cached) return cached;
+  try {
+    return await fetch(request);
+  } catch {
+    return new Response('', { status: 404 });
   }
 }
 

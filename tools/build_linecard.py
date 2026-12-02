@@ -601,6 +601,14 @@ def build(data_dir: Path, data_version: str) -> tuple[dict[str, Any] | None, Rep
     for part in parts:
         part["added"] = history.setdefault(part["id"], data_version)
 
+    # Product thumbnails for the newest parts (data/thumbs.json, written by
+    # tools/find_thumbnails.py; the files are public/thumbs/<sha256>.webp).
+    thumbs = load_thumbs(data_dir / "thumbs.json", report)
+    for part in parts:
+        t = thumbs.get(part["id"])
+        if t and t.get("sha256"):
+            part["thumb"] = {"file": f"thumbs/{t['sha256']}.webp", "sha256": t["sha256"], "bytes": t.get("bytes")}
+
     if report.errors:
         return None, report
 
@@ -616,6 +624,22 @@ def build(data_dir: Path, data_version: str) -> tuple[dict[str, Any] | None, Rep
         "parts": parts,
     }
     return linecard, report
+
+
+def load_thumbs(path: Path, report: Report) -> dict[str, dict[str, Any]]:
+    """{part id: thumbnail record}, or {} if there are none yet."""
+    if not path.exists():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as e:
+        report.warn(display(path), f"not valid JSON, thumbnails left out: {e}")
+        return {}
+    if not isinstance(data, dict):
+        report.warn(display(path), "should be an object: part id -> thumbnail; thumbnails left out")
+        return {}
+    good = re.compile(r"^[0-9a-f]{64}$")
+    return {str(k): v for k, v in data.items() if isinstance(v, dict) and good.match(str(v.get("sha256", "")))}
 
 
 def load_history(path: Path, report: Report) -> dict[str, str]:

@@ -22,7 +22,7 @@ import { formatBytes } from '../format.js';
 import { downloadParts } from '../ui/download-actions.js';
 import { button, el } from '../ui/dom.js';
 import { showError } from '../ui/errors.js';
-import { deleteSavedFiles, downloads, getSavedHashes, itemsForParts } from './downloads.js';
+import { deleteSavedFiles, downloads, getSavedHashes, itemsForParts, thumbItemsForParts } from './downloads.js';
 import { filesToDelete, hasEverything, partsToUpdate } from './update-plan.js';
 import { backfillSavedParts, readSavedParts } from './saved-parts.js';
 import { getKeepEverything, getLastChecked, setKeepEverything, setLastChecked, setLastSynced } from './storage.js';
@@ -33,7 +33,7 @@ let ctx; // the line card the screens are showing
 let latest; // the newest line card seen (may be newer than ctx until reload)
 let banners;
 let running = null;
-let offer = null; // { key, parts, count, bytes }: found by the last check, not answered yet
+let offer = null; // { key, parts, count, images, bytes }: found by the last check, not answered yet
 let declined = null; // the offer key the rep said "Later" to (asked again when it changes)
 let offerBar = null;
 
@@ -89,9 +89,16 @@ async function run(fetchLinecard) {
     const parts = latest.parts;
     const saved = await getSavedHashes();
     const savedParts = backfillSavedParts(parts, saved);
-    const todo = partsToUpdate(parts, saved, savedParts, getKeepEverything());
+    const keepEverything = getKeepEverything();
+    const todo = partsToUpdate(parts, saved, savedParts, keepEverything);
+    // Product thumbnails (newest parts only) not on the device yet, for parts
+    // whose datasheet is saved (or all of them, once everything was downloaded):
+    // asked about with the datasheets, never downloaded on their own.
+    const thumbParts = parts.filter(
+      (p) => p.thumb?.sha256 && !saved.has(p.thumb.sha256) && (keepEverything || saved.has(p.datasheet?.sha256)),
+    );
     setLastChecked();
-    if (todo.length === 0) {
+    if (todo.length === 0 && thumbParts.length === 0) {
       offer = null;
       renderOffer();
       await tidyUp();
@@ -101,14 +108,17 @@ async function run(fetchLinecard) {
     // Ask, never download on its own (the rep may be on a metered connection,
     // or in the middle of a demo).
     const items = itemsForParts(todo);
+    const thumbs = thumbItemsForParts(thumbParts);
+    const all = [...items, ...thumbs];
     offer = {
-      key: items.map((i) => i.sha).sort().join(','),
-      parts: todo,
+      key: all.map((i) => i.sha).sort().join(','),
+      parts: [...new Set([...todo, ...thumbParts])],
       count: items.length,
-      bytes: items.reduce((sum, i) => sum + (i.bytes ?? 0), 0),
+      images: thumbs.length,
+      bytes: all.reduce((sum, i) => sum + (i.bytes ?? 0), 0),
     };
     renderOffer();
-    return { status: 'available', count: offer.count, bytes: offer.bytes };
+    return { status: 'available', count: offer.count, images: offer.images, bytes: offer.bytes };
   } catch (error) {
     showError(error, `Couldn't check for updated datasheets`);
     return { status: 'error' };
@@ -137,6 +147,18 @@ async function tidyUp() {
   await deleteSavedFiles(filesToDelete(parts, saved, readSavedParts()));
   // Settings listens for this to refresh its counts and "Last synced".
   window.dispatchEvent(new Event('linecard:storage-changed'));
+}
+
+/** "12 new or updated datasheets and 3 product images", either part left out when 0. */
+export function describeOffer(count, images = 0) {
+  const sheets = count ? `${count} new or updated datasheet${count === 1 ? '' : 's'}` : '';
+  const pics = images ? `${images} ${count ? '' : 'new '}product image${images === 1 ? '' : 's'}` : '';
+  return [sheets, pics].filter(Boolean).join(' and ');
+}
+
+/** The phone-width version: "12 datasheets", or "3 images" when there are only images. */
+function shortOffer(count, images) {
+  return count ? `${count} datasheet${count === 1 ? '' : 's'}` : `${images} image${images === 1 ? '' : 's'}`;
 }
 
 function showReloadBar() {
@@ -174,8 +196,7 @@ function renderOffer() {
     return;
   }
   offerBar?.remove();
-  const { count, bytes, parts, key } = offer;
-  const plural = count === 1 ? '' : 's';
+  const { count, images, bytes, parts, key } = offer;
   offerBar = el(
     'div',
     { class: 'update-bar datasheet-offer', role: 'status', 'data-key': key },
@@ -183,8 +204,8 @@ function renderOffer() {
     el(
       'span',
       { class: 'update-text' },
-      el('span', { class: 'update-text-long' }, `${count} new or updated datasheet${plural} (${formatBytes(bytes)}).`),
-      el('span', { class: 'update-text-short' }, `${count} datasheet${plural}`),
+      el('span', { class: 'update-text-long' }, `${describeOffer(count, images)} (${formatBytes(bytes)}).`),
+      el('span', { class: 'update-text-short' }, shortOffer(count, images)),
     ),
     button(
       'Download',

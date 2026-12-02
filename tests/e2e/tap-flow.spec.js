@@ -1132,7 +1132,7 @@ test('NPI: the top bar button shows the newest parts as cards that loop; a card 
 });
 
 test('the full-screen button sits top right on the diagram and covers no block', async ({ page }) => {
-  for (const [width, height] of [[1180, 820], [820, 1180], [1024, 768], [390, 844], [844, 390]]) {
+  for (const [width, height] of [[1180, 820], [820, 1180], [1024, 768], [390, 844], [844, 390], [320, 560]]) {
     await page.setViewportSize({ width, height });
     for (const tab of ['rf', 'digital', 'power']) {
       await page.goto(`#/${tab}`);
