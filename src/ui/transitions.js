@@ -29,8 +29,15 @@ export function withTransition(from, to, update) {
   const root = document.documentElement;
   root.dataset.nav = directionFor(from, to);
   const transition = document.startViewTransition(update);
-  transition.finished.finally(() => {
-    if (root.dataset.nav) delete root.dataset.nav;
-  });
+  // A transition is skipped (its promises reject with AbortError) when a new
+  // one starts before it has finished, e.g. two quick taps. That's normal:
+  // the new screen still appears, just without sliding. So those rejections
+  // are ignored here instead of surfacing as unhandled errors.
+  transition.ready.catch(() => {});
+  transition.finished
+    .catch(() => {})
+    .finally(() => {
+      if (root.dataset.nav) delete root.dataset.nav;
+    });
   return transition.updateCallbackDone;
 }

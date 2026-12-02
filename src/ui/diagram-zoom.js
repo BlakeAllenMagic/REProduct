@@ -12,7 +12,9 @@
 //   taller than the space left below it, so no scrolling is needed to see it
 //   all (fitWidth). Pinching zooms in from there.
 // - Full screen (src/ui/fullscreen.js): the card fills the screen, so the
-//   fit uses the card's own height. With "force landscape" the card may be
+//   fit uses the card's own height. On an upright screen (unless Force
+//   landscape turns it), the drawing is made bigger than the screen is wide
+//   and scrolls left and right (portraitFullWidth). With "force landscape" the card may be
 //   drawn turned 90°: finger positions are converted to its own layout
 //   coordinates before zooming around them.
 
@@ -54,6 +56,25 @@ export function fitWidth({ viewBoxWidth, viewBoxHeight, innerWidth, availableHei
   return Math.floor(viewBoxWidth * Math.min(byWidth, byHeight));
 }
 
+/** How much bigger than its sideways (landscape) size the drawing may get in portrait full screen. */
+const PORTRAIT_MAX = 2;
+
+/**
+ * Full screen on an upright screen (not turned by Force landscape): the
+ * drawing fills the screen's height and scrolls left and right, so the
+ * blocks are big enough to read instead of shrunk to fit the narrow width.
+ * Capped at PORTRAIT_MAX times its size with the screen held sideways (so
+ * an iPad shows the RF chain about 2.6 screens wide, not 3.3). Never
+ * smaller than the normal fit. Pure, for tests.
+ */
+export function portraitFullWidth({ viewBoxWidth, viewBoxHeight, innerWidth, innerHeight }) {
+  const normal = fitWidth({ viewBoxWidth, viewBoxHeight, innerWidth, availableHeight: innerHeight });
+  // As if the screen were turned: its height becomes the width.
+  const sideways = fitWidth({ viewBoxWidth, viewBoxHeight, innerWidth: innerHeight, availableHeight: innerWidth });
+  const fillHeight = Math.floor((viewBoxWidth * innerHeight) / viewBoxHeight);
+  return Math.max(normal, Math.min(fillHeight, sideways * PORTRAIT_MAX));
+}
+
 /**
  * card: the scrolling box (.diagram) holding one <svg>; reset: the button.
  * Returns a function that removes the listeners; its .refit() starts over at
@@ -73,6 +94,18 @@ export function attachDiagramZoom(card, reset) {
     const top = card.getBoundingClientRect().top + window.scrollY;
     fitTop = top;
     const full = document.documentElement.classList.contains('diagram-fullscreen');
+    const innerWidth = card.clientWidth - pad('paddingLeft', 'paddingRight');
+    if (full && !isTurned() && window.innerHeight > window.innerWidth) {
+      baseWidth = portraitFullWidth({
+        viewBoxWidth: box.width,
+        viewBoxHeight: box.height,
+        innerWidth,
+        innerHeight: card.clientHeight - pad('paddingTop', 'paddingBottom'),
+      });
+      svg.style.width = `${baseWidth}px`;
+      svg.style.minWidth = '0';
+      return;
+    }
     baseWidth = fitWidth({
       viewBoxWidth: box.width,
       viewBoxHeight: box.height,

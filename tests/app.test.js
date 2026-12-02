@@ -10,7 +10,7 @@ import { specHeader, specValue, formatBytes, MISSING } from '../src/format.js';
 import { indexLinecard } from '../src/data.js';
 import { directionFor } from '../src/ui/transitions.js';
 import { keySpecs } from '../src/ui/spec-list.js';
-import { clampZoom, scrollToKeep, fitWidth } from '../src/ui/diagram-zoom.js';
+import { clampZoom, scrollToKeep, fitWidth, portraitFullWidth } from '../src/ui/diagram-zoom.js';
 
 const linecard = JSON.parse(readFileSync(new URL('./fixtures/linecard.json', import.meta.url)));
 
@@ -163,6 +163,17 @@ test('diagram fit: fills the width unless that would be taller than the space be
   assert.equal(fitWidth({ viewBoxWidth: 840, viewBoxHeight: 404, innerWidth: 1000, availableHeight: 900 }), 840);
   // Never squeezed below 180 px tall, however short the window.
   assert.equal(fitWidth({ viewBoxWidth: 1000, viewBoxHeight: 404, innerWidth: 1000, availableHeight: 50 }), 445);
+});
+
+test('portrait full screen: the diagram fills the height, up to twice its sideways size', () => {
+  // Upright iPad (card about 752 x 1000): RF (1000 x 404) would fill the
+  // height at 2475 px wide; capped at twice its sideways size (1000 px).
+  assert.equal(portraitFullWidth({ viewBoxWidth: 1000, viewBoxHeight: 404, innerWidth: 752, innerHeight: 1000 }), 2000);
+  // Digital (680 x 276): sideways it's 680 px, so at most 1360.
+  assert.equal(portraitFullWidth({ viewBoxWidth: 680, viewBoxHeight: 276, innerWidth: 752, innerHeight: 1000 }), 1360);
+  // A short, wide screen never gets smaller than the normal fit.
+  const normal = fitWidth({ viewBoxWidth: 1000, viewBoxHeight: 404, innerWidth: 752, availableHeight: 300 });
+  assert.ok(portraitFullWidth({ viewBoxWidth: 1000, viewBoxHeight: 404, innerWidth: 752, innerHeight: 300 }) >= normal);
 });
 
 test('screen transitions: deeper slides forward, shallower back, same level fades', () => {
