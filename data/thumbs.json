@@ -240,81 +240,125 @@
  "teledyne-ddr4t04g72azr2x": {
   "page": "https://semiconductors.teledyne-e2v.com/products/space-radiation-tolerant-ddr4/?model=4GB%20DDR4",
   "checked": "2026-12-02",
-  "note": "site has a bot check: save the product page as .mht in data/saved-pages/"
+  "datasheet": "eb3ba918b1e3035c614c3ffaeeff4026ab7c4ed80b22e153090879ac9a4f0e52",
+  "source": "datasheet",
+  "sha256": "c09386b39714a7b4bcb3b3aee7d220324bf17f1c506fd4e55b3556bc4b572044",
+  "bytes": 7656
  },
  "teledyne-ddr4t04g72mzr2x": {
   "page": "https://semiconductors.teledyne-e2v.com/products/space-radiation-tolerant-ddr4/?model=4GB%20DDR4",
   "checked": "2026-12-02",
-  "note": "site has a bot check: save the product page as .mht in data/saved-pages/"
+  "datasheet": "eb3ba918b1e3035c614c3ffaeeff4026ab7c4ed80b22e153090879ac9a4f0e52",
+  "source": "datasheet",
+  "sha256": "c09386b39714a7b4bcb3b3aee7d220324bf17f1c506fd4e55b3556bc4b572044",
+  "bytes": 7656
  },
  "teledyne-ddr4t08g72azr2x": {
   "page": "https://semiconductors.teledyne-e2v.com/products/space-radiation-tolerant-ddr4/?model=8GB%20DDR4",
   "checked": "2026-12-02",
-  "note": "site has a bot check: save the product page as .mht in data/saved-pages/"
+  "datasheet": "e6f1e9151e0b1819d3dcbe207af7f2551a9b33e2dd89329e294d25befe6abc50",
+  "source": "datasheet",
+  "sha256": "8e341c09786d06f8c10ef594a37518ed121c144fbf76a88badeb3f33777b3df7",
+  "bytes": 4930
  },
  "teledyne-ddr4t08g72mzr2x": {
   "page": "https://semiconductors.teledyne-e2v.com/products/space-radiation-tolerant-ddr4/?model=8GB%20DDR4",
   "checked": "2026-12-02",
-  "note": "site has a bot check: save the product page as .mht in data/saved-pages/"
+  "datasheet": "e6f1e9151e0b1819d3dcbe207af7f2551a9b33e2dd89329e294d25befe6abc50",
+  "source": "datasheet",
+  "sha256": "8e341c09786d06f8c10ef594a37518ed121c144fbf76a88badeb3f33777b3df7",
+  "bytes": 4930
  },
  "teledyne-ddr4t16g72azr2x": {
   "page": "https://semiconductors.teledyne-e2v.com/products/space-radiation-tolerant-ddr4/?model=16GB%20DDR4",
   "checked": "2026-12-02",
-  "note": "site has a bot check: save the product page as .mht in data/saved-pages/"
+  "datasheet": "912091f64988b12ee252ddd659f1e2ba6fd5cc6ea407469bf25a36ca6cf53912",
+  "source": "datasheet",
+  "sha256": "f6ca9dbbaf5c1233d40bb2ff0e66c5f1e61c61a75974a793a6e38392c22e9d9e",
+  "bytes": 4888
  },
  "teledyne-ddr4t16g72mzr2x": {
   "page": "https://semiconductors.teledyne-e2v.com/products/space-radiation-tolerant-ddr4/?model=16GB%20DDR4",
   "checked": "2026-12-02",
-  "note": "site has a bot check: save the product page as .mht in data/saved-pages/"
+  "datasheet": "912091f64988b12ee252ddd659f1e2ba6fd5cc6ea407469bf25a36ca6cf53912",
+  "source": "datasheet",
+  "sha256": "f6ca9dbbaf5c1233d40bb2ff0e66c5f1e61c61a75974a793a6e38392c22e9d9e",
+  "bytes": 4888
  },
  "teledyne-emerald67musv": {
   "page": "https://www.teledynespaceimaging.com/en-us/products/industrial-image-sensors-upscreened-for-space",
   "checked": "2026-12-02",
-  "note": "site has a bot check: save the product page as .mht in data/saved-pages/"
+  "datasheet": "1e90b0d244fffa100c2eeb30bc52a537fe47cd1b13c98afabf1e6b282a4c81ea",
+  "source": "datasheet",
+  "sha256": "940b6dc1a17e3c8117fb818244d6da071c2b0ee1b69dfad333d9713b66f178f1",
+  "bytes": 7644
  },
  "teledyne-emeraldgen212musv": {
   "page": "https://www.teledynespaceimaging.com/en-us/products/industrial-image-sensors-upscreened-for-space",
   "checked": "2026-12-02",
-  "note": "site has a bot check: save the product page as .mht in data/saved-pages/"
+  "datasheet": "0a301833caef5327c47029fe4f998fe6d36c7412659a82410c681e7bbc5563cb",
+  "source": "datasheet",
+  "sha256": "e04c9d9d82606895c2fc2ffba5fa65290c874f4488f69f960086123ab21b89ba",
+  "bytes": 6254
  },
  "teledyne-ls1046a": {
   "page": "https://semiconductors.teledyne-e2v.com/products/qorlq-layerscape-series/?model=LS1046A",
   "checked": "2026-12-02",
-  "note": "site has a bot check: save the product page as .mht in data/saved-pages/"
+  "datasheet": "6b7eb00ba012e69d751bfd48ee4e115301b48e70057da80ea38ce9e1b3adc14f",
+  "note": "no product photo on the datasheet's first page"
  },
  "teledyne-ls1046space": {
   "page": "https://semiconductors.teledyne-e2v.com/products/qorlq-layerscape-series/?model=LS1046-Space",
   "checked": "2026-12-02",
-  "note": "site has a bot check: save the product page as .mht in data/saved-pages/"
+  "datasheet": "00d870b25a7d1c6b0604c472f68d403e862ff20429cb283f3949ef5d20497ed3",
+  "note": "no product photo on the datasheet's first page"
  },
  "teledyne-lx2160a": {
   "page": "https://semiconductors.teledyne-e2v.com/products/qorlq-layerscape-series/?model=LX2160",
   "checked": "2026-12-02",
-  "note": "site has a bot check: save the product page as .mht in data/saved-pages/"
+  "datasheet": "dc81ebbc4e0bc7e53e1dcc8be6dca230520bf227b0a28d755fde792378838cee",
+  "source": "datasheet",
+  "sha256": "59aa3efddf4fe7da1e54203a0255bde95e3b10d89b08e214d5efac9fa88b746f",
+  "bytes": 6544
  },
  "teledyne-lx2160space": {
   "page": "https://semiconductors.teledyne-e2v.com/products/qorlq-layerscape-series/?model=LX2160-Space",
   "checked": "2026-12-02",
-  "note": "site has a bot check: save the product page as .mht in data/saved-pages/"
+  "datasheet": "f7dbd44391111c55967e7b602eb773110d12f48f6ac5cc0ab96b34684cca87fd",
+  "source": "datasheet",
+  "sha256": "3bc04247b074dd3e2d663acb32431a9a0eb5934d9c475babfd92274170c8043d",
+  "bytes": 7308
  },
  "teledyne-qls104616gb": {
   "page": "https://semiconductors.teledyne-e2v.com/products/qormino/?model=QLS1046-Space",
   "checked": "2026-12-02",
-  "note": "site has a bot check: save the product page as .mht in data/saved-pages/"
+  "datasheet": null,
+  "source": "same product page as QLS1046-4GB",
+  "sha256": "b173970a9e70bfc8680eeb81f6bdd95f6845165d4a1f32b65c323f85c4be15fd",
+  "bytes": 2968
  },
  "teledyne-qls10464gb": {
   "page": "https://semiconductors.teledyne-e2v.com/products/qormino/?model=QLS1046-Space",
   "checked": "2026-12-02",
-  "note": "site has a bot check: save the product page as .mht in data/saved-pages/"
+  "datasheet": "1382cf1196a24ffc65d188bcce173ac93f7877a52b8315e139ee84071b99521a",
+  "source": "datasheet",
+  "sha256": "b173970a9e70bfc8680eeb81f6bdd95f6845165d4a1f32b65c323f85c4be15fd",
+  "bytes": 2968
  },
  "teledyne-qls10468gb": {
   "page": "https://semiconductors.teledyne-e2v.com/products/qormino/?model=QLS1046-Space",
   "checked": "2026-12-02",
-  "note": "site has a bot check: save the product page as .mht in data/saved-pages/"
+  "datasheet": null,
+  "source": "same product page as QLS1046-4GB",
+  "sha256": "b173970a9e70bfc8680eeb81f6bdd95f6845165d4a1f32b65c323f85c4be15fd",
+  "bytes": 2968
  },
  "teledyne-ruby13musv": {
   "page": "https://www.teledynespaceimaging.com/en-us/products/industrial-image-sensors-upscreened-for-space",
   "checked": "2026-12-02",
-  "note": "site has a bot check: save the product page as .mht in data/saved-pages/"
+  "datasheet": "8af91487373c5a3194cab6eb91cc3cad7cfe307d75e8dbf2383faf7432b54f1f",
+  "source": "datasheet",
+  "sha256": "68fad0d2d0268c56386d28238a77d48b3e04817d980469487315c284acb87303",
+  "bytes": 9238
  }
 }

@@ -1,8 +1,10 @@
 # Saved product pages (for thumbnails)
 
 Some manufacturer sites (Teledyne e2v) have a bot check, so the build can't
-read their product photos. Save the product page from a browser instead and
-put it here, and `tools/find_thumbnails.py` takes the photo from it.
+read their product photos. `tools/find_thumbnails.py` takes those from the
+part's datasheet instead. When a datasheet has no product photo (or the wrong
+one), save the product page from a browser and put it here: a saved page wins
+over the datasheet.
 
 1. Open the part's product page (its Product page link in the Sheet).
 2. Save it as a single file: Chrome or Edge: Save page as > "Webpage, Single File" (.mhtml).
