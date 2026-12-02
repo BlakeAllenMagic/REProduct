@@ -6640,6 +6640,2050 @@
     "sha256": "6d3f00c7b5e13f087b379ae6551ce77ff701708b0aeb9f50b2bcc5e8f49b979a",
     "updated": "2026-12-01"
   },
+  "micropower-ig480rw12w": {
+    "bytes": 3654610,
+    "etag": "\"6421b276-37c3d2\"",
+    "lastModified": "Mon, 27 Mar 2023 15:12:54 GMT",
+    "sha256": "fced49dd29996ca6081b17220cbd444d1ddc52ea2f3cea3e19df38ef45686c38",
+    "updated": "2026-12-02"
+  },
+  "micropower-ig480rw24w": {
+    "bytes": 3654610,
+    "etag": "\"6421b276-37c3d2\"",
+    "lastModified": "Mon, 27 Mar 2023 15:12:54 GMT",
+    "sha256": "fced49dd29996ca6081b17220cbd444d1ddc52ea2f3cea3e19df38ef45686c38",
+    "updated": "2026-12-02"
+  },
+  "micropower-igbtig12012": {
+    "bytes": 1373917,
+    "etag": "\"6421b7bd-14f6dd\"",
+    "lastModified": "Mon, 27 Mar 2023 15:35:25 GMT",
+    "sha256": "0dca9db9d79ce9090ad5cb4058a699a7b03388abf62d07765d1d392cbc59e20f",
+    "updated": "2026-12-02"
+  },
+  "micropower-igd9628ac": {
+    "bytes": 1140924,
+    "etag": "\"67f6d0c3-1168bc\"",
+    "lastModified": "Wed, 09 Apr 2025 19:55:47 GMT",
+    "sha256": "19d40ad33139a6501b4cb521761faec990e6f5d2225e65c9905563246b559892",
+    "updated": "2026-12-02"
+  },
+  "micropower-igp200cs": {
+    "bytes": 3039786,
+    "etag": "\"6ace45f6-2e622a\"",
+    "lastModified": "Tue, 13 Oct 2026 14:53:42 GMT",
+    "sha256": "914d839487c99e3bcd7f1b229ace2dc09bcdcaef0832a28ed409351fc8d5acb8",
+    "updated": "2026-12-02"
+  },
+  "micropower-lf100bi": {
+    "bytes": 1981906,
+    "etag": "\"66e31633-1e3dd2\"",
+    "lastModified": "Thu, 12 Sep 2024 16:26:27 GMT",
+    "sha256": "11d981ba03693ab977a00185644ff834118c84f0d1505ec6e784c1fa09bc7c5d",
+    "updated": "2026-12-02"
+  },
+  "micropower-lf100c": {
+    "bytes": 1012952,
+    "etag": "\"69a0a47e-f74d8\"",
+    "lastModified": "Thu, 26 Feb 2026 19:52:30 GMT",
+    "sha256": "7c6a66f0dc22b556a6f88b3265dc3f11eacc1be92e780b3d2de672abaa3d9621",
+    "updated": "2026-12-02"
+  },
+  "micropower-lf100ci": {
+    "bytes": 5638917,
+    "etag": "\"6a3ed2b2-560b05\"",
+    "lastModified": "Fri, 26 Jun 2026 19:27:46 GMT",
+    "sha256": "3a09cc43f606df02dfd745fc1301929c293b625782880c2fcbee5e1b143259c3",
+    "updated": "2026-12-02"
+  },
+  "micropower-ma1000ru": {
+    "bytes": 1801907,
+    "etag": "\"693c7376-1b7eb3\"",
+    "lastModified": "Fri, 12 Dec 2025 19:56:38 GMT",
+    "sha256": "85a48e77c86d046cfb96d1d277041a907298f5e51ad32b10eecf0cce4c9b9d6e",
+    "updated": "2026-12-02"
+  },
+  "micropower-ma1000rw": {
+    "bytes": 1828906,
+    "etag": "\"68542858-1be82a\"",
+    "lastModified": "Thu, 19 Jun 2025 15:10:16 GMT",
+    "sha256": "d97c1290086669a1ca450fc1547ccac81603c256f15837dd87ddf6506ee28831",
+    "updated": "2026-12-02"
+  },
+  "micropower-ma1200ru": {
+    "bytes": 827289,
+    "etag": "\"68542913-c9f99\"",
+    "lastModified": "Thu, 19 Jun 2025 15:13:23 GMT",
+    "sha256": "e363aa3c16641fc8045a997065d785f28ae0d4605d55d04a24df25b1d19ee0d5",
+    "updated": "2026-12-02"
+  },
+  "micropower-ma1200rw": {
+    "bytes": 734262,
+    "etag": "\"68542a24-b3436\"",
+    "lastModified": "Thu, 19 Jun 2025 15:17:56 GMT",
+    "sha256": "72d4be1330fc4b63146f5c108f8bf29a5ca0a6591be7eb033e2da163cfa4ab91",
+    "updated": "2026-12-02"
+  },
+  "micropower-ma1500ru": {
+    "bytes": 1652412,
+    "etag": "\"68542af8-1936bc\"",
+    "lastModified": "Thu, 19 Jun 2025 15:21:28 GMT",
+    "sha256": "fa040ccd0fecc4e493b70e8174c927946f7a73415ddcbeefb2d96584c73e4139",
+    "updated": "2026-12-02"
+  },
+  "micropower-ma1500rw": {
+    "bytes": 1625921,
+    "etag": "\"68542b92-18cf41\"",
+    "lastModified": "Thu, 19 Jun 2025 15:24:02 GMT",
+    "sha256": "137d6ef12b7af463ec1623a8a66b40294459384a159f0be8ef0110f6e322b6d7",
+    "updated": "2026-12-02"
+  },
+  "micropower-ma300mruri4": {
+    "bytes": 739059,
+    "etag": "\"6421b36a-b46f3\"",
+    "lastModified": "Mon, 27 Mar 2023 15:16:58 GMT",
+    "sha256": "5ab80c7985e5449f2215eec2304cd244d081a69097fee5987dfced2e7a10fd9a",
+    "updated": "2026-12-02"
+  },
+  "micropower-ma300mrwri5": {
+    "bytes": 357671,
+    "etag": "\"6421b7dc-57527\"",
+    "lastModified": "Mon, 27 Mar 2023 15:35:56 GMT",
+    "sha256": "1041437da6f640a3d04aca340f8e78310f4d51db91f515f5b09ee024e185cb95",
+    "updated": "2026-12-02"
+  },
+  "micropower-ma300r": {
+    "bytes": 447493,
+    "etag": "\"667dcee2-6d405\"",
+    "lastModified": "Thu, 27 Jun 2024 20:43:14 GMT",
+    "sha256": "ba743aa01bb91574e85cbfdbdcc4b6e0abc458e37634a70f3b3b28926ac2ea3c",
+    "updated": "2026-12-02"
+  },
+  "micropower-ma300rui": {
+    "bytes": 1354965,
+    "etag": "\"6421adda-14acd5\"",
+    "lastModified": "Mon, 27 Mar 2023 14:53:14 GMT",
+    "sha256": "392389beb2183bb946d37536598a6bc1df20da9d347b69e008140c7c41e4c9fa",
+    "updated": "2026-12-02"
+  },
+  "micropower-ma300rwi": {
+    "bytes": 1154627,
+    "etag": "\"64d68806-119e43\"",
+    "lastModified": "Fri, 11 Aug 2023 19:12:06 GMT",
+    "sha256": "b753f34e9fc5745c261a2f024beb4fd5b3c00cfd13ff8c9ad70129df2aa4981a",
+    "updated": "2026-12-02"
+  },
+  "micropower-ma600bru": {
+    "bytes": 670648,
+    "etag": "\"66ba7adb-a3bb8\"",
+    "lastModified": "Mon, 12 Aug 2024 21:12:59 GMT",
+    "sha256": "82a55cd2f3f1c22437e1cfe34374e9059bfaf4f5ce4703ed32355e8ba7b4b5b3",
+    "updated": "2026-12-02"
+  },
+  "micropower-ma600brui": {
+    "bytes": 1404403,
+    "etag": "\"671abd27-156df3\"",
+    "lastModified": "Thu, 24 Oct 2024 21:33:27 GMT",
+    "sha256": "6aea453036b0e2977024397b023aeef2d7c5e48d7cf057277c9ac5098a1ae9c1",
+    "updated": "2026-12-02"
+  },
+  "micropower-ma600cru": {
+    "bytes": 2003253,
+    "etag": "\"6a2c172d-1e9135\"",
+    "lastModified": "Fri, 12 Jun 2026 14:26:53 GMT",
+    "sha256": "63f981d027bd4fded5aa2df7b312e0edeb6005975727e67f85b9b6622770f8de",
+    "updated": "2026-12-02"
+  },
+  "micropower-ma600mrwri5": {
+    "bytes": 417193,
+    "etag": "\"6421b88d-65da9\"",
+    "lastModified": "Mon, 27 Mar 2023 15:38:53 GMT",
+    "sha256": "674e30eda1237d8a795ff8bef7f0e8715ccc704b5c074e42b2faf8b665e8cc03",
+    "updated": "2026-12-02"
+  },
+  "micropower-ma600rui": {
+    "bytes": 3453920,
+    "etag": "\"6780459e-34b3e0\"",
+    "lastModified": "Thu, 09 Jan 2025 21:54:38 GMT",
+    "sha256": "bbf9b369d7a3f76f507f9d8725bac947709b5d1ce087792e258ceed082a38980",
+    "updated": "2026-12-02"
+  },
+  "micropower-ma600rwi": {
+    "bytes": 5360995,
+    "etag": "\"6841c99f-51cd63\"",
+    "lastModified": "Thu, 05 Jun 2025 16:45:19 GMT",
+    "sha256": "59eac1856f064bbdead40919461ba6d1749b53318e5adadb911d7eaeefedc6da",
+    "updated": "2026-12-02"
+  },
+  "micropower-ma800ru": {
+    "bytes": 369371,
+    "etag": "\"6421bb84-5a2db\"",
+    "lastModified": "Mon, 27 Mar 2023 15:51:32 GMT",
+    "sha256": "73c6880323c63e490bbaab07dd9d23c5b9edb5c6bdcfd860db56b1521e823f04",
+    "updated": "2026-12-02"
+  },
+  "micropower-ma800rw": {
+    "bytes": 379827,
+    "etag": "\"6421bf72-5cbb3\"",
+    "lastModified": "Mon, 27 Mar 2023 16:08:18 GMT",
+    "sha256": "14f018d18b08021345d3abf52563d0dc483519e48c8c879bc74053faa13cb3dd",
+    "updated": "2026-12-02"
+  },
+  "micropower-mb1000mrwri4": {
+    "bytes": 396675,
+    "etag": "\"6421ba47-60d83\"",
+    "lastModified": "Mon, 27 Mar 2023 15:46:15 GMT",
+    "sha256": "7f616eceedaa52ff15ad6cba274869d36bd5ab9bc788459d971cf66bd3507579",
+    "updated": "2026-12-02"
+  },
+  "micropower-mb1500bru": {
+    "bytes": 934471,
+    "etag": "\"687a66fb-e4247\"",
+    "lastModified": "Fri, 18 Jul 2025 15:23:39 GMT",
+    "sha256": "199ffa60f94ecdd515b6570aa1dea5c18203324b2fa64846ae8f747c26d84d21",
+    "updated": "2026-12-02"
+  },
+  "micropower-mb1500mrwri4": {
+    "bytes": 491388,
+    "etag": "\"6421b890-77f7c\"",
+    "lastModified": "Mon, 27 Mar 2023 15:38:56 GMT",
+    "sha256": "ebaa3cddcdd1719bec148454314942679804a9c4cad89bec66dda0895f3ed583",
+    "updated": "2026-12-02"
+  },
+  "micropower-mb2000bru": {
+    "bytes": 1594940,
+    "etag": "\"687a74ed-18563c\"",
+    "lastModified": "Fri, 18 Jul 2025 16:23:09 GMT",
+    "sha256": "8cec9d8630c30f203e3690fd404eb0b2e57d5a38263bf8557e2bc3e0144d4223",
+    "updated": "2026-12-02"
+  },
+  "micropower-mb2000cru": {
+    "bytes": 4652879,
+    "etag": "\"6afcbb5d-46ff4f\"",
+    "lastModified": "Tue, 17 Nov 2026 20:38:53 GMT",
+    "sha256": "0f40d37d80e57b7fe34fdde0161f74c151499faafc0f275b98cbcb91e2c149f8",
+    "updated": "2026-12-02"
+  },
+  "micropower-mb2000mrwri4": {
+    "bytes": 481815,
+    "etag": "\"6421b69f-75a17\"",
+    "lastModified": "Mon, 27 Mar 2023 15:30:39 GMT",
+    "sha256": "da4e4873d720efbafa0ba28801a699038781e149b77d7e33c64c1fd34fc156ef",
+    "updated": "2026-12-02"
+  },
+  "micropower-mb3000bru": {
+    "bytes": 1232936,
+    "etag": "\"6830d259-12d028\"",
+    "lastModified": "Fri, 23 May 2025 19:54:01 GMT",
+    "sha256": "ab18e069452d099a3960fba890f65da86d7fc10a134a59637fd53af744042227",
+    "updated": "2026-12-02"
+  },
+  "micropower-mb3000cru": {
+    "bytes": 5901418,
+    "etag": "\"6a4c1b34-5a0c6a\"",
+    "lastModified": "Mon, 06 Jul 2026 21:16:36 GMT",
+    "sha256": "5d7ca7a57f7851a020333664b437523bb983a94d59e757b52b766148d364ac6c",
+    "updated": "2026-12-02"
+  },
+  "micropower-mb4000bru": {
+    "bytes": 1279445,
+    "etag": "\"68814b3a-1385d5\"",
+    "lastModified": "Wed, 23 Jul 2025 20:51:06 GMT",
+    "sha256": "190968a28c4e62c33796987381885eb41f845ce32dd86ce2e39428365e6c1995",
+    "updated": "2026-12-02"
+  },
+  "micropower-mb4000cru": {
+    "bytes": 2505540,
+    "etag": "\"6afcbd67-263b44\"",
+    "lastModified": "Tue, 17 Nov 2026 20:47:35 GMT",
+    "sha256": "ddf1cf75cdcf77eedec8bee459f8231faf08386a1df9b57e1b69f364bba0cbb7",
+    "updated": "2026-12-02"
+  },
+  "micropower-mb4000ru": {
+    "bytes": 1444398,
+    "etag": "\"6a18a19c-160a2e\"",
+    "lastModified": "Thu, 28 May 2026 20:12:12 GMT",
+    "sha256": "bf18272af901896342216877b29f0942c8e3db85e1cef7252b69dc75c09ea89a",
+    "updated": "2026-12-02"
+  },
+  "micropower-mb4000rw": {
+    "bytes": 1337639,
+    "etag": "\"66b14dcb-146927\"",
+    "lastModified": "Mon, 05 Aug 2024 22:10:19 GMT",
+    "sha256": "509b3fff3dce892037aa6b5b87aba36355f69c015bc4c8648db406d062faa6c7",
+    "updated": "2026-12-02"
+  },
+  "micropower-mb5000ru": {
+    "bytes": 3623969,
+    "etag": "\"66b14df5-374c21\"",
+    "lastModified": "Mon, 05 Aug 2024 22:11:01 GMT",
+    "sha256": "8d3ffd9fe83ade5bb0259c78f7e5c71eb95b2e7a253656ccc408b2971d391bb2",
+    "updated": "2026-12-02"
+  },
+  "micropower-mb5000rw": {
+    "bytes": 2312565,
+    "etag": "\"66b14e1f-234975\"",
+    "lastModified": "Mon, 05 Aug 2024 22:11:43 GMT",
+    "sha256": "12f013b06ea28fc434716749fccc1aa0c52942b80eae1f45f1ddc8771bfaf975",
+    "updated": "2026-12-02"
+  },
+  "micropower-mb6000bru": {
+    "bytes": 1130457,
+    "etag": "\"6830e45d-113fd9\"",
+    "lastModified": "Fri, 23 May 2025 21:10:53 GMT",
+    "sha256": "c8f8fbfcb6c60c8b98b0cf836f8ff186c64bc82b8bdd15fca6852b8805be9600",
+    "updated": "2026-12-02"
+  },
+  "micropower-mb6000cru": {
+    "bytes": 8103899,
+    "etag": "\"6a4c1eed-7ba7db\"",
+    "lastModified": "Mon, 06 Jul 2026 21:32:29 GMT",
+    "sha256": "db3892292391621e887653f9b9a932a39bfb8d70a5192f3490dfbb4dd745d281",
+    "updated": "2026-12-02"
+  },
+  "micropower-mb6000ru": {
+    "bytes": 1827681,
+    "etag": "\"6671d269-1be361\"",
+    "lastModified": "Tue, 18 Jun 2024 18:31:05 GMT",
+    "sha256": "e4c70d13ee2e85d33a98e3d73f5a9980d4a641401953001e81fd3109b96302b3",
+    "updated": "2026-12-02"
+  },
+  "micropower-md100b": {
+    "bytes": 805494,
+    "etag": "\"6941e5dc-c4a76\"",
+    "lastModified": "Tue, 16 Dec 2025 23:06:04 GMT",
+    "sha256": "e3f84f863d92737352de6526104ac7e46bd07010df450b6a7157054aafeeccf8",
+    "updated": "2026-12-02"
+  },
+  "micropower-md100bi": {
+    "bytes": 800987,
+    "etag": "\"693307ce-c38db\"",
+    "lastModified": "Fri, 05 Dec 2025 16:26:54 GMT",
+    "sha256": "eefa0794bc456f89fb172950d642ab86a956434f2a060f4ebb1210c17bca7d49",
+    "updated": "2026-12-02"
+  },
+  "micropower-md100br": {
+    "bytes": 1838951,
+    "etag": "\"670405df-1c0f67\"",
+    "lastModified": "Mon, 07 Oct 2024 16:01:35 GMT",
+    "sha256": "e9cf800096ba67a290b76db351370df9c142471a78b1b6d151f986a1a7b06c84",
+    "updated": "2026-12-02"
+  },
+  "micropower-md100bri": {
+    "bytes": 664866,
+    "etag": "\"68814d42-a2522\"",
+    "lastModified": "Wed, 23 Jul 2025 20:59:46 GMT",
+    "sha256": "df2e95561533f9ede4e3c94bcf6f4f92412560076b03bfe6cbeca5681154283f",
+    "updated": "2026-12-02"
+  },
+  "micropower-md100bru": {
+    "bytes": 965803,
+    "etag": "\"671abd28-ebcab\"",
+    "lastModified": "Thu, 24 Oct 2024 21:33:28 GMT",
+    "sha256": "a6c2b2edd2cd4042bb827823454e4cc76f5074ba39e93a1a08f3c09320f4fad3",
+    "updated": "2026-12-02"
+  },
+  "micropower-md100chi": {
+    "bytes": 1013380,
+    "etag": "\"671abd2b-f7684\"",
+    "lastModified": "Thu, 24 Oct 2024 21:33:31 GMT",
+    "sha256": "b7b5d672374b1adab078ed4dad1d11f4eb824b11afa1adb2e40b217a396abee5",
+    "updated": "2026-12-02"
+  },
+  "micropower-md100ci": {
+    "bytes": 2312657,
+    "etag": "\"6a70d41f-2349d1\"",
+    "lastModified": "Mon, 03 Aug 2026 17:47:11 GMT",
+    "sha256": "5680c362b9a791aee1d4df9c31ff85b9d8bfd68bd5cba09fa550824c0f402035",
+    "updated": "2026-12-02"
+  },
+  "micropower-md100cr": {
+    "bytes": 920225,
+    "etag": "\"6a4bfc65-e0aa1\"",
+    "lastModified": "Mon, 06 Jul 2026 19:05:09 GMT",
+    "sha256": "e560fb959acbe474bc40a8ab3a2824e02f18f7603ee4a4b7da84aca8d290d61d",
+    "updated": "2026-12-02"
+  },
+  "micropower-md100crl": {
+    "bytes": 4073591,
+    "etag": "\"6a4c1fdd-3e2877\"",
+    "lastModified": "Mon, 06 Jul 2026 21:36:29 GMT",
+    "sha256": "6f05e391feda623a82d49751d2cc65aa5c2674411d4ba346da740633b89ffe5f",
+    "updated": "2026-12-02"
+  },
+  "micropower-md100crw": {
+    "bytes": 911607,
+    "etag": "\"671abd31-de8f7\"",
+    "lastModified": "Thu, 24 Oct 2024 21:33:37 GMT",
+    "sha256": "8548fbe43d535c8577d1f280062341c3a65d668e35c370ac6de82642f8ec5d3c",
+    "updated": "2026-12-02"
+  },
+  "micropower-md100mhi": {
+    "bytes": 566493,
+    "etag": "\"667dcee7-8a4dd\"",
+    "lastModified": "Thu, 27 Jun 2024 20:43:19 GMT",
+    "sha256": "2342bca30927ee7968ae0696f329c1a5eed6c2bc67f29c41319257b146a0a4bf",
+    "updated": "2026-12-02"
+  },
+  "micropower-md100rw": {
+    "bytes": 239579,
+    "etag": "\"66b10a29-3a7db\"",
+    "lastModified": "Mon, 05 Aug 2024 17:21:45 GMT",
+    "sha256": "85782c743f7fd80c70573ae138e350c4d4f5808899366f01a6b3164a65116d6f",
+    "updated": "2026-12-02"
+  },
+  "micropower-md100t": {
+    "bytes": 572882,
+    "etag": "\"6712c9cc-8bdd2\"",
+    "lastModified": "Fri, 18 Oct 2024 20:49:16 GMT",
+    "sha256": "1a41de3666c8e84fce6ec389a38e29c60defa999f738c736a38f383e2f6d3f81",
+    "updated": "2026-12-02"
+  },
+  "micropower-md100ti": {
+    "bytes": 572595,
+    "etag": "\"67167a40-8bcb3\"",
+    "lastModified": "Mon, 21 Oct 2024 15:58:56 GMT",
+    "sha256": "886d419421ac0a80ae38029d5647cedf7791b8f121b683f145ff57bafeebe856",
+    "updated": "2026-12-02"
+  },
+  "micropower-md100x": {
+    "bytes": 3375165,
+    "etag": "\"6a272cb6-33803d\"",
+    "lastModified": "Mon, 08 Jun 2026 20:57:26 GMT",
+    "sha256": "54537d6ad09228013dee2129469179039fa5d7642224d41625440b19595cf118",
+    "updated": "2026-12-02"
+  },
+  "micropower-md200b": {
+    "bytes": 691422,
+    "etag": "\"66c8b146-a8cde\"",
+    "lastModified": "Fri, 23 Aug 2024 15:56:54 GMT",
+    "sha256": "38714040aab34d4edbb926e9cd9c33cae20615e6464b32e32541f5b03f199329",
+    "updated": "2026-12-02"
+  },
+  "micropower-md200bi": {
+    "bytes": 2075709,
+    "etag": "\"672bc737-1fac3d\"",
+    "lastModified": "Wed, 06 Nov 2024 19:44:55 GMT",
+    "sha256": "a33542da7941fde644310726e6f51cc3a198b4d30b535bc1c428b13a3314cc4e",
+    "updated": "2026-12-02"
+  },
+  "micropower-md200chi": {
+    "bytes": 1007828,
+    "etag": "\"671abd2f-f60d4\"",
+    "lastModified": "Thu, 24 Oct 2024 21:33:35 GMT",
+    "sha256": "5f06b6cd9de28cd5d1dcba62b2bdb023c328cc56036e6efacd14529c8076eccc",
+    "updated": "2026-12-02"
+  },
+  "micropower-md200ci": {
+    "bytes": 4812753,
+    "etag": "\"6afc8dbe-496fd1\"",
+    "lastModified": "Tue, 17 Nov 2026 17:24:14 GMT",
+    "sha256": "be1cd034f6e3b43b73e362b2f9881ce9cffebdd9e88577e71acc03b786db779e",
+    "updated": "2026-12-02"
+  },
+  "micropower-md200ru": {
+    "bytes": 1162181,
+    "etag": "\"667dcef8-11bbc5\"",
+    "lastModified": "Thu, 27 Jun 2024 20:43:36 GMT",
+    "sha256": "f82dc211daa69e7587f407e50721352a25dafaa8ebe46b6140e8b18a096063a1",
+    "updated": "2026-12-02"
+  },
+  "micropower-md200rwi": {
+    "bytes": 2508399,
+    "etag": "\"67b8fb62-26466f\"",
+    "lastModified": "Fri, 21 Feb 2025 22:17:06 GMT",
+    "sha256": "1e00b4bce2ca0f6c3e1a9e4e476052a415100127d664aeb725b5c2f26daec911",
+    "updated": "2026-12-02"
+  },
+  "micropower-md200x": {
+    "bytes": 4812753,
+    "etag": "\"6afc8f09-496fd1\"",
+    "lastModified": "Tue, 17 Nov 2026 17:29:45 GMT",
+    "sha256": "be1cd034f6e3b43b73e362b2f9881ce9cffebdd9e88577e71acc03b786db779e",
+    "updated": "2026-12-02"
+  },
+  "micropower-md300bru": {
+    "bytes": 1054687,
+    "etag": "\"672bdda5-1017df\"",
+    "lastModified": "Wed, 06 Nov 2024 21:20:37 GMT",
+    "sha256": "312334a996e69ac72971e5f432013efcc93795bbe854e944eb048c6454b6b1df",
+    "updated": "2026-12-02"
+  },
+  "micropower-md300crw": {
+    "bytes": 2466188,
+    "etag": "\"66d8fb48-25a18c\"",
+    "lastModified": "Thu, 05 Sep 2024 00:28:56 GMT",
+    "sha256": "bf4060a135766e6400a8064abec306bbf463d8fb2a2b79f44e18ad9a99d55321",
+    "updated": "2026-12-02"
+  },
+  "micropower-md300rw": {
+    "bytes": 939058,
+    "etag": "\"6671ac1f-e5432\"",
+    "lastModified": "Tue, 18 Jun 2024 15:47:43 GMT",
+    "sha256": "8e7eb8c809c84664506ce9c46b34327229b97489dcd2559e4372ca831cf555c4",
+    "updated": "2026-12-02"
+  },
+  "micropower-md300rx": {
+    "bytes": 3151577,
+    "etag": "\"6421aa53-3016d9\"",
+    "lastModified": "Mon, 27 Mar 2023 14:38:11 GMT",
+    "sha256": "905c0934145c2c27ffcaba7dd49b30fe131be3a96bcc0e530d9f8ce9684db98b",
+    "updated": "2026-12-02"
+  },
+  "micropower-md300s": {
+    "bytes": 879644,
+    "etag": "\"68f2626a-d6c1c\"",
+    "lastModified": "Fri, 17 Oct 2025 15:36:10 GMT",
+    "sha256": "4e2f8fde4ad5d53f1b7a44434e21c9e931571d2035a6dd40b19e1fc3d8cb01d9",
+    "updated": "2026-12-02"
+  },
+  "micropower-md600bru": {
+    "bytes": 1089354,
+    "etag": "\"67ffb4aa-109f4a\"",
+    "lastModified": "Wed, 16 Apr 2025 13:46:18 GMT",
+    "sha256": "49601a2cb4b453168307c72f3d114aeac6d24854f7da7599762f240fa4b9ae0d",
+    "updated": "2026-12-02"
+  },
+  "micropower-md600cru": {
+    "bytes": 4088821,
+    "etag": "\"6a4c29f6-3e63f5\"",
+    "lastModified": "Mon, 06 Jul 2026 22:19:34 GMT",
+    "sha256": "31545bb27dbfa44ee56d5822bd75eb5ed7768b2a21400c7804372bd8de758e37",
+    "updated": "2026-12-02"
+  },
+  "micropower-md600rui": {
+    "bytes": 923160,
+    "etag": "\"6421aa45-e1618\"",
+    "lastModified": "Mon, 27 Mar 2023 14:37:57 GMT",
+    "sha256": "dc3fc17f792141758138f465eed52b3340dbf05407b663596a594a2e3b75aa0a",
+    "updated": "2026-12-02"
+  },
+  "micropower-md600rwi": {
+    "bytes": 1632334,
+    "etag": "\"68ed739a-18e84e\"",
+    "lastModified": "Mon, 13 Oct 2025 21:48:10 GMT",
+    "sha256": "37f5ecd46392ec87076fa773edb635e11822cc46abe4aaa3759dd6f149e10a29",
+    "updated": "2026-12-02"
+  },
+  "micropower-md900ru": {
+    "bytes": 1355907,
+    "etag": "\"66b1487c-14b083\"",
+    "lastModified": "Mon, 05 Aug 2024 21:47:40 GMT",
+    "sha256": "b44cb964d74575b72ecf28123c50fedffdce7286df7ee68aec026bd05791fc2c",
+    "updated": "2026-12-02"
+  },
+  "micropower-md900rw": {
+    "bytes": 1432474,
+    "etag": "\"66b11db8-15db9a\"",
+    "lastModified": "Mon, 05 Aug 2024 18:45:12 GMT",
+    "sha256": "a8ee8a8e19da985ebc0a827889b0d8b517d89f5064a57b1beabd975a8cf94d12",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdp15015ce2": {
+    "bytes": 1204876,
+    "etag": "\"6afcbc7b-12628c\"",
+    "lastModified": "Tue, 17 Nov 2026 20:43:39 GMT",
+    "sha256": "4d026261c1c4da9224c64c54a5197d5c80096e5a24765646ddf32a964c709067",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdp1515cp": {
+    "bytes": 5936719,
+    "etag": "\"6a4c20ff-5a964f\"",
+    "lastModified": "Mon, 06 Jul 2026 21:41:19 GMT",
+    "sha256": "9a2b7268a0bbba4467796bd6e1c3e80bf275a7061d633d6fb9eb8bb30c8fa80e",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdp20010ce": {
+    "bytes": 2325396,
+    "etag": "\"6af4de06-237b94\"",
+    "lastModified": "Wed, 11 Nov 2026 21:28:38 GMT",
+    "sha256": "2ffa710a81d39bcad3d9a1f13b165256862192e57e7beaa6c101fb06b33aba06",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdp2007ru": {
+    "bytes": 1248239,
+    "etag": "\"6a272eb8-130bef\"",
+    "lastModified": "Mon, 08 Jun 2026 21:06:00 GMT",
+    "sha256": "f5aa96e56b9eb0b2e876dbb6d4068979f49b0a76f63ef76777177ab9152197ca",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdp350010cdn": {
+    "bytes": 2133572,
+    "etag": "\"6af4deec-208e44\"",
+    "lastModified": "Wed, 11 Nov 2026 21:32:28 GMT",
+    "sha256": "6eeacab96373aef1a29a1e5fc5cf57a42b92ab535fd716d562c019b2682b549b",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdp35015ce2": {
+    "bytes": 1992052,
+    "etag": "\"6afcbe4c-1e6574\"",
+    "lastModified": "Tue, 17 Nov 2026 20:51:24 GMT",
+    "sha256": "bcd4d6d38c9d457409136587765b9859aa268af1e11c23b2e61ad0351325437f",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdp4015ru": {
+    "bytes": 1102494,
+    "etag": "\"6a272f9c-10d29e\"",
+    "lastModified": "Mon, 08 Jun 2026 21:09:48 GMT",
+    "sha256": "923dd2c2f44c64930460b000acfc216ed0544320afb95ed05fec6998be73f450",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdp7510ce": {
+    "bytes": 1922135,
+    "etag": "\"6afcbeae-1d5457\"",
+    "lastModified": "Tue, 17 Nov 2026 20:53:02 GMT",
+    "sha256": "07f69cbf3bd9923e101a353dfadb0b48a1a9d0a0bfdb675775b4cd2c0f9f1886",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdr100ly": {
+    "bytes": 1225273,
+    "etag": "\"66d8ba10-12b239\"",
+    "lastModified": "Wed, 04 Sep 2024 19:50:40 GMT",
+    "sha256": "353e62bc92e7f6854ff60d94174bf6309f1b941727a78297f6beee3f7feef299",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdr100sc": {
+    "bytes": 1456796,
+    "etag": "\"6af4c80f-163a9c\"",
+    "lastModified": "Wed, 11 Nov 2026 19:54:55 GMT",
+    "sha256": "0bd3cd3b7b2468ecb80dab0b2ac7ac49b266466a705d20a37eaba35ab3c596db",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdr100sy": {
+    "bytes": 1417432,
+    "etag": "\"672bc924-15a0d8\"",
+    "lastModified": "Wed, 06 Nov 2024 19:53:08 GMT",
+    "sha256": "b83294094789ad773e38af6bc4033e9ea32381feeb6915946cf1fef5c74c7770",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdr10ly": {
+    "bytes": 1275251,
+    "etag": "\"66d2183c-137573\"",
+    "lastModified": "Fri, 30 Aug 2024 19:06:36 GMT",
+    "sha256": "a207c14913473cc6bc6f4ba799cd43599bb437804e4a339889149e51e6f636ed",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdr120hy": {
+    "bytes": 576982,
+    "etag": "\"67b8f8cb-8cdd6\"",
+    "lastModified": "Fri, 21 Feb 2025 22:06:03 GMT",
+    "sha256": "87e8f3e50052726fc9f68cc1eeb2c9dd1258584f8b7b06d32c7e33ed2ce0ce4a",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdr120sny": {
+    "bytes": 696178,
+    "etag": "\"68beef3d-a9f72\"",
+    "lastModified": "Mon, 08 Sep 2025 14:59:09 GMT",
+    "sha256": "58516d259e41b1bbda955cc1c106201a92710f64ddcf551fbb87a91d24c442c3",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdr120wy": {
+    "bytes": 1045960,
+    "etag": "\"67c63114-ff5c8\"",
+    "lastModified": "Mon, 03 Mar 2025 22:45:40 GMT",
+    "sha256": "0e5f71c6a2f058c838a0304a49658a30ed1195e28341954d9bba9705e4e4da8b",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdr150sy": {
+    "bytes": 1635283,
+    "etag": "\"672bd7dd-18f3d3\"",
+    "lastModified": "Wed, 06 Nov 2024 20:55:57 GMT",
+    "sha256": "fc03ad5fe5a0ad1761906ff4a4e8acf6607d73754cc0ffb07229ebce1c66d0af",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdr15sy": {
+    "bytes": 1420213,
+    "etag": "\"672bd539-15abb5\"",
+    "lastModified": "Wed, 06 Nov 2024 20:44:41 GMT",
+    "sha256": "6354177eca208572267cca8d49af43f35fa31b00739b100d07a34b119b2a90d4",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdr20ly": {
+    "bytes": 1259441,
+    "etag": "\"66d21320-1337b1\"",
+    "lastModified": "Fri, 30 Aug 2024 18:44:48 GMT",
+    "sha256": "dc5120918bafd47ba362f11e2e2ada1134f404aa5cc67123f6196103a06b8f23",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdr240hy": {
+    "bytes": 596418,
+    "etag": "\"6765e73e-919c2\"",
+    "lastModified": "Fri, 20 Dec 2024 21:53:02 GMT",
+    "sha256": "c97846e73b3aca51d3eb57425d2dc68ee53817c7d261f7c1a711208fb8882ecf",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdr240sny": {
+    "bytes": 555878,
+    "etag": "\"67d84365-87b66\"",
+    "lastModified": "Mon, 17 Mar 2025 15:44:37 GMT",
+    "sha256": "dc5def23a92c96b2c220424d02f98472aeaa482cf0fd9f4845d47ec5b6aced9a",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdr240ty": {
+    "bytes": 564906,
+    "etag": "\"67ffb4af-89eaa\"",
+    "lastModified": "Wed, 16 Apr 2025 13:46:23 GMT",
+    "sha256": "3e52f9a19026ad16183a9a0bc1c833ecc4aea3613a101eb1b99a8b9bcc891e48",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdr240wc": {
+    "bytes": 2780586,
+    "etag": "\"6a2c15a9-2a6daa\"",
+    "lastModified": "Fri, 12 Jun 2026 14:20:25 GMT",
+    "sha256": "70aa620971dc0b1b3f3b7698ffab4ea038ff6853ece859d607ec7373a94fe494",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdr240wy": {
+    "bytes": 1020161,
+    "etag": "\"67ffb4b0-f9101\"",
+    "lastModified": "Wed, 16 Apr 2025 13:46:24 GMT",
+    "sha256": "5a288961ba9299d7b14396f1ce767cb9d1583d8efae71e3d4981c7ceebb5e010",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdr30sy": {
+    "bytes": 1713876,
+    "etag": "\"672bd6e9-1a26d4\"",
+    "lastModified": "Wed, 06 Nov 2024 20:51:53 GMT",
+    "sha256": "d90027e5e407e7168d3396942728b81ec9f713949e6b7bd62eb47da37d06af27",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdr40ly": {
+    "bytes": 1626209,
+    "etag": "\"66d21877-18d061\"",
+    "lastModified": "Fri, 30 Aug 2024 19:07:35 GMT",
+    "sha256": "1fa7c5114629a2241e5ad5160083313cee3df85bc2e43edfb24ea8e9bf015f9e",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdr480hy": {
+    "bytes": 726361,
+    "etag": "\"67c60734-b1559\"",
+    "lastModified": "Mon, 03 Mar 2025 19:47:00 GMT",
+    "sha256": "3b66c2538048c9fc31ea8146cfc75268239f671031f5eeabf219361c122d0aad",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdr480sny": {
+    "bytes": 589505,
+    "etag": "\"67c62fc3-8fec1\"",
+    "lastModified": "Mon, 03 Mar 2025 22:40:03 GMT",
+    "sha256": "3662a77685b7556c0b7e73632eb83c1a24d8aac52b421478321460bb8b2fbd4a",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdr480ty": {
+    "bytes": 990889,
+    "etag": "\"67082a1b-f1ea9\"",
+    "lastModified": "Thu, 10 Oct 2024 19:25:15 GMT",
+    "sha256": "8c300f433974dfcffaa532f945b59b8157d25c47341b0003193ee5feed272c12",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdr480wy": {
+    "bytes": 906581,
+    "etag": "\"67ffb4b2-dd555\"",
+    "lastModified": "Wed, 16 Apr 2025 13:46:26 GMT",
+    "sha256": "1422d02fa0001e0e3341d32dda54c6344a531d824c02c097b6ebe60f514bcd8b",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdr60lc": {
+    "bytes": 774673,
+    "etag": "\"6afcc1ed-bd211\"",
+    "lastModified": "Tue, 17 Nov 2026 21:06:53 GMT",
+    "sha256": "e938b90826c6fe87a08d11e30b8306d11b5cef1df6aafa36dbda624aaca5ad5c",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdr60ly": {
+    "bytes": 1724047,
+    "etag": "\"66d21326-1a4e8f\"",
+    "lastModified": "Fri, 30 Aug 2024 18:44:54 GMT",
+    "sha256": "11dbb9e115dfeb74d53857cfbd08f066e7abaa24229ab1c68d0e6360e24e356c",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdr60sc": {
+    "bytes": 635403,
+    "etag": "\"6afcc123-9b20b\"",
+    "lastModified": "Tue, 17 Nov 2026 21:03:31 GMT",
+    "sha256": "dcc6b2792295517a0d6d62183c80ab110347d68dd1882ecaf3732f0a55260635",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdr60sy": {
+    "bytes": 1519096,
+    "etag": "\"672bc961-172df8\"",
+    "lastModified": "Wed, 06 Nov 2024 19:54:09 GMT",
+    "sha256": "782f381ef78f4daa4bb7b52a64cb5bcb754a86bf326629bf0eac0afbe5549771",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdr60wy": {
+    "bytes": 578613,
+    "etag": "\"67ffb4ad-8d435\"",
+    "lastModified": "Wed, 16 Apr 2025 13:46:21 GMT",
+    "sha256": "389c762ecfdf25065d153a56c532eafbed097d1afef6c55fc14be285967189ab",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdr75sny": {
+    "bytes": 933561,
+    "etag": "\"67c62ef1-e3eb9\"",
+    "lastModified": "Mon, 03 Mar 2025 22:36:33 GMT",
+    "sha256": "e42d63dbc10c6bce25bd0f24f95b5a392c9cf756761de9f986157931376d72ef",
+    "updated": "2026-12-02"
+  },
+  "micropower-mdr960hy": {
+    "bytes": 1129241,
+    "etag": "\"67ffb4b3-113b19\"",
+    "lastModified": "Wed, 16 Apr 2025 13:46:27 GMT",
+    "sha256": "bc4efdb31b5021345ac111797c3efbf4ec783ec92ca3ea1f0acb68de5e03fc41",
+    "updated": "2026-12-02"
+  },
+  "micropower-me02si": {
+    "bytes": 2629138,
+    "etag": "\"64d676ae-281e12\"",
+    "lastModified": "Fri, 11 Aug 2023 17:58:06 GMT",
+    "sha256": "fcc53e3aedec2fa693fc0f7dc50f8b468b124dff9fc47cf961b758ab68e70295",
+    "updated": "2026-12-02"
+  },
+  "micropower-me05si": {
+    "bytes": 2479698,
+    "etag": "\"6421aa6a-25d652\"",
+    "lastModified": "Mon, 27 Mar 2023 14:38:34 GMT",
+    "sha256": "b89092f4765f851496ab28766c5597591258206d08f905b92581f22efdcca97f",
+    "updated": "2026-12-02"
+  },
+  "micropower-me100b": {
+    "bytes": 968385,
+    "etag": "\"68814cb5-ec6c1\"",
+    "lastModified": "Wed, 23 Jul 2025 20:57:25 GMT",
+    "sha256": "a1b2d52ec29fc885a0239ba19c9bd10e4ffe9ec1c3ce14af10b56e14a54a30e6",
+    "updated": "2026-12-02"
+  },
+  "micropower-me100c": {
+    "bytes": 8567450,
+    "etag": "\"6a3ed37a-82ba9a\"",
+    "lastModified": "Fri, 26 Jun 2026 19:31:06 GMT",
+    "sha256": "826427713e68c71794544ee0ff39ef87ff8cbc0de2746e3184d3f53707a5decb",
+    "updated": "2026-12-02"
+  },
+  "micropower-me100si": {
+    "bytes": 2432672,
+    "etag": "\"667b377b-251ea0\"",
+    "lastModified": "Tue, 25 Jun 2024 21:32:43 GMT",
+    "sha256": "483fe861118c107c39d9f4896927386c4ee386ea300c43f8062210c2ca57fb8d",
+    "updated": "2026-12-02"
+  },
+  "micropower-me200b": {
+    "bytes": 1859221,
+    "etag": "\"66d2132d-1c5e95\"",
+    "lastModified": "Fri, 30 Aug 2024 18:45:01 GMT",
+    "sha256": "750a647789b6c3f609efe4ab9ff3c4fff2fb90c3e5319852ab4795d05538e9c5",
+    "updated": "2026-12-02"
+  },
+  "micropower-me200si": {
+    "bytes": 2746410,
+    "etag": "\"6685a26c-29e82a\"",
+    "lastModified": "Wed, 03 Jul 2024 19:11:40 GMT",
+    "sha256": "88b554edd65bcd5038bac94ad538b8a414141ff01f22a9a90bbe3860bcc5224b",
+    "updated": "2026-12-02"
+  },
+  "micropower-me300ru": {
+    "bytes": 2156238,
+    "etag": "\"6616c3c9-20e6ce\"",
+    "lastModified": "Wed, 10 Apr 2024 16:52:25 GMT",
+    "sha256": "9e651196fc6124207cb478e086632f87671c7be58d90e4b6e92ec1c6fddc36a0",
+    "updated": "2026-12-02"
+  },
+  "micropower-mg1000ru": {
+    "bytes": 2310261,
+    "etag": "\"667ed5ad-234075\"",
+    "lastModified": "Fri, 28 Jun 2024 15:24:29 GMT",
+    "sha256": "7c3fcd97278ff7e08e492997695be8e961a8436b2d5e33126e8302b2161068cf",
+    "updated": "2026-12-02"
+  },
+  "micropower-mg1000rw": {
+    "bytes": 3342864,
+    "etag": "\"667dcf0c-330210\"",
+    "lastModified": "Thu, 27 Jun 2024 20:43:56 GMT",
+    "sha256": "71f11f7380925b0c16a51280e45aeef745f0b9c2d1b393b97885e9b6c5ef183d",
+    "updated": "2026-12-02"
+  },
+  "micropower-mg100i": {
+    "bytes": 2983892,
+    "etag": "\"64d67b0b-2d87d4\"",
+    "lastModified": "Fri, 11 Aug 2023 18:16:43 GMT",
+    "sha256": "8cb5d09a4548a6d07612491406e241ddeb47dd469f1041e2f116025d8f9d6a11",
+    "updated": "2026-12-02"
+  },
+  "micropower-mg1200ru": {
+    "bytes": 3591259,
+    "etag": "\"64d67f71-36cc5b\"",
+    "lastModified": "Fri, 11 Aug 2023 18:35:29 GMT",
+    "sha256": "44c451234b42627e8b3e002c8ae3acc2de7151775698ab25c0537c16311c7e8b",
+    "updated": "2026-12-02"
+  },
+  "micropower-mg1500ru": {
+    "bytes": 3847337,
+    "etag": "\"64d68217-3ab4a9\"",
+    "lastModified": "Fri, 11 Aug 2023 18:46:47 GMT",
+    "sha256": "cef996218749c046d48518e1bf4fbbab932e5c6f5f27a44b8524bf24e7fff2db",
+    "updated": "2026-12-02"
+  },
+  "micropower-mg200bi": {
+    "bytes": 1299843,
+    "etag": "\"67ffb4b5-13d583\"",
+    "lastModified": "Wed, 16 Apr 2025 13:46:29 GMT",
+    "sha256": "2125c41a8bdd912267ade8d4ea052e5b6da9cee0441173533e0598ce3986d481",
+    "updated": "2026-12-02"
+  },
+  "micropower-mg200mrri4": {
+    "bytes": 241208,
+    "etag": "\"6421ba7e-3ae38\"",
+    "lastModified": "Mon, 27 Mar 2023 15:47:10 GMT",
+    "sha256": "91f2a5d6c51b1f8e152bb8f104fc3248d06e8b1e0bf51ad3a27853239f4ae1ef",
+    "updated": "2026-12-02"
+  },
+  "micropower-mg200x": {
+    "bytes": 2355099,
+    "etag": "\"6685a27a-23ef9b\"",
+    "lastModified": "Wed, 03 Jul 2024 19:11:54 GMT",
+    "sha256": "547213e8c174fb53a951298094ccefc31049175816693306db2eded0e2de62c1",
+    "updated": "2026-12-02"
+  },
+  "micropower-mg600ru": {
+    "bytes": 2657179,
+    "etag": "\"64d67dce-288b9b\"",
+    "lastModified": "Fri, 11 Aug 2023 18:28:30 GMT",
+    "sha256": "2d58861c4be3015ab9826167e56fdc290be3fbeb3e049207332fcf0854529021",
+    "updated": "2026-12-02"
+  },
+  "micropower-mg800ru": {
+    "bytes": 3225814,
+    "etag": "\"64d67e00-3138d6\"",
+    "lastModified": "Fri, 11 Aug 2023 18:29:20 GMT",
+    "sha256": "bc6cf978d4d99bbc2de3cb87f37d31576e615cc78f4bc8cca22ad9afcd8712f3",
+    "updated": "2026-12-02"
+  },
+  "micropower-mg800rw": {
+    "bytes": 3784302,
+    "etag": "\"64d67e9c-39be6e\"",
+    "lastModified": "Fri, 11 Aug 2023 18:31:56 GMT",
+    "sha256": "1f74be1dba153a4930bd68e9083de9444d7d4e289b25c9327ed9dce768d8d864",
+    "updated": "2026-12-02"
+  },
+  "micropower-mh02si": {
+    "bytes": 3999311,
+    "etag": "\"68ed4c0c-3d064f\"",
+    "lastModified": "Mon, 13 Oct 2025 18:59:24 GMT",
+    "sha256": "af72092768d5f8a08c5fb08f6d233990f6e2b3d2f886678c9227828b0dbb44f1",
+    "updated": "2026-12-02"
+  },
+  "micropower-mh05si": {
+    "bytes": 3627169,
+    "etag": "\"68ed4bbe-3758a1\"",
+    "lastModified": "Mon, 13 Oct 2025 18:58:06 GMT",
+    "sha256": "966b43179dbcc1bbadd1df3b6ee9c3bc0da180932d1e1905943f97d4affab715",
+    "updated": "2026-12-02"
+  },
+  "micropower-mh100si": {
+    "bytes": 3433191,
+    "etag": "\"68ed4b5c-3462e7\"",
+    "lastModified": "Mon, 13 Oct 2025 18:56:28 GMT",
+    "sha256": "5bfa1b6b6d50bb9e22cdbbc37f5157cdb6dbd3559a2bcda2a5ea2aa6bb2d9df4",
+    "updated": "2026-12-02"
+  },
+  "micropower-mh200rw": {
+    "bytes": 2397601,
+    "etag": "\"6515dc4f-2495a1\"",
+    "lastModified": "Thu, 28 Sep 2023 20:04:31 GMT",
+    "sha256": "0a0a22e50191a9418cea6a4573938787748ca7efc9b1b752d165a2af6cd87167",
+    "updated": "2026-12-02"
+  },
+  "micropower-mh300rw": {
+    "bytes": 2385253,
+    "etag": "\"6515d86f-246565\"",
+    "lastModified": "Thu, 28 Sep 2023 19:47:59 GMT",
+    "sha256": "e1f69d47fd105350a271bd6deabca95f23720c591ac67b825cc29db2fe36e4de",
+    "updated": "2026-12-02"
+  },
+  "micropower-mh600ru": {
+    "bytes": 2497672,
+    "etag": "\"6515d437-261c88\"",
+    "lastModified": "Thu, 28 Sep 2023 19:29:59 GMT",
+    "sha256": "2a3700778d7ee32a986d0f160a5b04f2627c015a10a4ad135024b1dc1009df18",
+    "updated": "2026-12-02"
+  },
+  "micropower-mhb400sru": {
+    "bytes": 1106050,
+    "etag": "\"68236d47-10e082\"",
+    "lastModified": "Tue, 13 May 2025 16:03:19 GMT",
+    "sha256": "8d08151babb35c2c29f9c753ab6b814527bcf02a8aa593d9445e52be4b74dc73",
+    "updated": "2026-12-02"
+  },
+  "micropower-mi1000bru": {
+    "bytes": 1959992,
+    "etag": "\"66d09b8b-1de838\"",
+    "lastModified": "Thu, 29 Aug 2024 16:02:19 GMT",
+    "sha256": "ce52ba8dc607e1f13d6b872dcb822bd0843df9db2c93e660f28faab87824a43c",
+    "updated": "2026-12-02"
+  },
+  "micropower-mi1000cru": {
+    "bytes": 1804606,
+    "etag": "\"6a8ddc91-1b893e\"",
+    "lastModified": "Tue, 25 Aug 2026 18:18:57 GMT",
+    "sha256": "321e7999679b76227bd7154ff401242a531887e62fce754b7cf080fb073d8caf",
+    "updated": "2026-12-02"
+  },
+  "micropower-mi1000rw": {
+    "bytes": 1193907,
+    "etag": "\"667ed5b6-1237b3\"",
+    "lastModified": "Fri, 28 Jun 2024 15:24:38 GMT",
+    "sha256": "d3385c7108b4afe748193ce65ab48639dfc5d6d3628b9dd16fe00fea2368be08",
+    "updated": "2026-12-02"
+  },
+  "micropower-mi1500bru": {
+    "bytes": 1170587,
+    "etag": "\"671abd2c-11dc9b\"",
+    "lastModified": "Thu, 24 Oct 2024 21:33:32 GMT",
+    "sha256": "c0b146613513afcc5c0ab1d7325a2568f2f381040530a8b2be4f3218d517fc39",
+    "updated": "2026-12-02"
+  },
+  "micropower-mi1500cru": {
+    "bytes": 9586130,
+    "etag": "\"6a4c2733-9245d2\"",
+    "lastModified": "Mon, 06 Jul 2026 22:07:47 GMT",
+    "sha256": "5b6eb0bb64ab0a0fd811b5ddec64c9472f86835d97cdebcab37c5dc931a86c4d",
+    "updated": "2026-12-02"
+  },
+  "micropower-mi1500rw": {
+    "bytes": 604852,
+    "etag": "\"667ed5d2-93ab4\"",
+    "lastModified": "Fri, 28 Jun 2024 15:25:06 GMT",
+    "sha256": "d1337b5ad2beae2e90277682377f73bcd7ea88c8fec89ddb191ab367161e2815",
+    "updated": "2026-12-02"
+  },
+  "micropower-mi2000bru": {
+    "bytes": 936642,
+    "etag": "\"671abd33-e4ac2\"",
+    "lastModified": "Thu, 24 Oct 2024 21:33:39 GMT",
+    "sha256": "217f6c9d9bb5d3760f303f3c514d3a27900a63454faf8f76fed09842a184854d",
+    "updated": "2026-12-02"
+  },
+  "micropower-mi2000cru": {
+    "bytes": 8132436,
+    "etag": "\"6a4c281f-7c1754\"",
+    "lastModified": "Mon, 06 Jul 2026 22:11:43 GMT",
+    "sha256": "bbe628d3d2cd3a9ef05e85fb269a8f0ba49bcf6e9a9f60bbc88d3ed41f01dc48",
+    "updated": "2026-12-02"
+  },
+  "micropower-mi2500ru": {
+    "bytes": 872457,
+    "etag": "\"6421baf9-d5009\"",
+    "lastModified": "Mon, 27 Mar 2023 15:49:13 GMT",
+    "sha256": "7ed430b9a88862334bb912e03561bb10df04939a6445e5f5484bbdda26250876",
+    "updated": "2026-12-02"
+  },
+  "micropower-mi2500rw": {
+    "bytes": 946801,
+    "etag": "\"64a99136-e7271\"",
+    "lastModified": "Sat, 08 Jul 2023 16:39:18 GMT",
+    "sha256": "9bfa63cd9c2dffee049eea2c43d3021a85085bde6f0342a5c45ef455cd0a15e2",
+    "updated": "2026-12-02"
+  },
+  "micropower-mi3000bru": {
+    "bytes": 1483288,
+    "etag": "\"6830e461-16a218\"",
+    "lastModified": "Fri, 23 May 2025 21:10:57 GMT",
+    "sha256": "ff66d246c1a09571fa639d85095e45d9fe9ba28a0edec2d12a591db2e7ceb6ad",
+    "updated": "2026-12-02"
+  },
+  "micropower-mi3000cru": {
+    "bytes": 999198,
+    "etag": "\"69e63954-f3f1e\"",
+    "lastModified": "Mon, 20 Apr 2026 14:33:56 GMT",
+    "sha256": "fe0b18282fed51e76f5ff841c50060d2959338e9b9e4e84c942eb10a1fae7d57",
+    "updated": "2026-12-02"
+  },
+  "micropower-mi3000ru": {
+    "bytes": 480630,
+    "etag": "\"6421bc10-75576\"",
+    "lastModified": "Mon, 27 Mar 2023 15:53:52 GMT",
+    "sha256": "87ac77b0f6a2754e0bb4d28742d99c1fa8d59c968bf3ff4af27a8fb0d5a3b272",
+    "updated": "2026-12-02"
+  },
+  "micropower-mi3000rw": {
+    "bytes": 465043,
+    "etag": "\"6421b50a-71893\"",
+    "lastModified": "Mon, 27 Mar 2023 15:23:54 GMT",
+    "sha256": "191779512a375c89e053e8ccfdf3ee0ea8954b8e8f4d0a2577cd0ecf1801bf76",
+    "updated": "2026-12-02"
+  },
+  "micropower-mi4000bru": {
+    "bytes": 1029748,
+    "etag": "\"6830d62d-fb674\"",
+    "lastModified": "Fri, 23 May 2025 20:10:21 GMT",
+    "sha256": "d2daf65c01c04e333c10901db8885a59d99ffe0512f0ec498e22e30dfe4784f7",
+    "updated": "2026-12-02"
+  },
+  "micropower-mi4000ru": {
+    "bytes": 657395,
+    "etag": "\"684b37ae-a07f3\"",
+    "lastModified": "Thu, 12 Jun 2025 20:25:18 GMT",
+    "sha256": "b19577dc0de784de2b6d43dfc086e55e621e0445f90e723944d0ef689957d5aa",
+    "updated": "2026-12-02"
+  },
+  "micropower-mi600bru": {
+    "bytes": 1033380,
+    "etag": "\"66c8b173-fc4a4\"",
+    "lastModified": "Fri, 23 Aug 2024 15:57:39 GMT",
+    "sha256": "bb63be4ee87ea6f319b03463519de81ea7ed019b19bc26a1d824c14b9346671e",
+    "updated": "2026-12-02"
+  },
+  "micropower-mi600cru": {
+    "bytes": 5964639,
+    "etag": "\"6a21d00d-5b035f\"",
+    "lastModified": "Thu, 04 Jun 2026 19:20:45 GMT",
+    "sha256": "dbb0eac35c5f8a82ef27ceb27d4c9e3a2f3af1a5ed33415fad0e0fc760bf7471",
+    "updated": "2026-12-02"
+  },
+  "micropower-mig120": {
+    "bytes": 935021,
+    "etag": "\"66718efe-e446d\"",
+    "lastModified": "Tue, 18 Jun 2024 13:43:26 GMT",
+    "sha256": "3231718d48689fe7afb8558d95d02f30ae17f98f3e688af8ae7ba1a371f4649f",
+    "updated": "2026-12-02"
+  },
+  "micropower-ml100": {
+    "bytes": 3296108,
+    "etag": "\"6515cad7-324b6c\"",
+    "lastModified": "Thu, 28 Sep 2023 18:49:59 GMT",
+    "sha256": "576ad824d9dc96d2222d84c4c7faabea1646dc34f4717153af934d3b5f4cacf4",
+    "updated": "2026-12-02"
+  },
+  "micropower-ml100b": {
+    "bytes": 1178175,
+    "etag": "\"68814d19-11fa3f\"",
+    "lastModified": "Wed, 23 Jul 2025 20:59:05 GMT",
+    "sha256": "7e511713ca6760765483fbbb0430e1b4426f6cd79f725f620118582f0dc51c91",
+    "updated": "2026-12-02"
+  },
+  "micropower-ml100bi": {
+    "bytes": 1391870,
+    "etag": "\"6840a869-153cfe\"",
+    "lastModified": "Wed, 04 Jun 2025 20:11:21 GMT",
+    "sha256": "2cbd825a0d2f61abca1096c1cbece598e799ea3c39e4b42d2a9f4889c13c5d5d",
+    "updated": "2026-12-02"
+  },
+  "micropower-ml100dc": {
+    "bytes": 2022185,
+    "etag": "\"6a3ecf04-1edb29\"",
+    "lastModified": "Fri, 26 Jun 2026 19:12:04 GMT",
+    "sha256": "dced3c9522c7bf06af63bc323a31e8cc8cab7ecd389f6ff6476046c59b553fc2",
+    "updated": "2026-12-02"
+  },
+  "micropower-ml100dci": {
+    "bytes": 2268176,
+    "etag": "\"69f220da-229c10\"",
+    "lastModified": "Wed, 29 Apr 2026 15:16:42 GMT",
+    "sha256": "7f799bb49b7ddfadcd273bdc39e70f15081999e994f64f15ffcdedbd78bcfdb1",
+    "updated": "2026-12-02"
+  },
+  "micropower-ml100i": {
+    "bytes": 1901197,
+    "etag": "\"6675d8a8-1d028d\"",
+    "lastModified": "Fri, 21 Jun 2024 19:46:48 GMT",
+    "sha256": "34e5d4ff4b3a6f2794404666d908c9e8d7c972e364aee9612ee3470132cb7541",
+    "updated": "2026-12-02"
+  },
+  "micropower-ml100mri4": {
+    "bytes": 258676,
+    "etag": "\"6421b620-3f274\"",
+    "lastModified": "Mon, 27 Mar 2023 15:28:32 GMT",
+    "sha256": "21f22c3f2cf66ee31607e046d457fc0d2c83651fdae20908868bf3509a242981",
+    "updated": "2026-12-02"
+  },
+  "micropower-ml100rw": {
+    "bytes": 1790217,
+    "etag": "\"6515c4e7-1b5109\"",
+    "lastModified": "Thu, 28 Sep 2023 18:24:39 GMT",
+    "sha256": "96b996cbc727ee15d06cce4b9b767a108e3ab68dff0cb2fe7ec5f0e5781161f7",
+    "updated": "2026-12-02"
+  },
+  "micropower-ml100sc": {
+    "bytes": 2106910,
+    "etag": "\"6a15b8af-20261e\"",
+    "lastModified": "Tue, 26 May 2026 15:13:51 GMT",
+    "sha256": "ca7a18dd2297d89025b55d7bea1bf712687d038fec737c4bfefea8ae057e6092",
+    "updated": "2026-12-02"
+  },
+  "micropower-ml100sci": {
+    "bytes": 2044157,
+    "etag": "\"69f2200e-1f30fd\"",
+    "lastModified": "Wed, 29 Apr 2026 15:13:18 GMT",
+    "sha256": "1e0e887f98fde4fa172954f3ed2f6a553ecf03a4339442cd619c94c2cefce1c3",
+    "updated": "2026-12-02"
+  },
+  "micropower-ml100sri": {
+    "bytes": 5171066,
+    "etag": "\"6515c7ae-4ee77a\"",
+    "lastModified": "Thu, 28 Sep 2023 18:36:30 GMT",
+    "sha256": "3c19509e4d2bc9c4cb66ca39c6af3947c376a370de346ab5fdb5b1aaea3a7b5f",
+    "updated": "2026-12-02"
+  },
+  "micropower-ml200": {
+    "bytes": 1532536,
+    "etag": "\"6515c017-176278\"",
+    "lastModified": "Thu, 28 Sep 2023 18:04:07 GMT",
+    "sha256": "62146a8c7cfb08385bfb3b241b5cb9061beca3909d6bcc393820043cd843c155",
+    "updated": "2026-12-02"
+  },
+  "micropower-ml200b": {
+    "bytes": 790525,
+    "etag": "\"67ec36f0-c0ffd\"",
+    "lastModified": "Tue, 01 Apr 2025 18:56:48 GMT",
+    "sha256": "9b1b8ff3ef3a01010c171f74c23653894a7b787df8b612c6f9e1f474eea0bf4a",
+    "updated": "2026-12-02"
+  },
+  "micropower-ml200bi": {
+    "bytes": 996242,
+    "etag": "\"66d8ba15-f3392\"",
+    "lastModified": "Wed, 04 Sep 2024 19:50:45 GMT",
+    "sha256": "4fb2b4607518874b8aff4b233499a4efa87dc3ae0c9d42202f51935da6e66818",
+    "updated": "2026-12-02"
+  },
+  "micropower-ml200mrri4": {
+    "bytes": 746978,
+    "etag": "\"6421b8ab-b65e2\"",
+    "lastModified": "Mon, 27 Mar 2023 15:39:23 GMT",
+    "sha256": "2ea1a08c66e50c9b632f25b6d649b95c1b1bc10168d5db89e5f71b34d94cbde2",
+    "updated": "2026-12-02"
+  },
+  "micropower-ml300ru": {
+    "bytes": 1533449,
+    "etag": "\"667b377e-176609\"",
+    "lastModified": "Tue, 25 Jun 2024 21:32:46 GMT",
+    "sha256": "fc8abbacf5960c098c1b3869a0c8dfbc27b4c8cea923f90811f162ec44bdd46f",
+    "updated": "2026-12-02"
+  },
+  "micropower-ml600ru": {
+    "bytes": 2077175,
+    "etag": "\"6515c0ef-1fb1f7\"",
+    "lastModified": "Thu, 28 Sep 2023 18:07:43 GMT",
+    "sha256": "eb437cbe6021dea81b4126804fc18a50f715663b9b457cf7d4d0f7e380d4d21d",
+    "updated": "2026-12-02"
+  },
+  "micropower-mlsr050c": {
+    "bytes": 1632074,
+    "etag": "\"69b97366-18e74a\"",
+    "lastModified": "Tue, 17 Mar 2026 15:29:42 GMT",
+    "sha256": "05995131861deb123b62016fa84e33fca25a912570bb21127ab5237f57f2c3a4",
+    "updated": "2026-12-02"
+  },
+  "micropower-mlsr100": {
+    "bytes": 1651497,
+    "etag": "\"66b14884-193329\"",
+    "lastModified": "Mon, 05 Aug 2024 21:47:48 GMT",
+    "sha256": "8a7a45154b6636d2d0a8d0e3e250428148651542f34b699bd7bd806c6a16f7e7",
+    "updated": "2026-12-02"
+  },
+  "micropower-mlsr100c": {
+    "bytes": 1438611,
+    "etag": "\"69b973b5-15f393\"",
+    "lastModified": "Tue, 17 Mar 2026 15:31:01 GMT",
+    "sha256": "adf469a35542a7b96f34837102a62e5e71a0b8fd8a4534efd78cb8c4b23c77a5",
+    "updated": "2026-12-02"
+  },
+  "micropower-mlsr7805cm": {
+    "bytes": 2440738,
+    "etag": "\"6a4c2902-253e22\"",
+    "lastModified": "Mon, 06 Jul 2026 22:15:30 GMT",
+    "sha256": "50c082a7a5f607d3aa3825859fa63b6069c94659e06a0bc84c2bbd3223a44c49",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpe1000cm": {
+    "bytes": 6248398,
+    "etag": "\"679bed67-5f57ce\"",
+    "lastModified": "Thu, 30 Jan 2025 21:21:43 GMT",
+    "sha256": "13f0fa5cef47c79ecf8f792e6d4e2b81ab5b8570a5b95b7aa97c27dbd2e5092e",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpe1000cmu": {
+    "bytes": 2772019,
+    "etag": "\"693c6f08-2a4c33\"",
+    "lastModified": "Fri, 12 Dec 2025 19:37:44 GMT",
+    "sha256": "bbc85aeb655e8e70cb97bfc7d80222beb5425d565d309145871052604dc7e1d8",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpe1000sar": {
+    "bytes": 775198,
+    "etag": "\"67c631f5-bd41e\"",
+    "lastModified": "Mon, 03 Mar 2025 22:49:25 GMT",
+    "sha256": "73e8e33374d288cfcb9f84bf54bd36b6dd422ea212b4a762e6b254e19120a6b5",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpe100c": {
+    "bytes": 1297401,
+    "etag": "\"6797b918-13cbf9\"",
+    "lastModified": "Mon, 27 Jan 2025 16:49:28 GMT",
+    "sha256": "7a75aa1b84c8bc22404ccbe67c93217f2e277fbead510503551826582f164de3",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpe1500cm": {
+    "bytes": 2866891,
+    "etag": "\"67f035bb-2bbecb\"",
+    "lastModified": "Fri, 04 Apr 2025 19:40:43 GMT",
+    "sha256": "59052f03ce5a8d554b6b340023772b59241cf77e7db96b510c8739b804d2d1d5",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpe150c": {
+    "bytes": 1398713,
+    "etag": "\"6840a8b0-1557b9\"",
+    "lastModified": "Wed, 04 Jun 2025 20:12:32 GMT",
+    "sha256": "8aba7a276ed3586d22adb93199845e3fd0e68afc63f53d6d0752c13e2a17170e",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpe200c": {
+    "bytes": 1555577,
+    "etag": "\"677716c6-17bc79\"",
+    "lastModified": "Thu, 02 Jan 2025 22:44:22 GMT",
+    "sha256": "a021f85b2b4694002c61a90aed40ec4ab5e055521972d3623f46d36a162b24e9",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpe200cmu": {
+    "bytes": 1353146,
+    "etag": "\"693c728a-14a5ba\"",
+    "lastModified": "Fri, 12 Dec 2025 19:52:42 GMT",
+    "sha256": "74dbcba34101214afbaa77aa567951b894d66361f5bdd5e30c77bd76e943be98",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpe3000cm": {
+    "bytes": 2540499,
+    "etag": "\"693c6e00-26c3d3\"",
+    "lastModified": "Fri, 12 Dec 2025 19:33:20 GMT",
+    "sha256": "7ae29eb14f84fcde3dcedfd0bb4ca88e4bdc7fe65eccb13454f4744338328997",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpe320cm": {
+    "bytes": 1155572,
+    "etag": "\"67ffb4b8-11a1f4\"",
+    "lastModified": "Wed, 16 Apr 2025 13:46:32 GMT",
+    "sha256": "6443584faf042a6daa8e084c60287865c5e8b7824cd3acb4d057362beb5f3836",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpe350c": {
+    "bytes": 1067964,
+    "etag": "\"69b97240-104bbc\"",
+    "lastModified": "Tue, 17 Mar 2026 15:24:48 GMT",
+    "sha256": "23cc0d87b1954d566610035c3c118c1272ab50f22150f9e6b1687e647f4572ae",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpe350cmu": {
+    "bytes": 1647584,
+    "etag": "\"693c70e9-1923e0\"",
+    "lastModified": "Fri, 12 Dec 2025 19:45:45 GMT",
+    "sha256": "97c9bdced1fc051e289d53912529d562d817671000ca171c52557a5535998d35",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpe35c": {
+    "bytes": 1305033,
+    "etag": "\"6771c831-13e9c9\"",
+    "lastModified": "Sun, 29 Dec 2024 22:07:45 GMT",
+    "sha256": "b8c70dbd9c895b84638aca813f997863da06589129bb26497163b3371d4f33b0",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpe450c": {
+    "bytes": 1446834,
+    "etag": "\"67ffb4ac-1613b2\"",
+    "lastModified": "Wed, 16 Apr 2025 13:46:20 GMT",
+    "sha256": "11f355acf179a18a76c9ad4751b986665b1ac63fc27f31e6bde65276f7bb273f",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpe5000cm": {
+    "bytes": 4303694,
+    "etag": "\"6afcbd00-41ab4e\"",
+    "lastModified": "Tue, 17 Nov 2026 20:45:52 GMT",
+    "sha256": "f83c154acf8ebaad1af51f9b4c3b8f444486cadeda773dd7b91e71b8d8417591",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpe500cmu": {
+    "bytes": 1587757,
+    "etag": "\"6797b995-183a2d\"",
+    "lastModified": "Mon, 27 Jan 2025 16:51:33 GMT",
+    "sha256": "354f5bd0c055cf08b873e33579dc555e444c704881dc412a1ab9b9b3fdbbf22d",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpe50c": {
+    "bytes": 1293025,
+    "etag": "\"6771c7e1-13bae1\"",
+    "lastModified": "Sun, 29 Dec 2024 22:06:25 GMT",
+    "sha256": "384f172b6855678893b359ac1fe5f68c0e200b26362ce5bede7fc423c2adea08",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpe600cm": {
+    "bytes": 1394707,
+    "etag": "\"68016300-154813\"",
+    "lastModified": "Thu, 17 Apr 2025 20:22:24 GMT",
+    "sha256": "3b0e7c026bc286c0073043f150515cc840033cf4f5f406f2176fa51b06b4a6ba",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpe700sar": {
+    "bytes": 807892,
+    "etag": "\"680162b2-c53d4\"",
+    "lastModified": "Thu, 17 Apr 2025 20:21:06 GMT",
+    "sha256": "042ddd8fbe812b6141aea96b765e4c3a05446fa03652466cad0d38f0b21b83aa",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpe750cmu": {
+    "bytes": 1908192,
+    "etag": "\"687a66fe-1d1de0\"",
+    "lastModified": "Fri, 18 Jul 2025 15:23:42 GMT",
+    "sha256": "fd50613c814be4e9f44f95b12410647016e71a2d80922b5f7599b48e327e0196",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpe75c": {
+    "bytes": 1225395,
+    "etag": "\"677716bd-12b2b3\"",
+    "lastModified": "Thu, 02 Jan 2025 22:44:13 GMT",
+    "sha256": "107b52c4e47359e678bdba95e50fa9030fe5e3eb3420277487e11e86f35784e8",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpl03sc": {
+    "bytes": 1509617,
+    "etag": "\"6724e65a-1708f1\"",
+    "lastModified": "Fri, 01 Nov 2024 14:31:54 GMT",
+    "sha256": "882f9e0677a9a9262c14257b94ebc3fc380abe5a1d4a65ba44c9e26f4915f103",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpl05sc": {
+    "bytes": 1960725,
+    "etag": "\"671c0619-1deb15\"",
+    "lastModified": "Fri, 25 Oct 2024 20:56:57 GMT",
+    "sha256": "a9536c7d07ecb20fabaf93e134bda818a60ccf5b820850948c0299267a25de64",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpl10sc": {
+    "bytes": 2803665,
+    "etag": "\"6ac9428c-2ac7d1\"",
+    "lastModified": "Fri, 09 Oct 2026 19:37:48 GMT",
+    "sha256": "681ba35560bc6e0ef9d3990891b670219ecc960523fdcb7eadf4d50892e56409",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpl10swc": {
+    "bytes": 2452787,
+    "etag": "\"6ac945fc-256d33\"",
+    "lastModified": "Fri, 09 Oct 2026 19:52:28 GMT",
+    "sha256": "77b6b32c7a93512b4b96645f1615f3efb422907447d1b6978c6ebea66f8adf36",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpl15scc": {
+    "bytes": 1862743,
+    "etag": "\"68b20d37-1c6c57\"",
+    "lastModified": "Fri, 29 Aug 2025 20:27:35 GMT",
+    "sha256": "210339d807aaa1fdc5da24e26b1ce64456e0f07085dad6b46c6d802d64515870",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpl15svc": {
+    "bytes": 4843221,
+    "etag": "\"6ac56817-49e6d5\"",
+    "lastModified": "Tue, 06 Oct 2026 21:28:55 GMT",
+    "sha256": "71e17facd80079f03d2520f2a82ccfe99f0746ef568543e27c9c58633c1a8339",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm03c": {
+    "bytes": 905009,
+    "etag": "\"6797b9bc-dcf31\"",
+    "lastModified": "Mon, 27 Jan 2025 16:52:12 GMT",
+    "sha256": "1c6f4c339c9d3581dcbfbe17e493a08bcd28eabf043cc8cfd5d8cb65aa330c8b",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm03mm": {
+    "bytes": 545106,
+    "etag": "\"667b173a-85152\"",
+    "lastModified": "Tue, 25 Jun 2024 19:15:06 GMT",
+    "sha256": "25ce2fe1aeee786f2111883ab28b828377ef5ee54b9bd2d663abbe9ab3616610",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm04": {
+    "bytes": 255282,
+    "etag": "\"667b1744-3e532\"",
+    "lastModified": "Tue, 25 Jun 2024 19:15:16 GMT",
+    "sha256": "28132456315519561574e9112c10f7b65b07b21687cc0b8210f97ca8de16e792",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm04v": {
+    "bytes": 272997,
+    "etag": "\"667b174d-42a65\"",
+    "lastModified": "Tue, 25 Jun 2024 19:15:25 GMT",
+    "sha256": "2e1ce3c5909beb6c77e7bfc7bcf33059fd7d20882fe12bc91c934074eec6212b",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm05c": {
+    "bytes": 944745,
+    "etag": "\"6797b9f2-e6a69\"",
+    "lastModified": "Mon, 27 Jan 2025 16:53:06 GMT",
+    "sha256": "835134377d3f1a683106db4833ecf716b6c16f0e60230e97244b1bce2b96dd9f",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm05cl": {
+    "bytes": 2444996,
+    "etag": "\"6a272b55-254ec4\"",
+    "lastModified": "Mon, 08 Jun 2026 20:51:33 GMT",
+    "sha256": "22715bbdd5beb94ce548418dd38ea23cc718bca2f841adb704430044c1a63a1a",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm05mm": {
+    "bytes": 266395,
+    "etag": "\"664f509c-4109b\"",
+    "lastModified": "Thu, 23 May 2024 14:20:12 GMT",
+    "sha256": "ba2d4a3f655439d8c0058af09db6df0bdb115dbc4bda8e28a415dc8383391cd3",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm05sv": {
+    "bytes": 650090,
+    "etag": "\"6685a27e-9eb6a\"",
+    "lastModified": "Wed, 03 Jul 2024 19:11:58 GMT",
+    "sha256": "8d8167bcb3c0f2e67d0f1dd35976305b0ebe6a232c16caad7278c02a7860aaf7",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm100svi": {
+    "bytes": 840191,
+    "etag": "\"672bdb37-cd1ff\"",
+    "lastModified": "Wed, 06 Nov 2024 21:10:15 GMT",
+    "sha256": "f7be8cd5506d87f3ce7aa5c4908a47a709290eb2784f5c7f52c006a668ff2d3a",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm10c": {
+    "bytes": 1008307,
+    "etag": "\"6904c661-f62b3\"",
+    "lastModified": "Fri, 31 Oct 2025 14:23:29 GMT",
+    "sha256": "6e050678cc675ccd4951e93b8383de8e3647e467e15fb7e2d67eafcc7b8c586f",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm10cl": {
+    "bytes": 1309905,
+    "etag": "\"6a4c1938-13fcd1\"",
+    "lastModified": "Mon, 06 Jul 2026 21:08:08 GMT",
+    "sha256": "87a683fc2c26f5e5e5b0e2633d447fab0eb916a0b6d1f396dc6672c5e0125500",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm10cw": {
+    "bytes": 1853579,
+    "etag": "\"688cd77e-1c488b\"",
+    "lastModified": "Fri, 01 Aug 2025 15:04:30 GMT",
+    "sha256": "72690dc7b2f0b251541ba76e23a1775d85b6894c3ae39395073cb4c3419dd636",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm10is": {
+    "bytes": 287858,
+    "etag": "\"6685a286-46472\"",
+    "lastModified": "Wed, 03 Jul 2024 19:12:06 GMT",
+    "sha256": "b97916e6e4a911b9a029fba548091e239f2baa6a907c7dab77c32dc86437d8a0",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm10s": {
+    "bytes": 1290012,
+    "etag": "\"66831e34-13af1c\"",
+    "lastModified": "Mon, 01 Jul 2024 21:23:00 GMT",
+    "sha256": "cd2da31ae4d34ff60bbf5c0dec7f9b186453246c57e41a248918a92397581d2a",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm10sv": {
+    "bytes": 678189,
+    "etag": "\"66831ae0-a592d\"",
+    "lastModified": "Mon, 01 Jul 2024 21:08:48 GMT",
+    "sha256": "59e133d68260b10171021187a1768a14cb031f41da779f8b1f60e2b2d167e8e5",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm150svi": {
+    "bytes": 614777,
+    "etag": "\"674e6718-96179\"",
+    "lastModified": "Tue, 03 Dec 2024 02:04:08 GMT",
+    "sha256": "9913f4b2a381de3033e07e70f8079c3b05ebecfbdb890fb68d67163380c2f607",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm15c": {
+    "bytes": 1033091,
+    "etag": "\"6904c74d-fc383\"",
+    "lastModified": "Fri, 31 Oct 2025 14:27:25 GMT",
+    "sha256": "443002d30dd9ab6067737008dfbb8f43875254d19741619924aa936943d67c50",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm15cl": {
+    "bytes": 1302353,
+    "etag": "\"6a272c12-13df51\"",
+    "lastModified": "Mon, 08 Jun 2026 20:54:42 GMT",
+    "sha256": "3b1ab51abba584aec0b493cc1a82994e4ed639857d21ce863458ba004668fd8c",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm15cm": {
+    "bytes": 275393,
+    "etag": "\"668c3eef-433c1\"",
+    "lastModified": "Mon, 08 Jul 2024 19:33:03 GMT",
+    "sha256": "59549191534b08e50814218f00fa2d6d2af0416b44d171d9170b681f91cb24fd",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm15is": {
+    "bytes": 255947,
+    "etag": "\"66b38e7a-3e7cb\"",
+    "lastModified": "Wed, 07 Aug 2024 15:10:50 GMT",
+    "sha256": "973c5239a67e46172a1876f71b1bf7c53e23f88d2bccddf0074675349659527f",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm20c": {
+    "bytes": 908785,
+    "etag": "\"6904c7f6-dddf1\"",
+    "lastModified": "Fri, 31 Oct 2025 14:30:14 GMT",
+    "sha256": "99703cefb2769df8be251234c030ef712adc40d69487b304673e945946138694",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm20cw": {
+    "bytes": 1673830,
+    "etag": "\"688bba37-198a66\"",
+    "lastModified": "Thu, 31 Jul 2025 18:47:19 GMT",
+    "sha256": "6db9bc6d992f9d42e4db0eb0a8b75e4751201e33be49de2c266d7ce8d4b481c5",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm20svi": {
+    "bytes": 750357,
+    "etag": "\"68ed73db-b7315\"",
+    "lastModified": "Mon, 13 Oct 2025 21:49:15 GMT",
+    "sha256": "b1d3d4aa97374591d6a6852a46e00df29f81a0779302ff941155dda7dbbfc10e",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm24m": {
+    "bytes": 913943,
+    "etag": "\"66ba7b08-df217\"",
+    "lastModified": "Mon, 12 Aug 2024 21:13:44 GMT",
+    "sha256": "2fcec5d74a1efb23c128247ad8ce4f1911c7adb92e21cbe172161e8d369a041b",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm25vpb": {
+    "bytes": 803232,
+    "etag": "\"6685a29a-c41a0\"",
+    "lastModified": "Wed, 03 Jul 2024 19:12:26 GMT",
+    "sha256": "89a817c9b004d86731405cac269dece8737712e646642c89ad60340fedc4136b",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm30c": {
+    "bytes": 1150202,
+    "etag": "\"69b970cb-118cfa\"",
+    "lastModified": "Tue, 17 Mar 2026 15:18:35 GMT",
+    "sha256": "7c431cfef30498282d4535d5458b77a219946f0153af581934d2929fd3ccc7fb",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm30cl": {
+    "bytes": 1405505,
+    "etag": "\"6ac567b9-157241\"",
+    "lastModified": "Tue, 06 Oct 2026 21:27:21 GMT",
+    "sha256": "1bac6673cbdb5527b6bbfd8428af48f0af074b0d24256b0a0f4be15be485848e",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm30sv": {
+    "bytes": 801772,
+    "etag": "\"66b38f56-c3bec\"",
+    "lastModified": "Wed, 07 Aug 2024 15:14:30 GMT",
+    "sha256": "7acf04b141f7867165f7b0ad52d90da4a1ab724308cd83d616f9b24e0434f176",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm40": {
+    "bytes": 254089,
+    "etag": "\"66b1488a-3e089\"",
+    "lastModified": "Mon, 05 Aug 2024 21:47:54 GMT",
+    "sha256": "320f43c5a1ae2cfe55b83d2f2938ca0dc81e8a6b69bb0ada023b7820975ac6e6",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm40c": {
+    "bytes": 1235167,
+    "etag": "\"69b97085-12d8df\"",
+    "lastModified": "Tue, 17 Mar 2026 15:17:25 GMT",
+    "sha256": "54f76686781b9564daf864e5d0d2fdb96c2f3127865da7335a8b2fa5fc00c219",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm40svi": {
+    "bytes": 816556,
+    "etag": "\"667eda7d-c75ac\"",
+    "lastModified": "Fri, 28 Jun 2024 15:45:01 GMT",
+    "sha256": "d28d94eb3bde5bff7194b6f6dd77b9bf329edc2a4ee9acf610ca4c4bdf8767d3",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm50s": {
+    "bytes": 390220,
+    "etag": "\"6421be82-5f44c\"",
+    "lastModified": "Mon, 27 Mar 2023 16:04:18 GMT",
+    "sha256": "9ece4f90d558bb87d688ecc88b0050ebc60f5276797a317a5cef93d85b1b9985",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm50sv": {
+    "bytes": 775726,
+    "etag": "\"67b8f6bf-bd62e\"",
+    "lastModified": "Fri, 21 Feb 2025 21:57:19 GMT",
+    "sha256": "4b279de4cbd1ff3c1b964ef759fc01d49844d21f7b57ff0fab2718330dbf58cf",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm60c": {
+    "bytes": 1293727,
+    "etag": "\"6904cbc1-13bd9f\"",
+    "lastModified": "Fri, 31 Oct 2025 14:46:25 GMT",
+    "sha256": "660b32ab36bbfd2aa3abef9153bb0dd35361bf8c8e55a8b385598d98ab9beba6",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm60pb": {
+    "bytes": 305279,
+    "etag": "\"6421bf2d-4a87f\"",
+    "lastModified": "Mon, 27 Mar 2023 16:07:09 GMT",
+    "sha256": "45f802be8a1e32e22034b52324f85558bd9d662c9f22db95df80a7936095b6a6",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm60svi": {
+    "bytes": 796147,
+    "etag": "\"6685a29d-c25f3\"",
+    "lastModified": "Wed, 03 Jul 2024 19:12:29 GMT",
+    "sha256": "0c2300b40a7cfe9bbb5c406bdf45a878d8f036c76d8f546ff0058b06442efff3",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpm90c": {
+    "bytes": 1434713,
+    "etag": "\"6a0b2008-15e459\"",
+    "lastModified": "Mon, 18 May 2026 14:19:52 GMT",
+    "sha256": "b9b0b63b7bde5d0aef4d1c59c72ef8989e7d6c470e361bd383b65c2d833a8fc6",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpo120c": {
+    "bytes": 1662735,
+    "etag": "\"69b97297-195f0f\"",
+    "lastModified": "Tue, 17 Mar 2026 15:26:15 GMT",
+    "sha256": "db08b7da00a4cab95169cb5e1bf0fe615af2f4d4df2ad2f7212478e925a88596",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpo120s": {
+    "bytes": 3377627,
+    "etag": "\"667b3790-3389db\"",
+    "lastModified": "Tue, 25 Jun 2024 21:33:04 GMT",
+    "sha256": "972fa39609403563aff43291a74467c1d1b9d929f15eebb388601c87f1420624",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpo130sar": {
+    "bytes": 1905428,
+    "etag": "\"6799052c-1d1314\"",
+    "lastModified": "Tue, 28 Jan 2025 16:26:20 GMT",
+    "sha256": "6208aaaa5df9d0c973f8fc524c5fd1706681ee49930236d0f1349c14fc32292c",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpo225c": {
+    "bytes": 1923363,
+    "etag": "\"679a9327-1d5923\"",
+    "lastModified": "Wed, 29 Jan 2025 20:44:23 GMT",
+    "sha256": "48e7e4036f046c7b1f56040b11c0e52ec8f464b788530a618828b238057cfafa",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpo240sar": {
+    "bytes": 2298122,
+    "etag": "\"6830dfca-23110a\"",
+    "lastModified": "Fri, 23 May 2025 20:51:22 GMT",
+    "sha256": "9ea40e23b68ebaea38dadb5a48b12dd1b7a698d2a029f9bb8279ab6a6b93e2f1",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpo350c": {
+    "bytes": 2285912,
+    "etag": "\"679a932b-22e158\"",
+    "lastModified": "Wed, 29 Jan 2025 20:44:27 GMT",
+    "sha256": "3268797f93433a4391f8bcd3ff9af5a67751d47b0eb2f3ced8746ef2ed70760f",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpo40s": {
+    "bytes": 929989,
+    "etag": "\"6683130b-e30c5\"",
+    "lastModified": "Mon, 01 Jul 2024 20:35:23 GMT",
+    "sha256": "f5c04b5fce7713fef99c4b323cdd514df3a80510992883eb0b1ba544eabee842",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpo450c": {
+    "bytes": 2329923,
+    "etag": "\"67bcab21-238d43\"",
+    "lastModified": "Mon, 24 Feb 2025 17:23:45 GMT",
+    "sha256": "a3912a1757a3dd4d3fdd76d0116b3024fc4eb741916569289b4df5e49639ea9b",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpo550c": {
+    "bytes": 2382635,
+    "etag": "\"67f6c08f-245b2b\"",
+    "lastModified": "Wed, 09 Apr 2025 18:46:39 GMT",
+    "sha256": "4bd4a3df983da8633dd17403041dc1e3268217875cd703c29cf8b1c01ef2f3a5",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpo60s": {
+    "bytes": 1517406,
+    "etag": "\"64e3b762-17275e\"",
+    "lastModified": "Mon, 21 Aug 2023 19:13:38 GMT",
+    "sha256": "edf23d46cab0d1ceb10d1c765548da02f521ca11da20bc3570ab3af2903c3ccd",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpo65s": {
+    "bytes": 958631,
+    "etag": "\"668315bd-ea0a7\"",
+    "lastModified": "Mon, 01 Jul 2024 20:46:53 GMT",
+    "sha256": "63181ad8fef5ddeb48ea7821c37502a3f18676d7dac5eeeeebf3d2202d6ff2fc",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpo80s": {
+    "bytes": 982499,
+    "etag": "\"66831809-efde3\"",
+    "lastModified": "Mon, 01 Jul 2024 20:56:41 GMT",
+    "sha256": "630a792ce5ca22490ffeff8c056905a4bc964cdb98fd969b5a2876f1e2fd370e",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpu120s": {
+    "bytes": 2228983,
+    "etag": "\"6421b9c0-2202f7\"",
+    "lastModified": "Mon, 27 Mar 2023 15:44:00 GMT",
+    "sha256": "763424057c61eb88059c67cb5857b6004c2c41477c0a3dc026015265029cb6f5",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpu130sar": {
+    "bytes": 1996016,
+    "etag": "\"6799053c-1e74f0\"",
+    "lastModified": "Tue, 28 Jan 2025 16:26:36 GMT",
+    "sha256": "613f3691af0027c22720aec7d5989796df4839951399cee19c5d35b50f4ef61b",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpu130sarc": {
+    "bytes": 2118804,
+    "etag": "\"6799053e-205494\"",
+    "lastModified": "Tue, 28 Jan 2025 16:26:38 GMT",
+    "sha256": "c5affbb5df6d4b33810931f9f44e4de074bee74af1059d0197120673cb518d32",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpu240s": {
+    "bytes": 3632753,
+    "etag": "\"66831fc1-376e71\"",
+    "lastModified": "Mon, 01 Jul 2024 21:29:37 GMT",
+    "sha256": "d646a421c5cb32de81c32ae6013659f87fa401c643b87de1c057ad5c4d6cb2f7",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpu240sar": {
+    "bytes": 1845977,
+    "etag": "\"6830e464-1c2ad9\"",
+    "lastModified": "Fri, 23 May 2025 21:11:00 GMT",
+    "sha256": "d9854484d5705c36552438ecfb69c40bffc43fcb11ca55decf167d47e2bf98e3",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpu240sarc": {
+    "bytes": 2137910,
+    "etag": "\"6830e467-209f36\"",
+    "lastModified": "Fri, 23 May 2025 21:11:03 GMT",
+    "sha256": "7c9a79fa0738783c0391936beaf382cc1583caac1ad48a3119668ce5dede386d",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpu250s": {
+    "bytes": 2587745,
+    "etag": "\"66b0df6a-277c61\"",
+    "lastModified": "Mon, 05 Aug 2024 14:19:22 GMT",
+    "sha256": "c4ea3ddb044d31cf262d26fc09e7d11188552f5f0d71e9f6b1187e6daa8e1dcb",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpu250sf": {
+    "bytes": 622714,
+    "etag": "\"6421b6e3-9807a\"",
+    "lastModified": "Mon, 27 Mar 2023 15:31:47 GMT",
+    "sha256": "289189fd6878e67dd159217b4d3a28bab136c31c39c917cb019f669793cb732a",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpu300d": {
+    "bytes": 1618592,
+    "etag": "\"6421af3b-18b2a0\"",
+    "lastModified": "Mon, 27 Mar 2023 14:59:07 GMT",
+    "sha256": "de84ccf7708ec6ba2b64b279601c9a15fedff4aa81dffdd3026694172ff3e9a0",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpu300s": {
+    "bytes": 603513,
+    "etag": "\"6421b73a-93579\"",
+    "lastModified": "Mon, 27 Mar 2023 15:33:14 GMT",
+    "sha256": "db9ac40f85ff0e0eb8127c8c55c5f067e739fdf6b07caaeab5a2b712a5935aae",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpu400cs": {
+    "bytes": 595877,
+    "etag": "\"6421b58f-917a5\"",
+    "lastModified": "Mon, 27 Mar 2023 15:26:07 GMT",
+    "sha256": "2abb09002168c4a3cd89f9f1fa4455d378c1e8e39b80b0ac649b4eeab6742f69",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpu400d": {
+    "bytes": 1255608,
+    "etag": "\"6421b666-1328b8\"",
+    "lastModified": "Mon, 27 Mar 2023 15:29:42 GMT",
+    "sha256": "54a05eb6e624b70f4f3cce3c6324099b6935c1331c336fcc2ba6fbd70ac56616",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpu400s": {
+    "bytes": 1245386,
+    "etag": "\"6421bec7-1300ca\"",
+    "lastModified": "Mon, 27 Mar 2023 16:05:27 GMT",
+    "sha256": "7e4c0e7a010497181014262fdf8e1fcf0383188395cfb6fd42b2b478de0dc53d",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpu500as": {
+    "bytes": 3074119,
+    "etag": "\"6421ac04-2ee847\"",
+    "lastModified": "Mon, 27 Mar 2023 14:45:24 GMT",
+    "sha256": "5f9ae2dac3773867b6cb18a456a9a16e8f2fa537131baa7a0e4b66ed986ac6b3",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpu500asf": {
+    "bytes": 2301299,
+    "etag": "\"6421abec-231d73\"",
+    "lastModified": "Mon, 27 Mar 2023 14:45:00 GMT",
+    "sha256": "49aa6a8780aa50b3539eb00b818e5eff1ac4482e01322525f8739cd6f6a947fc",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpu500s": {
+    "bytes": 368796,
+    "etag": "\"667b37a5-5a09c\"",
+    "lastModified": "Tue, 25 Jun 2024 21:33:25 GMT",
+    "sha256": "c21b4cb990f1badf0603345f09c739f717debad446380441bd8c642142ead2c2",
+    "updated": "2026-12-02"
+  },
+  "micropower-mpu60s": {
+    "bytes": 1475732,
+    "etag": "\"6421b3de-168494\"",
+    "lastModified": "Mon, 27 Mar 2023 15:18:54 GMT",
+    "sha256": "5f545249fbe8d2a9a2b5237edf15e1880ab71498e2c01c7c5002576b93b9646a",
+    "updated": "2026-12-02"
+  },
+  "micropower-mqb20000crui": {
+    "bytes": 7393024,
+    "etag": "\"6afcbdc4-70cf00\"",
+    "lastModified": "Tue, 17 Nov 2026 20:49:08 GMT",
+    "sha256": "fbdce97d3d4ecfdde790e224fc6970e51826cd0d7a529418eba4215bfddc2357",
+    "updated": "2026-12-02"
+  },
+  "micropower-mr08xxrui": {
+    "bytes": 582236,
+    "etag": "\"6421b502-8e25c\"",
+    "lastModified": "Mon, 27 Mar 2023 15:23:46 GMT",
+    "sha256": "c37d8c45a24afed7f424da9abb8034b4dca10003cf64a0928efd6aa863a8d61c",
+    "updated": "2026-12-02"
+  },
+  "micropower-mr50cru": {
+    "bytes": 2092235,
+    "etag": "\"6a0b1eab-1feccb\"",
+    "lastModified": "Mon, 18 May 2026 14:14:03 GMT",
+    "sha256": "b2c699d25afaa883c2a2d041b462100a4706c80817dc163977c644cb7f0e94c0",
+    "updated": "2026-12-02"
+  },
+  "micropower-mr50srw": {
+    "bytes": 3301716,
+    "etag": "\"66f32382-326154\"",
+    "lastModified": "Tue, 24 Sep 2024 20:39:30 GMT",
+    "sha256": "2a974b055cf90228cb31fb55339e53cc7ea848f80c5b4402f3ad535406bd70a7",
+    "updated": "2026-12-02"
+  },
+  "micropower-mr75srw": {
+    "bytes": 3331645,
+    "etag": "\"66f323c3-32d63d\"",
+    "lastModified": "Tue, 24 Sep 2024 20:40:35 GMT",
+    "sha256": "ab56c0e5a007137b3dbc4213a34f38b88728ef6332c1fb8fc6844c7eccbb705b",
+    "updated": "2026-12-02"
+  },
+  "micropower-msb200": {
+    "bytes": 804196,
+    "etag": "\"67c634fc-c4564\"",
+    "lastModified": "Mon, 03 Mar 2025 23:02:20 GMT",
+    "sha256": "dd946c5d0e7d288a000bb2bb7b1699cbb4d33dc0f9e7d273c99e447aa9af6f14",
+    "updated": "2026-12-02"
+  },
+  "micropower-msr7805bw": {
+    "bytes": 774694,
+    "etag": "\"684c35b6-bd226\"",
+    "lastModified": "Fri, 13 Jun 2025 14:29:10 GMT",
+    "sha256": "f8749740b249708fa6c1c82f179d307b271750260883073100721bc76910dfe4",
+    "updated": "2026-12-02"
+  },
+  "micropower-msr7805cu": {
+    "bytes": 1924260,
+    "etag": "\"6a4c2630-1d5ca4\"",
+    "lastModified": "Mon, 06 Jul 2026 22:03:28 GMT",
+    "sha256": "fb08349f143c53cab0b314e1e4e64537021ceeedb246720e24277990dfd87bb3",
+    "updated": "2026-12-02"
+  },
+  "micropower-msr7805cw": {
+    "bytes": 3563241,
+    "etag": "\"6a2c14f2-365ee9\"",
+    "lastModified": "Fri, 12 Jun 2026 14:17:22 GMT",
+    "sha256": "d43049f5408e4e3d162beb90ffcf305845c3d71b09d927426c36716756a4ada3",
+    "updated": "2026-12-02"
+  },
+  "micropower-msr7805cwup": {
+    "bytes": 3561099,
+    "etag": "\"6a2c1420-36568b\"",
+    "lastModified": "Fri, 12 Jun 2026 14:13:52 GMT",
+    "sha256": "b23d26a8ca66e13a5506fa3ff92947925284672e0e7a16964ceacc6373a38cff",
+    "updated": "2026-12-02"
+  },
+  "micropower-msr7805h": {
+    "bytes": 1655296,
+    "etag": "\"6685a2a6-194200\"",
+    "lastModified": "Wed, 03 Jul 2024 19:12:38 GMT",
+    "sha256": "5c90e6d18adbc9d3fd0223a6d5c99dfc8895f1cbef9b9ef095b419194a685756",
+    "updated": "2026-12-02"
+  },
+  "micropower-msr7805m": {
+    "bytes": 1628230,
+    "etag": "\"664ce665-18d846\"",
+    "lastModified": "Tue, 21 May 2024 18:22:29 GMT",
+    "sha256": "19d2cf420c40862da4e8aa5d47b6eaf81373c5f88c1a90426590692f5b768908",
+    "updated": "2026-12-02"
+  },
+  "micropower-msr7810bw": {
+    "bytes": 2635885,
+    "etag": "\"66e31639-28386d\"",
+    "lastModified": "Thu, 12 Sep 2024 16:26:33 GMT",
+    "sha256": "386824990918378dc56ad537b9d4f20319b74968d737e120a1dd1d6d77367840",
+    "updated": "2026-12-02"
+  },
+  "micropower-msr7810cm": {
+    "bytes": 1592864,
+    "etag": "\"6a4c225e-184e20\"",
+    "lastModified": "Mon, 06 Jul 2026 21:47:10 GMT",
+    "sha256": "e4d0197785ccf6d69318d8367154b936bb094c57057e0ceaf8ecc8708291d0c1",
+    "updated": "2026-12-02"
+  },
+  "micropower-msr7810cw": {
+    "bytes": 3422960,
+    "etag": "\"6a4c23e7-343af0\"",
+    "lastModified": "Mon, 06 Jul 2026 21:53:43 GMT",
+    "sha256": "737f24d46f6261dae75b368b545e8d19d4d2eb9d6f8fb30fb4ad536c4a6897e1",
+    "updated": "2026-12-02"
+  },
+  "micropower-msr7810m": {
+    "bytes": 1637700,
+    "etag": "\"667ed5f0-18fd44\"",
+    "lastModified": "Fri, 28 Jun 2024 15:25:36 GMT",
+    "sha256": "8bf1010be975e7bedec8891e1d0ad24180263eeebc0933fdefb7516c2834f40c",
+    "updated": "2026-12-02"
+  },
+  "micropower-msr7810mw": {
+    "bytes": 962982,
+    "etag": "\"6685a2ac-eb1a6\"",
+    "lastModified": "Wed, 03 Jul 2024 19:12:44 GMT",
+    "sha256": "55d50c992f67982c534624411181af68c2f44c113c32cb5785bd3092eb28582f",
+    "updated": "2026-12-02"
+  },
+  "micropower-msr7820cw": {
+    "bytes": 6983456,
+    "etag": "\"66d8fb71-6a8f20\"",
+    "lastModified": "Thu, 05 Sep 2024 00:29:37 GMT",
+    "sha256": "a2bb6b4f053a0da96584c9d59f6024cbe3c080300cb81ebab84417371b62abba",
+    "updated": "2026-12-02"
+  },
+  "micropower-mx2500rw": {
+    "bytes": 950273,
+    "etag": "\"696ab767-e8001\"",
+    "lastModified": "Fri, 16 Jan 2026 22:10:47 GMT",
+    "sha256": "77db6cb29e9b8a3c96f3d00f71b42f35e93d4ac0935ceb1fc532fb21cb54a326",
+    "updated": "2026-12-02"
+  },
+  "micropower-mx3000rw": {
+    "bytes": 940470,
+    "etag": "\"696ab821-e59b6\"",
+    "lastModified": "Fri, 16 Jan 2026 22:13:53 GMT",
+    "sha256": "fddf8db437c59e08a683595cf63b3abd35c2416bd59059df70a141de23b7f6fe",
+    "updated": "2026-12-02"
+  },
   "nuvotronics-psa1026744": {
     "bytes": 1628196,
     "lastModified": "Wed, 25 Nov 2026 08:03:30 GMT",
