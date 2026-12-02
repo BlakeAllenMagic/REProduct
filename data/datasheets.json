@@ -1,4 +1,1600 @@
 {
+  "eliterf-aa01030g3025ac": {
+    "bytes": 246744,
+    "etag": "\"68205e78-3c3d8\"",
+    "lastModified": "Sun, 11 May 2025 08:23:20 GMT",
+    "sha256": "cfc192c4f2f62e9f097e5b628ce3ee246d25401903c4d33a9ae5734eebcbf356",
+    "updated": "2026-12-02"
+  },
+  "eliterf-aa020600m3740ac4": {
+    "bytes": 274471,
+    "etag": "\"68205e7e-43027\"",
+    "lastModified": "Sun, 11 May 2025 08:23:26 GMT",
+    "sha256": "05a25770552b6ed711b62854926fe70e28c0e8e117001c07e78ab8660e431471",
+    "updated": "2026-12-02"
+  },
+  "eliterf-aa50030g3038ac": {
+    "bytes": 246406,
+    "etag": "\"68205e78-3c286\"",
+    "lastModified": "Sun, 11 May 2025 08:23:20 GMT",
+    "sha256": "2d2053cf678d85821dad0f28028f70cf3159b584d47796aae43d4e9973a24409",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab002250m5650ac": {
+    "bytes": 272597,
+    "etag": "\"68205e7e-428d5\"",
+    "lastModified": "Sun, 11 May 2025 08:23:26 GMT",
+    "sha256": "b5d23f4acbf28db1c4e9a7db6692461794435fa4e7ab446532c332de00934aa7",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab002250m5750ac": {
+    "bytes": 311052,
+    "etag": "\"68205e72-4bf0c\"",
+    "lastModified": "Sun, 11 May 2025 08:23:14 GMT",
+    "sha256": "5fcb174fc1b657c814de61a8ed6ba09951af1b5cc68cfaa50753145ef07ad144",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab0110g4748ac": {
+    "bytes": 208316,
+    "etag": "\"68205e80-32dbc\"",
+    "lastModified": "Sun, 11 May 2025 08:23:28 GMT",
+    "sha256": "67a83b485c65d3b72c43644f3ff5f04290e61d40241734a1918959207ecb6014",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab0110g5048ac": {
+    "bytes": 224261,
+    "etag": "\"68205e80-36c05\"",
+    "lastModified": "Sun, 11 May 2025 08:23:28 GMT",
+    "sha256": "0b084b2085b45a1bf7d669c6b0663515015df10efc2fb3a91f895abd6fe87ac7",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab018026g4040ac": {
+    "bytes": 3055863,
+    "etag": "\"68205e82-2ea0f7\"",
+    "lastModified": "Sun, 11 May 2025 08:23:30 GMT",
+    "sha256": "eb44c6860e2af9e56d16468d72204ca8eb53e81f8b6cec15b86c36b7941ebb42",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab02018g4348ac": {
+    "bytes": 205460,
+    "etag": "\"68205e7e-32294\"",
+    "lastModified": "Sun, 11 May 2025 08:23:26 GMT",
+    "sha256": "bf7c81ee8e81d51b7800ecca3f761335d5e43055243908f88e64e544762e0a51",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab026040g4040ac": {
+    "bytes": 243345,
+    "etag": "\"68205e82-3b691\"",
+    "lastModified": "Sun, 11 May 2025 08:23:30 GMT",
+    "sha256": "07630160ea4bb96edeed60cf1089bd2d8863435500c4d64fe2b81e30c88e8a07",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab0260g4040ac": {
+    "bytes": 254016,
+    "etag": "\"68205e7e-3e040\"",
+    "lastModified": "Sun, 11 May 2025 08:23:26 GMT",
+    "sha256": "09e9eef7d4160a1fee1bd3ab9696bc34488eecb332987c86cf93e66762fe3a61",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab0260g4348ac": {
+    "bytes": 356988,
+    "etag": "\"68205e78-5727c\"",
+    "lastModified": "Sun, 11 May 2025 08:23:20 GMT",
+    "sha256": "ac5d0b2af2e1e23e9f3e7bce0d3468dff9fa52f7f4a28dc31c5f0dd0aeb42e2a",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab0810g5048ac": {
+    "bytes": 288361,
+    "etag": "\"68205e72-46669\"",
+    "lastModified": "Sun, 11 May 2025 08:23:14 GMT",
+    "sha256": "d69c881172e5661bfdf18248d74646043982023c16830a72b6b1661c82c1d215",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab100500m6063ac": {
+    "bytes": 205051,
+    "etag": "\"68205e80-320fb\"",
+    "lastModified": "Sun, 11 May 2025 08:23:28 GMT",
+    "sha256": "2d308b97d5bd83ac5782e2bb33100c2d2f9d36cd65dc755b12a466ce0baebfe2",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab1010g5048ac": {
+    "bytes": 298618,
+    "etag": "\"68205e72-48e7a\"",
+    "lastModified": "Sun, 11 May 2025 08:23:14 GMT",
+    "sha256": "e40e22573f5aed46336b44976b8e5792e1f16f9607b1581998fdc27ee3f6cf8c",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab1018g4748ac": {
+    "bytes": 259974,
+    "etag": "\"68205e7e-3f786\"",
+    "lastModified": "Sun, 11 May 2025 08:23:26 GMT",
+    "sha256": "7fc42958903151c8590e16cd5e459fa671294f7a8d989c1539341ba8041059ac",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab1020g5455ac": {
+    "bytes": 1577200,
+    "etag": "\"68205e91-1810f0\"",
+    "lastModified": "Sun, 11 May 2025 08:23:45 GMT",
+    "sha256": "b984a8261adf0a40acd28811b5771bdd5943e567be957f9af591021ea6b64f5a",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab1020g5655ac": {
+    "bytes": 1465127,
+    "etag": "\"68205e72-165b27\"",
+    "lastModified": "Sun, 11 May 2025 08:23:14 GMT",
+    "sha256": "290dcb6ebcbba679cf3e7a154fa24987f510635ecc34cc6ececffa7961672a7f",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab1323g5657ac": {
+    "bytes": 263172,
+    "etag": "\"68205e4b-40404\"",
+    "lastModified": "Sun, 11 May 2025 08:22:35 GMT",
+    "sha256": "38c7da0b782dfbabd86382635e2d31ab86202e600884329fdd6a5f3c15f688eb",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab1824g4750ac": {
+    "bytes": 189326,
+    "etag": "\"68205e57-2e38e\"",
+    "lastModified": "Sun, 11 May 2025 08:22:47 GMT",
+    "sha256": "213f17053c3a1e508dd6285401d15a8dacd81e52d852697e23533769533375cd",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab20018g3748ac": {
+    "bytes": 327506,
+    "etag": "\"68205e81-4ff52\"",
+    "lastModified": "Sun, 11 May 2025 08:23:29 GMT",
+    "sha256": "0d1b8128d8b28d092858b44205c5e75f723951cf9028b150bab4d2589a1c2ba9",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab20018g4348ac": {
+    "bytes": 194609,
+    "etag": "\"68205e78-2f831\"",
+    "lastModified": "Sun, 11 May 2025 08:23:20 GMT",
+    "sha256": "064323792e0adefc4f9aa4d0cb16c61efdc03605197f9f93d649d11de0520ad5",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab2060g4040ac": {
+    "bytes": 245912,
+    "etag": "\"68205e78-3c098\"",
+    "lastModified": "Sun, 11 May 2025 08:23:20 GMT",
+    "sha256": "0304207de921deaa519912d20068b6396253eb741759f49a7300c88a782f1c5e",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab2060g4448ac": {
+    "bytes": 245006,
+    "etag": "\"68205e78-3bd0e\"",
+    "lastModified": "Sun, 11 May 2025 08:23:20 GMT",
+    "sha256": "7a450c94a5b5db5fda1de004bfb220effacde6317cb79c3cac1759666fce40c3",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab2425g5855ac": {
+    "bytes": 374362,
+    "etag": "\"68205e78-5b65a\"",
+    "lastModified": "Sun, 11 May 2025 08:23:20 GMT",
+    "sha256": "900a4dc17cad9d65ed781348cf3b3b4ca08be95c60e94125e5638f6d46d54f1d",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab2426g6050ac": {
+    "bytes": 314867,
+    "etag": "\"68205e57-4cdf3\"",
+    "lastModified": "Sun, 11 May 2025 08:22:47 GMT",
+    "sha256": "66c423d011b85bfa848d606538ed591dd4bd8eac405432f66397692bc19aa6ca",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab3135g5755ac": {
+    "bytes": 259624,
+    "etag": "\"68205e4c-3f628\"",
+    "lastModified": "Sun, 11 May 2025 08:22:36 GMT",
+    "sha256": "344c8b3cd7373af04dc89681ce54527bafc224d7b0b50825bd53f0d1d1566765",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab500m18g4747ac": {
+    "bytes": 2668966,
+    "etag": "\"68205e88-28b9a6\"",
+    "lastModified": "Sun, 11 May 2025 08:23:36 GMT",
+    "sha256": "6721d56b2fdb2e8aa1d7d98871b97938bc6300c11e3998d6ccfc9e3c039367a6",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab5025g4748ac": {
+    "bytes": 1282341,
+    "etag": "\"68205e7e-139125\"",
+    "lastModified": "Sun, 11 May 2025 08:23:26 GMT",
+    "sha256": "2fbcc0627de22e8b998293985ef1b5c50af0843de451cb0598bf8ce623cca8f6",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab5025g5048ac": {
+    "bytes": 264155,
+    "etag": "\"68205e78-407db\"",
+    "lastModified": "Sun, 11 May 2025 08:23:20 GMT",
+    "sha256": "4668b80ff5d0dd786c319803b960827f6f5bc579d5f0271a37eea58ef8e36da1",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab5025g5348ac": {
+    "bytes": 298932,
+    "etag": "\"68205e78-48fb4\"",
+    "lastModified": "Sun, 11 May 2025 08:23:20 GMT",
+    "sha256": "b907cb9514270c9ebd067515f89724a5d0e223df9d445b23c13f19646d56994e",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab5025g5655ac": {
+    "bytes": 1407178,
+    "etag": "\"68205e94-1578ca\"",
+    "lastModified": "Sun, 11 May 2025 08:23:48 GMT",
+    "sha256": "8190fddcbf79d7bfeb318e065bc44dc0e1c07b03c6adfc562badffc2e9cdc13b",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab60012g4448ac": {
+    "bytes": 267413,
+    "etag": "\"68205e78-41495\"",
+    "lastModified": "Sun, 11 May 2025 08:23:20 GMT",
+    "sha256": "bf7da08e91d1f3d5589222cd35249330bf3860da313576885a9c6b8acd0210ce",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab60012g4748ac": {
+    "bytes": 253041,
+    "etag": "\"68205e78-3dc71\"",
+    "lastModified": "Sun, 11 May 2025 08:23:20 GMT",
+    "sha256": "f93c1f956bc01aad2dd27679ff2ed67c21b83f7f0f161ef2ab9b0fb74af97549",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab60018g4348ac": {
+    "bytes": 243159,
+    "etag": "\"68205e78-3b5d7\"",
+    "lastModified": "Sun, 11 May 2025 08:23:20 GMT",
+    "sha256": "06a855461f532faca0a79fac38abe77a93345402ee536247ca32f14c1a3498c1",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab7060g4748ac": {
+    "bytes": 287290,
+    "etag": "\"68205e4c-4623a\"",
+    "lastModified": "Sun, 11 May 2025 08:22:36 GMT",
+    "sha256": "4be7a34c681c94806f46a48f4cff496646e0b673bfea10cddf8bbe3a590d1085",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab902928m5348ac": {
+    "bytes": 285078,
+    "etag": "\"68205e4c-45996\"",
+    "lastModified": "Sun, 11 May 2025 08:22:36 GMT",
+    "sha256": "431b10b6f8da1d9d1bb35255e140266935c44e8b6e3ec19e49c4762381e66e65",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ab95103g5330ac": {
+    "bytes": 281946,
+    "etag": "\"68205e4c-44d5a\"",
+    "lastModified": "Sun, 11 May 2025 08:22:36 GMT",
+    "sha256": "b6464c563d642b103adc26bc7f7a9ec323b3eaf776e5fd44ac6c5647885269e3",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ap174620m5455ace": {
+    "bytes": 3146660,
+    "etag": "\"68205e8d-3003a4\"",
+    "lastModified": "Sun, 11 May 2025 08:23:41 GMT",
+    "sha256": "581e06a4398b36c9c432374f2e1c335363ef801625e15425fa4e445d84302cfb",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ap174640m5455ace": {
+    "bytes": 3157107,
+    "etag": "\"68205e8d-302c73\"",
+    "lastModified": "Sun, 11 May 2025 08:23:41 GMT",
+    "sha256": "b382c65cf37cbfc39069c49f6d4624a282d5b270945e0af2d6baf800b3a5a965",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ap174640m5860ace": {
+    "bytes": 3915687,
+    "etag": "\"68205e8e-3bbfa7\"",
+    "lastModified": "Sun, 11 May 2025 08:23:42 GMT",
+    "sha256": "87ce33174c4176d7e515c56603d461aa8d5ec187ab119655e42adf4191ddd8ac",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ap215225m6050act": {
+    "bytes": 264427,
+    "etag": "\"68205e73-408eb\"",
+    "lastModified": "Sun, 11 May 2025 08:23:15 GMT",
+    "sha256": "ea6788f42ae68c92830e591e54f4e596d940d27ce226c4e265c3febba8cd2599",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ap218228m6060ac": {
+    "bytes": 200344,
+    "etag": "\"68205e88-30e98\"",
+    "lastModified": "Sun, 11 May 2025 08:23:36 GMT",
+    "sha256": "9f6ce8d8e86ad248af8cfdd9c47da9068136faec33bcf296b5deecd8185d8cb8",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ap2931g5750ac": {
+    "bytes": 291461,
+    "etag": "\"68205e4c-47285\"",
+    "lastModified": "Sun, 11 May 2025 08:22:36 GMT",
+    "sha256": "dc52240ae0319dab0c72ed0b04b1d0a65a6f049bc3cd11009260150c373162cc",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ap2931g6050ac": {
+    "bytes": 318583,
+    "etag": "\"68205e4c-4dc77\"",
+    "lastModified": "Sun, 11 May 2025 08:22:36 GMT",
+    "sha256": "f11b8afcbd69b043d4e3b7b4989294d67bf1e26d254acd98cac40ddb7f21e196",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ap3842g5750ac": {
+    "bytes": 273842,
+    "etag": "\"68205e58-42db2\"",
+    "lastModified": "Sun, 11 May 2025 08:22:48 GMT",
+    "sha256": "0d9b5d015037fa720f691779edae21f1851a447a5470b661f50cd82d4210aa0b",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ap420440m6460ac": {
+    "bytes": 323653,
+    "etag": "\"68205e7e-4f045\"",
+    "lastModified": "Sun, 11 May 2025 08:23:26 GMT",
+    "sha256": "6d0c6d695f5f855b08e4b56672ec7241b73c1c42d601f0a8d3bc8bc6f5c3d5a5",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ap5459g6155acw": {
+    "bytes": 225890,
+    "etag": "\"68205e85-37262\"",
+    "lastModified": "Sun, 11 May 2025 08:23:33 GMT",
+    "sha256": "a588b8258bd156c039a3156e89d9d6927908f938fe9ade78f9f5aa151345a79c",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ap5459g6160ac": {
+    "bytes": 256342,
+    "etag": "\"68205e7e-3e956\"",
+    "lastModified": "Sun, 11 May 2025 08:23:26 GMT",
+    "sha256": "98f67b3bf7127d3b963a46ec0968f14c335bb22e1a61658ae9220dac8b9f092c",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ap80011g5348ac": {
+    "bytes": 247282,
+    "etag": "\"68205e78-3c5f2\"",
+    "lastModified": "Sun, 11 May 2025 08:23:20 GMT",
+    "sha256": "981220aa164442c243a27700bb3a17adc7cbf50792eca5c42d4368b053a7eeb8",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ap905925m6460ac": {
+    "bytes": 354371,
+    "etag": "\"68205e7e-56843\"",
+    "lastModified": "Sun, 11 May 2025 08:23:26 GMT",
+    "sha256": "08a2a42c770764f8ec43365a317720877b6854b75a6206b4891e8d35a6730007",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da020500m6060ac": {
+    "bytes": 4589208,
+    "etag": "\"68205e91-460698\"",
+    "lastModified": "Sun, 11 May 2025 08:23:45 GMT",
+    "sha256": "3b9fb7bc25ebce4779b1d0c074fc776d6dd9b818a9d44e9af0c3225bb0838a3a",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da0810g5252ac": {
+    "bytes": 290767,
+    "etag": "\"68205e80-46fcf\"",
+    "lastModified": "Sun, 11 May 2025 08:23:28 GMT",
+    "sha256": "d434d39462184428f42edb40487fdebaa58bec58424592628ed965732f0ed755",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da0810g5454ac": {
+    "bytes": 267181,
+    "etag": "\"68205e7e-413ad\"",
+    "lastModified": "Sun, 11 May 2025 08:23:26 GMT",
+    "sha256": "e2628406db436c06ea44fb6175f42e4bced33a91b71a79554949f9bcb7104ad0",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da0810g5757ac": {
+    "bytes": 346131,
+    "etag": "\"68205e8e-54813\"",
+    "lastModified": "Sun, 11 May 2025 08:23:42 GMT",
+    "sha256": "6f7793997b33c3af3163e4f333080288058dde9713083cf14635efbf7d15491d",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da0810g6262ac": {
+    "bytes": 232671,
+    "etag": "\"68205e8b-38cdf\"",
+    "lastModified": "Sun, 11 May 2025 08:23:39 GMT",
+    "sha256": "a9fdc7c4e339da069d7321139688bab11e2d1c3811f4f4e609c95ce6187ff85a",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da0810g6363ac": {
+    "bytes": 249852,
+    "etag": "\"68205e7e-3cffc\"",
+    "lastModified": "Sun, 11 May 2025 08:23:26 GMT",
+    "sha256": "d3eac6abe5c6104a625b014d49006972e85daaaa1d1bf1654555d9fdcfe3b6c9",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da100500m6060ac": {
+    "bytes": 238561,
+    "etag": "\"68205e89-3a3e1\"",
+    "lastModified": "Sun, 11 May 2025 08:23:37 GMT",
+    "sha256": "b69fddef6ff2c7a08e139d29ae8dfd24b472a651d46a8caaee3202f36f726b56",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da1030m6060ac": {
+    "bytes": 289252,
+    "etag": "\"685eb448-469e4\"",
+    "lastModified": "Fri, 27 Jun 2025 15:10:00 GMT",
+    "sha256": "61b797e7db899d37b1e7300d86532d0f72b2b65fc79912c2a64bd7e1111c7293",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da1060g4545ac": {
+    "bytes": 249527,
+    "etag": "\"68205e7f-3ceb7\"",
+    "lastModified": "Sun, 11 May 2025 08:23:27 GMT",
+    "sha256": "9337a1bcea1e7ff8c513b76fb0939a7a79bfddadc8d030bf0716aa7de1d4d12b",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da1060g4747ac": {
+    "bytes": 237025,
+    "etag": "\"68205e8b-39de1\"",
+    "lastModified": "Sun, 11 May 2025 08:23:39 GMT",
+    "sha256": "6f2cebc911ee2c437397751636c7027e9ab96d75fc6196ab8a69504048ea06c0",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da1060g5050ac": {
+    "bytes": 226191,
+    "etag": "\"68205e81-3738f\"",
+    "lastModified": "Sun, 11 May 2025 08:23:29 GMT",
+    "sha256": "308de29bc5a8f796addade371109ec6c699c157fda15b3b9e4cf7dcd856a48ab",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da1060g5353ac": {
+    "bytes": 421649,
+    "etag": "\"6973e98e-66f11\"",
+    "lastModified": "Fri, 23 Jan 2026 21:35:10 GMT",
+    "sha256": "a83c7069b39b809dba763b913c04019417d31a7ee4a032341a258dd58551a9ae",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da1060g5555ac": {
+    "bytes": 307217,
+    "etag": "\"68205e81-4b011\"",
+    "lastModified": "Sun, 11 May 2025 08:23:29 GMT",
+    "sha256": "7a5b6a0cc31aa9437865b630453caeef8d656d4739ed4c3b5006fc559858f61c",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da1060g5757ac": {
+    "bytes": 304301,
+    "etag": "\"68205e7f-4a4ad\"",
+    "lastModified": "Sun, 11 May 2025 08:23:27 GMT",
+    "sha256": "2a9a854fe190e666ea65a54f5c8ec7e4b69ed03f9974b68f60e29e2fe8bbf683",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da1060g6060ac": {
+    "bytes": 239911,
+    "etag": "\"68205e8b-3a927\"",
+    "lastModified": "Sun, 11 May 2025 08:23:39 GMT",
+    "sha256": "e83dd7f4c42c76d58030004cf0a07479c3ff09d31c07ef84217a149bf465640c",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da4560g5757ac": {
+    "bytes": 322514,
+    "etag": "\"68205e7f-4ebd2\"",
+    "lastModified": "Sun, 11 May 2025 08:23:27 GMT",
+    "sha256": "9f0eb11fb7e024995beca44de7f10199f6b01866105845045bf39cf89ec0ed5f",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da4k400m5350ac": {
+    "bytes": 289207,
+    "etag": "\"68205e80-469b7\"",
+    "lastModified": "Sun, 11 May 2025 08:23:28 GMT",
+    "sha256": "b28bea42c9060eacd42391644da51c27f1a2987c984fb2bd757d278ef76e7932",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da60018g4747ac": {
+    "bytes": 582235,
+    "etag": "\"6839ffe9-8e25b\"",
+    "lastModified": "Fri, 30 May 2025 18:58:49 GMT",
+    "sha256": "0c4052b2e056a6b831007188c10383cadc740b66c6d9090f2ec832ad5e165872",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da60018g5050ac": {
+    "bytes": 306280,
+    "etag": "\"68205e7f-4ac68\"",
+    "lastModified": "Sun, 11 May 2025 08:23:27 GMT",
+    "sha256": "2da30395383cfa30023a0636be914cdee5da77fb997e7fd0d9dbd5e6e92270e7",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da60018g5353ac": {
+    "bytes": 311694,
+    "etag": "\"68205e7f-4c18e\"",
+    "lastModified": "Sun, 11 May 2025 08:23:27 GMT",
+    "sha256": "d56205f5ac25d1929733cd543bea66d27b5339465b4432cab805cb176ed1a1a9",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da60018g5555ac": {
+    "bytes": 304679,
+    "etag": "\"68205e82-4a627\"",
+    "lastModified": "Sun, 11 May 2025 08:23:30 GMT",
+    "sha256": "6829c2de5866ef25f767c1304655f48528afff4018b1a35e8409dcc4fa2ac6ef",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da60018g5757ac": {
+    "bytes": 295653,
+    "etag": "\"68205e7f-482e5\"",
+    "lastModified": "Sun, 11 May 2025 08:23:27 GMT",
+    "sha256": "feea239521af3ad88d1068bae2cc80b413b524bb305b03c4b09b50acde6c51f5",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da9k1000m4747ac": {
+    "bytes": 274028,
+    "etag": "\"68205e7f-42e6c\"",
+    "lastModified": "Sun, 11 May 2025 08:23:27 GMT",
+    "sha256": "9cd6ff736a72d90a5163636ad26f0921375e82239c5cdb89650e9ee3ebf3b4b8",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da9k1000m5252ac": {
+    "bytes": 304993,
+    "etag": "\"68205e89-4a761\"",
+    "lastModified": "Sun, 11 May 2025 08:23:37 GMT",
+    "sha256": "438e2fe4a740ec5fd2e6f2765ca38a1c904d1e55a6001c86525f78c8ea474b53",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da9k100m5555ac": {
+    "bytes": 258308,
+    "etag": "\"68205e89-3f104\"",
+    "lastModified": "Sun, 11 May 2025 08:23:37 GMT",
+    "sha256": "e4647116173e20d22e5a5fa8db41b7e31d2bc25efaff535226e2a3c946131c16",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da9k100m6060ac": {
+    "bytes": 399406,
+    "etag": "\"6ac93bee-6182e\"",
+    "lastModified": "Fri, 09 Oct 2026 19:09:34 GMT",
+    "sha256": "2c323e86ebb919747fedd7974d88845d57b99aa8307dd80d81ef673e0d510954",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da9k100m6363ac": {
+    "bytes": 232429,
+    "etag": "\"68205e89-38bed\"",
+    "lastModified": "Sun, 11 May 2025 08:23:37 GMT",
+    "sha256": "a65f77574367d5394b5c4d66ad0412a75a0a79097e0ee5497b47ef20c280b015",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da9k100m6565ac": {
+    "bytes": 249834,
+    "etag": "\"68205e89-3cfea\"",
+    "lastModified": "Sun, 11 May 2025 08:23:37 GMT",
+    "sha256": "a84af31077c0cd730c290304ed2c0581f24b1c5924629d805c7fe8f6b95973fd",
+    "updated": "2026-12-02"
+  },
+  "eliterf-da9k400m5353ac": {
+    "bytes": 287786,
+    "etag": "\"68205e7f-4642a\"",
+    "lastModified": "Sun, 11 May 2025 08:23:27 GMT",
+    "sha256": "d048d3d837baa481977a41ec22680277ea02f0a4ebd484a3a986fd55b5ab6866",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db018027g4348ac": {
+    "bytes": 228029,
+    "etag": "\"68205e86-37abd\"",
+    "lastModified": "Sun, 11 May 2025 08:23:34 GMT",
+    "sha256": "e92f861c9b94d241a106f41d9f93bf0b4d6a04e11df3b1cc3494276ab3580a4a",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db018027g4747ac": {
+    "bytes": 460618,
+    "etag": "\"6973f9bd-7074a\"",
+    "lastModified": "Fri, 23 Jan 2026 22:44:13 GMT",
+    "sha256": "f5032d8d4356cf347bb9177a5f969c77e07e9d6f01020708c33a566a249d6426",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db018027g5050ac": {
+    "bytes": 511243,
+    "etag": "\"6976b6c9-7cd0b\"",
+    "lastModified": "Mon, 26 Jan 2026 00:35:21 GMT",
+    "sha256": "4e487b5816f9f524a31e8649a2c4514efbc098e7549066b633ccb659ad9857c4",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db0210g5757ac": {
+    "bytes": 312914,
+    "etag": "\"68205e7f-4c652\"",
+    "lastModified": "Sun, 11 May 2025 08:23:27 GMT",
+    "sha256": "a0bbb4076334018102fb4d0c5a3e5a2d421e3ed95d30dd1dd55f682d7bbcefa6",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db027040g4747ac": {
+    "bytes": 319403,
+    "etag": "\"68205e86-4dfab\"",
+    "lastModified": "Sun, 11 May 2025 08:23:34 GMT",
+    "sha256": "047706872e42b271dccd1a12ba70c03b2e76ed6bf7b12d943140ff8ba02e336e",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db027040g5050ac": {
+    "bytes": 297690,
+    "etag": "\"68205e8a-48ada\"",
+    "lastModified": "Sun, 11 May 2025 08:23:38 GMT",
+    "sha256": "bdde2fc49ce4c75f413670fa27dcae7df28b60e2bae74f2438039c8184781926",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db027040g5353ac": {
+    "bytes": 330773,
+    "etag": "\"69738fab-50c15\"",
+    "lastModified": "Fri, 23 Jan 2026 15:11:39 GMT",
+    "sha256": "f2051975effafc8264a104dfdf9db148caa0507eb35d1e26a18288b44d6dde43",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db027040g5555ac": {
+    "bytes": 341554,
+    "etag": "\"68205e8e-53632\"",
+    "lastModified": "Sun, 11 May 2025 08:23:42 GMT",
+    "sha256": "bd6ae73c1461f39e7efa064ecda67659114e134253f46508edc99e2a1be16573",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db030512m5048ac": {
+    "bytes": 330282,
+    "etag": "\"68205e79-50a2a\"",
+    "lastModified": "Sun, 11 May 2025 08:23:21 GMT",
+    "sha256": "8fdfa66407a4bea0e9019f9212607373ecd23144c05b9e2b430d00d923243db4",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db075140m5347ac": {
+    "bytes": 211675,
+    "etag": "\"68205e73-33adb\"",
+    "lastModified": "Sun, 11 May 2025 08:23:15 GMT",
+    "sha256": "408a638768016b1a837677a3dae6162ff85a7fe3cb5a598d2bce2c4ae351eb4f",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db118144m6060ac": {
+    "bytes": 232206,
+    "etag": "\"68205e73-38b0e\"",
+    "lastModified": "Sun, 11 May 2025 08:23:15 GMT",
+    "sha256": "a6ed410e0bf1bab13071491a4e186c27e7da89e225252a67f7763b50e673de44",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db20018g3050ac": {
+    "bytes": 170810,
+    "etag": "\"68205e79-29b3a\"",
+    "lastModified": "Sun, 11 May 2025 08:23:21 GMT",
+    "sha256": "0415b1f40c64187a47be0024ae48419c6a9d51d2808c5b5ecf8f49a6021b3400",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db20018g4444ac": {
+    "bytes": 293231,
+    "etag": "\"68205e82-4796f\"",
+    "lastModified": "Sun, 11 May 2025 08:23:30 GMT",
+    "sha256": "90f834ee6e70ba5f75be44095f1165a2cb81ef15b2b6df9c1993637df2851ef0",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db20018g5050ac": {
+    "bytes": 487996,
+    "etag": "\"68205e80-7723c\"",
+    "lastModified": "Sun, 11 May 2025 08:23:28 GMT",
+    "sha256": "eea37cbdd0cb21384e0e7c54cb822994211eae089cc1e289aaae6fb08fc96fdf",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db200400m5656ac": {
+    "bytes": 328049,
+    "etag": "\"68205e4d-50171\"",
+    "lastModified": "Sun, 11 May 2025 08:22:37 GMT",
+    "sha256": "2e463b84d5f8b94f26fa850e74fe441c2c1557cf88ecf7de1524aa2b59b05e92",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db2060g4748ac": {
+    "bytes": 338560,
+    "etag": "\"68205e79-52a80\"",
+    "lastModified": "Sun, 11 May 2025 08:23:21 GMT",
+    "sha256": "4f43becd4a432eea46617f22081b72a7db6616b3ecb9ecf6beb640b7fd9be682",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db2060g5050ac": {
+    "bytes": 348586,
+    "etag": "\"69c3f61f-551aa\"",
+    "lastModified": "Wed, 25 Mar 2026 14:50:07 GMT",
+    "sha256": "a80c939b3064a711dcdf75c321f9d9a57a678106c215462fa8c1759bdb58d578",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db2060g5353ac": {
+    "bytes": 280946,
+    "etag": "\"68205e80-44972\"",
+    "lastModified": "Sun, 11 May 2025 08:23:28 GMT",
+    "sha256": "50785fe716035518ad1e6c2d3668ef537c55ffbd0cf7712dfa0087a41a164cfe",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db2060g5757ac": {
+    "bytes": 3136663,
+    "etag": "\"68205e80-2fdc97\"",
+    "lastModified": "Sun, 11 May 2025 08:23:28 GMT",
+    "sha256": "c2a46109eb4dc8a2744b9c1c3b7ce395df85022251c6879223a7faaa72d1882e",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db2080g5050ac": {
+    "bytes": 294208,
+    "etag": "\"68205e86-47d40\"",
+    "lastModified": "Sun, 11 May 2025 08:23:34 GMT",
+    "sha256": "5b40d3f218313da6b7dc84c4784bd9ca34f98b6107c832d2e65ee1c263b75863",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db2080g5454ac": {
+    "bytes": 307374,
+    "etag": "\"68205e81-4b0ae\"",
+    "lastModified": "Sun, 11 May 2025 08:23:29 GMT",
+    "sha256": "9ddbcdfa1dd12a867d253c70d800147cdf27204f20bc1ebdacbafeefccecb89b",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db2080g5656ac": {
+    "bytes": 282238,
+    "etag": "\"68205e8c-44e7e\"",
+    "lastModified": "Sun, 11 May 2025 08:23:40 GMT",
+    "sha256": "48c2f8f404f883184cb341de71410cc88f9299bc83ee9665d66d6d527d6fe9f5",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db3210g5050ac": {
+    "bytes": 188895,
+    "etag": "\"68205e58-2e1df\"",
+    "lastModified": "Sun, 11 May 2025 08:22:48 GMT",
+    "sha256": "80f5d66f2f7ef2b191070fbe749c2678f2a7005dacd70765c69eb2bd720e45a7",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db40010g4343ac": {
+    "bytes": 248964,
+    "etag": "\"68205e81-3cc84\"",
+    "lastModified": "Sun, 11 May 2025 08:23:29 GMT",
+    "sha256": "e3286cf902c9d077e1d9ab627cafc8eb6ce05610e1aca93e535b50ba0cc3dc92",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db4010g5353ac": {
+    "bytes": 238009,
+    "etag": "\"68205e89-3a1b9\"",
+    "lastModified": "Sun, 11 May 2025 08:23:37 GMT",
+    "sha256": "da03f990a24215f06de3c4080eabf086ef41eb3158321773b02706a84a34d88a",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db5020g4747ac": {
+    "bytes": 1113620,
+    "etag": "\"68205e8b-10fe14\"",
+    "lastModified": "Sun, 11 May 2025 08:23:39 GMT",
+    "sha256": "950b0615b7161db15fab7a15573b617665fe30b5a03d42ff43cb7cc0961a9acc",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db5020g5050ac": {
+    "bytes": 248900,
+    "etag": "\"68205e8b-3cc44\"",
+    "lastModified": "Sun, 11 May 2025 08:23:39 GMT",
+    "sha256": "52932347f1e845797971e6f9df5c5dc9d7133689db79c1babe243f64b7c10c79",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db5020g5252ac": {
+    "bytes": 288571,
+    "etag": "\"68205e82-4673b\"",
+    "lastModified": "Sun, 11 May 2025 08:23:30 GMT",
+    "sha256": "8f51d54157e7850ebc1dbb0b84e4752b5d48c23f36f891ab586b94d26829f08a",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db5020g5353ac": {
+    "bytes": 233645,
+    "etag": "\"68205e8b-390ad\"",
+    "lastModified": "Sun, 11 May 2025 08:23:39 GMT",
+    "sha256": "1df33a04a52b082b519cbc7bc94b43d9e0f792516b97548313da14736014e63a",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db5020g5656ac": {
+    "bytes": 300873,
+    "etag": "\"68205e8b-49749\"",
+    "lastModified": "Sun, 11 May 2025 08:23:39 GMT",
+    "sha256": "a3e33b3e2da7e6c3121004471eb6651c6f06634e066b7bae9104e22de6a99d3d",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db5020g5757ac": {
+    "bytes": 309193,
+    "etag": "\"68205e8b-4b7c9\"",
+    "lastModified": "Sun, 11 May 2025 08:23:39 GMT",
+    "sha256": "ddd80592eb149a9336a766c439fa810f10e4b531c1439a644466fc90b0b31110",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db5025g4747ac": {
+    "bytes": 1226729,
+    "etag": "\"68205e8e-12b7e9\"",
+    "lastModified": "Sun, 11 May 2025 08:23:42 GMT",
+    "sha256": "f3ae78cbfde56fd3c61ba171e7f202b64243725d51fbadd0e7bc758c020c63b8",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db5025g4840ac": {
+    "bytes": 211394,
+    "etag": "\"68205e79-339c2\"",
+    "lastModified": "Sun, 11 May 2025 08:23:21 GMT",
+    "sha256": "03e4081bb0c2244ae5373ebd0bcdad58226e01419cf46f0ed14627f13ba7b215",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db7027g5050ac": {
+    "bytes": 262973,
+    "etag": "\"68205e89-4033d\"",
+    "lastModified": "Sun, 11 May 2025 08:23:37 GMT",
+    "sha256": "92cbf2299cfbe4836982eb563871cde57386144b34138e4d5f61190c4ba8c465",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db7060g5050ac": {
+    "bytes": 316488,
+    "etag": "\"68205e7f-4d448\"",
+    "lastModified": "Sun, 11 May 2025 08:23:27 GMT",
+    "sha256": "d0aeb7a4b0eb03bdfcd26f0a595e010fe6c7b51063edcc5b4664b22779d05fc0",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db7060g5353ac": {
+    "bytes": 459330,
+    "etag": "\"68205e7f-70242\"",
+    "lastModified": "Sun, 11 May 2025 08:23:27 GMT",
+    "sha256": "7d8f2d9aff3737e961b43c85df9aa31bf78eb07057de7d0bfb7b0b84e16a6778",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db7073g5148ac": {
+    "bytes": 317215,
+    "etag": "\"68205e4d-4d71f\"",
+    "lastModified": "Sun, 11 May 2025 08:22:37 GMT",
+    "sha256": "8b65fbc18d306ee7b00dcc5fe32d3ff7417a0e653328079d82065d51001d5500",
+    "updated": "2026-12-02"
+  },
+  "eliterf-db8040g5050ac": {
+    "bytes": 258622,
+    "etag": "\"68205e8c-3f23e\"",
+    "lastModified": "Sun, 11 May 2025 08:23:40 GMT",
+    "sha256": "18bd238d73fab8ba7e9455f8d594010f25298b5a429468256c2ca33e3e50cfa3",
+    "updated": "2026-12-02"
+  },
+  "eliterf-dp80018g6363ac": {
+    "bytes": 310237,
+    "etag": "\"68205e8a-4bbdd\"",
+    "lastModified": "Sun, 11 May 2025 08:23:38 GMT",
+    "sha256": "6bd5962f3aeffaacc0f95b8989a4c30bd2d2e3f27b552c52bedb3a052ed47320",
+    "updated": "2026-12-02"
+  },
+  "eliterf-hp2731g7270aca": {
+    "bytes": 1882684,
+    "etag": "\"69e8f5db-1cba3c\"",
+    "lastModified": "Wed, 22 Apr 2026 16:22:51 GMT",
+    "sha256": "a2e03b2f5badc1c265c9556a5eab3b6484fae61a1e0f0b4db23564b75a96f7fd",
+    "updated": "2026-12-02"
+  },
+  "eliterf-hp2731g7370aca2": {
+    "bytes": 3750321,
+    "etag": "\"68205e92-3939b1\"",
+    "lastModified": "Sun, 11 May 2025 08:23:46 GMT",
+    "sha256": "1969c2b03fcdc876e1183b39f0db93e9509bf451cf41ef77c5e8890135dae9cb",
+    "updated": "2026-12-02"
+  },
+  "eliterf-hp5557g7070aca": {
+    "bytes": 1995624,
+    "etag": "\"68205e92-1e7368\"",
+    "lastModified": "Sun, 11 May 2025 08:23:46 GMT",
+    "sha256": "24bd5d7a8430cd1e9b6eb6d1ca981329d225dc40f2c9deb8e222582892879b37",
+    "updated": "2026-12-02"
+  },
+  "eliterf-hp5557g7070acw": {
+    "bytes": 3160763,
+    "etag": "\"68205e92-303abb\"",
+    "lastModified": "Sun, 11 May 2025 08:23:46 GMT",
+    "sha256": "9bc0f28aa42518d12a09f159f81b04b48b1a6e87ed0564d51ca6fa52d58848b4",
+    "updated": "2026-12-02"
+  },
+  "eliterf-hp5657g7070acw": {
+    "bytes": 354256,
+    "etag": "\"68205e8f-567d0\"",
+    "lastModified": "Sun, 11 May 2025 08:23:43 GMT",
+    "sha256": "f617d66d5b26b7647b0c1783dde7099fa3fbecc2486f9d8e3518c375b0fe15cc",
+    "updated": "2026-12-02"
+  },
+  "eliterf-hpg245g3kw": {
+    "bytes": 2230673,
+    "etag": "\"68205e8c-220991\"",
+    "lastModified": "Sun, 11 May 2025 08:23:40 GMT",
+    "sha256": "14c238ca0ab5126dad9c7a1cb0b7358d2f64a772bcfe107f156f4acd29081992",
+    "updated": "2026-12-02"
+  },
+  "eliterf-hpg245g6kw": {
+    "bytes": 1528506,
+    "etag": "\"68205e8c-1752ba\"",
+    "lastModified": "Sun, 11 May 2025 08:23:40 GMT",
+    "sha256": "b4d09409ea1f6493f4b4694487e75c01ca1e744f5f9a44d300dd86ed3bb979ae",
+    "updated": "2026-12-02"
+  },
+  "eliterf-hpg2712m2kw": {
+    "bytes": 4662093,
+    "etag": "\"68da337d-47234d\"",
+    "lastModified": "Mon, 29 Sep 2025 07:21:33 GMT",
+    "sha256": "64dffbe744a28faff43c26ac4abd4d57a724ef3ce820d68bbc2d096d7c7fcd68",
+    "updated": "2026-12-02"
+  },
+  "eliterf-hpg2712m5kw": {
+    "bytes": 3429923,
+    "etag": "\"68da3382-345623\"",
+    "lastModified": "Mon, 29 Sep 2025 07:21:38 GMT",
+    "sha256": "b927301051e2d04edc45eb047f3a611eee0d9dd3745b58223a0d943266a4cf54",
+    "updated": "2026-12-02"
+  },
+  "eliterf-hpg5759g5860acw": {
+    "bytes": 5233200,
+    "etag": "\"68205e93-4fda30\"",
+    "lastModified": "Sun, 11 May 2025 08:23:47 GMT",
+    "sha256": "5e01eab7341e48979c43e0f524547548d6182aa2497c211ad6ee7b3deb9f6adc",
+    "updated": "2026-12-02"
+  },
+  "eliterf-hs16030m6368ac": {
+    "bytes": 644684,
+    "etag": "\"68205e76-9d64c\"",
+    "lastModified": "Sun, 11 May 2025 08:23:18 GMT",
+    "sha256": "7add9798c2e4d84d1ff4ae84aac4da32a36c38437b7ea754a8fb46ca80523a89",
+    "updated": "2026-12-02"
+  },
+  "eliterf-hs16030m6768ac": {
+    "bytes": 584833,
+    "etag": "\"68205e76-8ec81\"",
+    "lastModified": "Sun, 11 May 2025 08:23:18 GMT",
+    "sha256": "e40c083b8f240dde016958cd17fd21e8867dead59ef83a7ff9e3200a65994c17",
+    "updated": "2026-12-02"
+  },
+  "eliterf-hs16030m7068ac": {
+    "bytes": 888691,
+    "etag": "\"68205e76-d8f73\"",
+    "lastModified": "Sun, 11 May 2025 08:23:18 GMT",
+    "sha256": "a91fd6526e05528ffe8af886ff5d9c1f95a383dec4bd82663d1649abeef09b84",
+    "updated": "2026-12-02"
+  },
+  "eliterf-hs5016m6768ac": {
+    "bytes": 607726,
+    "etag": "\"68205e76-945ee\"",
+    "lastModified": "Sun, 11 May 2025 08:23:18 GMT",
+    "sha256": "8839f3d3fe16a6bfb7858884ee913948c69117ef5799ea8e28c3f5fce34c7235",
+    "updated": "2026-12-02"
+  },
+  "eliterf-hs5016m7068ac": {
+    "bytes": 555100,
+    "etag": "\"68205e76-8785c\"",
+    "lastModified": "Sun, 11 May 2025 08:23:18 GMT",
+    "sha256": "9637942b49bb753e3393a5a8469d3a21daa9bfbebf14ecdb2fb44eff8b273a79",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ma020500m505050": {
+    "bytes": 7582176,
+    "etag": "\"68205e93-73b1e0\"",
+    "lastModified": "Sun, 11 May 2025 08:23:47 GMT",
+    "sha256": "abb9e612a975d6751692a7fb0cc141d8a25493e6499dae2813f181221d0c403d",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ma030512m474850": {
+    "bytes": 297711,
+    "etag": "\"68205e7b-48aef\"",
+    "lastModified": "Sun, 11 May 2025 08:23:23 GMT",
+    "sha256": "3ae94995e7cfe0d3cb576fc03f13537e6666e60cae3497e945ad746870e05671",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ma0810g535328": {
+    "bytes": 635569,
+    "etag": "\"6976b692-9b2b1\"",
+    "lastModified": "Mon, 26 Jan 2026 00:34:26 GMT",
+    "sha256": "29c1e3e11574d18495c79ef6f645e549aac5cb97eaa4a9c1aab6133accb1eed2",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ma1060g474728": {
+    "bytes": 432275,
+    "etag": "\"6976500d-69893\"",
+    "lastModified": "Sun, 25 Jan 2026 17:17:01 GMT",
+    "sha256": "5ae7f257a212efa6ed72d4b6913d7fc53f9752da2dc2307e86f11f7f98496c09",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ma9k100m555548": {
+    "bytes": 624076,
+    "etag": "\"69764f7e-985cc\"",
+    "lastModified": "Sun, 25 Jan 2026 17:14:38 GMT",
+    "sha256": "671f3243370078e8fa6a7fa0340929599baf7ac39009efde6b9bed81372343b4",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ma9k400m535348": {
+    "bytes": 753793,
+    "etag": "\"69764fb5-b8081\"",
+    "lastModified": "Sun, 25 Jan 2026 17:15:33 GMT",
+    "sha256": "5cf4632c07e8911088f41c8da6ffa0c3fb96b895c754b328711e65cf6edd6deb",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb018026g434420": {
+    "bytes": 4174063,
+    "etag": "\"689e3efc-3fb0ef\"",
+    "lastModified": "Thu, 14 Aug 2025 19:54:36 GMT",
+    "sha256": "90afd0cc171ba9ddd4dc0e8eda30c58fc6a63b5061a5e152756d1737b96c59d9",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb0210g404228": {
+    "bytes": 211976,
+    "etag": "\"68205e7b-33c08\"",
+    "lastModified": "Sun, 11 May 2025 08:23:23 GMT",
+    "sha256": "1ae9299088c4fc0f91fe3472e8e96d35e43ed09c66570ddb328a7dc4f14d0f66",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb025028g535320": {
+    "bytes": 1219012,
+    "etag": "\"68205e8a-1299c4\"",
+    "lastModified": "Sun, 11 May 2025 08:23:38 GMT",
+    "sha256": "3c4fb3b5473c70d80305abff1f29b9366d786800222ecd832fa64afaf2d6c975",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb026040g434420": {
+    "bytes": 3965859,
+    "etag": "\"689e3ef9-3c83a3\"",
+    "lastModified": "Thu, 14 Aug 2025 19:54:33 GMT",
+    "sha256": "9e8f6dcfd63d5f7283b632e4ffe1111106dfb0fb1e0755fbc9219e7b6974e97b",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb0260g333228": {
+    "bytes": 321072,
+    "etag": "\"68205e7b-4e630\"",
+    "lastModified": "Sun, 11 May 2025 08:23:23 GMT",
+    "sha256": "ff0de8e85a3b55c20c6d0c6610bf97b4bc15567b7507e4d5dc0ab2214d3fc3ad",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb0260g363228": {
+    "bytes": 227465,
+    "etag": "\"68205e7b-37889\"",
+    "lastModified": "Sun, 11 May 2025 08:23:23 GMT",
+    "sha256": "9d0c4628e394f4df405bd19c9bc4e1c451a2be2433eef95d3961b5113e5d8539",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb0260g404050": {
+    "bytes": 480599,
+    "etag": "\"68205e7b-75557\"",
+    "lastModified": "Sun, 11 May 2025 08:23:23 GMT",
+    "sha256": "3ec8f45e90d6ba827aeabfbda6cd760764583a3df344e64d3024a7992dd84699",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb0260g434850": {
+    "bytes": 504821,
+    "etag": "\"68205e7b-7b3f5\"",
+    "lastModified": "Sun, 11 May 2025 08:23:23 GMT",
+    "sha256": "f250fd52ad165dc4254d4820174fc8e55775b43d1ef6aab099fd0f6e416810a4",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb030100m475024": {
+    "bytes": 175035,
+    "etag": "\"68205e7c-2abbb\"",
+    "lastModified": "Sun, 11 May 2025 08:23:24 GMT",
+    "sha256": "501adfa54a04f48adc24a7d4ec99d552ef98e3d885a7cdde30311cb67d6f54aa",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb030512m494024": {
+    "bytes": 277600,
+    "etag": "\"68205e7c-43c60\"",
+    "lastModified": "Sun, 11 May 2025 08:23:24 GMT",
+    "sha256": "c81fd87cd7f6dc7e890ff1fd6a864ef3b8c5cf3653e665e082ca47d323404bed",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb030512m504850": {
+    "bytes": 276851,
+    "etag": "\"68205e7c-43973\"",
+    "lastModified": "Sun, 11 May 2025 08:23:24 GMT",
+    "sha256": "0678e6ed4b31104339a240f2b1c254d4a66009ed6ffb5a66e19e2c5890104d0b",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb030512m534828": {
+    "bytes": 277225,
+    "etag": "\"68205e7c-43ae9\"",
+    "lastModified": "Sun, 11 May 2025 08:23:24 GMT",
+    "sha256": "344d0ac6da94fada22a707ac17db4ef5325970dffd38961c02967a73ed5b99f2",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb030512m565050": {
+    "bytes": 2558667,
+    "etag": "\"68205e8d-270acb\"",
+    "lastModified": "Sun, 11 May 2025 08:23:41 GMT",
+    "sha256": "037541faa9def0345e95988ec8b7a57107d156ab9a019d76f1b2a0af780edb3f",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb0327g403728": {
+    "bytes": 303962,
+    "etag": "\"68205e7c-4a35a\"",
+    "lastModified": "Sun, 11 May 2025 08:23:24 GMT",
+    "sha256": "92c03da1552142bcf60ac077a495cd31fdbd2dd039015fac817eb48f2d7a9c8a",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb0510g374828": {
+    "bytes": 285181,
+    "etag": "\"68205e7c-459fd\"",
+    "lastModified": "Sun, 11 May 2025 08:23:24 GMT",
+    "sha256": "5608512048fd465262374d8f5a94273e19540702b61d9870bfa8db2a3fee45e8",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb075140m521848": {
+    "bytes": 358481,
+    "etag": "\"68205e7c-57851\"",
+    "lastModified": "Sun, 11 May 2025 08:23:24 GMT",
+    "sha256": "e0b3d7cb8d33bad56b48115811ad7b545cbf48d023450f79e59bea443d83be79",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb10030m494024": {
+    "bytes": 275641,
+    "etag": "\"68205e7c-434b9\"",
+    "lastModified": "Sun, 11 May 2025 08:23:24 GMT",
+    "sha256": "b3c496741420dbc581d656e806391fc717bf3ce950fc2d667fc9ec00f9d54999",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb1016g505028": {
+    "bytes": 249933,
+    "etag": "\"68205e82-3d04d\"",
+    "lastModified": "Sun, 11 May 2025 08:23:30 GMT",
+    "sha256": "5e94b49c06fcc37f8c02faba855e500af17f8c0be4595f99bb0289431bda5761",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb1020g534850": {
+    "bytes": 1882175,
+    "etag": "\"68205e82-1cb83f\"",
+    "lastModified": "Sun, 11 May 2025 08:23:30 GMT",
+    "sha256": "d9050efa26177caaa4128777f5307ff2be93cd9ea4d3e874c0b352b787d7e4e7",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb1060g404050": {
+    "bytes": 269325,
+    "etag": "\"68205e7c-41c0d\"",
+    "lastModified": "Sun, 11 May 2025 08:23:24 GMT",
+    "sha256": "47947b2778b044e4997f08ea7ca5160cb81a391d9f99f908be67c214a758a132",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb1060g464828": {
+    "bytes": 5872564,
+    "etag": "\"68205e90-599bb4\"",
+    "lastModified": "Sun, 11 May 2025 08:23:44 GMT",
+    "sha256": "cc95d798a1cf45f32ef5ef370c9fb5a23ce28953bc28f910bfe445150561ce59",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb1080g404828": {
+    "bytes": 239052,
+    "etag": "\"68205e7c-3a5cc\"",
+    "lastModified": "Sun, 11 May 2025 08:23:24 GMT",
+    "sha256": "ce14383fc44b3b3fcd294e2050c9d4db2746b06fd9782357e31f1478e0235a67",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb1117g504850": {
+    "bytes": 566601,
+    "etag": "\"68205e7c-8a549\"",
+    "lastModified": "Sun, 11 May 2025 08:23:24 GMT",
+    "sha256": "46422285ea981b82628521765d658dfaf3c28efd1e0cd6a839118b853ef1a1ee",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb1214g474850": {
+    "bytes": 162875,
+    "etag": "\"68205e7c-27c3b\"",
+    "lastModified": "Sun, 11 May 2025 08:23:24 GMT",
+    "sha256": "96ffe44b78e9e1541e0696a2eb2eaa78a7e690a24656e28eb5f0bbae140e9460",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb1214g564847": {
+    "bytes": 121471,
+    "etag": "\"68205e7c-1da7f\"",
+    "lastModified": "Sun, 11 May 2025 08:23:24 GMT",
+    "sha256": "cf000734026c3da99c7bc5fcacf6bc38a5d2247c3d2b418239daed6b53c1fb0a",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb1516g564850": {
+    "bytes": 162875,
+    "etag": "\"68205e7c-27c3b\"",
+    "lastModified": "Sun, 11 May 2025 08:23:24 GMT",
+    "sha256": "b31c411e22ec39ed3789f1203aac9ba58dcd1632f0ef69c35380c0df58193661",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb20018g333024": {
+    "bytes": 297967,
+    "etag": "\"68205e7c-48bef\"",
+    "lastModified": "Sun, 11 May 2025 08:23:24 GMT",
+    "sha256": "6c2a1251b2299709c4f7cadb6f2125fba58abdaa103f5da5f04143ae91eae340",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb20018g364824": {
+    "bytes": 300503,
+    "etag": "\"68205e7c-495d7\"",
+    "lastModified": "Sun, 11 May 2025 08:23:24 GMT",
+    "sha256": "2e2a2930b509285c313d839ac5f0f94699a9b0abcb1130953a1c738bb3262814",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb20018g374822": {
+    "bytes": 1327630,
+    "etag": "\"68205e7c-14420e\"",
+    "lastModified": "Sun, 11 May 2025 08:23:24 GMT",
+    "sha256": "e46891ce2929335cf1de85b76f48860b0ba5cd66e4dc0af864d5625a7d6915e2",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb20018g434822": {
+    "bytes": 260028,
+    "etag": "\"68205e7c-3f7bc\"",
+    "lastModified": "Sun, 11 May 2025 08:23:24 GMT",
+    "sha256": "e23cd7fad9a9e35dd8ab3c842be7c3846d04d2967db74c86fd66ba0645048a74",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb20018g444428": {
+    "bytes": 699125,
+    "etag": "\"6976b70b-aaaf5\"",
+    "lastModified": "Mon, 26 Jan 2026 00:36:27 GMT",
+    "sha256": "233d8439464364e264950a01677e4648e9f3a210ff52fcaabcdb0639f08d98b4",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb20030m463028": {
+    "bytes": 244724,
+    "etag": "\"68205e7c-3bbf4\"",
+    "lastModified": "Sun, 11 May 2025 08:23:24 GMT",
+    "sha256": "68faa0ffd8af558c0cf3cee9cf757f4a2046932cd09ca1a8210a5158dfb47427",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb20100m505028": {
+    "bytes": 222625,
+    "etag": "\"68205e7c-365a1\"",
+    "lastModified": "Sun, 11 May 2025 08:23:24 GMT",
+    "sha256": "bb366dd115b5dd3231f32107bab1db1880b8a3cc697de2280fc524a5c39d5477",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb2060g404028": {
+    "bytes": 730960,
+    "etag": "\"68205e82-b2750\"",
+    "lastModified": "Sun, 11 May 2025 08:23:30 GMT",
+    "sha256": "5c423dba1f508260322f37de6e0fb702c3c874bf9177ecc59fbe2de7b7923c23",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb2060g444828": {
+    "bytes": 5556771,
+    "etag": "\"68205e7d-54ca23\"",
+    "lastModified": "Sun, 11 May 2025 08:23:25 GMT",
+    "sha256": "916d6b40eba3723d0640e68a56150e302bb4455bbece415753fa81562ff5a558",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb2060g474728": {
+    "bytes": 457864,
+    "etag": "\"6976506a-6fc88\"",
+    "lastModified": "Sun, 25 Jan 2026 17:18:34 GMT",
+    "sha256": "6b0ea53e0ecf613947bde948cf8784cba23ef310f5565d504b451004f9250a7e",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb2080g474728": {
+    "bytes": 282519,
+    "etag": "\"69e7c05e-44f97\"",
+    "lastModified": "Tue, 21 Apr 2026 18:22:22 GMT",
+    "sha256": "5753c9a1055d0a5bf3cc9d94dc6706f99f6406f3fffbc000a8589975ce10788a",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb3136g504830": {
+    "bytes": 222267,
+    "etag": "\"68205e7d-3643b\"",
+    "lastModified": "Sun, 11 May 2025 08:23:25 GMT",
+    "sha256": "7c552f136c586f77258163dcd80950849363ac744964c016e5eaffdeed7bb668",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb320360m444050": {
+    "bytes": 259826,
+    "etag": "\"68205e7d-3f6f2\"",
+    "lastModified": "Sun, 11 May 2025 08:23:25 GMT",
+    "sha256": "23a9f860132b803b5b4205607393102fa7d9c0021f7ba3a2759212fd44fd87c0",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb4060g363228": {
+    "bytes": 297946,
+    "etag": "\"68205e7d-48bda\"",
+    "lastModified": "Sun, 11 May 2025 08:23:25 GMT",
+    "sha256": "5de0af8743470b481b8c3b2ad02c4102fe22452463cf149f7b05c643c89b9b0f",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb5025g504828": {
+    "bytes": 282778,
+    "etag": "\"68205e7b-4509a\"",
+    "lastModified": "Sun, 11 May 2025 08:23:23 GMT",
+    "sha256": "36f0ba1a8f6daae57208b8268d50616cfcb209085504fafddde293e074a5fc76",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb5025g504850": {
+    "bytes": 1524561,
+    "etag": "\"6aee830f-174351\"",
+    "lastModified": "Sat, 07 Nov 2026 01:46:55 GMT",
+    "sha256": "fa98f5d5e5fd0ef211018f5d61749ac5eb4880403311443e4e402b7078464874",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb5025g534850": {
+    "bytes": 587226,
+    "etag": "\"68205e7d-8f5da\"",
+    "lastModified": "Sun, 11 May 2025 08:23:25 GMT",
+    "sha256": "7722a910e8b68c4689f1ca6123d06c4579020dc573e16ca168f138686108226e",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb5027g434028": {
+    "bytes": 248915,
+    "etag": "\"68205e8a-3cc53\"",
+    "lastModified": "Sun, 11 May 2025 08:23:38 GMT",
+    "sha256": "f9a6da7626835fa1e06e465d4d54d0e655442b6006a81ade7e671972498798d2",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb5060g434850": {
+    "bytes": 238708,
+    "etag": "\"68205e7d-3a474\"",
+    "lastModified": "Sun, 11 May 2025 08:23:25 GMT",
+    "sha256": "c8304e3796132c90f6dd9e3202c85430c13a24c659b2296351ec2a5f72b7df25",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb5060g494850": {
+    "bytes": 326842,
+    "etag": "\"68205e88-4fcba\"",
+    "lastModified": "Sun, 11 May 2025 08:23:36 GMT",
+    "sha256": "15ffeb5d9f5d5212045cf7c3e4a41ab6ca41d8aaa0a0258c29404371e7e86e16",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb5080g434850": {
+    "bytes": 327477,
+    "etag": "\"68205e7d-4ff35\"",
+    "lastModified": "Sun, 11 May 2025 08:23:25 GMT",
+    "sha256": "3688552d3189acbfa7549c65f88a909c3fe94e591da49e55359f0ea93f86c78e",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb5557g444512": {
+    "bytes": 293139,
+    "etag": "\"68205e7d-47913\"",
+    "lastModified": "Sun, 11 May 2025 08:23:25 GMT",
+    "sha256": "7fc58bf5f79681e6548eb823ddc9112a2ea31122408d70d7e2b2521692be4f9f",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb60012g444820": {
+    "bytes": 164455,
+    "etag": "\"68205e7d-28267\"",
+    "lastModified": "Sun, 11 May 2025 08:23:25 GMT",
+    "sha256": "b02b9d4a77ca43ac02dbb4f6b6d8a3b8402dcabbf6a2d267773d960cee4338c8",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb60018g434820": {
+    "bytes": 327959,
+    "etag": "\"68205e7d-50117\"",
+    "lastModified": "Sun, 11 May 2025 08:23:25 GMT",
+    "sha256": "7d0e478701c52f16ebd4810c3e81301f6f1edd5468d47f8d5e19bb326a92b0ba",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb60018g454822": {
+    "bytes": 300885,
+    "etag": "\"68205e7d-49755\"",
+    "lastModified": "Sun, 11 May 2025 08:23:25 GMT",
+    "sha256": "25eb1e48c221d5f97416502ff9519b0280f197ffda6fe14efaad4c49663c79d4",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb7060g444828": {
+    "bytes": 5480736,
+    "etag": "\"68205e94-53a120\"",
+    "lastModified": "Sun, 11 May 2025 08:23:48 GMT",
+    "sha256": "efe22a52c3009783a9186ae40da32d359e2c65f22db265779d2adb31454765d3",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mb800900m484828": {
+    "bytes": 172360,
+    "etag": "\"68205e7d-2a148\"",
+    "lastModified": "Sun, 11 May 2025 08:23:25 GMT",
+    "sha256": "88f82de2eac961819cd2561acea361f88ea9798e9ce3f640ab4487baa4c7cdec",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ml01014g112415": {
+    "bytes": 264240,
+    "etag": "\"68205e7d-40830\"",
+    "lastModified": "Sun, 11 May 2025 08:23:25 GMT",
+    "sha256": "3f0f5c33e56884c85f643e677ecb35715fb5a171c01c1010142704ea85b9a423",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ml01018g272715": {
+    "bytes": 215846,
+    "etag": "\"68205e7d-34b26\"",
+    "lastModified": "Sun, 11 May 2025 08:23:25 GMT",
+    "sha256": "468c44b75e3d14934899160844e90b6e9cd806aad8b04db42aaa0e1fe7f6eb50",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ml0260g202815": {
+    "bytes": 245771,
+    "etag": "\"68205e7d-3c00b\"",
+    "lastModified": "Sun, 11 May 2025 08:23:25 GMT",
+    "sha256": "d1f26d3ab4bbfadaabee13f3f8eaf626ac31ee0e5a81a89f1b085f2b208b284c",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ml03014g112415": {
+    "bytes": 393630,
+    "etag": "\"68205e7d-6019e\"",
+    "lastModified": "Sun, 11 May 2025 08:23:25 GMT",
+    "sha256": "9efe026540642ee551b38545577dbf96cc3c89cfdf4888c650b3457ac6c7982a",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ml0430g183315": {
+    "bytes": 244270,
+    "etag": "\"68205e7e-3ba2e\"",
+    "lastModified": "Sun, 11 May 2025 08:23:26 GMT",
+    "sha256": "9c58498d5169a69b4f0ba0546ebb32556ab2a13e306a8bb6aa6e04edd671e8b8",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ml0430g222615": {
+    "bytes": 224633,
+    "etag": "\"68205e7e-36d79\"",
+    "lastModified": "Sun, 11 May 2025 08:23:26 GMT",
+    "sha256": "6485bdf58056664568f7944491bebbd6c0036d4264962e18d582210378c34f72",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ml4580g214415": {
+    "bytes": 278496,
+    "etag": "\"68205e7e-43fe0\"",
+    "lastModified": "Sun, 11 May 2025 08:23:26 GMT",
+    "sha256": "c7adc31c602e8827bf3e4a6028a0ce2b09b5e2b17b184c339eacbb5a7db33900",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ml4580g214424": {
+    "bytes": 193864,
+    "etag": "\"68205e7d-2f548\"",
+    "lastModified": "Sun, 11 May 2025 08:23:25 GMT",
+    "sha256": "8c7b418faf73f4511ad0f849f6693ecc5cc3f0ce6b7a019c13c7c91830160c0e",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ml50020g184815": {
+    "bytes": 345700,
+    "etag": "\"68205e78-54664\"",
+    "lastModified": "Sun, 11 May 2025 08:23:20 GMT",
+    "sha256": "6cc9204c47f324e516807b294d87fb72c09e7cd126fcad4244614ea43bcc4c11",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ml59018g185515": {
+    "bytes": 366521,
+    "etag": "\"68205e7e-597b9\"",
+    "lastModified": "Sun, 11 May 2025 08:23:26 GMT",
+    "sha256": "cb764a9ff9b637377770e0d6245a118d7cefa467ae7efcb459152d4b05b3507c",
+    "updated": "2026-12-02"
+  },
+  "eliterf-ml7524g243415": {
+    "bytes": 179099,
+    "etag": "\"68205e7d-2bb9b\"",
+    "lastModified": "Sun, 11 May 2025 08:23:25 GMT",
+    "sha256": "318c5b4d6d7be068034fc240458693d44986e15a38c59a24053f1befe49e02c8",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mp100300m593050": {
+    "bytes": 308384,
+    "etag": "\"68205e7e-4b4a0\"",
+    "lastModified": "Sun, 11 May 2025 08:23:26 GMT",
+    "sha256": "82b1d3daead05188a7a19ebdcad7b4a57fb9ff09b8ff244e1f89738adfae64b7",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mp1214g575050": {
+    "bytes": 310168,
+    "etag": "\"68205e7e-4bb98\"",
+    "lastModified": "Sun, 11 May 2025 08:23:26 GMT",
+    "sha256": "f3d61e74db039efea18dcc925f1091f87cecf4add7c23ecdc6b4b726802aed66",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mp2425g535032": {
+    "bytes": 301023,
+    "etag": "\"68205e58-497df\"",
+    "lastModified": "Sun, 11 May 2025 08:22:48 GMT",
+    "sha256": "80222fd2cc2891eb2d896bc4ca0a7b4488fc84e87b7d1d9f419ef9f7723f84f1",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mp2731g575050": {
+    "bytes": 324207,
+    "etag": "\"68205e7e-4f26f\"",
+    "lastModified": "Sun, 11 May 2025 08:23:26 GMT",
+    "sha256": "6cfd1cd235a0f0ca98f98ad7b80df96f15a7c140c27726f57f72b30e3a42dcc5",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mp2935g575050": {
+    "bytes": 283231,
+    "etag": "\"68205e7e-4525f\"",
+    "lastModified": "Sun, 11 May 2025 08:23:26 GMT",
+    "sha256": "0a4ac0558f4137e3ad9ce6208a0adf15f976b7a3144e9b3617084e6500aec859",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mp2937g585050": {
+    "bytes": 311823,
+    "etag": "\"68205e7e-4c20f\"",
+    "lastModified": "Sun, 11 May 2025 08:23:26 GMT",
+    "sha256": "f66f60785670fb02c2b98ff0197cf9bf1cab33326562b8144e3fd4e3b812a322",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mp300500m593050": {
+    "bytes": 337065,
+    "etag": "\"68205e7e-524a9\"",
+    "lastModified": "Sun, 11 May 2025 08:23:26 GMT",
+    "sha256": "1edd8a68887001e5ba22afae524a85396dcf95626dae336a75dee44c93295a14",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mp3337g575050": {
+    "bytes": 338754,
+    "etag": "\"68205e7e-52b42\"",
+    "lastModified": "Sun, 11 May 2025 08:23:26 GMT",
+    "sha256": "43416c61de78868b3ef54a00bb742ef18ab2599394ce1a96bcb046fe539ab1b2",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mp5259g474850": {
+    "bytes": 320494,
+    "etag": "\"68205e7e-4e3ee\"",
+    "lastModified": "Sun, 11 May 2025 08:23:26 GMT",
+    "sha256": "87a32a391ddb9f267837d7736b3da9712e6a113398ad80083332a02f4c876914",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mp5259g544850": {
+    "bytes": 311282,
+    "etag": "\"68205e7e-4bff2\"",
+    "lastModified": "Sun, 11 May 2025 08:23:26 GMT",
+    "sha256": "ad3d861ee26f1b2f8b0e792197ae9d70119837368069d65191090c0204e8411f",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mp7996g474840": {
+    "bytes": 308589,
+    "etag": "\"68205e7e-4b56d\"",
+    "lastModified": "Sun, 11 May 2025 08:23:26 GMT",
+    "sha256": "0fc7e832494c6db8c395996607524cf4d26f517143339725e9e05849addc580f",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mp80011g504828": {
+    "bytes": 308596,
+    "etag": "\"68205e7e-4b574\"",
+    "lastModified": "Sun, 11 May 2025 08:23:26 GMT",
+    "sha256": "61f7ef3ba523f8a9a7365cd0ba5468adc8c86523a5089ed3613d13c3741a15e2",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mp80011g534828": {
+    "bytes": 257924,
+    "etag": "\"68205e7e-3ef84\"",
+    "lastModified": "Sun, 11 May 2025 08:23:26 GMT",
+    "sha256": "243fbe5f2adbb53ce575667bdcea79ea382964cd54fdc721049df66e75d7752c",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mp9297g504828": {
+    "bytes": 2074660,
+    "etag": "\"68205e90-1fa824\"",
+    "lastModified": "Sun, 11 May 2025 08:23:44 GMT",
+    "sha256": "2a5cefd88c05b352a551fbc3cf21c8eff3c96cd691decda6cde47b3180a9fefb",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mp9297g534828": {
+    "bytes": 337846,
+    "etag": "\"68205e90-527b6\"",
+    "lastModified": "Sun, 11 May 2025 08:23:44 GMT",
+    "sha256": "afcf6173b2ec1752047f7f9097aad5f5e358d07358c64d7d77389e784973cf10",
+    "updated": "2026-12-02"
+  },
+  "eliterf-mp9596g575750": {
+    "bytes": 1416100,
+    "etag": "\"69e8f6b1-159ba4\"",
+    "lastModified": "Wed, 22 Apr 2026 16:26:25 GMT",
+    "sha256": "5868c27b1de3324d49be31820f30e4ea38e3a25642c4fcdf63f0e1fe41be3870",
+    "updated": "2026-12-02"
+  },
+  "eliterf-sa1241": {
+    "bytes": 2488880,
+    "etag": "\"68205e50-25fa30\"",
+    "lastModified": "Sun, 11 May 2025 08:22:40 GMT",
+    "sha256": "ae537b2923d0ed08e6b344c7720a9c398cb7b0b77aad77a5045c8b9d68735a86",
+    "updated": "2026-12-02"
+  },
+  "eliterf-sa441": {
+    "bytes": 2488880,
+    "etag": "\"68205e50-25fa30\"",
+    "lastModified": "Sun, 11 May 2025 08:22:40 GMT",
+    "sha256": "ae537b2923d0ed08e6b344c7720a9c398cb7b0b77aad77a5045c8b9d68735a86",
+    "updated": "2026-12-02"
+  },
+  "eliterf-sp12": {
+    "bytes": 3052178,
+    "etag": "\"68205e51-2e9292\"",
+    "lastModified": "Sun, 11 May 2025 08:22:41 GMT",
+    "sha256": "a09447d9c16363c0b5ddd2216175df5910dbbdf58f322cc1b5c8510319ef0048",
+    "updated": "2026-12-02"
+  },
+  "eliterf-sp20": {
+    "bytes": 3052178,
+    "etag": "\"68205e51-2e9292\"",
+    "lastModified": "Sun, 11 May 2025 08:22:41 GMT",
+    "sha256": "a09447d9c16363c0b5ddd2216175df5910dbbdf58f322cc1b5c8510319ef0048",
+    "updated": "2026-12-02"
+  },
+  "eliterf-sp4": {
+    "bytes": 3052178,
+    "etag": "\"68205e51-2e9292\"",
+    "lastModified": "Sun, 11 May 2025 08:22:41 GMT",
+    "sha256": "a09447d9c16363c0b5ddd2216175df5910dbbdf58f322cc1b5c8510319ef0048",
+    "updated": "2026-12-02"
+  },
+  "eliterf-sp6": {
+    "bytes": 3052178,
+    "etag": "\"68205e51-2e9292\"",
+    "lastModified": "Sun, 11 May 2025 08:22:41 GMT",
+    "sha256": "a09447d9c16363c0b5ddd2216175df5910dbbdf58f322cc1b5c8510319ef0048",
+    "updated": "2026-12-02"
+  },
+  "eliterf-spa1241": {
+    "bytes": 2488880,
+    "etag": "\"68205e50-25fa30\"",
+    "lastModified": "Sun, 11 May 2025 08:22:40 GMT",
+    "sha256": "ae537b2923d0ed08e6b344c7720a9c398cb7b0b77aad77a5045c8b9d68735a86",
+    "updated": "2026-12-02"
+  },
+  "eliterf-spa441": {
+    "bytes": 2488880,
+    "etag": "\"68205e50-25fa30\"",
+    "lastModified": "Sun, 11 May 2025 08:22:40 GMT",
+    "sha256": "ae537b2923d0ed08e6b344c7720a9c398cb7b0b77aad77a5045c8b9d68735a86",
+    "updated": "2026-12-02"
+  },
   "jfw-016064xx": {
     "bytes": 63410,
     "sha256": "b3c39e6b97666ddfbea95cd1743d901183c485ef980fec9e7b9801c479620432",
@@ -9602,6 +11198,13 @@
     "lastModified": "Mon, 18 Aug 2025 11:19:49 GMT",
     "sha256": "e8a15de63ddded1fda5d7523bdafcbac42463dfaca654cdb850cbaa5f672259a",
     "updated": "2026-12-01"
+  },
+  "ums-chk901399f": {
+    "bytes": 704004,
+    "etag": "\"abe04-6408bd87ed825\"",
+    "lastModified": "Tue, 07 Oct 2025 06:40:37 GMT",
+    "sha256": "05a13e6c6c681c5eb4efb909b7d665159b6c1a5d02ce513d949362979e478415",
+    "updated": "2026-12-02"
   },
   "ums-chk901499f": {
     "bytes": 860744,
