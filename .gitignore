@@ -20,3 +20,4 @@ dist-e2e/
 
 # Datasheet site assembled by tools/sync_datasheets.py
 build/
+frames/

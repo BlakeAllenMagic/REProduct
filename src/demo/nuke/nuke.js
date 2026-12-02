@@ -1,0 +1,240 @@
+// DEMO ONLY (see demo/ITERATIONS.md). A ~12 s thermonuclear detonation in
+// Three.js: volumetric fireball and cloud, HDR, bloom, ACES tone mapping,
+// heat shimmer and camera shake.
+//
+// createNuke(canvas) returns { renderAt(t), play(onDone), stop(), dispose() }.
+// renderAt(t) draws one frame at time t (seconds), which is what the frame
+// tool (demo/nuke-frames.mjs) uses; play() runs it in real time.
+//
+// The timeline lives in params(t) below: plain numbers per phase, sent to the
+// shader as uniforms. Tuning the look mostly means editing those curves.
+
+import * as THREE from 'three';
+import { EffectComposer } from 'three/examples/jsm/postprocessing/EffectComposer.js';
+import { ShaderPass } from 'three/examples/jsm/postprocessing/ShaderPass.js';
+import { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
+import { makeNoiseTexture } from './noise.js';
+import { compositeFrag, fullscreenVert, volumeFrag } from './shaders.js';
+
+export const DURATION = 12;
+
+const smooth = (a, b, x) => {
+  const t = Math.min(Math.max((x - a) / (b - a), 0), 1);
+  return t * t * (3 - 2 * t);
+};
+
+// Camera: 15 km away at the ground, looking up at the cloud.
+const CAM_DIST = 15;
+const SHOCK_ARRIVAL = Math.pow(CAM_DIST / 3.2, 1 / 0.75); // when the shock reaches the camera
+
+/** Everything that changes over time, as plain numbers. */
+export function params(t) {
+  const R = 1.75 * (1 - Math.exp(-t / 0.45)); // fireball radius: fast, then slowing
+  const rise = 6.6 * Math.pow(smooth(0.8, 12, t), 1.15); // buoyant rise
+  const cy = 0.55 + R * 0.55 + rise;
+  const torus = smooth(1.4, 4.6, t); // sphere -> toroidal cap
+  const major = 0.5 + 1.9 * smooth(1.4, 11, t);
+  const minor = 0.85 + 0.7 * smooth(2, 11, t);
+  const roll = 2.6 * (1 - Math.exp(-Math.max(t - 1.4, 0) / 4.5)); // roll angle, slowing down
+  const dissipate = smooth(8, 12, t);
+  const shockR = t > 0 ? 3.2 * Math.pow(t, 0.75) : 0;
+  const skirtR = 7.2 * (1 - Math.exp(-Math.max(t - 0.25, 0) / 3.2));
+  return {
+    ball: [0, cy, 0, R],
+    torus: [major, minor, torus, roll],
+    stem: [0.32 + 0.16 * smooth(3, 10, t), cy - minor * 0.5, smooth(2.0, 4.2, t), t * 0.55],
+    skirt: [skirtR, 0.3 + 0.7 * smooth(1, 9, t), smooth(0.25, 1.4, t), skirtR * 0.82],
+    shock: [shockR, smooth(0.3, 0.6, t) * (1 - smooth(1.4, 2.6, t)), smooth(3.6, 5.2, t) * (1 - smooth(7.6, 9.8, t)), 2.9],
+    heat: [Math.exp(-t / 1.7), 0.75 * smooth(0.4, 1.8, t) * Math.exp(-Math.max(t - 2, 0) / 2.6), Math.exp(-t / 0.012), dissipate],
+    glowI: 6 * Math.exp(-t / 0.5) + 1.4 * Math.exp(-t / 3.5),
+    // Auto-exposure: the "camera" stops down for the flash, then recovers.
+    exposure: 1.0 - 0.96 * Math.exp(-t / 0.55),
+    bloom: 0.85 + 0.45 * Math.exp(-t / 0.5),
+    shimmer: smooth(0.2, 0.8, t) * (1 - smooth(5, 9, t)),
+    // Camera shake: a jolt at the flash, then the shock wave arriving.
+    shake: 0.0025 * Math.exp(-t / 0.5) + (t > SHOCK_ARRIVAL ? 0.016 * Math.exp(-(t - SHOCK_ARRIVAL) / 0.7) : 0),
+  };
+}
+
+export function createNuke(canvas, { pixelCap = 1920 } = {}) {
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, powerPreference: 'high-performance' });
+  renderer.toneMapping = THREE.ACESFilmicToneMapping; // filmic highlight roll-off (OutputPass applies it)
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+
+  const noise = makeNoiseTexture();
+  const quad = new THREE.PlaneGeometry(2, 2);
+  const camera = new THREE.Camera(); // the shaders build their own rays
+
+  const volumeMat = new THREE.ShaderMaterial({
+    glslVersion: THREE.GLSL3,
+    vertexShader: fullscreenVert,
+    fragmentShader: volumeFrag,
+    depthTest: false,
+    depthWrite: false,
+    uniforms: {
+      uNoise: { value: noise },
+      uTime: { value: 0 },
+      uSeed: { value: 0 },
+      uCamPos: { value: new THREE.Vector3() },
+      uCamFw: { value: new THREE.Vector3() },
+      uCamRight: { value: new THREE.Vector3() },
+      uCamUp: { value: new THREE.Vector3() },
+      uTanHalf: { value: Math.tan(THREE.MathUtils.degToRad(46) / 2) },
+      uAspect: { value: 16 / 9 },
+      uSunDir: { value: new THREE.Vector3(0.55, 0.55, 0.62).normalize() },
+      uSteps: { value: 90 },
+      uBall: { value: new THREE.Vector4() },
+      uTorus: { value: new THREE.Vector4() },
+      uStem: { value: new THREE.Vector4() },
+      uSkirt: { value: new THREE.Vector4() },
+      uShock: { value: new THREE.Vector4() },
+      uHeat: { value: new THREE.Vector4() },
+      uGlowCol: { value: new THREE.Color(1.0, 0.55, 0.22) },
+      uGlowI: { value: 0 },
+    },
+  });
+  const volumeScene = new THREE.Scene();
+  volumeScene.add(new THREE.Mesh(quad, volumeMat));
+  // HDR target: half floats keep values far above 1.0 (the flash, the core),
+  // which bloom and tone mapping need. Rendered at a fraction of full size.
+  const volumeTarget = new THREE.WebGLRenderTarget(1, 1, { type: THREE.HalfFloatType, depthBuffer: false });
+  volumeTarget.texture.minFilter = volumeTarget.texture.magFilter = THREE.LinearFilter;
+
+  const composite = new ShaderPass(
+    new THREE.ShaderMaterial({
+      glslVersion: THREE.GLSL3,
+      vertexShader: fullscreenVert,
+      fragmentShader: compositeFrag,
+      uniforms: {
+        tDiffuse: { value: null },
+        tVolume: { value: volumeTarget.texture },
+        uNoise: { value: noise },
+        uTime: { value: 0 },
+        uBallScreen: { value: new THREE.Vector3() },
+        uShimmer: { value: 0 },
+        uAspect: { value: 16 / 9 },
+      },
+    }),
+  );
+  const composer = new EffectComposer(renderer); // half-float buffers by default
+  composer.addPass(composite);
+  const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), 0.85, 0.55, 1.0); // strength, radius, threshold
+  composer.addPass(bloom);
+  composer.addPass(new OutputPass()); // ACES tone mapping + sRGB
+
+  let width = 1, height = 1, scale = 0.5;
+  function resize() {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const w = Math.max(1, Math.round(canvas.clientWidth * dpr));
+    const h = Math.max(1, Math.round(canvas.clientHeight * dpr));
+    const k = Math.min(1, pixelCap / Math.max(w, h)); // cap at about 1080p
+    width = Math.round(w * k);
+    height = Math.round(h * k);
+    renderer.setPixelRatio(1);
+    renderer.setSize(width, height, false);
+    composer.setSize(width, height);
+    volumeTarget.setSize(Math.max(1, Math.round(width * scale)), Math.max(1, Math.round(height * scale)));
+    const aspect = width / height;
+    volumeMat.uniforms.uAspect.value = aspect;
+    composite.uniforms.uAspect.value = aspect;
+  }
+
+  const fw = new THREE.Vector3(), right = new THREE.Vector3(), up = new THREE.Vector3();
+  function renderAt(t, seed = t) {
+    const p = params(t);
+    const u = volumeMat.uniforms;
+    u.uTime.value = t;
+    u.uSeed.value = (seed * 61.7) % 97;
+    u.uBall.value.fromArray(p.ball);
+    u.uTorus.value.fromArray(p.torus);
+    u.uStem.value.fromArray(p.stem);
+    u.uSkirt.value.fromArray(p.skirt);
+    u.uShock.value.fromArray(p.shock);
+    u.uHeat.value.fromArray(p.heat);
+    u.uGlowI.value = p.glowI;
+
+    // Camera: fixed position, aimed at the cloud; shake = a small, decaying
+    // random rotation (deterministic in t, so captured frames repeat).
+    const pos = new THREE.Vector3(0, 0.12, CAM_DIST);
+    const target = new THREE.Vector3(0, 4.3, 0);
+    const jx = Math.sin(t * 71.3) * 0.6 + Math.sin(t * 37.1 + 1.7) * 0.4;
+    const jy = Math.sin(t * 63.7 + 0.5) * 0.6 + Math.sin(t * 29.3 + 2.9) * 0.4;
+    target.x += jx * p.shake * CAM_DIST;
+    target.y += jy * p.shake * CAM_DIST;
+    fw.subVectors(target, pos).normalize();
+    right.crossVectors(fw, new THREE.Vector3(0, 1, 0)).normalize();
+    up.crossVectors(right, fw);
+    u.uCamPos.value.copy(pos);
+    u.uCamFw.value.copy(fw);
+    u.uCamRight.value.copy(right);
+    u.uCamUp.value.copy(up);
+
+    // Fireball's position on screen, for the heat shimmer mask.
+    const b = new THREE.Vector3(...p.ball.slice(0, 3)).sub(pos);
+    const z = b.dot(fw);
+    const tanHalf = u.uTanHalf.value;
+    const sx = b.dot(right) / (z * tanHalf * u.uAspect.value), sy = b.dot(up) / (z * tanHalf);
+    composite.uniforms.uBallScreen.value.set(sx * 0.5 + 0.5, sy * 0.5 + 0.5, (Math.max(p.ball[3], p.torus[0] + p.torus[1]) / (z * tanHalf)) * 0.5);
+    composite.uniforms.uShimmer.value = p.shimmer;
+    composite.uniforms.uTime.value = t;
+    renderer.toneMappingExposure = p.exposure;
+    bloom.strength = p.bloom;
+
+    renderer.setRenderTarget(volumeTarget);
+    renderer.render(volumeScene, camera);
+    renderer.setRenderTarget(null);
+    composer.render();
+  }
+
+  // Dynamic resolution: if frames take longer than a 60 fps budget, render the
+  // volume (the expensive part) at a lower resolution, and raise it again when
+  // there is time to spare. Bloom and shimmer hide the softer image well.
+  let raf = 0, last = 0, avg = 16;
+  function adapt(ms) {
+    avg = avg * 0.9 + ms * 0.1;
+    const before = scale;
+    if (avg > 17.5 && scale > 0.28) scale = Math.max(0.28, scale - 0.04);
+    else if (avg < 12 && scale < 0.6) scale = Math.min(0.6, scale + 0.02);
+    if (scale !== before) volumeTarget.setSize(Math.max(1, Math.round(width * scale)), Math.max(1, Math.round(height * scale)));
+  }
+
+  function play(onDone) {
+    resize();
+    const start = performance.now();
+    const frame = (now) => {
+      const t = (now - start) / 1000;
+      if (last) adapt(now - last);
+      last = now;
+      renderAt(t, now);
+      if (t < DURATION) raf = requestAnimationFrame(frame);
+      else onDone?.();
+    };
+    raf = requestAnimationFrame(frame);
+  }
+
+  return {
+    renderAt(t) {
+      resize();
+      renderAt(t);
+    },
+    play,
+    stop() {
+      cancelAnimationFrame(raf);
+    },
+    get fps() {
+      return 1000 / avg;
+    },
+    get scale() {
+      return scale;
+    },
+    dispose() {
+      cancelAnimationFrame(raf);
+      noise.dispose();
+      volumeTarget.dispose();
+      volumeMat.dispose();
+      composer.dispose();
+      renderer.dispose();
+    },
+  };
+}
