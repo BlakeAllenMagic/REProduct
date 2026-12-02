@@ -17,9 +17,10 @@ import { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPa
 import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
 import { RenderPass } from 'three/examples/jsm/postprocessing/RenderPass.js';
 import { makeNoiseTexture } from './noise.js';
-import { compositeFrag, fullscreenVert, gradeFrag, volumeFrag } from './shaders.js';
+import { compositeFrag, fullscreenVert, gradeFrag, handoffFrag, volumeFrag } from './shaders.js';
 import { createTitle } from './title.js';
 import { createParticles } from './particles.js';
+import { createFragments, handoffParams } from './handoff.js';
 
 export const DURATION = 14; // the title rises at 10 s and holds for 3 s
 
@@ -163,10 +164,49 @@ export function createNuke(canvas, { pixelCap = 1920 } = {}) {
         uSplit: { value: 1.3 },
         uVignette: { value: 0.45 },
         uGrain: { value: 0.045 },
+        uStrength: { value: 1 },
       },
     }),
   );
+  // The logo-to-detonation handover (handoff.js): display space, after tone
+  // mapping, then the logo's fragments, then the grade over everything.
+  const handoffPass = new ShaderPass(
+    new THREE.ShaderMaterial({
+      glslVersion: THREE.GLSL3,
+      vertexShader: fullscreenVert,
+      fragmentShader: handoffFrag,
+      uniforms: {
+        tDiffuse: { value: null },
+        tPlate: { value: null },
+        tInk: { value: null },
+        uNoise: { value: noise },
+        uInkRect: { value: new THREE.Vector4() },
+        uCenter: { value: new THREE.Vector2(0.5, 0.5) },
+        uAspect: { value: 16 / 9 },
+        uTime: { value: 0 },
+        uHeat: { value: 0 },
+        uDim: { value: 0 },
+        uShimmer: { value: 0 },
+        uFlash: { value: 0 },
+        uFlashR: { value: 0 },
+        uWash: { value: 0 },
+        uCover: { value: 0 },
+        uAfter: { value: 0 },
+      },
+    }),
+  );
+  handoffPass.enabled = false;
+  composer.addPass(handoffPass);
+  const fragPass = new RenderPass(new THREE.Scene(), camera);
+  fragPass.clear = false;
+  fragPass.enabled = false;
+  composer.addPass(fragPass);
   composer.addPass(grade);
+  let handoff = null; // set by setHandoff()
+  let fragments = null;
+  // Where the detonation point sits on screen in the opening shot (UV, y
+  // up): the logo's centre when coming from the intro, else the middle.
+  const opening = new THREE.Vector2(0.5, 0.5);
 
   let width = 1, height = 1, scale = 0.5;
   function resize() {
@@ -193,7 +233,10 @@ export function createNuke(canvas, { pixelCap = 1920 } = {}) {
   }
 
   const fw = new THREE.Vector3(), right = new THREE.Vector3(), up = new THREE.Vector3();
-  function renderAt(t, seed = t) {
+  function renderAt(clock, seed = clock) {
+    // clock < 0: the handover before the detonation; the explosion itself
+    // starts at 0 (and is hidden under the logo layer until then).
+    const t = Math.max(clock, 0);
     const p = params(t);
     const u = volumeMat.uniforms;
     u.uTime.value = t;
@@ -210,7 +253,20 @@ export function createNuke(canvas, { pixelCap = 1920 } = {}) {
     // Camera: fixed position, aimed at the cloud; shake = a small, decaying
     // random rotation (deterministic in t, so captured frames repeat).
     const pos = new THREE.Vector3(0, 0.12, CAM_DIST);
-    const target = new THREE.Vector3(0, 4.3, 0);
+    // Opening shot: aimed so the detonation point is where the logo was,
+    // then a slow tilt up to the main framing as the fireball rises (one
+    // continuous camera move, no cut).
+    const aspect = u.uAspect.value;
+    const tanH = u.uTanHalf.value;
+    const toBurst = new THREE.Vector3(0, 0.75, 0).sub(pos).normalize();
+    const yawB = Math.atan2(toBurst.x, -toBurst.z), pitchB = Math.asin(toBurst.y);
+    const yaw0 = yawB - Math.atan((opening.x * 2 - 1) * aspect * tanH);
+    const pitch0 = pitchB - Math.atan((opening.y * 2 - 1) * tanH);
+    const toMain = new THREE.Vector3(0, 4.3, 0).sub(pos).normalize();
+    const yaw1 = Math.atan2(toMain.x, -toMain.z), pitch1 = Math.asin(toMain.y);
+    const k = smooth(0.35, 3.4, t);
+    const yaw = yaw0 + (yaw1 - yaw0) * k, pitch = pitch0 + (pitch1 - pitch0) * k;
+    const target = pos.clone().add(new THREE.Vector3(Math.sin(yaw) * Math.cos(pitch), Math.sin(pitch), -Math.cos(yaw) * Math.cos(pitch)).multiplyScalar(CAM_DIST));
     const jx = Math.sin(t * 71.3) * 0.6 + Math.sin(t * 37.1 + 1.7) * 0.4;
     const jy = Math.sin(t * 63.7 + 0.5) * 0.6 + Math.sin(t * 29.3 + 2.9) * 0.4;
     target.x += jx * p.shake * CAM_DIST;
@@ -267,6 +323,31 @@ export function createNuke(canvas, { pixelCap = 1920 } = {}) {
     }
     particles.update(t, height / (2 * tanHalf));
 
+    // The handover from the logo (only when coming from the intro).
+    const hp = handoffParams(clock);
+    handoffPass.enabled = !!handoff && hp.on;
+    fragPass.enabled = !!fragments && clock >= 0 && clock < 0.8;
+    grade.uniforms.uStrength.value = handoff ? hp.grade : 1;
+    if (handoffPass.enabled) {
+      const hu = handoffPass.uniforms;
+      hu.uAspect.value = aspect;
+      hu.uTime.value = clock;
+      hu.uHeat.value = hp.heat;
+      hu.uDim.value = hp.dim;
+      hu.uShimmer.value = hp.shimmer;
+      hu.uFlash.value = hp.flash;
+      hu.uFlashR.value = hp.flashR;
+      hu.uWash.value = hp.wash;
+      hu.uCover.value = hp.cover;
+      hu.uAfter.value = hp.after;
+    }
+    if (fragPass.enabled) {
+      const fu = fragments.material.uniforms;
+      fu.uT.value = clock;
+      fu.uAspect.value = aspect;
+      fu.uPx.value = Math.max(2, height / 240);
+    }
+
     renderer.setRenderTarget(volumeTarget);
     renderer.render(volumeScene, camera);
     title.render(view);
@@ -286,9 +367,10 @@ export function createNuke(canvas, { pixelCap = 1920 } = {}) {
     if (scale !== before) volumeTarget.setSize(Math.max(1, Math.round(width * scale)), Math.max(1, Math.round(height * scale)));
   }
 
-  function play(onDone) {
+  /** Real time from `from` seconds (negative: start with the handover). */
+  function play(onDone, from = 0) {
     resize();
-    const start = performance.now();
+    const start = performance.now() - from * 1000;
     const frame = (now) => {
       const t = (now - start) / 1000;
       if (last) adapt(now - last);
@@ -304,6 +386,27 @@ export function createNuke(canvas, { pixelCap = 1920 } = {}) {
     renderAt(t) {
       resize();
       renderAt(t);
+    },
+    /** The canvas's size in pixels (what prepareHandoff draws at). */
+    pixelSize() {
+      resize();
+      return [width, height];
+    },
+    /** h: from prepareHandoff (handoff.js), or null for no handover. */
+    setHandoff(h) {
+      handoff = h;
+      fragments?.dispose();
+      fragments = null;
+      if (!h) return;
+      const hu = handoffPass.uniforms;
+      hu.tPlate.value = h.plate;
+      hu.tInk.value = h.ink;
+      hu.uInkRect.value.fromArray(h.inkRect);
+      hu.uCenter.value.fromArray(h.center);
+      opening.fromArray(h.center);
+      fragments = createFragments(h.points);
+      fragments.material.uniforms.uCenter.value.fromArray(h.center);
+      fragPass.scene = fragments.scene;
     },
     play,
     stop() {
@@ -322,6 +425,9 @@ export function createNuke(canvas, { pixelCap = 1920 } = {}) {
       volumeMat.dispose();
       title.dispose();
       particles.dispose();
+      fragments?.dispose();
+      handoff?.plate.dispose();
+      handoff?.ink.dispose();
       composer.dispose();
       renderer.dispose();
     },

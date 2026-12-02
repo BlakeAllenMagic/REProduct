@@ -639,3 +639,70 @@ counter on a real device: `demo/nuke.html` shows it.
 **Frame rate:** still not measurable here (software GPU).
 - **Added cost:** the title pass (full resolution, 4x MSAA, only after 9.8 s), 8 outline taps in the composite, about 2,700 particles and the grade pass. All of it is small next to the volume pass.
 - **What keeps 60 fps:** the dynamic resolution still applies.
+
+---
+
+# Part 3: logo intro into the detonation, one continuous shot
+
+**Brief:**
+- **No cut:** the logo intro becomes the detonation in one continuous shot.
+- **Transition, about 0.5 to 1 s:** the logo heats up, a flash starts at its centre and backlights it, it breaks into embers pulled into the fireball, and a 2 to 4 frame afterimage follows.
+- **Tone:** the same grade across both halves.
+- **Logo animation:** unchanged.
+- **Scoring:** continuity, from frames every 0.1 s across the transition.
+
+**Before:** at 2.2 s a black WebGL canvas appeared over the logo: a hard cut. Continuity 2.
+
+## How it's blended
+
+**Handover with identical pixels (`handoff.js`):**
+- While the logo animates, the finished intro is redrawn at the canvas's pixel size from the real page layout: the background colour, the white card with its shadow, and the logo SVG.
+  - Canvas `shadowBlur` 30 gives the same Gaussian as the CSS `box-shadow` 30px blur.
+  - The SVG is rasterized at its final on-screen size, so it stays sharp.
+- At the handover, the canvas draws its first frame from those textures before it becomes visible, so showing it changes nothing on screen.
+- Measured: a 0.12 mean difference out of 255. The only differences are sub-pixel anti-aliasing on the logo's edges.
+
+**Framing:** the explosion's camera starts aimed so the detonation point is exactly where the logo's centre was.
+- From there it tilts up to the main framing over 0.35 to 3.4 s, as the fireball rises.
+- It's one continuous camera move, so the logo turns into the fireball in place.
+
+**Where the transition runs:** in display space, after ACES (`handoffFrag`). The first frame is the intro's real colours. The film grade (`gradeFrag`'s new `uStrength`) fades in from 0 to 1 while the logo heats, so by the flash both halves share the same grade. The change is hidden under the heat colours and the darkening.
+
+**1. Heat (−0.6 to −0.1 s):**
+- **Colour:** the logo's ink is recoloured along the same blackbody order as the fireball: navy, deep red, orange, yellow, white-hot.
+- **Glow:** a halo from a blurred copy of the ink (a high mip level of its texture).
+- **Darkening:** everything not glowing darkens, as the camera stops down, the same auto-exposure idea as the explosion's opening. So the grey room becomes the explosion's dark sky without a cut.
+- **Shimmer:** noise-driven wobble near the logo, the same trick as the fireball's heat haze.
+
+**2. Flash (−0.24 to 0 s):**
+- A light grows from the logo's centre, behind the letters: it lights the dark card and background first, so the glowing letters are backlit.
+- Then it washes them out to full white.
+- The white then fades (0 to 0.5 s) to reveal the explosion, which at that moment is a fireball at exactly the logo's spot.
+
+**3. Fragments (0 to 0.6 s):** the logo's ink becomes about 2,000 ember sprites, one per ink sample.
+- Each gets a short outward kick from the blast, then is pulled in a swirl (accelerating) into the fireball's centre, heating from orange to yellow-white.
+- They're drawn on top of the fading white, so they appear as it clears, still in the logo's shape, and then stream into the fireball.
+
+**4. Afterimage (about +0.07 to +0.13 s, 4 frames at 60 fps):** a faint dark, warm silhouette of the logo, multiplied into the fading flash, like the dark spot left after looking at something very bright. Then it's gone.
+
+## Iterations
+
+| Item | H1 | H2 | H3 |
+|---|---|---|---|
+| Continuity | 6 | 7 | 8 |
+
+**H1:** the shot reads as one event.
+- **Problem:** teal speckles in the embers and the fireball's core.
+- **Cause:** the grade's contrast S-curve assumes values from 0 to 1, and the additive embers go above 1, where the curve turns negative.
+- **Fix:** the grade clamps its input first.
+
+**H2:** clean, golden embers. In 2-frame steps (1/30 s), though, the backlit stage lasted only about 2 frames before the white-out, which felt abrupt.
+
+**H3:** the flash starts earlier (−0.24 s) and grows more gradually (radius squared rather than ^1.5).
+- **Result:** about 4 frames of light flaring behind the card while the letters wash out, then the white-out, the afterimage and the embers.
+- **Continuity:** 8.
+
+**Checks:**
+- **Upright iPad (768 x 1024):** the fireball forms on the logo's centre.
+- **Main frames:** no regressions. The 0.1 s and 1 s frames are now framed on the detonation point.
+- **Real-time playback:** runs from the logo with no errors.
