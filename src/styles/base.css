@@ -23,6 +23,9 @@
   color-scheme: light;
 
   --radius: 10px;
+  /* Home screen spacing: the gap between product type cards, also used between
+     the tabs, the diagram, the chips and the cards (one even rhythm). */
+  --gap-home: 10px;
   --tap: 44px; /* minimum tap target (CLAUDE.md: 44x44 pt) */
   --topbar-h: 56px;
   --font: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
