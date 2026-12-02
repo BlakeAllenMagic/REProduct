@@ -199,7 +199,11 @@ def main(argv: list[str] | None = None) -> int:
         html = a.page.read_text(encoding="utf-8", errors="replace")
     rows, review = convert(products_from_page(html))
     write(rows, a.out, a.categories)
-    (a.out / "micropac-review.json").write_text(json.dumps(review, indent=1), encoding="utf-8")
+    # Each row gets its category (tools/review_category.py) for the Sheet's _Review tab.
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from review_category import with_category
+
+    (a.out / "micropac-review.json").write_text(json.dumps(with_category(review), indent=1), encoding="utf-8")
     for cid, r in rows.items():
         print(f"{cid}: {len(r)} parts")
     for line in review:

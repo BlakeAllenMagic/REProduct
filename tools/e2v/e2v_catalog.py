@@ -22,6 +22,7 @@ import csv
 import email
 import html
 import json
+import sys
 import re
 from email import policy
 from pathlib import Path
@@ -173,7 +174,11 @@ def main(argv: list[str] | None = None) -> int:
         writer = csv.DictWriter(f, fieldnames=list(rows[0]))
         writer.writeheader()
         writer.writerows(rows)
-    (args.out / f"e2v-{args.type}-review.json").write_text(json.dumps(review, indent=1), encoding="utf-8")
+    # Each row gets its category (tools/review_category.py) for the Sheet's _Review tab.
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from review_category import with_category
+
+    (args.out / f"e2v-{args.type}-review.json").write_text(json.dumps(with_category(review), indent=1), encoding="utf-8")
     print(f"{len(rows)} rows, {len(review)} to review")
     return 0
 

@@ -530,7 +530,11 @@ def main(argv: list[str] | None = None) -> int:
         a.save.write_text(json.dumps(products), encoding="utf-8")
     rows, review = convert(products)
     write(rows, a.out, a.categories)
-    (a.out / "jfw-review.json").write_text(json.dumps(review, indent=1), encoding="utf-8")
+    # Each row gets its category (tools/review_category.py) for the Sheet's _Review tab.
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from review_category import with_category
+
+    (a.out / "jfw-review.json").write_text(json.dumps(with_category(review), indent=1), encoding="utf-8")
     for cid, items in sorted(rows.items()):
         print(f"{cid}: {len(items)} parts")
     print(f"{len(review)} rows to review")
