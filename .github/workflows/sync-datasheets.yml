@@ -19,13 +19,18 @@ name: Update line card
 on:
   schedule:
     - cron: '17 */2 * * *' # every 2 hours: check the Google Sheet
-    - cron: '47 5 * * 1' # Mondays 05:47 UTC: also check every datasheet
+    - cron: '47 5 * * 1' # Mondays 05:47 UTC: also check datasheets (those not checked in 30 days)
   workflow_dispatch: # the "Run workflow" button
     inputs:
       mouser_limit:
         description: 'Look up at most this many parts on Mouser (blank = the normal amount)'
         required: false
         default: ''
+      full_check:
+        description: 'Check every datasheet, even those checked in the last 30 days'
+        type: boolean
+        required: false
+        default: false
   push:
     branches: [main]
     paths:
@@ -111,12 +116,17 @@ jobs:
         # --time-budget: after 80 minutes no new downloads start, so the run
         # still uploads and saves its work within the job's 120-minute limit;
         # what's left is checked by the next run (data/sync-pending.json).
+        # --recheck-days: a link checked in the last 30 days isn't downloaded
+        # from the manufacturer again (its hosted copy is kept); new parts and
+        # changed links are always checked. The "check every datasheet"
+        # option of the Run workflow button turns this off (0).
         run: >
           python -u tools/sync_datasheets.py
           --site-url https://rf-datasheets.pages.dev
           --out build/datasheet-site
           --report build/sync-report.md
           --time-budget 80
+          --recheck-days ${{ github.event.inputs.full_check == 'true' && '0' || '30' }}
 
       # The PDFs go online BEFORE the app is told about them (next step), so
       # the app never points at a file that isn't uploaded yet.

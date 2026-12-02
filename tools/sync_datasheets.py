@@ -24,6 +24,14 @@ data/sync-pending.json, which makes the next 2-hourly run check datasheets
 again; the file is removed once a run checks everything. So every run
 finishes and saves its work, however slow a website is.
 
+With --recheck-days N, a link checked in the last N days isn't downloaded
+from the manufacturer again: the version already on the site is kept (copied
+from it, which is quick). Each datasheet record remembers when its link was
+last checked ("checked") and the link itself ("url"), so a new part or a
+changed link is always checked. A record from before "checked" existed uses
+its "updated" date (when the datasheet was saved or last changed) instead.
+0 (or the workflow's "check every datasheet" option) checks everything.
+
 Then it writes the COMPLETE datasheet site into --out (a Pages upload replaces
 the whole site): datasheets/<sha256>.pdf for every current datasheet, plus
 index.html and _headers.
@@ -58,7 +66,7 @@ import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlsplit
@@ -180,7 +188,7 @@ class Outcome:
     url: str
     part_ids: list[str]
     mpns: list[str]
-    status: str  # new | changed | unchanged | kept | deferred | too_big | missing
+    status: str  # new | changed | unchanged | kept | deferred | recent | too_big | missing
     sha: str | None = None
     bytes: int | None = None
     etag: str | None = None
@@ -190,6 +198,27 @@ class Outcome:
 
 NOT_CHECKED = "not checked this run (time budget); previous version kept"
 NOT_CHECKED_NEW = "not checked this run (time budget); it will be tried next run"
+RECENT = "checked recently; previous version kept"
+CHECKED_NOW = ("new", "changed", "unchanged")  # outcomes where the manufacturer's link was checked
+
+
+def last_checked(record: dict[str, Any] | None) -> str:
+    """When a record's link was last checked (ISO date), or "" if never."""
+    if not record:
+        return ""
+    return record.get("checked") or record.get("updated") or ""
+
+
+def is_recent(url: str, url_parts: list[dict[str, Any]], records: dict[str, dict[str, Any]], since: str) -> bool:
+    """True if every part on this link has a record checked on or after `since`
+    for this same link (a record without a "url" is from before it was kept)."""
+    if not since:
+        return False
+    for part in url_parts:
+        record = records.get(part["id"])
+        if not record or record.get("url", url) != url or last_checked(record) < since:
+            return False
+    return True
 
 
 def sync(
@@ -200,8 +229,12 @@ def sync(
     log=print,
     deadline: float | None = None,
     workers: int = 8,
+    recent_since: str = "",
 ) -> tuple[list[Outcome], dict[str, bytes]]:
     """Fetch everything. Returns (outcomes, files by sha). Writes nothing.
+
+    `recent_since` (ISO date): links checked on or after it keep the hosted
+    version without asking the manufacturer (see --recheck-days).
 
     Links are grouped by website; each website's links are fetched in order by
     one worker, up to `workers` websites at once. `deadline` (time.monotonic()
@@ -234,8 +267,9 @@ def sync(
             url, url_parts = jobs[index]
             t0 = time.monotonic()
             late = deadline is not None and t0 > deadline
+            recent = is_recent(url, url_parts, records, recent_since)
             try:
-                results[index] = sync_one(url, url_parts, records, site_url, fetcher, skip=late)
+                results[index] = sync_one(url, url_parts, records, site_url, fetcher, skip=late, recent=recent)
             except SystemExit:
                 stop.set()
                 raise
@@ -277,6 +311,7 @@ def sync_one(
     site_url: str,
     fetcher: Fetcher,
     skip: bool = False,
+    recent: bool = False,
 ) -> tuple[Outcome, dict[str, bytes]]:
     """One datasheet link: download it (or, with `skip`, don't) and decide what
     the site keeps. Returns (outcome, {sha: pdf}). Raises SystemExit if a
@@ -288,7 +323,9 @@ def sync_one(
 
     body: bytes | None = None
     problem = ""
-    if skip:
+    if recent and previous is not None:
+        problem = RECENT
+    elif skip:
         problem = NOT_CHECKED if previous is not None else NOT_CHECKED_NEW
     else:
         conditional: dict[str, str] = {}
@@ -336,6 +373,9 @@ def sync_one(
             )
         outcome.sha, outcome.bytes = sha, len(kept)
         outcome.etag, outcome.last_modified = previous.get("etag"), previous.get("lastModified")
+        if problem == RECENT:
+            outcome.status, outcome.note = "recent", ""
+            return outcome, {sha: kept}
         outcome.status = "deferred" if skip else "unchanged" if problem == "not modified" else "kept"
         outcome.note = "" if problem == "not modified" else problem
         return outcome, {sha: kept}
@@ -383,6 +423,13 @@ def new_records(
                 record["etag"] = outcome.etag
             if outcome.last_modified:
                 record["lastModified"] = outcome.last_modified
+            # When the manufacturer's link was last checked, and which link
+            # (see --recheck-days). Not checked this run: keep the old date.
+            record["url"] = outcome.url
+            if outcome.status in CHECKED_NOW:
+                record["checked"] = today
+            elif last_checked(previous) and (previous or {}).get("url", outcome.url) == outcome.url:
+                record["checked"] = last_checked(previous)
             result[part_id] = record
     return dict(sorted(result.items()))
 
@@ -417,6 +464,7 @@ def report_markdown(outcomes: list[Outcome], data_changed: bool) -> str:
         "unchanged": "Unchanged",
         "kept": "Download failed, previous version kept",
         "deferred": "Not checked this run (time budget); checked next run",
+        "recent": "Checked recently, skipped (previous version kept)",
         "too_big": "Too big for the datasheet site (app shows the manufacturer link)",
         "missing": "No datasheet (download failed, nothing to keep)",
     }
@@ -456,6 +504,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--time-budget", type=float, default=0,
                         help="minutes; after this, no new downloads start (0 = no limit)")
     parser.add_argument("--workers", type=int, default=8, help="websites checked at the same time")
+    parser.add_argument("--recheck-days", type=int, default=0,
+                        help="skip links checked in the last N days (0 = check every link)")
     args = parser.parse_args(argv)
 
     linecard, report = build_linecard.build(args.data, "sync")
@@ -474,9 +524,13 @@ def main(argv: list[str] | None = None) -> int:
     )
     try:
         deadline = time.monotonic() + args.time_budget * 60 if args.time_budget > 0 else None
+        since = ""
+        if args.recheck_days > 0:
+            since = (datetime.now(timezone.utc) - timedelta(days=args.recheck_days)).strftime("%Y-%m-%d")
+            print(f"Skipping links checked on or after {since} (--recheck-days {args.recheck_days}).", flush=True)
         outcomes, files = sync(linecard["parts"], records, args.site_url, fetcher,
                                log=lambda text: print(text, flush=True), deadline=deadline,
-                               workers=args.workers)
+                               workers=args.workers, recent_since=since)
     except SystemExit as stop:
         print(stop, file=sys.stderr)
         return 2

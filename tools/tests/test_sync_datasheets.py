@@ -320,6 +320,51 @@ class SyncTests(SyncTestCase):
         self.assertEqual(code, 0, err)
         self.assertFalse((self.data / "sync-pending.json").exists())
 
+    def test_links_checked_recently_are_skipped_and_kept(self) -> None:
+        self.first_run()  # checks every link: each record gets "checked" and "url"
+        self.assertTrue(all("checked" in r and "url" in r for r in self.records().values()))
+        self.maker.requests.clear()
+        code, out, err = self.run_sync("--recheck-days", "30")
+        self.assertEqual(code, 0, err)
+        sample_requests = [r for r in self.maker.requests if r[0].startswith("/up/")]
+        self.assertEqual(sample_requests, [])  # not asked again...
+        self.assertEqual(len(self.site_files()), 5)  # ...and every hosted datasheet is kept
+        self.assertIn("| Checked recently, skipped (previous version kept) | 5 |", out)
+        self.assertFalse((self.data / "sync-pending.json").exists())  # not left for next run
+
+    def test_old_checks_new_links_and_full_runs_are_checked(self) -> None:
+        self.first_run()
+        records = self.records()
+        old, moved = sorted(records)[:2]
+        records[old]["checked"] = "2000-01-01"  # checked long ago: due again
+        records[moved]["url"] = "https://elsewhere.example/old-link.pdf"  # the Sheet's link changed
+        (self.data / "datasheets.json").write_text(json.dumps(records), encoding="utf-8")
+        self.maker.requests.clear()
+        code, out, err = self.run_sync("--recheck-days", "30")
+        self.assertEqual(code, 0, err)
+        self.assertEqual(len([r for r in self.maker.requests if r[0].startswith("/up/")]), 2)
+        self.assertIn("| Checked recently, skipped (previous version kept) | 3 |", out)
+        # Without --recheck-days (a full check) every link is asked again.
+        self.maker.requests.clear()
+        code, out, err = self.run_sync()
+        self.assertEqual(code, 0, err)
+        self.assertEqual(len([r for r in self.maker.requests if r[0].startswith("/up/")]), 5)
+
+    def test_records_without_a_check_date_use_their_updated_date(self) -> None:
+        self.first_run()
+        records = self.records()
+        for r in records.values():
+            r.pop("checked"), r.pop("url")
+            r["updated"] = "2000-01-01"
+        first = sorted(records)[0]
+        records[first]["updated"] = time.strftime("%Y-%m-%d")  # saved today: recent
+        (self.data / "datasheets.json").write_text(json.dumps(records), encoding="utf-8")
+        self.maker.requests.clear()
+        code, out, err = self.run_sync("--recheck-days", "30")
+        self.assertEqual(code, 0, err)
+        self.assertEqual(len([r for r in self.maker.requests if r[0].startswith("/up/")]), 4)
+        self.assertIn("| Checked recently, skipped (previous version kept) | 1 |", out)
+
     def test_sends_a_browser_user_agent(self) -> None:
         self.run_sync()
         _, headers, _ = self.maker.requests[0]
