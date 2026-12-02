@@ -66,9 +66,12 @@ from urllib.parse import urlsplit
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_linecard  # noqa: E402
 
+# A current browser version: some websites' firewalls drop requests from
+# out-of-date ones (MicroPower Direct closed every connection that claimed
+# Chrome 131, a year old in Dec 2026). Update it about once a year.
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    "(KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
 )
 MAX_BYTES = 25 * 1024 * 1024  # Cloudflare Pages: 25 MiB per file
 OUTPUT_MARKER = ".sync-output"
