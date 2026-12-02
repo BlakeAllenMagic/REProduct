@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-12-02T04:10:39Z",
+  "dataVersion": "2026-12-02T04:13:17Z",
   "groups": [
     "RF",
     "Power",
@@ -114420,6 +114420,62 @@
       "productUrl": "https://semiconductors.teledyne-e2v.com/products/qormino/?model=QLS1046-Space",
       "datasheet": {
         "sourceUrl": "https://flir.netx.net/file/asset/75011/original/attachment/",
+        "file": null,
+        "sha256": null,
+        "bytes": null,
+        "updated": null,
+        "changed": null
+      }
+    },
+    {
+      "id": "teledyne-qls104616gb",
+      "category": "microprocessor",
+      "manufacturer": "Teledyne e2v",
+      "mpn": "QLS1046-16GB",
+      "description": "Rad-tolerant module: quad-core Arm Cortex-A72 (LS1046, 1.8 GHz) + 16 GB DDR4, for space",
+      "specs": {
+        "family": "Qormino",
+        "core": "Cortex-A72",
+        "cores": 4,
+        "freq_max_mhz": 1800,
+        "memory_interface": "16 GB DDR4-2100 on module",
+        "interfaces": "10 GbE, PCIe Gen3, SATA, USB 3.0",
+        "temp_range": "-40/+105 or -55/+125 °C",
+        "grade": "NASA L1-L3 parts, MIL-PRF-38534 flow",
+        "package": "Single-substrate module",
+        "notes": "LS1046 + 16 GB DDR4 on one substrate; no datasheet yet"
+      },
+      "productUrl": "https://semiconductors.teledyne-e2v.com/products/qormino/?model=QLS1046-Space",
+      "datasheet": {
+        "sourceUrl": null,
+        "file": null,
+        "sha256": null,
+        "bytes": null,
+        "updated": null,
+        "changed": null
+      }
+    },
+    {
+      "id": "teledyne-qls10468gb",
+      "category": "microprocessor",
+      "manufacturer": "Teledyne e2v",
+      "mpn": "QLS1046-8GB",
+      "description": "Rad-tolerant module: quad-core Arm Cortex-A72 (LS1046, 1.8 GHz) + 8 GB DDR4, for space",
+      "specs": {
+        "family": "Qormino",
+        "core": "Cortex-A72",
+        "cores": 4,
+        "freq_max_mhz": 1800,
+        "memory_interface": "8 GB DDR4-2100 on module",
+        "interfaces": "10 GbE, PCIe Gen3, SATA, USB 3.0",
+        "temp_range": "-40/+105 or -55/+125 °C",
+        "grade": "NASA L1-L3 parts, MIL-PRF-38534 flow",
+        "package": "Single-substrate module",
+        "notes": "LS1046 + 8 GB DDR4 on one substrate; no datasheet yet"
+      },
+      "productUrl": "https://semiconductors.teledyne-e2v.com/products/qormino/?model=QLS1046-Space",
+      "datasheet": {
+        "sourceUrl": null,
         "file": null,
         "sha256": null,
         "bytes": null,
