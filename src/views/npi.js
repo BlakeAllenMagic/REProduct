@@ -1,6 +1,6 @@
 // The NPI screen (#/npi, the top bar's "NPI" button): the parts added to the
 // line card most recently, as a carousel of cards. Swipe (or use the arrows)
-// to go from card to card; a tap on a card opens that part's page, the same
+// to go from card to card (after the last comes the first again); a tap on a card opens that part's page, the same
 // page a tap on its table row opens.
 //
 // The carousel is a horizontally scrolling row with CSS scroll snapping, so
@@ -24,35 +24,63 @@ export function renderNpi(container, ctx) {
   const counter = el('p', { class: 'npi-counter', 'aria-live': 'polite' });
   const track = el('div', { class: 'npi-track', tabindex: '0', 'aria-label': 'New parts: swipe or use the arrow keys' });
   const cards = parts.map((part, i) => card(part, ctx, i, parts.length));
-  track.append(...cards);
+  // It loops: a copy of the last card sits before the first and a copy of
+  // the first after the last. Swiping (or an arrow) onto a copy, then
+  // settling, jumps without animation to the real card it copies, so going
+  // past either end carries on from the other end.
+  const n = cards.length;
+  const loop = n > 1;
+  const copy = (c) => {
+    const twin = c.cloneNode(true);
+    twin.classList.add('npi-copy');
+    twin.setAttribute('aria-hidden', 'true');
+    twin.tabIndex = -1;
+    return twin;
+  };
+  const slides = loop ? [copy(cards[n - 1]), ...cards, copy(cards[0])] : cards;
+  const real = (s) => (loop ? (s - 1 + n) % n : s); // slide index -> part index
+  track.append(...slides);
 
   const prev = el('button', { type: 'button', class: 'btn btn-icon npi-arrow', 'aria-label': 'Previous part' }, '‹');
   const next = el('button', { type: 'button', class: 'btn btn-icon npi-arrow', 'aria-label': 'Next part' }, '›');
+  const centre = (slide) => slide.offsetLeft - (track.clientWidth - slide.offsetWidth) / 2;
   const current = () => {
-    // The card whose middle is nearest the track's middle.
+    // The slide whose middle is nearest the track's middle.
     const mid = track.scrollLeft + track.clientWidth / 2;
+    const off = (i) => Math.abs(slides[i].offsetLeft + slides[i].offsetWidth / 2 - mid);
     let best = 0;
-    cards.forEach((c, i) => {
-      if (Math.abs(c.offsetLeft + c.offsetWidth / 2 - mid) < Math.abs(cards[best].offsetLeft + cards[best].offsetWidth / 2 - mid)) best = i;
+    slides.forEach((_, i) => {
+      if (off(i) < off(best)) best = i;
     });
     return best;
   };
-  const go = (i) => {
-    const target = cards[Math.max(0, Math.min(cards.length - 1, i))];
+  const go = (s) => {
+    const target = slides[Math.max(0, Math.min(slides.length - 1, s))];
     if (!target) return;
     const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-    track.scrollTo({ left: target.offsetLeft - (track.clientWidth - target.offsetWidth) / 2, behavior: reduce ? 'auto' : 'smooth' });
+    track.scrollTo({ left: centre(target), behavior: reduce ? 'auto' : 'smooth' });
   };
   let frame = 0;
+  let settle = 0;
   const update = () => {
     cancelAnimationFrame(frame);
     frame = requestAnimationFrame(() => {
-      const i = current();
-      counter.textContent = parts.length ? `${i + 1} / ${parts.length}` : '';
-      prev.disabled = i === 0;
-      next.disabled = i === parts.length - 1;
-      cards.forEach((c, k) => c.classList.toggle('is-current', k === i));
+      const s = current();
+      counter.textContent = n ? `${real(s) + 1} / ${n}` : '';
+      if (!loop) {
+        prev.disabled = s === 0;
+        next.disabled = s === n - 1;
+      }
+      slides.forEach((c, k) => c.classList.toggle('is-current', k === s));
     });
+    // Once the scrolling stops on a copy, swap to the real card.
+    clearTimeout(settle);
+    settle = setTimeout(() => {
+      const s = current();
+      if (loop && (s === 0 || s === n + 1)) {
+        track.scrollTo({ left: centre(slides[s === 0 ? n : 1]), behavior: 'auto' });
+      }
+    }, 150);
   };
   prev.addEventListener('click', () => go(current() - 1));
   next.addEventListener('click', () => go(current() + 1));
@@ -75,14 +103,21 @@ export function renderNpi(container, ctx) {
         : el('p', { class: 'message-note' }, 'No parts have been added recently.'),
     ),
   );
-  update();
-  markSaved(parts, cards);
+  // Start on the first real card (past the copy of the last one).
+  const start = () => {
+    if (loop) track.scrollTo({ left: centre(slides[1]), behavior: 'auto' });
+    update();
+  };
+  start();
+  requestAnimationFrame(start); // again once laid out, if it wasn't yet
+  markSaved(slides);
 
   return {
     title: 'New products',
     back: { href: hrefFor('home'), label: 'Diagram' },
     destroy() {
       cancelAnimationFrame(frame);
+      clearTimeout(settle);
       window.removeEventListener('resize', update);
     },
   };
@@ -111,7 +146,7 @@ function card(part, ctx, i, total) {
 }
 
 /** Each card says whether its datasheet is on this device (like the table's Datasheet column). */
-async function markSaved(parts, cards) {
+async function markSaved(cards) {
   try {
     const saved = await getSavedHashes();
     for (const c of cards) {

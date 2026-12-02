@@ -1107,16 +1107,24 @@ async function canvasHasInk(page, pageNumber) {
   });
 }
 
-test('NPI: the top bar button shows the newest parts as cards; a card opens its part page', async ({ page }) => {
+test('NPI: the top bar button shows the newest parts as cards that loop; a card opens its part page', async ({ page }) => {
   await page.goto('#/');
   await press(page, page.locator('#npi-link'));
   await expect(page).toHaveURL(/#\/npi$/);
-  await expect(page.locator('.npi-card')).toHaveCount(11);
+  const real = page.locator('.npi-card:not(.npi-copy)');
+  await expect(real).toHaveCount(11);
   await expect(page.locator('.npi-counter')).toHaveText('1 / 11');
   // The fixture parts were all added in one build, so they keep line card order.
-  await expect(page.locator('.npi-card').first().locator('.npi-mpn')).toHaveText('ALM-1234');
+  await expect(page.locator('.npi-card.is-current .npi-mpn')).toHaveText('ALM-1234');
   const next = page.getByRole('button', { name: 'Next part' });
-  await expect(page.getByRole('button', { name: 'Previous part' })).toBeDisabled();
+  const prev = page.getByRole('button', { name: 'Previous part' });
+  // Before the first comes the last, and after the last the first again.
+  await press(page, prev);
+  await expect(page.locator('.npi-counter')).toHaveText('11 / 11');
+  await expect(page.locator('.npi-card.is-current:not(.npi-copy)')).toHaveCount(1); // settled on the real card
+  await press(page, next);
+  await expect(page.locator('.npi-counter')).toHaveText('1 / 11');
+  await expect(page.locator('.npi-card.is-current:not(.npi-copy)')).toHaveCount(1);
   await press(page, next);
   await expect(page.locator('.npi-counter')).toHaveText('2 / 11');
   await press(page, page.locator('.npi-card.is-current'));
