@@ -19,7 +19,7 @@
 #
 # After editing, run: python3 tools/build_linecard.py
 
-groups: [RF, Power, Optical, Digital, Misc]
+groups: [RF, Digital, Power, Misc] # same order as the diagram's RF / Digital / Power tabs
 
 categories:
   - id: amplifier
@@ -571,7 +571,7 @@ categories:
 
   - id: led
     name: "LEDs and LED Displays"
-    group: Optical
+    group: Misc
     blocks: []
     specs:
       - { key: family, label: "Family", type: text }
@@ -593,7 +593,7 @@ categories:
 
   - id: optical_sensor
     name: "Optical Sensors"
-    group: Optical
+    group: Misc
     blocks: []
     specs:
       - { key: family, label: "Family", type: text }
@@ -613,7 +613,7 @@ categories:
 
   - id: fiber_optic
     name: "Fiber-Optic Transceivers"
-    group: Optical
+    group: Digital
     blocks: [dg_fiber]
     specs:
       - { key: family, label: "Family", type: text }
@@ -923,7 +923,7 @@ categories:
   # On the Digital tab: the Image Sensor block, feeding the Processor.
   - id: image_sensor
     name: "Image Sensors"
-    group: Optical
+    group: Digital
     blocks: [dg_image_sensor]
     specs:
       - { key: family, label: "Type", type: text }
