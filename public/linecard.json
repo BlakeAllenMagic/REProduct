@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-12-02T02:08:09Z",
+  "dataVersion": "2026-12-02T03:47:14Z",
   "groups": [
     "RF",
     "Power",
@@ -114190,17 +114190,17 @@
       "description": "Radiation-tolerant 16-core Arm Cortex-A72 processor (2.2 GHz) with dual DDR4, 100 GbE, PCIe Gen3 and hardware encryption, rated from -55 to +125°C for edge computing and AI in space and defense systems.",
       "specs": {
         "family": "NXP Layerscape",
-        "core": "ARM A72",
+        "core": "Arm Cortex-A72",
         "cores": 16,
-        "freq_max_mhz": 2.2,
-        "memory_interface": "DDR4",
-        "interfaces": "100 GbE, PCIe Gen3",
-        "temp_range": "-55C to 125C",
-        "grade": "Military, New Space to NASA",
+        "freq_max_mhz": 2200,
+        "memory_interface": "2 x 72-bit (64-bit + ECC) DDR4 controllers, up to 3200 MT/s",
+        "interfaces": "24 SerDes lanes up to 25 Gbps; up to 18 Ethernet MACs (100G, 50G, 40G, 25G, 10G, SGMII, 2 x RGMII); 2 x PCIe Gen3 x8 + 4 x PCIe Gen3 x4; 4 x SATA 3.0; 2 x USB 3.0; 2 x SD/eMMC; 2 x CAN / CAN-FD; FlexSPI + 3 x SPI; 8 x I²C; 4 x UART; GPIO",
+        "temp_range": "-40 to +105 °C or -55 to +125 °C",
+        "grade": "NASA Level 1/2/3, ECSS Class 3, Teledyne e2v X1 New Space",
         "tid_krad": 100,
-        "see": "60 MeV",
-        "package": "1517 pin FCBGA",
-        "notes": "Military, SnPb Reballing, New Space to NASA"
+        "see": "No destructive SEL up to 60 MeV·cm²/mg; SEU/SEFI characterized up to 60 MeV·cm²/mg (X1 grade: SEL up to 43 MeV·cm²/mg)",
+        "package": "1517-ball FC-PBGA, 40 x 40 mm, lidded; SnPb (63/37) or Pb-free balls",
+        "notes": "Cache: 48 KB I + 32 KB D L1 per core, 8 MB L2, 8 MB L3 with ECC. Core supply (VDD) 0.85 V at boot, then set by VID. VDD power at 2.2 GHz / 3200 MT/s: 17.9 W typical (65 °C), 35 W thermal / 38 W max (105 °C), 43 W / 46 W (125 °C); θJC 0.15 °C/W. Speed grades: 1800 MHz / 2600 MT/s, 2000 MHz / 2900 MT/s, 2200 MHz / 3200 MT/s. DPAA2 acceleration: 50 Gbps encryption, 100 Gbps compression, 114 Gbps L2 switch. Same family: LX2120 (12 cores, 6 MB L2), LX2080 (8 cores). Space version: TID 35 krad(Si) for X1 grade, EM and EQM models, preliminary datasheet. SnPb reballing."
       },
       "productUrl": "https://semiconductors.teledyne-e2v.com/products/qorlq-layerscape-series/?model=LX2160-Space",
       "datasheet": {
@@ -114217,15 +114217,18 @@
       "category": "memory",
       "manufacturer": "Teledyne e2v",
       "mpn": "DDR4T04G72AZR2x",
-      "description": "",
+      "description": "4 GB radiation-tolerant DDR4 memory (MCP), 72-bit with ECC, up to 2400 MT/s, -40 to +105 °C",
       "specs": {
         "family": "DDR4",
         "density": "4GB",
-        "organization": "x8",
-        "interface": "72b",
-        "temp_range": "-40 to 105C",
-        "grade": "New Space to NASA",
-        "tid_krad": 100
+        "organization": "512M x 72 (x8 dies)",
+        "interface": "DDR4 (POD12), 72-bit: 64 data + 8 ECC",
+        "temp_range": "-40 to +105 °C",
+        "grade": "NASA Level 1/2/3, ECSS Class 3, Teledyne e2v X1 New Space",
+        "tid_krad": 100,
+        "see": "No destructive SEL up to 60 MeV·cm²/mg; SEE characterized up to 60 MeV·cm²/mg (X1 grade: SEL up to 43 MeV·cm²/mg)",
+        "package": "391-ball PBGA MCP, 15 x 20 x 1.92 mm, 0.8 mm pitch, SnPb",
+        "notes": "Up to 2400 MT/s (1200 MHz clock), backward compatible down to 1600 MT/s; VDD 1.2 V, VPP 2.5 V; TID 35 krad(Si) for X1 grade; mass 1.2 g; also EM and EQM models"
       },
       "productUrl": "https://semiconductors.teledyne-e2v.com/products/space-radiation-tolerant-ddr4/?model=4GB%20DDR4",
       "datasheet": {
@@ -114242,15 +114245,18 @@
       "category": "memory",
       "manufacturer": "Teledyne e2v",
       "mpn": "DDR4T04G72MZR2x",
-      "description": "",
+      "description": "4 GB radiation-tolerant DDR4 memory (MCP), 72-bit with ECC, up to 2400 MT/s, -55 to +125 °C",
       "specs": {
         "family": "DDR4",
         "density": "4GB",
-        "organization": "x8",
-        "interface": "72b",
-        "temp_range": "-40 to 105C",
-        "grade": "New Space to NASA",
-        "tid_krad": 100
+        "organization": "512M x 72 (x8 dies)",
+        "interface": "DDR4 (POD12), 72-bit: 64 data + 8 ECC",
+        "temp_range": "-55 to +125 °C",
+        "grade": "NASA Level 1/2/3",
+        "tid_krad": 100,
+        "see": "No destructive SEL up to 60 MeV·cm²/mg; SEE characterized up to 60 MeV·cm²/mg",
+        "package": "391-ball PBGA MCP, 15 x 20 x 1.92 mm, 0.8 mm pitch, SnPb",
+        "notes": "Up to 2400 MT/s (1200 MHz clock), backward compatible down to 1600 MT/s; VDD 1.2 V, VPP 2.5 V; mass 1.2 g; also EQM models"
       },
       "productUrl": "https://semiconductors.teledyne-e2v.com/products/space-radiation-tolerant-ddr4/?model=4GB%20DDR4",
       "datasheet": {
@@ -114267,15 +114273,18 @@
       "category": "memory",
       "manufacturer": "Teledyne e2v",
       "mpn": "DDR4T08G72AZR2x",
-      "description": "",
+      "description": "8 GB radiation-tolerant DDR4 memory (MCP), 72-bit with ECC, up to 2400 MT/s, -40 to +105 °C",
       "specs": {
         "family": "DDR4",
         "density": "8GB",
-        "organization": "x8",
-        "interface": "72b",
-        "temp_range": "-40 to 105C",
-        "grade": "New Space to NASA",
-        "tid_krad": 100
+        "organization": "1024M x 72 (x8 dies)",
+        "interface": "DDR4 (POD12), 72-bit: 64 data + 8 ECC",
+        "temp_range": "-40 to +105 °C",
+        "grade": "NASA Level 1/2/3, ECSS Class 3, Teledyne e2v X1 New Space",
+        "tid_krad": 100,
+        "see": "No destructive SEL up to 60 MeV·cm²/mg; SEE characterized up to 60 MeV·cm²/mg (X1 grade: SEL up to 43 MeV·cm²/mg)",
+        "package": "391-ball PBGA MCP, 15 x 20 x 1.92 mm, 0.8 mm pitch, SnPb",
+        "notes": "Up to 2400 MT/s (1200 MHz clock), backward compatible down to 1600 MT/s; VDD 1.2 V, VPP 2.5 V; TID 35 krad(Si) for X1 grade; mass 1.2 g; also EM and EQM models"
       },
       "productUrl": "https://semiconductors.teledyne-e2v.com/products/space-radiation-tolerant-ddr4/?model=8GB%20DDR4",
       "datasheet": {
@@ -114292,15 +114301,18 @@
       "category": "memory",
       "manufacturer": "Teledyne e2v",
       "mpn": "DDR4T08G72MZR2x",
-      "description": "",
+      "description": "8 GB radiation-tolerant DDR4 memory (MCP), 72-bit with ECC, up to 2400 MT/s, -55 to +125 °C",
       "specs": {
         "family": "DDR4",
         "density": "8GB",
-        "organization": "x8",
-        "interface": "72b",
-        "temp_range": "-40 to 105C",
-        "grade": "New Space to NASA",
-        "tid_krad": 100
+        "organization": "1024M x 72 (x8 dies)",
+        "interface": "DDR4 (POD12), 72-bit: 64 data + 8 ECC",
+        "temp_range": "-55 to +125 °C",
+        "grade": "NASA Level 1/2/3",
+        "tid_krad": 100,
+        "see": "No destructive SEL up to 60 MeV·cm²/mg; SEE characterized up to 60 MeV·cm²/mg",
+        "package": "391-ball PBGA MCP, 15 x 20 x 1.92 mm, 0.8 mm pitch, SnPb",
+        "notes": "Up to 2400 MT/s (1200 MHz clock), backward compatible down to 1600 MT/s; VDD 1.2 V, VPP 2.5 V; mass 1.2 g; also EQM models"
       },
       "productUrl": "https://semiconductors.teledyne-e2v.com/products/space-radiation-tolerant-ddr4/?model=8GB%20DDR4",
       "datasheet": {
@@ -114317,15 +114329,18 @@
       "category": "memory",
       "manufacturer": "Teledyne e2v",
       "mpn": "DDR4T16G72AZR2x",
-      "description": "",
+      "description": "16 GB radiation-tolerant DDR4 memory (MCP), 72-bit with ECC, up to 2400 MT/s, -40 to +105 °C",
       "specs": {
         "family": "DDR4",
         "density": "16GB",
-        "organization": "x8",
-        "interface": "72b",
-        "temp_range": "-40 to 105C",
-        "grade": "New Space to NASA",
-        "tid_krad": 100
+        "organization": "2048M x 72 (x8 dies)",
+        "interface": "DDR4 (POD12), 72-bit: 64 data + 8 ECC",
+        "temp_range": "-40 to +105 °C",
+        "grade": "NASA Level 1/2/3, ECSS Class 3, Teledyne e2v X1 New Space",
+        "tid_krad": 100,
+        "see": "No destructive SEL up to 60 MeV·cm²/mg; heavy-ion SEE characterized up to 60 MeV·cm²/mg; protons 30 to 184 MeV (X1 grade: 43 MeV·cm²/mg)",
+        "package": "391-ball PBGA MCP, 15 x 20 x 1.92 mm, 0.8 mm pitch, SnPb",
+        "notes": "Up to 2400 MT/s (1200 MHz clock), backward compatible down to 1600 MT/s; VDD 1.2 V, VPP 2.5 V; TID 35 krad(Si) for X1 grade; mass 1.2 g; also EM and EQM models"
       },
       "productUrl": "https://semiconductors.teledyne-e2v.com/products/space-radiation-tolerant-ddr4/?model=16GB%20DDR4",
       "datasheet": {
@@ -114342,15 +114357,18 @@
       "category": "memory",
       "manufacturer": "Teledyne e2v",
       "mpn": "DDR4T16G72MZR2x",
-      "description": "",
+      "description": "16 GB radiation-tolerant DDR4 memory (MCP), 72-bit with ECC, up to 2400 MT/s, -55 to +125 °C",
       "specs": {
         "family": "DDR4",
         "density": "16GB",
-        "organization": "x8",
-        "interface": "72b",
-        "temp_range": "-40 to 105C",
-        "grade": "New Space to NASA",
-        "tid_krad": 100
+        "organization": "2048M x 72 (x8 dies)",
+        "interface": "DDR4 (POD12), 72-bit: 64 data + 8 ECC",
+        "temp_range": "-55 to +125 °C",
+        "grade": "NASA Level 1/2/3",
+        "tid_krad": 100,
+        "see": "No destructive SEL up to 60 MeV·cm²/mg; heavy-ion SEE characterized up to 60 MeV·cm²/mg; protons 30 to 184 MeV",
+        "package": "391-ball PBGA MCP, 15 x 20 x 1.92 mm, 0.8 mm pitch, SnPb",
+        "notes": "Up to 2400 MT/s (1200 MHz clock), backward compatible down to 1600 MT/s; VDD 1.2 V, VPP 2.5 V; mass 1.2 g; also EQM models"
       },
       "productUrl": "https://semiconductors.teledyne-e2v.com/products/space-radiation-tolerant-ddr4/?model=16GB%20DDR4",
       "datasheet": {
