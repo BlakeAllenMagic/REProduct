@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-12-02T03:57:15Z",
+  "dataVersion": "2026-12-02T03:59:40Z",
   "groups": [
     "RF",
     "Power",
@@ -114209,6 +114209,34 @@
         "sha256": "f7dbd44391111c55967e7b602eb773110d12f48f6ac5cc0ab96b34684cca87fd",
         "bytes": 1016390,
         "updated": "2026-12-02",
+        "changed": null
+      }
+    },
+    {
+      "id": "teledyne-lx2160a",
+      "category": "microprocessor",
+      "manufacturer": "Teledyne e2v",
+      "mpn": "LX2160A",
+      "description": "Military-grade 16-core Arm Cortex-A72 processor, 2.2 GHz",
+      "specs": {
+        "family": "Layerscape",
+        "core": "Cortex-A72",
+        "cores": 16,
+        "freq_max_mhz": 2200,
+        "memory_interface": "2 x DDR4-3200, ECC",
+        "interfaces": "100 GbE, PCIe Gen3, SATA, USB 3.0, CAN-FD",
+        "temp_range": "-40/+105, -40/+125 or -55/+125 °C",
+        "grade": "Military",
+        "package": "1517 FC-PBGA, 40 x 40 mm",
+        "notes": "8 MB L2 + 8 MB L3; 17.9 W typ"
+      },
+      "productUrl": "https://semiconductors.teledyne-e2v.com/products/qorlq-layerscape-series/?model=LX2160",
+      "datasheet": {
+        "sourceUrl": "https://flir.netx.net/file/asset/68933/original/attachment/",
+        "file": null,
+        "sha256": null,
+        "bytes": null,
+        "updated": null,
         "changed": null
       }
     },
