@@ -89,7 +89,7 @@ float field(vec3 p, out float heat, out float dust) {
   vec3 tubeCentre = radial * uTorus.x;
   vec3 fromTube = q - tubeCentre;
   float sdTorus = length(fromTube) - uTorus.y;
-  float sdDome = length(q * vec3(1.0, 2.6, 1.0) - vec3(0.0, uTorus.y * 0.9, 0.0)) - (uTorus.x + uTorus.y * 0.2);
+  float sdDome = length(q * vec3(1.0, 3.0, 1.0) - vec3(0.0, uTorus.y * 1.3, 0.0)) - uTorus.x * 0.8;
   float sdSphere = length(q * vec3(1.0, 1.08, 1.0)) - uBall.w;
   float sdCap = mix(sdSphere, min(sdTorus, sdDome), uTorus.z);
   float capReach = max(uBall.w, uTorus.x + uTorus.y) + 0.8;
@@ -106,31 +106,55 @@ float field(vec3 p, out float heat, out float dust) {
     float big = texture(uNoise, np * 0.21 + vec3(0.2, 0.6, 0.4)).g;
     float push = (big - 0.5) * (0.9 + 1.3 * uHeat.w) * min(1.0, uBall.w + uTorus.x * 0.5);
     float cov = sat(-(sdCap - push) / max(0.35, uBall.w * 0.35) + 0.55);
-    float d = erode(cov, n, mix(0.25, 0.6, uHeat.w));
+    // Hollow underside: cut away below the middle of the ring.
+    float hollow = smoothstep(uTorus.x * 0.75, uTorus.x * 0.2, rxz) * smoothstep(-uTorus.y * 0.1, -uTorus.y * 0.7, q.y);
+    cov *= 1.0 - 0.85 * hollow * uTorus.z;
+    // Dissolve: as it dissipates the threshold rises, so thin parts go first.
+    float d = erode(cov - uHeat.w * 0.35, n, mix(0.25, 0.6, uHeat.w));
     dens += d * 1.6;
     // Heat: the core of the fireball, then the inside of the rolling cap.
     float core = sat(1.0 - length(q) / max(uBall.w * 1.05, 0.05));
-    float capCore = sat(-sdTorus / max(uTorus.y, 0.1)) * uTorus.z;
+    float capCore = pow(sat(-sdTorus / max(uTorus.y, 0.1)), 1.8) * uTorus.z; // deep inside the roll
     // Mottled glow: hot and cooler patches across the whole ball, hottest in
     // the middle (flatter profile than before, so the surface glows too).
     float mottle = 0.55 + 0.9 * (n - 0.5) + 0.25 * (big - 0.5);
     float ballHeat = uHeat.x * (0.45 + 0.55 * pow(core, 0.35)) * sat(mottle) * (1.0 - uTorus.z * 0.7);
+    // First instants: the young fireball's surface is granular (bright
+    // cells with darker seams) and its edge is cooler, as in the earliest
+    // high-speed photos. Fades out as the ball cools below white heat.
+    float early = smoothstep(0.5, 0.9, uHeat.x);
+    float grain = texture(uNoise, q * (1.0 + 1.6 / max(uBall.w, 0.3)) + vec3(0.3, 0.1, -uTime * 0.12)).g;
+    float limb = smoothstep(1.02, 0.55, length(q) / max(uBall.w, 0.05));
+    float cells = smoothstep(0.35, 0.75, grain);
+    ballHeat *= mix(1.0, (0.3 + 0.7 * cells) * (0.4 + 0.6 * limb), early);
     heat = max(heat, d * (ballHeat + uHeat.y * capCore * sat(mottle + 0.2)));
   }
 
   // --- Stem: a column of dust and debris sucked up under the cap.
   if (uStem.z > 0.001 && p.y < uStem.y + 0.6) {
     float h01 = sat(p.y / max(uStem.y, 0.1));
-    float r = uStem.x * (0.85 + 0.35 * h01) * (1.0 + 1.6 * exp(-p.y * 2.2));
+    // Widens at the ground (debris skirt) and into a funnel under the cap.
+    float funnel = 1.0 + 2.2 * smoothstep(uStem.y - 1.4, uStem.y + 0.4, p.y);
+    float r = uStem.x * (0.85 + 0.35 * h01) * (1.0 + 2.4 * exp(-p.y * 1.6)) * funnel;
     float sd = length(p.xz) - r;
-    if (sd < 1.0) {
-      float n = cloudNoise(p * 1.6 - vec3(0.0, uStem.w, 0.0));
-      float cov = sat(-sd / max(r * 0.6, 0.1) + 0.5);
-      float top = 1.0 - smoothstep(uStem.y - 0.4, uStem.y + 0.4, p.y);
-      float d = erode(cov, n, 0.5) * uStem.z * top;
+    if (sd < 1.2) {
+      // Spiral inflow: noise rotated around the vertical axis, more with
+      // height and time, and drifting upward.
+      float a = p.y * 0.7 + uTime * 0.5;
+      float ca = cos(a), sa = sin(a);
+      vec3 sp = vec3(ca * p.x - sa * p.z, p.y - uStem.w, sa * p.x + ca * p.z);
+      float n = cloudNoise(sp * 1.6);
+      float big = texture(uNoise, sp * vec3(0.5, 0.25, 0.5) + vec3(0.6)).g;
+      float push = (big - 0.5) * r * 1.1;
+      float cov = sat(-(sd - push) / max(r * 0.6, 0.1) + 0.5);
+      float top = 1.0 - smoothstep(uStem.y + 0.2, uStem.y + 0.9, p.y);
+      // The updraft dies: the stem thins from the bottom up.
+      // A thin haze of dust stays behind, so the column still meets the skirt.
+      top *= mix(0.28, 1.0, smoothstep(uHeat.w * uStem.y * 0.8 - 0.4, uHeat.w * uStem.y * 0.8 + 0.8, p.y + (n - 0.5) * 1.2));
+      float d = erode(cov, n, 0.42) * uStem.z * top * 1.35;
       dens += d;
       dust += d;
-      heat = max(heat, d * uHeat.y * 0.25 * (1.0 - h01));
+      heat = max(heat, d * uHeat.y * 0.25 * pow(h01, 2.0)); // only near the top, where it feeds the cap
     }
   }
 
@@ -142,12 +166,15 @@ float field(vec3 p, out float heat, out float dust) {
       // the front, thinning behind it; billowy top from domain distortion.
       float front = exp(-pow((r - uSkirt.w) / 0.9, 2.0));
       float centre = exp(-r * 0.4);
-      float h = uSkirt.y * (0.4 + 1.3 * front + 1.4 * centre) * (1.0 - smoothstep(uSkirt.x - 0.6, uSkirt.x + 0.6, r));
+      float h = uSkirt.y * (0.35 + 1.6 * front + 0.5 * centre) * (1.0 - smoothstep(uSkirt.x - 2.0, uSkirt.x + 0.6, r));
       float big = texture(uNoise, vec3(p.xz * 0.28, 0.37)).g;
-      h += (big - 0.5) * 0.9 * uSkirt.y;
+      // Lobes: a low-frequency pattern raises some sectors and lowers others.
+      float lobes = texture(uNoise, vec3(p.xz * 0.11, 0.81)).g;
+      h *= 0.35 + 1.3 * lobes;
+      h += (big - 0.5) * 1.8 * uSkirt.y;
       float cov = sat((h - p.y) / max(h * 0.7, 0.05));
       float n = cloudNoise(p * 1.9 + vec3(uTime * 0.12, 0.0, 0.0));
-      float d = erode(cov, n, 0.32) * uSkirt.z * 1.4;
+      float d = erode(cov, n, 0.5) * uSkirt.z * 0.75;
       dens += d;
       dust += d;
     }
@@ -163,8 +190,12 @@ float field(vec3 p, out float heat, out float dust) {
     float sh = abs(length(c) - uShock.x * 0.92);
     float upper = smoothstep(0.1, 0.45, c.y / max(length(c), 1e-3));
     if (sh < 0.5 && upper > 0.0) {
-      float n = texture(uNoise, c * vec3(0.7, 2.4, 0.7)).r;
-      dens += sat(1.0 - sh / 0.42) * upper * uShock.y * 3.0 * smoothstep(0.3, 0.7, n);
+      // Smooth, milky veil: low-frequency noise stretched along the shell
+      // (not across it), so it shows soft bands instead of fine grain.
+      vec3 dir = c / max(length(c), 1e-3);
+      float n = texture(uNoise, dir * vec3(1.1, 0.5, 1.1) + vec3(0.0, uShock.x * 0.04, 0.0)).r;
+      float shell = sat(1.0 - sh / 0.42);
+      dens += shell * shell * upper * uShock.y * 2.4 * smoothstep(0.25, 0.75, n);
     }
   }
   // Shock front at the ground: a wall of dust kicked up where it passes.
@@ -181,11 +212,23 @@ float field(vec3 p, out float heat, out float dust) {
     }
   }
   if (uShock.z > 0.001) {
-    vec2 rq = vec2(length(p.xz) - uStem.x * 3.4, p.y - uShock.w);
-    float sd = length(rq * vec2(1.0, 2.2)) - 0.32;
-    if (sd < 0.4) {
-      float n = cloudNoise(p * 2.2);
-      dens += erode(sat(-sd / 0.25 + 0.5), n, 0.5) * uShock.z * 0.8;
+    // Condensation collars: thin white rings around the stem where the
+    // shock passed humid layers; the higher one forms a little later.
+    for (int k = 0; k < 2; k++) {
+      float hk = uShock.w + float(k) * 1.1;
+      float sk = k == 0 ? uShock.z : uShock.z * smoothstep(0.3, 1.0, uShock.z);
+      // Puffy, patchy rings: a fatter tube whose height wobbles around the
+      // stem, broken into arcs by low-frequency noise, so it reads as a
+      // ring of cloud rather than a flat disc.
+      float ang = atan(p.z, p.x);
+      float wob = texture(uNoise, vec3(cos(ang), sin(ang), float(k)) * 0.35).r - 0.5;
+      vec2 rq = vec2(length(p.xz) - (1.45 + 0.3 * float(k)), p.y - hk - wob * 0.35);
+      float sd = length(rq * vec2(1.0, 1.9)) - 0.42;
+      if (sd < 0.4) {
+        float n = cloudNoise(p * 1.6 + float(k) * 3.1);
+        float arcs = smoothstep(0.35, 0.6, texture(uNoise, vec3(cos(ang), sin(ang), float(k) + 0.5) * 0.6).g);
+        dens += erode(sat(-sd / 0.35 + 0.4), n, 0.55) * sk * 2.0 * (0.25 + 0.75 * arcs);
+      }
     }
   }
 
@@ -248,7 +291,8 @@ void main() {
   // Fireball light scattered by the air toward the camera: a glare in the sky
   // around it, strongest early on.
   vec3 toBallDir = normalize(uBall.xyz - ro);
-  float glare = pow(sat(dot(rd, toBallDir)), 6.0) * 0.05 + pow(sat(dot(rd, toBallDir)), 60.0) * 0.25;
+  float cg = sat(dot(rd, toBallDir));
+  float glare = pow(cg, 6.0) * 0.05 + pow(cg, 60.0) * 0.08 + pow(cg, 900.0) * 0.3;
   bg += uGlowCol * uGlowI * glare;
   // The flash: for the first frames everything is drowned in light.
   bg += vec3(1.0, 0.97, 0.9) * uHeat.z * 25.0;
@@ -276,15 +320,33 @@ void main() {
         float sunVis = exp(-(s1 * 0.9 + s2 * 0.7) * 3.6);
         // Light from the fireball itself (warm, falls off with distance).
         vec3 toBall = uBall.xyz - p;
-        float glow = uGlowI / (1.0 + dot(toBall, toBall) * 0.6);
+        // Hot gas shows its own colour (emission); the fireball's light is
+        // for the cooler smoke around it, so it fades where the gas is hot.
+        float glow = uGlowI / (1.0 + dot(toBall, toBall) * 0.6) / (1.0 + heat * 10.0);
         float dustMix = sat(dust / max(d, 1e-3));
-        vec3 albedo = mix(vec3(0.66, 0.63, 0.6), vec3(0.46, 0.34, 0.23), dustMix);
+        vec3 albedo = mix(vec3(0.66, 0.63, 0.6), vec3(0.46, 0.34, 0.23), dustMix) * (1.0 - 0.18 * uHeat.w);
+        // Smoke next to hot gas is sooty (dark brown), so the glow reads as
+        // fire seen through smoke instead of pink-tinted white cloud.
+        albedo *= mix(vec3(1.0), vec3(0.42, 0.34, 0.28), sat(heat * 5.0) * uTorus.z);
+        sunVis = mix(sunVis, 0.55 + 0.45 * sunVis, uHeat.w * 0.6); // flatter light as it thins
         float ambientUp = 0.18 + 0.17 * sat((p.y - 1.0) / 6.0);
-        vec3 lightIn = vec3(1.0, 0.94, 0.85) * sunVis * 1.05 + vec3(0.4, 0.5, 0.7) * ambientUp + uGlowCol * glow;
-        vec3 emit = blackbody(heat) * pow(heat, 2.2) * 90.0;
+        // A second warm light at the cap's hot core while it is still hot.
+        vec3 toCore = uBall.xyz - p;
+        float coreGlow = uHeat.y * uTorus.z * 1.2 / (1.0 + dot(toCore, toCore) * 1.4);
+        vec3 lightIn = vec3(1.0, 0.94, 0.85) * sunVis * 1.05 + vec3(0.4, 0.5, 0.7) * ambientUp + uGlowCol * (glow + coreGlow);
+        // Low dust: darker toward the ground (light can't get in under the
+        // rolling surge) and patchy in colour (different soils and debris).
+        float low = dustMix * (1.0 - smoothstep(0.0, 1.6, p.y));
+        float soil = texture(uNoise, p * vec3(0.35, 0.9, 0.35) + vec3(0.2, 0.0, 0.5)).r;
+        lightIn *= mix(1.0, 0.45 + 0.55 * smoothstep(0.0, 1.0, p.y), low);
+        albedo *= mix(vec3(1.0), mix(vec3(0.78, 0.72, 0.66), vec3(1.12, 1.05, 0.95), soil), low);
+        vec3 emit = blackbody(heat) * pow(heat, 1.7) * 38.0;
         float sigma = d * 2.4;
         float a = 1.0 - exp(-sigma * dt);
-        col += trans * a * (albedo * lightIn + emit);
+        // Aerial perspective: far smoke fades toward the haze colour.
+        float haze = 1.0 - exp(-t * 0.022);
+        vec3 c = mix(albedo * lightIn, skyColour(normalize(vec3(rd.x, 0.05, rd.z))), haze * 0.35) + emit;
+        col += trans * a * c;
         trans *= 1.0 - a;
       }
       t += dt;
@@ -307,6 +369,8 @@ uniform sampler3D uNoise;
 uniform float uTime;
 uniform vec3 uBallScreen; // xy: fireball centre in UV, z: radius in UV
 uniform float uShimmer;
+uniform vec3 uShockScreen; // xy: burst point in UV, z: shock radius in UV
+uniform float uShockRipple;
 uniform float uAspect;
 
 void main() {
@@ -318,5 +382,11 @@ void main() {
     texture(uNoise, vec3(vUv * 9.0 + 0.5, uTime * 0.6 + 0.3)).r
   ) - 0.5;
   vec2 uv = vUv + n * 0.012 * mask;
+  // Shock ripple: a thin band at the shock front's on-screen radius pushes
+  // the image outward a little, so the front shows as moving wobble.
+  vec2 ds = (vUv - uShockScreen.xy) * vec2(uAspect, 1.0);
+  float rs = length(ds);
+  float band = exp(-pow((rs - uShockScreen.z) / 0.012, 2.0)) * uShockRipple;
+  uv += normalize(ds + 1e-5) / vec2(uAspect, 1.0) * band * 0.006;
   fragColor = vec4(texture(tVolume, uv).rgb, 1.0);
 }`;

@@ -30,12 +30,12 @@ const SHOCK_ARRIVAL = Math.pow(CAM_DIST / 3.2, 1 / 0.75); // when the shock reac
 
 /** Everything that changes over time, as plain numbers. */
 export function params(t) {
-  const R = 1.75 * (1 - Math.exp(-t / 0.45)); // fireball radius: fast, then slowing
+  const R = 1.75 * (1 - Math.exp(-Math.pow(t / 0.45, 0.6))); // fireball radius: very fast at first, then slowing
   const rise = 6.6 * Math.pow(smooth(0.8, 12, t), 1.15); // buoyant rise
   const cy = 0.55 + R * 0.55 + rise;
   const torus = smooth(1.4, 4.6, t); // sphere -> toroidal cap
-  const major = 0.5 + 1.9 * smooth(1.4, 11, t);
-  const minor = 0.85 + 0.7 * smooth(2, 11, t);
+  const major = 0.5 + 1.9 * smooth(1.4, 11, t) + 1.3 * smooth(8, 12, t); // + anvil spread
+  const minor = 0.85 + 0.85 * smooth(2, 11, t);
   const roll = 2.6 * (1 - Math.exp(-Math.max(t - 1.4, 0) / 4.5)); // roll angle, slowing down
   const dissipate = smooth(8, 12, t);
   const shockR = t > 0 ? 3.2 * Math.pow(t, 0.75) : 0;
@@ -43,13 +43,16 @@ export function params(t) {
   return {
     ball: [0, cy, 0, R],
     torus: [major, minor, torus, roll],
-    stem: [0.32 + 0.16 * smooth(3, 10, t), cy - minor * 0.5, smooth(2.0, 4.2, t), t * 0.55],
+    stem: [0.5 + 0.25 * smooth(3, 10, t), cy - minor * 0.5, smooth(2.0, 4.2, t), t * 0.55],
     skirt: [skirtR, 0.3 + 0.7 * smooth(1, 9, t), smooth(0.25, 1.4, t), skirtR * 0.82],
-    shock: [shockR, smooth(0.3, 0.6, t) * (1 - smooth(1.4, 2.6, t)), smooth(3.6, 5.2, t) * (1 - smooth(7.6, 9.8, t)), 2.9],
-    heat: [Math.exp(-t / 1.7), 0.75 * smooth(0.4, 1.8, t) * Math.exp(-Math.max(t - 2, 0) / 2.6), Math.exp(-t / 0.012), dissipate],
+    shock: [shockR, smooth(0.3, 0.6, t) * (1 - smooth(2.2, 3.6, t)), smooth(3.6, 5.2, t) * (1 - smooth(7.6, 9.8, t)), 1.8],
+    ripple: smooth(0.1, 0.3, t) * (1 - smooth(5, 8, t)),
+    heat: [Math.exp(-t / 2.8), 0.75 * smooth(0.4, 1.8, t) * Math.exp(-Math.max(t - 2, 0) / 2.6), Math.exp(-t / 0.012), dissipate],
     glowI: 6 * Math.exp(-t / 0.5) + 1.4 * Math.exp(-t / 3.5),
     // Auto-exposure: the "camera" stops down for the flash, then recovers.
-    exposure: 1.0 - 0.96 * Math.exp(-t / 0.55),
+    // Stopped right down at first (like high-speed flash footage: dark sky,
+    // a bright but readable fireball), opening up over the first ~2 s.
+    exposure: 0.05 + 0.95 * Math.pow(smooth(0.04, 2.0, t), 0.8),
     bloom: 0.85 + 0.45 * Math.exp(-t / 0.5),
     shimmer: smooth(0.2, 0.8, t) * (1 - smooth(5, 9, t)),
     // Camera shake: a jolt at the flash, then the shock wave arriving.
@@ -113,6 +116,8 @@ export function createNuke(canvas, { pixelCap = 1920 } = {}) {
         uTime: { value: 0 },
         uBallScreen: { value: new THREE.Vector3() },
         uShimmer: { value: 0 },
+        uShockScreen: { value: new THREE.Vector3() },
+        uShockRipple: { value: 0 },
         uAspect: { value: 16 / 9 },
       },
     }),
@@ -177,6 +182,15 @@ export function createNuke(canvas, { pixelCap = 1920 } = {}) {
     const sx = b.dot(right) / (z * tanHalf * u.uAspect.value), sy = b.dot(up) / (z * tanHalf);
     composite.uniforms.uBallScreen.value.set(sx * 0.5 + 0.5, sy * 0.5 + 0.5, (Math.max(p.ball[3], p.torus[0] + p.torus[1]) / (z * tanHalf)) * 0.5);
     composite.uniforms.uShimmer.value = p.shimmer;
+    // Shock front on screen: the burst point and the shock sphere's radius.
+    const burst = new THREE.Vector3(0, 0.5, 0).sub(pos);
+    const zb = burst.dot(fw);
+    composite.uniforms.uShockScreen.value.set(
+      (burst.dot(right) / (zb * tanHalf * u.uAspect.value)) * 0.5 + 0.5,
+      (burst.dot(up) / (zb * tanHalf)) * 0.5 + 0.5,
+      (p.shock[0] / (zb * tanHalf)) * 0.5,
+    );
+    composite.uniforms.uShockRipple.value = p.ripple;
     composite.uniforms.uTime.value = t;
     renderer.toneMappingExposure = p.exposure;
     bloom.strength = p.bloom;

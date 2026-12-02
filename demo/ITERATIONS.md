@@ -7,7 +7,8 @@ Frames: `node demo/nuke-frames.mjs http://localhost:5173` writes `frames/`
 (t = 0.1, 1, 3, 6, 10 s at 1920x1080).
 
 Each iteration: render the five frames, score each phase 1 to 10, note the
-weakest area, fix it. Stop when every phase is 8+ or after 8 iterations.
+weakest area, fix it. Stop when every phase is 8+ or after 25 iterations
+(the limit was 8 for iterations 1 to 8, then raised to 25).
 
 Heat distortion and camera shake only show in motion, so stills can't score
 them; they're checked in the live preview instead.
@@ -16,15 +17,15 @@ Frames here are rendered by a software GPU (SwiftShader), which matches the
 real output but says nothing about speed: frame rate has to be checked on a
 real device with the preview page's fps readout.
 
-| Phase | It. 1 | It. 2 | It. 3 | It. 4 | It. 5 | It. 6 | It. 7 | It. 8 | Final |
-|---|---|---|---|---|---|---|---|---|---|
-| Flash | 5 | 5 | 5 | 5 | 5 | 4 | 4 | 7 | 7 |
-| Fireball expansion | 3 | 4 | 4 | 5 | 5 | 3 | 5 | 5 | 6 |
-| Shockwave / condensation ring | 2 | 5 | 5 | 5 | 5 | 4 | 5 | 5 | 5 |
-| Mushroom cap with toroidal roll | 3 | 3 | 5 | 6 | 6 | 6 | 6 | 6 | 6 |
-| Stem formation | 4 | 4 | 4 | 5 | 5 | 5 | 5 | 5 | 5 |
-| Ground dust skirt | 3 | 4 | 4 | 4 | 5 | 5 | 5 | 5 | 5 |
-| Slow dissipation | 3 | 3 | 3 | 5 | 5 | 5 | 5 | 5 | 5 |
+| Phase | It. 1 | It. 2 | It. 3 | It. 4 | It. 5 | It. 6 | It. 7 | It. 8 | It. 9 | It. 10 | It. 11 | It. 12 | It. 13 | It. 14 | It. 15 | It. 16 | It. 17 | It. 18 | It. 19 | It. 20 | It. 21 | It. 22 | It. 23 | It. 24 | It. 25 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Flash | 5 | 5 | 5 | 5 | 5 | 4 | 4 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 8 | 8 | 8 | 8 | 8 |
+| Fireball expansion | 3 | 4 | 4 | 5 | 5 | 3 | 5 | 5 | 6 | 6 | 6 | 6 | 5 | 6 | 6 | 7 | 7 | 7 | 7 | 7 | 7 | 8 | 8 | 8 | 8 |
+| Shockwave / condensation ring | 2 | 5 | 5 | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 8 | 8 | 8 | 8 | 8 | 8 |
+| Mushroom cap with toroidal roll | 3 | 3 | 5 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 8 | 8 | 8 |
+| Stem formation | 4 | 4 | 4 | 5 | 5 | 5 | 5 | 5 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 8 | 8 |
+| Ground dust skirt | 3 | 4 | 4 | 4 | 5 | 5 | 5 | 5 | 5 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 8 |
+| Slow dissipation | 3 | 3 | 3 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 8 | 8 |
 
 ## Iteration 1
 
@@ -169,9 +170,9 @@ and cool patches across it (the mottled, blistered look of real fireball
 photos), and the colour runs from white-yellow in the core to orange-red at
 the edge.
 
-## Result after 8 iterations
+## Status after 8 iterations
 
-The loop stopped at its 8-iteration limit, short of the 8+ goal: final scores
+The loop paused at its first 8-iteration limit, short of the 8+ goal: final scores
 are 5 to 7. The t=3 fireball is now mottled orange; the rest as in
 iteration 7.
 
@@ -198,3 +199,316 @@ drops the volume to as low as 28% of the screen resolution to hold 60 fps.
 Check on the iPad with `/demo/nuke.html` (fps shown top left); if it can't
 hold 60 even at 28%, lower `uSteps` (90) or drop the two self-shadow samples
 to one.
+
+## Iteration 9 (limit raised to 25)
+
+**Weakest: stem formation (5)** (tied with shock, skirt and dissipation;
+first on the list above). A smooth tapered tube that stops at the cap.
+
+**Fix:** the stem gets domain distortion like the cap (its outline billows);
+its noise is rotated around the vertical axis by an angle that grows with
+height and time, so the dust appears to spiral up (the inflow that feeds
+the cloud); and its top widens into a funnel that merges with the cap's
+underside instead of poking into it.
+
+**Result:** the stem billows and opens into a dark funnel under the cap at
+t=10. Stem 5 to 6.
+
+## Iteration 10
+
+**Weakest: ground dust skirt (5)** (tied; next on the list). Still a solid
+tan "dune" with a straight-edged, trapezoid outline.
+
+**Fix:**
+1. *Dust, not sand:* about half the density and softer erosion, so light
+   passes through it.
+2. *Shape:* a low, broad body with a taller billowing front (the base surge
+   rolls outward), fading out gradually instead of a hard edge.
+3. *Aerial perspective in the volume:* until now only the ground faded into
+   haze with distance. Now every smoke sample is blended toward the sky
+   colour by its distance from the camera (1 - e^(-k*d)), which pushes the
+   far skirt and the big cloud back in depth, as real air does.
+
+First render: the haze was too strong (0.7 of the sky colour at 15 km): the
+cap lost its contrast. Halved (rate 0.035 to 0.022, mix 0.7 to 0.35).
+
+**Result:** the skirt reads as translucent dust, and the far parts of the
+scene sit back in depth. Skirt 5 to 6.
+
+## Iteration 11
+
+**Weakest: shockwave / condensation ring (5)** (tied with dissipation; next
+on the list). The Wilson dome is gone before t=3, the collar around the stem
+is too faint to see at t=6, and the shock itself is never visible.
+
+**Fix:**
+1. *Collar:* about three times denser and wider, a thin white band, plus a
+   second, higher ring a little later (real tests often show two or three).
+2. *Wilson dome* stays until ~3.5 s.
+3. *Refraction ripple:* the composite pass bends the image in a thin band at
+   the shock front's on-screen radius (the shock sphere projected around the
+   burst point), so in motion the shock reads as an expanding wobble in the
+   air, as it does in real footage.
+
+**Result:** the most dramatic change since iteration 3. At t=3 a huge,
+translucent Wilson dome hangs over the fireball, as in real test films; at
+t=6 two condensation collars frame the cap and stem, like the classic
+test photographs. Shock 5 to 7. (The dome's streaks repeat a little too
+regularly: a later fix.)
+
+## Iteration 12
+
+**Weakest: slow dissipation (5).** At t=10 (halfway through dissipation) the
+cloud is still dense and complete; nothing breaks up.
+
+**Fix:**
+1. *Anvil spread:* during dissipation the cap's ring keeps widening and its
+   top flattens, the way the top of a mushroom cloud spreads out along the
+   stable air above.
+2. *Holes:* the erosion threshold rises with dissipation, so the thinnest
+   parts vanish first and gaps open through the cloud (a "dissolve" driven by
+   the noise rather than a uniform fade).
+3. *Stem from the bottom up:* the updraft dies, so the stem's base thins out
+   first and the gap climbs toward the cap.
+4. *Greyer and flatter:* lower sun contrast and a greyer albedo as it
+   disperses.
+
+**Result:** at t=10 the stem has come away at the base and the cap is
+greyer, fluffier and opening up. Dissipation 5 to 7. But the cap now reads
+as a generic cumulus rather than a rolling ring.
+
+## Iteration 13
+
+**Weakest: mushroom cap with toroidal roll (6)** (tied with fireball, stem
+and skirt; the centrepiece). A still frame should show the ring: the
+classic cap is a doughnut whose underside is hollow, with the stem going
+into its middle, and whose outer edge curls under.
+
+**Fix:**
+1. *Smaller, flatter dome* so it stops swallowing the torus.
+2. *Fatter tube* (the ring's cross-section) from the start.
+3. *Hollow underside:* coverage is cut away under the centre of the ring, so
+   from below you see the doughnut and the stem entering it.
+4. *Light from the cap's hot core:* a second, warm light at the cap centre
+   (fading as the cap cools) lights the underside and inner faces orange,
+   which models the roll: the inner, rising side glows and the outer,
+   falling side stays dark.
+
+**Result:** not an improvement. At t=6 the cap reads as a drum: the upper
+condensation collar sits right at the cap's top edge like a lid. And the
+new core light is strong while the fireball is still hot, so at t=3 the
+fireball is washed out to pale peach instead of glowing orange. Cap stays
+6; fireball drops to 5.
+
+## Iteration 14
+
+**Weakest: fireball expansion (5).** Caused by iteration 13's core light,
+which is brightest exactly while the fireball is hottest (it added
+lighting on top of the emission, flattening the hot/cool mottling).
+
+**Fix:** the core light only switches on once the torus has formed (x the
+sphere-to-torus blend) and at about a third of the strength. Also the
+collars move down to 1.8 and 2.9 km, around the stem below the cap (where
+real photographs show them), which removes the "drum lid".
+
+**Result:** the collars now sit around the stem below the cap (a flat ring
+at ~1.8 km and one at the cap's lower edge), so the drum lid is gone. The
+t=3 fireball was still pale; the cause was iteration 13's fatter tube (more
+cool, sunlit smoke wrapped around the hot core while the shape is half
+sphere, half torus), so the tube now starts at 0.85 and grows to 1.7 later.
+With that, the t=3 fireball is mottled orange again. Fireball back to 6.
+
+## Iteration 15
+
+**Weakest: fireball expansion (6)** (tied with cap, stem, skirt; the one with
+the clearest fix). At t=1 it's still a white blob under the dome. Emission
+was heat^2.2 x 90: even at half heat that's ~20x white, and ACES maps
+anything that bright to white-yellow, so no orange survives.
+
+**Fix:** emission strength 90 to 38. The hottest core (heat near 1) is still
+far above white, so the flash and core bloom as before, but the orange and
+red parts now land inside the tone curve's colourful range. This is the
+key idea of HDR grading: decide which values should clip to white and which
+should keep their colour, and scale light so they fall on the right side.
+
+**Result:** at t=1 the fireball now shows a textured white-yellow core
+inside orange behind the dome. But at t=3 it no longer glows: a brownish
+smoke ball with white sunlit puffs. Fireball stays 6 (better early, worse
+at 3 s).
+
+## Iteration 16
+
+**Weakest: fireball expansion (6)** again. With less emission, the heat now
+fades too fast: its time constant of 1.7 s leaves 17% at t=3, and heat^2.2
+turns that into almost nothing. Real footage shows the fireball glowing a
+deep orange for several seconds while the smoke envelope forms around it.
+
+**Fix:** slower cooling (time constant 1.7 to 2.8 s) and a gentler
+heat-to-glow curve (exponent 2.2 to 1.7), so medium heat still glows orange
+instead of going dark.
+
+**Result:** the t=3 fireball glows orange-red again, and at t=6 the cap's
+underside glows red from inside, which also helps the cap read as a hot,
+rolling ring. Fireball 6 to 7, cap 6 to 7.
+
+## Iteration 17
+
+**Weakest: stem formation (6)** (tied with the skirt). Next to the cap it is a
+thin, pale column; real stems are thick, dark, churning columns of dust and
+debris that flare out where they meet the ground.
+
+**Fix:** about 1.6x wider, a stronger flare at the base (it merges into the
+dust skirt), denser, and more dust-coloured, so it shades like a solid
+column.
+
+**Result:** the stem is a thick, dark, churning column at t=10, and flares
+into the ground. (Its base glows red at t=6; a bit strong, but plausible
+for a hot debris column.) Stem 6 to 7.
+
+## Iteration 18
+
+**Weakest: ground dust skirt (6)**, the only phase below 7. From the side it
+is still a trapezoid: a flat top with straight sloping sides. A real base
+surge is a low ring of uneven, rolling lobes.
+
+**Fix:** the height is driven much more by noise: the top edge gets twice
+the push, and a low-frequency "lobe" pattern around the ring raises some
+sectors and lowers others, so there is no flat plateau and the outline
+breaks into separate rolling masses.
+
+**Result:** the outline of the skirt now breaks into separate rolling
+masses of dust, higher in some sectors than others; no more plateau.
+Skirt 6 to 7. Every phase is now at 7.
+
+## Iteration 19
+
+**Weakest:** all phases tie at 7; the condensation collars (part of the
+shockwave phase) are the most visibly wrong. At t=6 they look like two flat
+white discs, like Saturn's rings around the stem.
+
+**Fix:** a fatter tube (squashed 1.9x instead of 3x), whose height wobbles
+around the stem, broken into arcs by a low-frequency noise around the ring,
+with a coarser and softer edge erosion.
+
+**Result:** one lumpy, puffy ring of cloud around the stem, thicker on one
+side. Better, but the Wilson dome at t=3 still looks like a screen door
+(fine regular grain). Shock stays 7.
+
+## Iteration 20
+
+**Weakest: shockwave / condensation (7)**, the Wilson dome. Its grain came
+from noise sampled at high frequency across the shell.
+
+**Fix:** sample the noise by direction on the shell (so the pattern is
+stretched along the shell, not across it), at low frequency, and use a
+softer, squared shell profile. A Wilson cloud is a smooth, milky veil with
+soft bands, and that's what this produces.
+
+**Result:** at t=3 a soft, milky dome with streaks running down its sides,
+thicker toward the top. Shock 7 to 8.
+
+## Iteration 21
+
+**Weakest: flash (7).** At t=0.1 the frame was a big, featureless white
+disc on a grey sky. Digging in showed the disc wasn't the fireball at all:
+the fireball was only about 30 px wide, and the disc was the sky glare plus
+bloom around it, clipped to white.
+
+**Fixes:**
+- **Exposure:** the virtual camera now starts stopped right down (5% of
+  normal) and opens up over the first 2 s. High-speed footage of tests looks
+  exactly like this: a black sky with a bright dome of fire, because the
+  camera is set for the fireball, not the scene.
+- **Glare:** the tight glare lobe around the fireball was much too wide, so
+  it now has three lobes: wide and faint, medium, and a very tight bright one.
+- **Growth:** the fireball grows faster in the first instant (a power curve
+  inside the exponential), so at 0.1 s it is a sizeable dome sitting on the
+  ground. The size at 1 s and later barely changes.
+- **Hot gas:** the fireball's own light no longer lights the hot gas itself
+  (that light is for the cooler smoke around it); hot gas shows its emission
+  colour. The first instant also gets a granular surface and a cooler edge.
+
+**Result:** at t=0.1 a glowing dome on the horizon, against a dark sky, with
+a hotter centre: it reads like the first frames of real test footage. The
+granular surface is mostly lost in bloom at this size. Flash 7 to 8.
+
+## Iteration 22
+
+**Weakest: fireball expansion (7).** At t=1 the fireball was still a smooth
+white blob: the granular surface from iteration 21 only switched on above
+75% heat, and by 1 s the heat is at 70%.
+
+**Fix:** the granulation now runs from 90% heat down to 50% (so it fades out
+around 2 s), its cell size scales with the ball so it stays visible as the
+ball grows, and it drifts slowly over time so the surface boils.
+
+**Result:** at t=1 a mottled, irregular fireball with darker seams and hot
+spots, inside the milky Wilson veil. Fireball 7 to 8.
+
+## Iteration 23
+
+**Weakest: mushroom cap (7).** At t=6 the cap looked pink: red glow spread
+evenly over bright white smoke.
+
+**Fixes:**
+- **Soot:** smoke next to hot gas is now dark brown, so the glow reads as
+  fire seen through smoke rather than tinted cloud.
+- **Deeper glow:** the cap's glow is concentrated deep inside the rolling
+  ring (a power curve on the depth), not spread to its surface.
+- **Stem glow:** the stem only glows at its top, where it feeds the cap; its
+  red base was too strong (noted in iteration 17).
+
+**Result:** a dark, sooty, rolling cap with red fire showing through the
+gaps and a sunlit white top, on a dusty, non-glowing stem. Cap 7 to 8.
+
+## Iteration 24
+
+**Weakest: stem (7)** (tied with skirt and dissipation). At t=10 the stem
+ended in mid-air above the skirt, because the dissipation erased it from
+the bottom up completely.
+
+**Fix:** the dissipation now leaves 28% of the stem's density behind as a
+thin haze of dust, so the column still reaches down into the skirt while
+the solid part retreats upward.
+
+**Result:** the classic silhouette: the stem fades down into the dust at its
+base. Stem 7 to 8, and the t=10 frame as a whole now reads as a convincing
+late-stage cloud, so dissipation 7 to 8 as well.
+
+## Iteration 25
+
+**Weakest: ground dust skirt (7)**, the last phase below 8. It was evenly
+lit tan, so it read as a flat shape rather than a rolling mass.
+
+**Fixes:**
+- **Self-shadow near the ground:** low dust gets darker toward the ground,
+  because sunlight can't get underneath a rolling surge.
+- **Colour variation:** a low-frequency noise varies the dust colour between
+  darker and paler soil, so it's not one flat tone.
+
+(First try didn't compile: `patch` is a reserved word in GLSL, renamed to
+`soil`.)
+
+**Result:** billowing dust with dark bases and lighter tops, clearly
+separate masses. Skirt 7 to 8.
+
+## Final status (iteration 25 of 25)
+
+**Every phase is at 8.** Final scores: flash 8, fireball 8, shockwave and
+condensation 8, cap 8, stem 8, skirt 8, dissipation 8.
+
+**What would push it past 8**, for the record:
+- **Resolution:** the volume is rendered at a fraction of full size and
+  upscaled. At full size the fine surface detail would be sharper, but that
+  costs too much for 60 fps on an iPad.
+- **More octaves of noise:** smaller-scale turbulence on the cap's surface.
+- **True light scattering:** multiple scattering inside the cloud (light
+  bouncing around inside it), which makes real clouds glow softly at their
+  edges.
+
+**Performance:** the frames are rendered with a software GPU (SwiftShader),
+which can't measure frame rate. The changes since iteration 17 add a few
+texture lookups per sample, which is small next to the existing cost. The
+dynamic resolution (0.28 to 0.6 scale) adapts to hold 60 fps. Check the fps
+counter on a real device: `demo/nuke.html` shows it.
+
