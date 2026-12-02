@@ -1,67 +1,67 @@
-manufacturer,mpn,description,datasheet_url,product_url,family,package,impedance,freq_min_ghz,freq_max_ghz,insertion_loss_db,dc_voltage_v,dc_current_a,dc_isolation_db,rise_time_ps,group_delay_ps,case,notes,eccn
-Marki Microwave,BT-0018,"Bias tees, 4e-05 to 18 GHz",,,Bias tees,Connectorized,,0.00004,18,0.6,30,0.5,,,,,,EAR99
-Marki Microwave,BTN1-0018,"Bias tees, 0.0005 to 18 GHz",,,Bias tees,Connectorized,,0.0005,18,0.7,50,1,,,,,,EAR99
-Marki Microwave,BTN2-0018,"Bias tees, 0.003 to 18 GHz",,,Bias tees,Connectorized,,0.003,18,0.7,50,2,,,,,,EAR99
-Marki Microwave,BT-0025,"Bias tees, 4e-05 to 25 GHz",,,Bias tees,Connectorized,,0.00004,25,0.8,30,0.5,,,,,,EAR99
-Marki Microwave,BT-0026,"Bias tees, 0.01 to 26.5 GHz",,,Bias tees,Connectorized,,0.01,26.5,0.8,30,0.5,,,,,,EAR99
-Marki Microwave,BT1-0026,"Bias tees, 0.0002 to 26.5 GHz",,,Bias tees,Connectorized,,0.0002,26.5,1,50,1,,,,,,EAR99
-Marki Microwave,BT2-0026,"Bias tees, 0.0002 to 26.5 GHz",,,Bias tees,Connectorized,,0.0002,26.5,1,50,2,,,,,,EAR99
-Marki Microwave,BTN1-0026,"Bias tees, 0.0005 to 26.5 GHz",,,Bias tees,Connectorized,,0.0005,26.5,1,50,1,,,,,,EAR99
-Marki Microwave,BTN2-0026,"Bias tees, 0.003 to 26.5 GHz",,,Bias tees,Connectorized,,0.003,26.5,1,50,2,,,,,,EAR99
-Marki Microwave,BT-0040,"Bias tees, 4e-06 to 40 GHz",,,Bias tees,Connectorized,,0.000004,40,1.5,30,0.5,,,,,,EAR99
-Marki Microwave,BTN-0040,"Bias tees, 4e-05 to 40 GHz",,,Bias tees,Connectorized,,0.00004,40,1.5,30,0.5,,,,,,EAR99
-Marki Microwave,BT1-0040,"Bias tees, 0.0002 to 40 GHz",,,Bias tees,Connectorized,,0.0002,40,1.5,50,1,,,,,,EAR99
-Marki Microwave,BT2-0040,"Bias tees, 0.0002 to 40 GHz",,,Bias tees,Connectorized,,0.0002,40,1.5,50,2,,,,,,EAR99
-Marki Microwave,BTN1-0040,"Bias tees, 0.0005 to 40 GHz",,,Bias tees,Connectorized,,0.0005,40,1.5,50,1,,,,,,EAR99
-Marki Microwave,BTN2-0040,"Bias tees, 0.003 to 40 GHz",,,Bias tees,Connectorized,,0.003,40,1.5,50,2,,,,,,EAR99
-Marki Microwave,BT-0050,"Bias tees, 0.0002 to 50 GHz",,,Bias tees,Connectorized,,0.0002,50,1.8,30,0.5,,,,,,EAR99
-Marki Microwave,BTN-0050,"Bias tees, 0.0002 to 50 GHz",,,Bias tees,Connectorized,,0.0002,50,1.8,30,0.5,,,,,,EAR99
-Marki Microwave,BT1-0050,"Bias tees, 0.0002 to 50 GHz",,,Bias tees,Connectorized,,0.0002,50,1.5,50,1,,,,,,EAR99
-Marki Microwave,BT2-0050,"Bias tees, 0.0002 to 50 GHz",,,Bias tees,Connectorized,,0.0002,50,1.5,50,2,,,,,,EAR99
-Marki Microwave,BTN1-0050,"Bias tees, 0.0005 to 50 GHz",,,Bias tees,Connectorized,,0.0005,50,1.5,50,1,,,,,,EAR99
-Marki Microwave,BTN2-0050,"Bias tees, 0.003 to 50 GHz",,,Bias tees,Connectorized,,0.003,50,1.5,50,2,,,,,,EAR99
-Marki Microwave,BT-0065,"Bias tees, 4e-06 to 65 GHz",,,Bias tees,Connectorized,,0.000004,65,1.8,30,0.5,,,,,,EAR99
-Marki Microwave,BTN-0065,"Bias tees, 4e-05 to 65 GHz",,,Bias tees,Connectorized,,0.00004,65,2,30,0.5,,,,,,EAR99
-Marki Microwave,DCZ(M-F)29(M-F)29,"DC blocks, Broadband, 4e-06 to 40 GHz",,,Broadband,Connectorized,,0.000004,40,0.7,16,,,6,75,,,EAR99
-Marki Microwave,DCZ(M-F)24(M-F)24,"DC blocks, Broadband, 4e-06 to 50 GHz",,,Broadband,Connectorized,,0.000004,50,0.7,16,,,6,75,,,EAR99
-Marki Microwave,BT-0010SMG-1,"Bias tees, 0.02 to 10 GHz",,https://www.markimicrowave.com/products/surface-mount/bias-tees-dc-blocks/bt-0010smg-1/datasheet/,Bias tees,Surface mount,,0.02,10,0.5,30,0.5,40,,,SMG,,EAR99
-Marki Microwave,BT-0010SMG-2,"Bias tees, 0.02 to 10 GHz",,https://www.markimicrowave.com/products/surface-mount/bias-tees-dc-blocks/bt-0010smg-1/datasheet/,Bias tees,Surface mount,,0.02,10,0.5,30,0.5,40,,,SMG,,EAR99
-Marki Microwave,BTL-0012SMG-1,"Bias tees, 0.0005 to 12 GHz",,https://www.markimicrowave.com/products/surface-mount/bias-tees-dc-blocks/btl-0012smg-1/datasheet/,Bias tees,Surface mount,,0.0005,12,0.5,30,0.5,35,,,SMG,,EAR99
-Marki Microwave,BTL-0012SMG-2,"Bias tees, 0.0005 to 12 GHz",,https://www.markimicrowave.com/products/surface-mount/bias-tees-dc-blocks/btl-0012smg-1/datasheet/,Bias tees,Surface mount,,0.0005,12,0.5,30,0.5,35,,,SMG,,EAR99
-Marki Microwave,BTL-0026SMG-1,"Bias tees, 0.0005 to 26 GHz",,https://www.markimicrowave.com/products/surface-mount/bias-tees-dc-blocks/btl-0026smg-1/datasheet/,Bias tees,Surface mount,,0.0005,26,1,30,0.5,35,,,SMG,,EAR99
-Marki Microwave,BTL-0026SMG-2,"Bias tees, 0.0005 to 26 GHz",,https://www.markimicrowave.com/products/surface-mount/bias-tees-dc-blocks/btl-0026smg-1/datasheet/,Bias tees,Surface mount,,0.0005,26,1,30,0.5,35,,,SMG,,EAR99
-Marki Microwave,BTM-0026PSM-1,"Bias tees, 0.01 to 26 GHz",,https://markimicrowave.com/products/surface-mount/bias-tees-dc-blocks/btm-0026psm-1/datasheet/,Bias tees,Surface mount,,0.01,26,0.43,16,0.32,25,,,SMG,,EAR99
-Marki Microwave,BTM-0026PSM-2,"Bias tees, 0.01 to 26 GHz",,https://markimicrowave.com/products/surface-mount/bias-tees-dc-blocks/btm-0026psm-1/datasheet/,Bias tees,Surface mount,,0.01,26,0.43,16,0.32,25,,,SMG,,EAR99
-Marki Microwave,BT-0026SMG-1,"Bias tees, 0.02 to 26 GHz",,https://www.markimicrowave.com/products/surface-mount/bias-tees-dc-blocks/bt-0026smg-1/datasheet/,Bias tees,Surface mount,,0.02,26,1,35,0.5,40,,,SMG,,EAR99
-Marki Microwave,BT-0026SMG-2,"Bias tees, 0.02 to 26 GHz",,https://www.markimicrowave.com/products/surface-mount/bias-tees-dc-blocks/bt-0026smg-1/datasheet/,Bias tees,Surface mount,,0.02,26,1,35,0.5,40,,,SMG,,EAR99
-Marki Microwave,BTL-0035SMG-1,"Bias tees, 0.0005 to 35 GHz",,https://www.markimicrowave.com/products/surface-mount/bias-tees-dc-blocks/btl-0035smg-1/datasheet/,Bias tees,Surface mount,,0.0005,35,1,30,0.5,35,,,SMG,,EAR99
-Marki Microwave,BTL-0035SMG-2,"Bias tees, 0.0005 to 35 GHz",,https://www.markimicrowave.com/products/surface-mount/bias-tees-dc-blocks/btl-0035smg-1/datasheet/,Bias tees,Surface mount,,0.0005,35,1,30,0.5,35,,,SMG,,EAR99
-Marki Microwave,BT-0035SMG-1,"Bias tees, 0.02 to 35 GHz",,https://www.markimicrowave.com/products/surface-mount/bias-tees-dc-blocks/bt-0035smg-1/datasheet/,Bias tees,Surface mount,,0.02,35,1,30,0.5,35,,,SMG,,EAR99
-Marki Microwave,BT-0035SMG-2,"Bias tees, 0.02 to 35 GHz",,https://www.markimicrowave.com/products/surface-mount/bias-tees-dc-blocks/bt-0035smg-1/datasheet/,Bias tees,Surface mount,,0.02,35,1,30,0.5,35,,,SMG,,EAR99
-JFW Industries,50DB-088,50DB-088,https://www.jfwindustries.com/pdf/50DB-088.pdf,https://www.jfwindustries.com/product/50db-088-dc-block-9khz-8ghz/,DC block,N or SMA,50Ω,0.000009,8,,50,,,,,,Inner only,
-JFW Industries,50DB-087,50DB-087,https://www.jfwindustries.com/pdf/50DB-087.pdf,https://www.jfwindustries.com/product/50db-087-dc-block-10mhz-8ghz/,DC block,N or SMA,50Ω,0.01,8,,200,,,,,,Inner only,
-JFW Industries,50BT-086,50 Ohm Bias Tap 1 Amp 10-8000 MHz,https://www.jfwindustries.com/pdf/50BT-086.pdf,https://www.jfwindustries.com/product/50-ohm-bias-tap-1-amp-10-8000-mhz-50bt-086/,Bias tap,SMA,50Ω,0.01,8,,50,1,,,,,,
-JFW Industries,50BT-085,50 Ohm Bias Tap 1 Amp 2-6000 MHz,https://www.jfwindustries.com/pdf/50BT-085.pdf,https://www.jfwindustries.com/product/50-ohm-bias-tap-1-amp-2-6000-mhz-50bt-085/,Bias tap,SMA,50Ω,0.002,6,,50,1,,,,,,
-JFW Industries,50DB-096,50DB-096 2.4MM,https://www.jfwindustries.com/pdf/50DB-096.pdf,https://www.jfwindustries.com/product/50db-096-2-4mm-dc-block-10mhz-50ghz/,DC block,2.4 mm Male/Female,50Ω,0.01,50,,50,,,,,,Inner only,
-JFW Industries,50DB-090,50DB-090 2.9MM,https://www.jfwindustries.com/pdf/50DB-090.pdf,https://www.jfwindustries.com/product/50db-090-2-9mm-dc-block-10mhz-40ghz/,DC block,2.92 mm Male/Female,50Ω,0.01,40,,60,,,,,,Inner only,
-JFW Industries,50DB-086,50DB-086 N,https://www.jfwindustries.com/pdf/50DB-086.pdf,https://www.jfwindustries.com/product/50db-086-n-dc-block-9khz-18ghz/,DC block,N Male/Female,50Ω,0.000009,18,,50,,,,,,Inner only,
-JFW Industries,50DB-085,50DB-085 SMA,https://www.jfwindustries.com/pdf/50DB-085.pdf,https://www.jfwindustries.com/product/50db-085-sma-dc-block-9khz-18ghz/,DC block,SMA Male/Female,50Ω,0.000009,18,,50,,,,,,Inner only,
-JFW Industries,50DB-083,50DB-083 N,https://www.jfwindustries.com/pdf/50DB-083.pdf,https://www.jfwindustries.com/product/50db-083-n-dc-block-10mhz-18ghz/,DC block,N Male/Female,50Ω,0.01,18,,200,,,,,,Inner only,
-JFW Industries,50DB-081,50DB-081 SMA,https://www.jfwindustries.com/pdf/50DB-081.pdf,https://www.jfwindustries.com/product/50-ohm-dc-block-10mhz-18ghz-50db-081/,DC block,SMA,50Ω,0.01,18,,200,,,,,,Inner only,
-JFW Industries,75BT-032,75 Ohm Bias Tap 1 Amp 1-3000 MHz,https://www.jfwindustries.com/pdf/75BT-032.pdf,https://www.jfwindustries.com/product/75-ohm-bias-tap-1-amp-1-3000-mhz-with-dc-terminal-and-rf-f-or-n-model-75bt-032/,Bias tap,F or N,75Ω,0.001,3,,50,1,,,,,,
-JFW Industries,75BT-026,75 Ohm Bias Tap 1 Amp 5-2150 MHz,https://www.jfwindustries.com/pdf/75BT-026.pdf,https://www.jfwindustries.com/product/75bt-026-bias-tap/,Bias tap,"BNC, F, N",75Ω,0.005,2.15,,50,1,,,,,,
-JFW Industries,75BT-025,75 Ohm Bias Tap 1 Amp 5-2150 MHz,https://www.jfwindustries.com/pdf/75BT-025.pdf,https://www.jfwindustries.com/product/75bt-025-bias-tap/,Bias tap,"BNC, F, N, TNC",75Ω,0.005,2.15,,100,1,,,,,,
-JFW Industries,75BT-024,75 Ohm Bias Tap 1 Amp 950-2150 MHz,https://www.jfwindustries.com/pdf/75BT-024.pdf,https://www.jfwindustries.com/product/75bt-024-bias-tap/,Bias tap,F,75Ω,0.95,2.15,,100,1,,,,,,
-JFW Industries,75BT-013,75 Ohm Bias Tap 1 Amp 5-2150 MHz,https://www.jfwindustries.com/pdf/75BT-013.pdf,https://www.jfwindustries.com/product/75bt-013-bias-tap/,Bias tap,"BNC, F, N",75Ω,0.005,2.15,,50,1,,,,,,
-JFW Industries,75BT-007,75 Ohm Bias Tap 2 Amps 100-1750 MHz,https://www.jfwindustries.com/pdf/75BT-007.pdf,https://www.jfwindustries.com/product/75bt-007-bias-tap/,Bias tap,"BNC, F",75Ω,0.1,1.75,,200,2,,,,,,
-JFW Industries,50BT-067,50 Ohm Bias Tap 4 Amps 10-2200 MHz,https://www.jfwindustries.com/pdf/50BT-067.pdf,https://www.jfwindustries.com/product/50bt-067-bias-tap/,Bias tap,"N, SMA, TNC",50Ω,0.01,2.2,,100,4,,,,,,
-JFW Industries,50BT-065,50 Ohm Bias Tap 1 Amp 950-2150 MHz,https://www.jfwindustries.com/pdf/50BT-065.pdf,https://www.jfwindustries.com/product/50bt-065-bias-tap/,Bias tap,"N, SMA",50Ω,0.95,2.15,,100,1,,,,,,
-JFW Industries,50BT-029,50 Ohm Bias Tap 1 Amp 250-3000 MHz,https://www.jfwindustries.com/pdf/50BT-029.pdf,https://www.jfwindustries.com/product/50bt-029-bias-tap/,Bias tap,"BNC, N, SMA, TNC",50Ω,0.25,3,,100,1,,,,,,
-JFW Industries,50BT-017,50 Ohm Bias Tap 2 Amps 100-1750 MHz,https://www.jfwindustries.com/pdf/50BT-017.pdf,https://www.jfwindustries.com/product/50bt-017-bias-tap/,Bias tap,"BNC, N, SMA, TNC",50Ω,0.1,1.75,,200,2,,,,,,
-JFW Industries,50BT-014,50 Ohm Bias Tap 5 Amps 800-2500 MHz,https://www.jfwindustries.com/pdf/50BT-014.pdf,https://www.jfwindustries.com/product/50bt-014-bias-tap/,Bias tap,"BNC, N, SMA, TNC",50Ω,0.8,2.5,,150,5,,,,,,
-JFW Industries,75DB-013,75DB-013,https://www.jfwindustries.com/pdf/75DB-013.pdf,https://www.jfwindustries.com/product/75db-013-dc-block/,DC block,"BNC, F, N",75Ω,0.0001,3,,50,,,,,,Inner only,
-JFW Industries,75DB-001,75DB-001,https://www.jfwindustries.com/pdf/75DB-001.pdf,https://www.jfwindustries.com/product/75db-001-dc-block/,DC block,"BNC, N, TNC",75Ω,0.001,2.5,,100,,,,,,Inner only,
-JFW Industries,50DB-060,50DB-060,https://www.jfwindustries.com/pdf/50DB-060.pdf,https://www.jfwindustries.com/product/50db-060-dc-block/,DC block,"BNC, N, SMA, TNC",50Ω,0.000001,2,,50,,,,,,Inner only,
-JFW Industries,50DB-039,50DB-039 SMA,https://www.jfwindustries.com/pdf/50DB-039.pdf,https://www.jfwindustries.com/product/50db-039-dc-block/,DC block,SMA Male/Female,50Ω,0.0002,2,,50,,,,,,Inner only,
-JFW Industries,50DB-009,50DB-009,https://www.jfwindustries.com/pdf/50DB-009.pdf,https://www.jfwindustries.com/product/50db-009-dc-block/,DC block,"BNC, N, SMA, TNC",50Ω,0.01,4,,50,,,,,,Inner only,
-JFW Industries,50DB-002,50DB-002,https://www.jfwindustries.com/pdf/50DB-002.pdf,https://www.jfwindustries.com/product/50db-002-dc-block/,DC block,"BNC, N, SMA, TNC",50Ω,0.00005,1.8,,100,,,,,,Inner only,
+manufacturer,mpn,description,datasheet_url,product_url,family,freq_min_ghz,freq_max_ghz,insertion_loss_db,dc_voltage_v,dc_current_a,dc_isolation_db,rise_time_ps,group_delay_ps,impedance,package,case,notes,eccn
+Marki Microwave,BT-0018,"Bias tees, 4e-05 to 18 GHz",,,Bias tees,0.00004,18,0.6,30,0.5,,,,,Connectorized,,,EAR99
+Marki Microwave,BTN1-0018,"Bias tees, 0.0005 to 18 GHz",,,Bias tees,0.0005,18,0.7,50,1,,,,,Connectorized,,,EAR99
+Marki Microwave,BTN2-0018,"Bias tees, 0.003 to 18 GHz",,,Bias tees,0.003,18,0.7,50,2,,,,,Connectorized,,,EAR99
+Marki Microwave,BT-0025,"Bias tees, 4e-05 to 25 GHz",,,Bias tees,0.00004,25,0.8,30,0.5,,,,,Connectorized,,,EAR99
+Marki Microwave,BT-0026,"Bias tees, 0.01 to 26.5 GHz",,,Bias tees,0.01,26.5,0.8,30,0.5,,,,,Connectorized,,,EAR99
+Marki Microwave,BT1-0026,"Bias tees, 0.0002 to 26.5 GHz",,,Bias tees,0.0002,26.5,1,50,1,,,,,Connectorized,,,EAR99
+Marki Microwave,BT2-0026,"Bias tees, 0.0002 to 26.5 GHz",,,Bias tees,0.0002,26.5,1,50,2,,,,,Connectorized,,,EAR99
+Marki Microwave,BTN1-0026,"Bias tees, 0.0005 to 26.5 GHz",,,Bias tees,0.0005,26.5,1,50,1,,,,,Connectorized,,,EAR99
+Marki Microwave,BTN2-0026,"Bias tees, 0.003 to 26.5 GHz",,,Bias tees,0.003,26.5,1,50,2,,,,,Connectorized,,,EAR99
+Marki Microwave,BT-0040,"Bias tees, 4e-06 to 40 GHz",,,Bias tees,0.000004,40,1.5,30,0.5,,,,,Connectorized,,,EAR99
+Marki Microwave,BTN-0040,"Bias tees, 4e-05 to 40 GHz",,,Bias tees,0.00004,40,1.5,30,0.5,,,,,Connectorized,,,EAR99
+Marki Microwave,BT1-0040,"Bias tees, 0.0002 to 40 GHz",,,Bias tees,0.0002,40,1.5,50,1,,,,,Connectorized,,,EAR99
+Marki Microwave,BT2-0040,"Bias tees, 0.0002 to 40 GHz",,,Bias tees,0.0002,40,1.5,50,2,,,,,Connectorized,,,EAR99
+Marki Microwave,BTN1-0040,"Bias tees, 0.0005 to 40 GHz",,,Bias tees,0.0005,40,1.5,50,1,,,,,Connectorized,,,EAR99
+Marki Microwave,BTN2-0040,"Bias tees, 0.003 to 40 GHz",,,Bias tees,0.003,40,1.5,50,2,,,,,Connectorized,,,EAR99
+Marki Microwave,BT-0050,"Bias tees, 0.0002 to 50 GHz",,,Bias tees,0.0002,50,1.8,30,0.5,,,,,Connectorized,,,EAR99
+Marki Microwave,BTN-0050,"Bias tees, 0.0002 to 50 GHz",,,Bias tees,0.0002,50,1.8,30,0.5,,,,,Connectorized,,,EAR99
+Marki Microwave,BT1-0050,"Bias tees, 0.0002 to 50 GHz",,,Bias tees,0.0002,50,1.5,50,1,,,,,Connectorized,,,EAR99
+Marki Microwave,BT2-0050,"Bias tees, 0.0002 to 50 GHz",,,Bias tees,0.0002,50,1.5,50,2,,,,,Connectorized,,,EAR99
+Marki Microwave,BTN1-0050,"Bias tees, 0.0005 to 50 GHz",,,Bias tees,0.0005,50,1.5,50,1,,,,,Connectorized,,,EAR99
+Marki Microwave,BTN2-0050,"Bias tees, 0.003 to 50 GHz",,,Bias tees,0.003,50,1.5,50,2,,,,,Connectorized,,,EAR99
+Marki Microwave,BT-0065,"Bias tees, 4e-06 to 65 GHz",,,Bias tees,0.000004,65,1.8,30,0.5,,,,,Connectorized,,,EAR99
+Marki Microwave,BTN-0065,"Bias tees, 4e-05 to 65 GHz",,,Bias tees,0.00004,65,2,30,0.5,,,,,Connectorized,,,EAR99
+Marki Microwave,DCZ(M-F)29(M-F)29,"DC blocks, Broadband, 4e-06 to 40 GHz",,,Broadband,0.000004,40,0.7,16,,,6,75,,Connectorized,,,EAR99
+Marki Microwave,DCZ(M-F)24(M-F)24,"DC blocks, Broadband, 4e-06 to 50 GHz",,,Broadband,0.000004,50,0.7,16,,,6,75,,Connectorized,,,EAR99
+Marki Microwave,BT-0010SMG-1,"Bias tees, 0.02 to 10 GHz",,https://www.markimicrowave.com/products/surface-mount/bias-tees-dc-blocks/bt-0010smg-1/datasheet/,Bias tees,0.02,10,0.5,30,0.5,40,,,,Surface mount,SMG,,EAR99
+Marki Microwave,BT-0010SMG-2,"Bias tees, 0.02 to 10 GHz",,https://www.markimicrowave.com/products/surface-mount/bias-tees-dc-blocks/bt-0010smg-1/datasheet/,Bias tees,0.02,10,0.5,30,0.5,40,,,,Surface mount,SMG,,EAR99
+Marki Microwave,BTL-0012SMG-1,"Bias tees, 0.0005 to 12 GHz",,https://www.markimicrowave.com/products/surface-mount/bias-tees-dc-blocks/btl-0012smg-1/datasheet/,Bias tees,0.0005,12,0.5,30,0.5,35,,,,Surface mount,SMG,,EAR99
+Marki Microwave,BTL-0012SMG-2,"Bias tees, 0.0005 to 12 GHz",,https://www.markimicrowave.com/products/surface-mount/bias-tees-dc-blocks/btl-0012smg-1/datasheet/,Bias tees,0.0005,12,0.5,30,0.5,35,,,,Surface mount,SMG,,EAR99
+Marki Microwave,BTL-0026SMG-1,"Bias tees, 0.0005 to 26 GHz",,https://www.markimicrowave.com/products/surface-mount/bias-tees-dc-blocks/btl-0026smg-1/datasheet/,Bias tees,0.0005,26,1,30,0.5,35,,,,Surface mount,SMG,,EAR99
+Marki Microwave,BTL-0026SMG-2,"Bias tees, 0.0005 to 26 GHz",,https://www.markimicrowave.com/products/surface-mount/bias-tees-dc-blocks/btl-0026smg-1/datasheet/,Bias tees,0.0005,26,1,30,0.5,35,,,,Surface mount,SMG,,EAR99
+Marki Microwave,BTM-0026PSM-1,"Bias tees, 0.01 to 26 GHz",,https://markimicrowave.com/products/surface-mount/bias-tees-dc-blocks/btm-0026psm-1/datasheet/,Bias tees,0.01,26,0.43,16,0.32,25,,,,Surface mount,SMG,,EAR99
+Marki Microwave,BTM-0026PSM-2,"Bias tees, 0.01 to 26 GHz",,https://markimicrowave.com/products/surface-mount/bias-tees-dc-blocks/btm-0026psm-1/datasheet/,Bias tees,0.01,26,0.43,16,0.32,25,,,,Surface mount,SMG,,EAR99
+Marki Microwave,BT-0026SMG-1,"Bias tees, 0.02 to 26 GHz",,https://www.markimicrowave.com/products/surface-mount/bias-tees-dc-blocks/bt-0026smg-1/datasheet/,Bias tees,0.02,26,1,35,0.5,40,,,,Surface mount,SMG,,EAR99
+Marki Microwave,BT-0026SMG-2,"Bias tees, 0.02 to 26 GHz",,https://www.markimicrowave.com/products/surface-mount/bias-tees-dc-blocks/bt-0026smg-1/datasheet/,Bias tees,0.02,26,1,35,0.5,40,,,,Surface mount,SMG,,EAR99
+Marki Microwave,BTL-0035SMG-1,"Bias tees, 0.0005 to 35 GHz",,https://www.markimicrowave.com/products/surface-mount/bias-tees-dc-blocks/btl-0035smg-1/datasheet/,Bias tees,0.0005,35,1,30,0.5,35,,,,Surface mount,SMG,,EAR99
+Marki Microwave,BTL-0035SMG-2,"Bias tees, 0.0005 to 35 GHz",,https://www.markimicrowave.com/products/surface-mount/bias-tees-dc-blocks/btl-0035smg-1/datasheet/,Bias tees,0.0005,35,1,30,0.5,35,,,,Surface mount,SMG,,EAR99
+Marki Microwave,BT-0035SMG-1,"Bias tees, 0.02 to 35 GHz",,https://www.markimicrowave.com/products/surface-mount/bias-tees-dc-blocks/bt-0035smg-1/datasheet/,Bias tees,0.02,35,1,30,0.5,35,,,,Surface mount,SMG,,EAR99
+Marki Microwave,BT-0035SMG-2,"Bias tees, 0.02 to 35 GHz",,https://www.markimicrowave.com/products/surface-mount/bias-tees-dc-blocks/bt-0035smg-1/datasheet/,Bias tees,0.02,35,1,30,0.5,35,,,,Surface mount,SMG,,EAR99
+JFW Industries,50DB-088,50DB-088,https://www.jfwindustries.com/pdf/50DB-088.pdf,https://www.jfwindustries.com/product/50db-088-dc-block-9khz-8ghz/,DC block,0.000009,8,,50,,,,,50Ω,N or SMA,,Inner only,
+JFW Industries,50DB-087,50DB-087,https://www.jfwindustries.com/pdf/50DB-087.pdf,https://www.jfwindustries.com/product/50db-087-dc-block-10mhz-8ghz/,DC block,0.01,8,,200,,,,,50Ω,N or SMA,,Inner only,
+JFW Industries,50BT-086,50 Ohm Bias Tap 1 Amp 10-8000 MHz,https://www.jfwindustries.com/pdf/50BT-086.pdf,https://www.jfwindustries.com/product/50-ohm-bias-tap-1-amp-10-8000-mhz-50bt-086/,Bias tap,0.01,8,,50,1,,,,50Ω,SMA,,,
+JFW Industries,50BT-085,50 Ohm Bias Tap 1 Amp 2-6000 MHz,https://www.jfwindustries.com/pdf/50BT-085.pdf,https://www.jfwindustries.com/product/50-ohm-bias-tap-1-amp-2-6000-mhz-50bt-085/,Bias tap,0.002,6,,50,1,,,,50Ω,SMA,,,
+JFW Industries,50DB-096,50DB-096 2.4MM,https://www.jfwindustries.com/pdf/50DB-096.pdf,https://www.jfwindustries.com/product/50db-096-2-4mm-dc-block-10mhz-50ghz/,DC block,0.01,50,,50,,,,,50Ω,2.4 mm Male/Female,,Inner only,
+JFW Industries,50DB-090,50DB-090 2.9MM,https://www.jfwindustries.com/pdf/50DB-090.pdf,https://www.jfwindustries.com/product/50db-090-2-9mm-dc-block-10mhz-40ghz/,DC block,0.01,40,,60,,,,,50Ω,2.92 mm Male/Female,,Inner only,
+JFW Industries,50DB-086,50DB-086 N,https://www.jfwindustries.com/pdf/50DB-086.pdf,https://www.jfwindustries.com/product/50db-086-n-dc-block-9khz-18ghz/,DC block,0.000009,18,,50,,,,,50Ω,N Male/Female,,Inner only,
+JFW Industries,50DB-085,50DB-085 SMA,https://www.jfwindustries.com/pdf/50DB-085.pdf,https://www.jfwindustries.com/product/50db-085-sma-dc-block-9khz-18ghz/,DC block,0.000009,18,,50,,,,,50Ω,SMA Male/Female,,Inner only,
+JFW Industries,50DB-083,50DB-083 N,https://www.jfwindustries.com/pdf/50DB-083.pdf,https://www.jfwindustries.com/product/50db-083-n-dc-block-10mhz-18ghz/,DC block,0.01,18,,200,,,,,50Ω,N Male/Female,,Inner only,
+JFW Industries,50DB-081,50DB-081 SMA,https://www.jfwindustries.com/pdf/50DB-081.pdf,https://www.jfwindustries.com/product/50-ohm-dc-block-10mhz-18ghz-50db-081/,DC block,0.01,18,,200,,,,,50Ω,SMA,,Inner only,
+JFW Industries,75BT-032,75 Ohm Bias Tap 1 Amp 1-3000 MHz,https://www.jfwindustries.com/pdf/75BT-032.pdf,https://www.jfwindustries.com/product/75-ohm-bias-tap-1-amp-1-3000-mhz-with-dc-terminal-and-rf-f-or-n-model-75bt-032/,Bias tap,0.001,3,,50,1,,,,75Ω,F or N,,,
+JFW Industries,75BT-026,75 Ohm Bias Tap 1 Amp 5-2150 MHz,https://www.jfwindustries.com/pdf/75BT-026.pdf,https://www.jfwindustries.com/product/75bt-026-bias-tap/,Bias tap,0.005,2.15,,50,1,,,,75Ω,"BNC, F, N",,,
+JFW Industries,75BT-025,75 Ohm Bias Tap 1 Amp 5-2150 MHz,https://www.jfwindustries.com/pdf/75BT-025.pdf,https://www.jfwindustries.com/product/75bt-025-bias-tap/,Bias tap,0.005,2.15,,100,1,,,,75Ω,"BNC, F, N, TNC",,,
+JFW Industries,75BT-024,75 Ohm Bias Tap 1 Amp 950-2150 MHz,https://www.jfwindustries.com/pdf/75BT-024.pdf,https://www.jfwindustries.com/product/75bt-024-bias-tap/,Bias tap,0.95,2.15,,100,1,,,,75Ω,F,,,
+JFW Industries,75BT-013,75 Ohm Bias Tap 1 Amp 5-2150 MHz,https://www.jfwindustries.com/pdf/75BT-013.pdf,https://www.jfwindustries.com/product/75bt-013-bias-tap/,Bias tap,0.005,2.15,,50,1,,,,75Ω,"BNC, F, N",,,
+JFW Industries,75BT-007,75 Ohm Bias Tap 2 Amps 100-1750 MHz,https://www.jfwindustries.com/pdf/75BT-007.pdf,https://www.jfwindustries.com/product/75bt-007-bias-tap/,Bias tap,0.1,1.75,,200,2,,,,75Ω,"BNC, F",,,
+JFW Industries,50BT-067,50 Ohm Bias Tap 4 Amps 10-2200 MHz,https://www.jfwindustries.com/pdf/50BT-067.pdf,https://www.jfwindustries.com/product/50bt-067-bias-tap/,Bias tap,0.01,2.2,,100,4,,,,50Ω,"N, SMA, TNC",,,
+JFW Industries,50BT-065,50 Ohm Bias Tap 1 Amp 950-2150 MHz,https://www.jfwindustries.com/pdf/50BT-065.pdf,https://www.jfwindustries.com/product/50bt-065-bias-tap/,Bias tap,0.95,2.15,,100,1,,,,50Ω,"N, SMA",,,
+JFW Industries,50BT-029,50 Ohm Bias Tap 1 Amp 250-3000 MHz,https://www.jfwindustries.com/pdf/50BT-029.pdf,https://www.jfwindustries.com/product/50bt-029-bias-tap/,Bias tap,0.25,3,,100,1,,,,50Ω,"BNC, N, SMA, TNC",,,
+JFW Industries,50BT-017,50 Ohm Bias Tap 2 Amps 100-1750 MHz,https://www.jfwindustries.com/pdf/50BT-017.pdf,https://www.jfwindustries.com/product/50bt-017-bias-tap/,Bias tap,0.1,1.75,,200,2,,,,50Ω,"BNC, N, SMA, TNC",,,
+JFW Industries,50BT-014,50 Ohm Bias Tap 5 Amps 800-2500 MHz,https://www.jfwindustries.com/pdf/50BT-014.pdf,https://www.jfwindustries.com/product/50bt-014-bias-tap/,Bias tap,0.8,2.5,,150,5,,,,50Ω,"BNC, N, SMA, TNC",,,
+JFW Industries,75DB-013,75DB-013,https://www.jfwindustries.com/pdf/75DB-013.pdf,https://www.jfwindustries.com/product/75db-013-dc-block/,DC block,0.0001,3,,50,,,,,75Ω,"BNC, F, N",,Inner only,
+JFW Industries,75DB-001,75DB-001,https://www.jfwindustries.com/pdf/75DB-001.pdf,https://www.jfwindustries.com/product/75db-001-dc-block/,DC block,0.001,2.5,,100,,,,,75Ω,"BNC, N, TNC",,Inner only,
+JFW Industries,50DB-060,50DB-060,https://www.jfwindustries.com/pdf/50DB-060.pdf,https://www.jfwindustries.com/product/50db-060-dc-block/,DC block,0.000001,2,,50,,,,,50Ω,"BNC, N, SMA, TNC",,Inner only,
+JFW Industries,50DB-039,50DB-039 SMA,https://www.jfwindustries.com/pdf/50DB-039.pdf,https://www.jfwindustries.com/product/50db-039-dc-block/,DC block,0.0002,2,,50,,,,,50Ω,SMA Male/Female,,Inner only,
+JFW Industries,50DB-009,50DB-009,https://www.jfwindustries.com/pdf/50DB-009.pdf,https://www.jfwindustries.com/product/50db-009-dc-block/,DC block,0.01,4,,50,,,,,50Ω,"BNC, N, SMA, TNC",,Inner only,
+JFW Industries,50DB-002,50DB-002,https://www.jfwindustries.com/pdf/50DB-002.pdf,https://www.jfwindustries.com/product/50db-002-dc-block/,DC block,0.00005,1.8,,100,,,,,50Ω,"BNC, N, SMA, TNC",,Inner only,
