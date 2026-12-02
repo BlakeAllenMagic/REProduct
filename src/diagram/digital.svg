@@ -14,7 +14,7 @@
   </defs>
 
   <text x="20" y="36" class="diagram-title">Digital</text>
-  <g class="diagram-host"><rect x="328" y="56" width="92" height="72" rx="10" /><text x="374" y="88" class="block-label">FPGA</text><text x="374" y="106" class="block-label">/ DSP</text></g>
+
   <g class="diagram-wires">
     <path d="M20 92 H70" marker-start="url(#arrow)" marker-end="url(#arrow)" />
     <path d="M166 92 H198" marker-start="url(#arrow)" marker-end="url(#arrow)" />
@@ -22,6 +22,7 @@
     <path d="M422 92 H454" marker-start="url(#arrow)" marker-end="url(#arrow)" />
     <path d="M550 92 H600" marker-start="url(#arrow)" marker-end="url(#arrow)" />
     <path d="M118 184 V130" marker-end="url(#arrow)" />
+    <path d="M374 130 V182" marker-start="url(#arrow)" marker-end="url(#arrow)" />
   </g>
   <text x="20" y="78" class="diagram-note" text-anchor="start">RF</text>
   <text x="606" y="97" class="diagram-note" text-anchor="start">Host</text>
@@ -38,6 +39,14 @@
     <path class="block-symbol" d="M226 83 H236 M236 69 V97 L252 91 V75 Z M252 78 H264 M252 83 H264 M252 88 H264" />
     <text x="246" y="119" class="block-label">DMUX</text>
   </g>
+  <g data-block="dg_processor" class="block">
+    <rect x="328" y="56" width="92" height="72" rx="10" class="block-bg" />
+    <path class="block-symbol" d="M364 73 h20 v20 h-20 Z M370 79 h8 v8 h-8 Z" />
+    <path class="block-symbol" d="M369 73 v-5 M369 93 v5 M364 78 h-5 M384 78 h5" />
+    <path class="block-symbol" d="M374 73 v-5 M374 93 v5 M364 83 h-5 M384 83 h5" />
+    <path class="block-symbol" d="M379 73 v-5 M379 93 v5 M364 88 h-5 M384 88 h5" />
+    <text x="374" y="119" class="block-label">Processor</text>
+  </g>
   <g data-block="dg_fiber" class="block">
     <rect x="456" y="56" width="92" height="72" rx="10" class="block-bg" />
     <path class="block-symbol" d="M482 83 H522 M482 89 H522 M490 73 l6 6 M498 73 l6 6 M506 73 l6 6" />
@@ -48,5 +57,10 @@
     <circle class="block-symbol" cx="118" cy="211" r="14" />
     <path class="block-symbol" d="M109 211 q4.5 -9 9 0 t9 0" />
     <text x="118" y="247" class="block-label">Clock</text>
+  </g>
+  <g data-block="dg_memory" class="block">
+    <rect x="328" y="184" width="92" height="72" rx="10" class="block-bg" />
+    <path class="block-symbol" d="M356 202 h36 v16 h-36 Z M360 205 h7 v8 h-7 Z M371 205 h7 v8 h-7 Z M382 205 h7 v8 h-7 Z M359 218 v4 M365 218 v4 M371 218 v4 M377 218 v4 M383 218 v4 M389 218 v4" />
+    <text x="374" y="247" class="block-label">Memory</text>
   </g>
 </svg>

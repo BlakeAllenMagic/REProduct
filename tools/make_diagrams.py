@@ -89,6 +89,16 @@ def symbol(kind, cx, cy):
         p(f"M{cx-20} {cy-4} h12 M{cx-20} {cy+3} h3 m2 0 h3 m2 0 h2 "
           f"M{cx-4} {cy} h8 M{cx+1} {cy-3} l3 3 l-3 3 "
           f"M{cx+8} {cy-4} h12 M{cx+8} {cy+3} h3 m2 0 h3 m2 0 h2")
+    elif kind == "cpu":
+        # a chip: a square with pins on every side
+        p(f"M{cx-10} {cy-10} h20 v20 h-20 Z M{cx-4} {cy-4} h8 v8 h-8 Z")
+        for d in (-5, 0, 5):
+            p(f"M{cx+d} {cy-10} v-5 M{cx+d} {cy+10} v5 M{cx-10} {cy+d} h-5 M{cx+10} {cy+d} h5")
+    elif kind == "memory":
+        # a memory module: a board with chips and a row of contacts
+        p(f"M{cx-18} {cy-9} h36 v16 h-36 Z M{cx-14} {cy-6} h7 v8 h-7 Z M{cx-3} {cy-6} h7 v8 h-7 Z "
+          f"M{cx+8} {cy-6} h7 v8 h-7 Z M{cx-15} {cy+7} v4 M{cx-9} {cy+7} v4 M{cx-3} {cy+7} v4 "
+          f"M{cx+3} {cy+7} v4 M{cx+9} {cy+7} v4 M{cx+15} {cy+7} v4")
     elif kind == "acdc":
         # AC symbol (a sine) -> DC symbol: mains converted to a DC rail
         p(f"M{cx-20} {cy} q3 -7 6 0 t6 0 "
@@ -282,29 +292,28 @@ rf_notes = [
 ]
 rf = svg("RF", by(2) + H + 20, rf_body, rf_wires, rf_notes)
 
-# ---------------- Digital: RF <-> ADC / DAC <-> DMUX <-> FPGA / DSP <-> fiber <-> host; clock ----------------
-fp_x = bx(2)
+# ---------------- Digital: RF <-> ADC / DAC <-> DMUX <-> processor <-> fiber <-> host; memory; clock ----------------
 dg_body = [
     block("dg_converter", "ADC / DAC", "adc", 0, 0),
     block("dg_dmux", "DMUX", "dmux", 1, 0),
+    block("dg_processor", "Processor", "cpu", 2, 0),
     block("dg_fiber", "Fiber Optic", "fiber", 3, 0),
     block("dg_clock", "Clock", "osc", 0, 1),
+    block("dg_memory", "Memory", "memory", 2, 1),
 ]
-dg_extra = (f'  <g class="diagram-host"><rect x="{fp_x}" y="{by(0)}" width="{W}" height="{H}" rx="10" />'
-            f'<text x="{fp_x + W // 2}" y="{by(0) + 32}" class="block-label">FPGA</text>'
-            f'<text x="{fp_x + W // 2}" y="{by(0) + 50}" class="block-label">/ DSP</text></g>')
 dg_wires = (
     [both(f"M20 {mid(0)} H{bx(0) - 2}")]
     + [both(f"M{right(a) + 2} {mid(0)} H{bx(a + 1) - 2}") for a in (0, 1, 2)]
     + [both(f"M{right(3) + 2} {mid(0)} H{right(3) + 52}")]
     + [arrow(f"M{bx(0) + W // 2} {by(1)} V{by(0) + H + 2}")]                              # sample clock
+    + [both(f"M{bx(2) + W // 2} {by(0) + H + 2} V{by(1) - 2}")]                           # processor <-> memory
 )
 dg_notes = [
     note(20, mid(0) - 14, "RF", "start"),
     note(right(3) + 58, mid(0) + 5, "Host", "start"),
     note(right(0) + 12, mid(1) + 5, "Sample clock", "start"),
 ]
-dg = svg("Digital", by(1) + H + 20, dg_body, dg_wires, dg_notes, dg_extra, width=680)
+dg = svg("Digital", by(1) + H + 20, dg_body, dg_wires, dg_notes, width=680)
 # ---------------- Power: supply chain row 0 (AC in through AC-DC), heater branch row 1, power stage row 2 ----------------
 pw_body = [
     block("pw_acdc", "AC-DC", "acdc", 0, 0),

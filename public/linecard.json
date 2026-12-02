@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-12-02T00:02:25Z",
+  "dataVersion": "2026-12-02T00:06:29Z",
   "groups": [
     "RF",
     "Power",
@@ -3687,7 +3687,9 @@
       "id": "microprocessor",
       "name": "Microprocessors",
       "group": "Digital",
-      "blocks": [],
+      "blocks": [
+        "dg_processor"
+      ],
       "specs": [
         {
           "key": "family",
@@ -3804,7 +3806,9 @@
       "id": "memory",
       "name": "Memory",
       "group": "Digital",
-      "blocks": [],
+      "blocks": [
+        "dg_memory"
+      ],
       "specs": [
         {
           "key": "family",

@@ -46,10 +46,9 @@ test('RF / Digital / Power tabs: switch, open a block, come back to the same tab
   await expect(page).toHaveURL(/#\/digital$/);
   await expect(tab('Digital')).toHaveAttribute('aria-selected', 'true');
   // The fixture has no digital parts: every Digital block is greyed out.
-  for (const block of ['dg_converter', 'dg_dmux', 'dg_fiber', 'dg_clock']) {
+  for (const block of ['dg_converter', 'dg_dmux', 'dg_processor', 'dg_memory', 'dg_fiber', 'dg_clock']) {
     await expect(page.locator(`[data-block="${block}"]`)).toHaveClass(/is-disabled/);
   }
-  await expect(page.locator('.diagram-host')).toContainText('FPGA'); // drawn, not a block
   const box = await tab('Digital').boundingBox();
   expect(box.height).toBeGreaterThanOrEqual(44);
   await page.reload();

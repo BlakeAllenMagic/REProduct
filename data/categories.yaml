@@ -868,12 +868,11 @@ categories:
       - { key: case, label: "Size", type: text }
       - { key: notes, label: "Notes", type: text }
 
-  # Filled in by hand in the Sheet (no catalog tool). Not on a diagram yet:
-  # the Digital tab's FPGA / DSP outline could become a block for them.
+  # Filled in by hand in the Sheet (no catalog tool).
   - id: microprocessor
     name: "Microprocessors"
     group: Digital
-    blocks: []
+    blocks: [dg_processor]
     specs:
       - { key: family, label: "Family", type: text }
       - { key: core, label: "Core", type: text }
@@ -899,7 +898,7 @@ categories:
   - id: memory
     name: "Memory"
     group: Digital
-    blocks: []
+    blocks: [dg_memory]
     specs:
       - { key: family, label: "Type", type: text }
       - { key: density, label: "Density", type: text }

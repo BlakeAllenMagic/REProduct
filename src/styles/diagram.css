@@ -120,19 +120,6 @@ html.no-page-zoom {
   font-size: 12.5px;
 }
 
-/* A part of the drawing that isn't on the line card yet (Digital: "FPGA /
-   DSP"): a dashed outline, not tappable. */
-.diagram-host rect {
-  fill: none;
-  stroke: var(--text-muted);
-  stroke-width: 1.5;
-  stroke-dasharray: 6 4;
-}
-
-.diagram-host .block-label {
-  fill: var(--text-muted);
-}
-
 .block:active .block-bg {
   fill: var(--pressed);
 }
