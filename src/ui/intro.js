@@ -49,7 +49,7 @@ export function playIntro() {
   // (or delete these lines) to go back to the plain intro.
   // The detonation ends the intro itself; 20 s is only a safety net.
   const DEMO_NUKE = !reduce && !navigator.webdriver;
-  let timer = setTimeout(leave, reduce ? QUICK_MS : DEMO_NUKE ? 20000 : PLAY_MS);
+  let timer = setTimeout(leave, reduce ? QUICK_MS : DEMO_NUKE ? 22000 : PLAY_MS);
   if (DEMO_NUKE) {
     import('../demo/nuke/intro-hook.js')
       .then((m) => m.playNuke(box, 2200, leave))

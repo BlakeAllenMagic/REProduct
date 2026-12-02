@@ -512,3 +512,130 @@ texture lookups per sample, which is small next to the existing cost. The
 dynamic resolution (0.28 to 0.6 scale) adapts to hold 60 fps. Check the fps
 counter on a real device: `demo/nuke.html` shows it.
 
+
+---
+
+# Part 2: closing title and apocalyptic regrade
+
+**Brief:**
+- **Closing title:** a 3D title, "Nuking the competition", rising out of the dust at about 10 s and holding for 3 s. It floats gently and lands with a small shockwave ripple.
+- **Regrade:** dark overcast sky; a blackbody fireball with black soot; charcoal smoke and dark brown dust; the fireball as the main light; embers and ash.
+- **Post-processing:** crushed blacks, teal-orange, vignette and grain, with the condensation kept white.
+- **Scoring:** the frames are now 0.1, 1, 3, 6, 10, 10.5 and 12 s. Four items join the rubric: title readability, title integration, apocalyptic mood and colour contrast. The loop runs until all of them reach 8, or 10 iterations.
+
+**Baseline:** the iteration 25 frames, before this part. Mood 2 (pale blue sky, white cumulus, beige dust, flat light) and colour contrast 4.
+
+| Item | R1 | R2 | R3 | R4 | R5 | R6 |
+|---|---|---|---|---|---|---|
+| Flash | 5 | 5 | 6 | 6 | 8 | 8 |
+| Fireball expansion | 6 | 7 | 8 | 8 | 8 | 8 |
+| Shockwave / condensation ring | 5 | 6 | 6 | 8 | 8 | 8 |
+| Mushroom cap with toroidal roll | 6 | 6 | 7 | 7 | 7 | 8 |
+| Stem formation | 7 | 8 | 8 | 8 | 8 | 8 |
+| Ground dust skirt | 6 | 6 | 6 | 8 | 8 | 8 |
+| Slow dissipation | 7 | 8 | 8 | 8 | 8 | 8 |
+| Title readability | 6 | 7 | 8 | 8 | 8 | 8 |
+| Title integration | 6 | 6 | 8 | 8 | 8 | 8 |
+| Apocalyptic mood | 7 | 8 | 8 | 8 | 8 | 8 |
+| Colour contrast | 6 | 7 | 7 | 7 | 8 | 8 |
+
+## R1: the regrade and the title, first pass
+
+**Title (`title.js`):**
+- **Text:** "NUKING THE / COMPETITION" on two lines, so it fits an upright iPad too.
+- **Font:** Inter Display Black, converted to Three.js's typeface JSON by `demo/make-font.py`. Only the 69 characters needed are kept (18 KB). The license is in `src/demo/nuke/fonts/OFL.txt`.
+- **TextGeometry settings:**
+  - Size 1 with depth 0.24.
+  - Bevel: thickness 0.06, size 0.035, 4 segments. A rounded bevel gives every letter a rim that catches light. Without it, the extruded edges are hard 90-degree corners and the text reads as flat.
+- **Two materials:** TextGeometry puts the letter faces in group 0 and the sides and bevel in group 1, so each part gets its own material.
+  - **Faces:** emissive "hot metal". They give off their own light, so they stay readable over any background.
+  - **Sides:** darker, shinier metal that reflects an environment map.
+- **Environment map:** a tiny generated "sky" (dark purple above, red-orange horizon, an orange hot spot toward the cap), turned into a blurry-reflection map with PMREM.
+- **Lights:** a warm light from the cap behind, an orange underlight from the dust, and a dim purple-and-orange ambient.
+- **Rendering:** the title goes into its own HDR image.
+  - **Hidden by dust:** the volume pass now also outputs the smoke's transparency between the camera and the title's plane. The composite uses it to hide letters behind dust, so the title really rises out of the dust instead of being pasted on top.
+  - **Below the ground:** a clipping plane at ground level hides the part still under the ground.
+  - **Ripple:** a ring of dust and a glowing line race out on the ground where the letters break through, plus a small screen-space ripple.
+
+**Regrade:**
+- **Sky:** charcoal and bruised purple at the zenith, a dull red-orange horizon, reddening over time (`uRed`).
+- **Smoke and dust:** charcoal smoke, dark brown dust, scorched ground.
+- **Condensation:** vapour gets its own weight in the density function, so the Wilson dome and the collars stay white while everything else goes dark.
+- **Blackbody ramp:** soot black, deep red, orange, yellow, white.
+- **Lingering glow:** the cap glow decays over 7 s instead of 2.6 s and sits on the underside of the roll. The stem has a glowing core.
+- **Lighting:** the fireball as a light decays over 9 s instead of 3.5 s, and the burning ground bounces orange light up into the smoke.
+
+**Post-processing and particles:**
+- **Grade pass:** runs after ACES. It crushes the blacks, adds a teal-orange split that leaves near-white alone, a vignette and fine grain.
+- **Embers and ash (`particles.js`):** GPU point sprites whose positions are computed from time, so any frame renders on its own. Embers are additive and brighter than white, so they bloom. Ash is dark flakes with normal blending.
+
+**Result:** the mood changed completely: dark sky, red horizon, sooty cap with a glowing core.
+
+**Problems:**
+- The Wilson dome and collars blew out to glowing white.
+- The 0.1 s fireball looked like a dark donut.
+- The embers read as a starfield.
+- The title was pale yellow with star-like glints.
+- The cloud was almost gone by 12 s.
+
+## R2: vapour, soot, embers, title
+
+**Fixes:**
+- **Vapour:** about 3x dimmer, so it reads as white cloud rather than a light source.
+- **Soot:** only once the gas has cooled (below 85% heat); the white-hot first instant has no soot.
+- **Embers:** fewer, about half the size, dimmer, closer to the column, and starting later.
+- **Title:** deeper orange emission and less reflective faces.
+- **Dissipation:** removes up to 55% instead of 75% of the density, so a cloud stays behind the title.
+
+**Result:** much better overall, but the title was still flat orange, and the 3 s shock dome was an opaque cream bowl.
+
+## R3: hot-metal title, fireball ring
+
+**Title:**
+- **Hot-metal texture:** the faces get an emissive texture (procedural noise with brighter veins, made on a canvas). TextGeometry's face UVs are the letters' x/y positions, so a tiling texture flows evenly across the words. That is why no UV unwrapping was needed.
+- **Glint limit:** a soft cap on the brightest pixels, so bloom gives a gentle halo on the edges rather than star flares.
+
+**Fireball:**
+- **Ring:** the fireball's outer layer was being lit by its own light, which made a bright rim around a dimmer middle. In its first instant it's all emission now.
+- **Wilson dome:** 2.2x thinner.
+
+**Result:** the title reads as ember-orange forged metal with a dark outline: readability and integration 8.
+
+## R4: a lit skirt, a translucent dome
+
+**Skirt:** a black silhouette, because the fireball's light (a point light) fell off too fast to reach it.
+
+**Fixes:**
+- **Area light:** the glowing cap now also acts as a broad, soft light that reaches the stem and skirt.
+- **Ground bounce:** stronger, and it follows the cap glow.
+- **Wilson dome:** its density goes with the square of its strength, so by 3 s it's a faint, translucent veil with the fireball visible through it.
+
+**Result:** skirt and shock 8.
+
+## R5: flash and colour contrast
+
+**Flash:** at 0.1 s the ball was orange, not white-hot. Its emission is now 5x stronger in the first instant, so ACES pushes it to white with a yellow-orange halo.
+
+**Colour contrast:** it was orange against warm purple, two neighbours on the colour wheel.
+- **Upper sky:** now a cool slate with a purple band below it. Slate is the complement of orange.
+- **Teal-orange split:** 30% stronger.
+
+**Result:** flash 8, colour contrast 8.
+
+## R6: cap form
+
+**Cap:** the 6 s cap was a flat, hazy brown. The haze mixed it toward the bright horizon colour even high up, and the weak overcast sun gave it no shape.
+
+**Fixes:**
+- **Haze:** now uses the sky colour in the actual view direction.
+- **Sunlight:** a bit stronger, with deeper self-shadowing, so the billows have lit tops and dark undersides again.
+
+**Result:** cap 8. Every item is at 8; done after 6 of 10 iterations.
+
+**Checks:**
+- **Portrait:** on an upright iPad (768 x 1024) the title fits, at 12 s.
+- **Playback:** real-time playback runs with no errors.
+
+**Frame rate:** still not measurable here (software GPU).
+- **Added cost:** the title pass (full resolution, 4x MSAA, only after 9.8 s), 8 outline taps in the composite, about 2,700 particles and the grade pass. All of it is small next to the volume pass.
+- **What keeps 60 fps:** the dynamic resolution still applies.

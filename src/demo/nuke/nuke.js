@@ -1,6 +1,7 @@
-// DEMO ONLY (see demo/ITERATIONS.md). A ~12 s thermonuclear detonation in
+// DEMO ONLY (see demo/ITERATIONS.md). A ~14 s thermonuclear detonation in
 // Three.js: volumetric fireball and cloud, HDR, bloom, ACES tone mapping,
-// heat shimmer and camera shake.
+// heat shimmer, camera shake, embers and ash, a film grade, and a closing 3D
+// title (title.js) rising out of the dust.
 //
 // createNuke(canvas) returns { renderAt(t), play(onDone), stop(), dispose() }.
 // renderAt(t) draws one frame at time t (seconds), which is what the frame
@@ -14,10 +15,13 @@ import { EffectComposer } from 'three/examples/jsm/postprocessing/EffectComposer
 import { ShaderPass } from 'three/examples/jsm/postprocessing/ShaderPass.js';
 import { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
+import { RenderPass } from 'three/examples/jsm/postprocessing/RenderPass.js';
 import { makeNoiseTexture } from './noise.js';
-import { compositeFrag, fullscreenVert, volumeFrag } from './shaders.js';
+import { compositeFrag, fullscreenVert, gradeFrag, volumeFrag } from './shaders.js';
+import { createTitle } from './title.js';
+import { createParticles } from './particles.js';
 
-export const DURATION = 12;
+export const DURATION = 14; // the title rises at 10 s and holds for 3 s
 
 const smooth = (a, b, x) => {
   const t = Math.min(Math.max((x - a) / (b - a), 0), 1);
@@ -31,7 +35,7 @@ const SHOCK_ARRIVAL = Math.pow(CAM_DIST / 3.2, 1 / 0.75); // when the shock reac
 /** Everything that changes over time, as plain numbers. */
 export function params(t) {
   const R = 1.75 * (1 - Math.exp(-Math.pow(t / 0.45, 0.6))); // fireball radius: very fast at first, then slowing
-  const rise = 6.6 * Math.pow(smooth(0.8, 12, t), 1.15); // buoyant rise
+  const rise = 6.6 * Math.pow(smooth(0.8, 12, t), 1.15) + 0.2 * Math.max(t - 12, 0); // buoyant rise
   const cy = 0.55 + R * 0.55 + rise;
   const torus = smooth(1.4, 4.6, t); // sphere -> toroidal cap
   const major = 0.5 + 1.9 * smooth(1.4, 11, t) + 1.3 * smooth(8, 12, t); // + anvil spread
@@ -45,10 +49,13 @@ export function params(t) {
     torus: [major, minor, torus, roll],
     stem: [0.5 + 0.25 * smooth(3, 10, t), cy - minor * 0.5, smooth(2.0, 4.2, t), t * 0.55],
     skirt: [skirtR, 0.3 + 0.7 * smooth(1, 9, t), smooth(0.25, 1.4, t), skirtR * 0.82],
-    shock: [shockR, smooth(0.3, 0.6, t) * (1 - smooth(2.2, 3.6, t)), smooth(3.6, 5.2, t) * (1 - smooth(7.6, 9.8, t)), 1.8],
+    shock: [shockR, smooth(0.3, 0.6, t) * (1 - smooth(1.8, 3.4, t)), smooth(3.6, 5.2, t) * (1 - smooth(7.6, 9.8, t)), 1.8],
     ripple: smooth(0.1, 0.3, t) * (1 - smooth(5, 8, t)),
-    heat: [Math.exp(-t / 2.8), 0.75 * smooth(0.4, 1.8, t) * Math.exp(-Math.max(t - 2, 0) / 2.6), Math.exp(-t / 0.012), dissipate],
-    glowI: 6 * Math.exp(-t / 0.5) + 1.4 * Math.exp(-t / 3.5),
+    // Cap glow decays slowly (time constant 7 s), so the underside and the
+    // stem core still glow past 10 s.
+    heat: [Math.exp(-t / 2.8), 0.75 * smooth(0.4, 1.8, t) * Math.exp(-Math.max(t - 2, 0) / 7), Math.exp(-t / 0.012), dissipate],
+    glowI: 6 * Math.exp(-t / 0.5) + 1.6 * Math.exp(-t / 9), // the fireball as a light: slow decay
+    red: smooth(2, 12, t), // the sky reddens as smoke and dust spread
     // Auto-exposure: the "camera" stops down for the flash, then recovers.
     // Stopped right down at first (like high-speed flash footage: dark sky,
     // a bright but readable fireball), opening up over the first ~2 s.
@@ -68,6 +75,12 @@ export function createNuke(canvas, { pixelCap = 1920 } = {}) {
   const noise = makeNoiseTexture();
   const quad = new THREE.PlaneGeometry(2, 2);
   const camera = new THREE.Camera(); // the shaders build their own rays
+  // A real perspective camera matching the shader's rays, for the meshes
+  // (title, particles). base: unshaken, for the title's layout.
+  const view = new THREE.PerspectiveCamera(46, 16 / 9, 0.05, 100);
+  const base = new THREE.PerspectiveCamera(46, 16 / 9, 0.05, 100);
+  const title = createTitle(renderer);
+  const particles = createParticles();
 
   const volumeMat = new THREE.ShaderMaterial({
     glslVersion: THREE.GLSL3,
@@ -93,8 +106,11 @@ export function createNuke(canvas, { pixelCap = 1920 } = {}) {
       uSkirt: { value: new THREE.Vector4() },
       uShock: { value: new THREE.Vector4() },
       uHeat: { value: new THREE.Vector4() },
-      uGlowCol: { value: new THREE.Color(1.0, 0.55, 0.22) },
+      uGlowCol: { value: new THREE.Color(1.0, 0.45, 0.14) },
       uGlowI: { value: 0 },
+      uRed: { value: 0 },
+      uTextPlane: { value: new THREE.Vector4(0, 0, 1, 1e5) },
+      uTextRing: { value: new THREE.Vector4() },
     },
   });
   const volumeScene = new THREE.Scene();
@@ -119,14 +135,38 @@ export function createNuke(canvas, { pixelCap = 1920 } = {}) {
         uShockScreen: { value: new THREE.Vector3() },
         uShockRipple: { value: 0 },
         uAspect: { value: 16 / 9 },
+        tTitle: { value: title.target.texture },
+        uTitleOn: { value: 0 },
+        uTexel: { value: new THREE.Vector2() },
+        uRipple2: { value: new THREE.Vector4() },
       },
     }),
   );
   const composer = new EffectComposer(renderer); // half-float buffers by default
   composer.addPass(composite);
+  const sparks = new RenderPass(particles.scene, view); // embers and ash, over the composite
+  sparks.clear = false;
+  composer.addPass(sparks);
   const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), 0.85, 0.55, 1.0); // strength, radius, threshold
   composer.addPass(bloom);
   composer.addPass(new OutputPass()); // ACES tone mapping + sRGB
+  const grade = new ShaderPass(
+    new THREE.ShaderMaterial({
+      glslVersion: THREE.GLSL3,
+      vertexShader: fullscreenVert,
+      fragmentShader: gradeFrag,
+      uniforms: {
+        tDiffuse: { value: null },
+        uTime: { value: 0 },
+        uAspect: { value: 16 / 9 },
+        uCrush: { value: 0.04 },
+        uSplit: { value: 1.3 },
+        uVignette: { value: 0.45 },
+        uGrain: { value: 0.045 },
+      },
+    }),
+  );
+  composer.addPass(grade);
 
   let width = 1, height = 1, scale = 0.5;
   function resize() {
@@ -143,6 +183,13 @@ export function createNuke(canvas, { pixelCap = 1920 } = {}) {
     const aspect = width / height;
     volumeMat.uniforms.uAspect.value = aspect;
     composite.uniforms.uAspect.value = aspect;
+    composite.uniforms.uTexel.value.set(1 / width, 1 / height);
+    grade.uniforms.uAspect.value = aspect;
+    title.setSize(width, height);
+    for (const c of [view, base]) {
+      c.aspect = aspect;
+      c.updateProjectionMatrix();
+    }
   }
 
   const fw = new THREE.Vector3(), right = new THREE.Vector3(), up = new THREE.Vector3();
@@ -158,6 +205,7 @@ export function createNuke(canvas, { pixelCap = 1920 } = {}) {
     u.uShock.value.fromArray(p.shock);
     u.uHeat.value.fromArray(p.heat);
     u.uGlowI.value = p.glowI;
+    u.uRed.value = p.red;
 
     // Camera: fixed position, aimed at the cloud; shake = a small, decaying
     // random rotation (deterministic in t, so captured frames repeat).
@@ -174,6 +222,12 @@ export function createNuke(canvas, { pixelCap = 1920 } = {}) {
     u.uCamFw.value.copy(fw);
     u.uCamRight.value.copy(right);
     u.uCamUp.value.copy(up);
+    view.position.copy(pos);
+    view.lookAt(target);
+    base.position.copy(pos);
+    base.lookAt(0, 4.3, 0);
+    view.updateMatrixWorld();
+    base.updateMatrixWorld();
 
     // Fireball's position on screen, for the heat shimmer mask.
     const b = new THREE.Vector3(...p.ball.slice(0, 3)).sub(pos);
@@ -194,9 +248,28 @@ export function createNuke(canvas, { pixelCap = 1920 } = {}) {
     composite.uniforms.uTime.value = t;
     renderer.toneMappingExposure = p.exposure;
     bloom.strength = p.bloom;
+    grade.uniforms.uTime.value = t;
+
+    // Title: placed and animated, its plane and ripple passed to the shaders.
+    const tp = title.update(t, base, u.uAspect.value, p.heat[1]);
+    composite.uniforms.uTitleOn.value = tp.on ? 1 : 0;
+    if (tp.on) {
+      u.uTextPlane.value.copy(title.plane);
+      const g = title.groundPoint;
+      u.uTextRing.value.set(g.x, g.z, tp.ring, tp.ringStrength);
+      const gs = g.clone().project(view);
+      const zg = g.clone().sub(pos).dot(fw);
+      composite.uniforms.uRipple2.value.set(gs.x * 0.5 + 0.5, gs.y * 0.5 + 0.5, (tp.ring / (zg * tanHalf)) * 0.5, tp.ringStrength);
+    } else {
+      u.uTextPlane.value.set(0, 0, 1, 1e5);
+      u.uTextRing.value.set(0, 0, 0, 0);
+      composite.uniforms.uRipple2.value.set(0, 0, 0, 0);
+    }
+    particles.update(t, height / (2 * tanHalf));
 
     renderer.setRenderTarget(volumeTarget);
     renderer.render(volumeScene, camera);
+    title.render(view);
     renderer.setRenderTarget(null);
     composer.render();
   }
@@ -247,6 +320,8 @@ export function createNuke(canvas, { pixelCap = 1920 } = {}) {
       noise.dispose();
       volumeTarget.dispose();
       volumeMat.dispose();
+      title.dispose();
+      particles.dispose();
       composer.dispose();
       renderer.dispose();
     },

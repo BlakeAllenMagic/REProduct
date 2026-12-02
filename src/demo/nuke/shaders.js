@@ -14,9 +14,10 @@
 // sizes over time come from uniforms that nuke.js updates each frame, so the
 // shader only does per-pixel work.
 //
-// COMPOSITE pass (full resolution): upscales the volume image and applies
-// heat shimmer. Bloom and ACES tone mapping follow (UnrealBloomPass and
-// OutputPass from Three.js).
+// COMPOSITE pass (full resolution): upscales the volume image, applies heat
+// shimmer and lays the 3D title over it. Embers and ash are drawn next, then
+// bloom and ACES tone mapping (UnrealBloomPass and OutputPass from Three.js),
+// and last the GRADE pass (crushed blacks, teal-orange, vignette, grain).
 
 export const fullscreenVert = /* glsl */ `
 out vec2 vUv;
@@ -47,6 +48,9 @@ uniform vec4 uShock;  // x: shock radius, y: Wilson dome strength, z: collar str
 uniform vec4 uHeat;   // x: core heat, y: cap glow, z: flash, w: dissipation
 uniform vec3 uGlowCol;
 uniform float uGlowI;
+uniform float uRed;        // 0..1: the sky turns redder as smoke and dust spread
+uniform vec4 uTextPlane;   // the title's plane (normal xyz, offset w)
+uniform vec4 uTextRing;    // the title's ground ripple: centre x, z, radius, strength
 
 float sat(float x) { return clamp(x, 0.0, 1.0); }
 
@@ -74,10 +78,11 @@ float erode(float coverage, float n, float softness) {
 }
 
 // The whole blast as a density field. Also returns heat (0..1) for glow and
-// a "kind" weight so dust can be tinted browner than the cloud.
-float field(vec3 p, out float heat, out float dust) {
+// "kind" weights: dust (dark brown) and vapour (the white condensation).
+float field(vec3 p, out float heat, out float dust, out float vap) {
   heat = 0.0;
   dust = 0.0;
+  vap = 0.0;
   float dens = 0.0;
   // Wind shear while the cloud dissipates: higher means further downwind.
   p.x -= uHeat.w * max(p.y - 0.8, 0.0) * 0.22;
@@ -115,6 +120,9 @@ float field(vec3 p, out float heat, out float dust) {
     // Heat: the core of the fireball, then the inside of the rolling cap.
     float core = sat(1.0 - length(q) / max(uBall.w * 1.05, 0.05));
     float capCore = pow(sat(-sdTorus / max(uTorus.y, 0.1)), 1.8) * uTorus.z; // deep inside the roll
+    // ...and mostly on the underside, which keeps glowing longest (the top
+    // has cooled to soot, the inside of the roll is still fed hot gas).
+    capCore *= 0.35 + 1.1 * smoothstep(0.4, -0.6, fromTube.y / max(uTorus.y, 0.1));
     // Mottled glow: hot and cooler patches across the whole ball, hottest in
     // the middle (flatter profile than before, so the surface glows too).
     float mottle = 0.55 + 0.9 * (n - 0.5) + 0.25 * (big - 0.5);
@@ -126,7 +134,7 @@ float field(vec3 p, out float heat, out float dust) {
     float grain = texture(uNoise, q * (1.0 + 1.6 / max(uBall.w, 0.3)) + vec3(0.3, 0.1, -uTime * 0.12)).g;
     float limb = smoothstep(1.02, 0.55, length(q) / max(uBall.w, 0.05));
     float cells = smoothstep(0.35, 0.75, grain);
-    ballHeat *= mix(1.0, (0.3 + 0.7 * cells) * (0.4 + 0.6 * limb), early);
+    ballHeat *= mix(1.0, (0.3 + 0.7 * cells) * (0.75 + 0.25 * limb), early);
     heat = max(heat, d * (ballHeat + uHeat.y * capCore * sat(mottle + 0.2)));
   }
 
@@ -154,7 +162,9 @@ float field(vec3 p, out float heat, out float dust) {
       float d = erode(cov, n, 0.42) * uStem.z * top * 1.35;
       dens += d;
       dust += d;
-      heat = max(heat, d * uHeat.y * 0.25 * pow(h01, 2.0)); // only near the top, where it feeds the cap
+      // A glowing core: hot gas still rising up the middle of the column.
+      float coreR = sat(1.0 - length(p.xz) / max(r * 0.7, 0.05));
+      heat = max(heat, d * uHeat.y * (0.12 + 0.45 * coreR * coreR) * (0.35 + 0.65 * h01));
     }
   }
 
@@ -195,7 +205,9 @@ float field(vec3 p, out float heat, out float dust) {
       vec3 dir = c / max(length(c), 1e-3);
       float n = texture(uNoise, dir * vec3(1.1, 0.5, 1.1) + vec3(0.0, uShock.x * 0.04, 0.0)).r;
       float shell = sat(1.0 - sh / 0.42);
-      dens += shell * shell * upper * uShock.y * 2.4 * smoothstep(0.25, 0.75, n);
+      float v = shell * shell * upper * uShock.y * uShock.y * 1.1 * smoothstep(0.3, 0.8, n); // squared: fades to a veil
+      dens += v;
+      vap += v;
     }
   }
   // Shock front at the ground: a wall of dust kicked up where it passes.
@@ -227,26 +239,52 @@ float field(vec3 p, out float heat, out float dust) {
       if (sd < 0.4) {
         float n = cloudNoise(p * 1.6 + float(k) * 3.1);
         float arcs = smoothstep(0.35, 0.6, texture(uNoise, vec3(cos(ang), sin(ang), float(k) + 0.5) * 0.6).g);
-        dens += erode(sat(-sd / 0.35 + 0.4), n, 0.55) * sk * 2.0 * (0.25 + 0.75 * arcs);
+        float v = erode(sat(-sd / 0.35 + 0.4), n, 0.55) * sk * 2.0 * (0.25 + 0.75 * arcs);
+        dens += v;
+        vap += v;
       }
     }
   }
 
-  dens *= 1.0 - 0.75 * uHeat.w; // slow dissipation thins everything
+  // The title breaking through the ground: a small ring of dust kicked up.
+  if (uTextRing.w > 0.001 && p.y < 0.6) {
+    float r = length(p.xz - uTextRing.xy);
+    float wall = exp(-pow((r - uTextRing.z) / 0.22, 2.0));
+    if (wall > 0.02) {
+      float n = cloudNoise(p * 2.6 + vec3(uTextRing.z));
+      float h = 0.32 * (0.6 + n);
+      float d = erode(wall * sat((h - p.y) / h), n, 0.5) * 2.0 * uTextRing.w;
+      dens += d;
+      dust += d;
+    }
+  }
+
+  dens *= 1.0 - 0.55 * uHeat.w; // slow dissipation thins everything (a backdrop remains for the title)
   return dens;
 }
 
-// Hot gas colour: dull red -> orange -> yellow -> white as heat rises.
+// Hot gas colour, a blackbody ramp: black soot -> deep red -> orange ->
+// yellow -> white as heat rises (roughly 800 K to 6000 K+).
 vec3 blackbody(float h) {
-  // ~1000 K dull red at h=0.2, orange ~0.5, yellow ~0.75, white-hot at 1.
-  return vec3(1.0, 0.12 + 0.88 * pow(h, 1.6), 0.02 + 0.98 * pow(h, 3.4));
+  vec3 c = mix(vec3(0.0), vec3(0.55, 0.03, 0.0), smoothstep(0.0, 0.15, h));   // soot to deep red
+  c = mix(c, vec3(1.0, 0.22, 0.02), smoothstep(0.12, 0.38, h));              // red-orange
+  c = mix(c, vec3(1.0, 0.5, 0.08), smoothstep(0.35, 0.58, h));               // orange
+  c = mix(c, vec3(1.0, 0.82, 0.4), smoothstep(0.55, 0.8, h));                // yellow
+  return mix(c, vec3(1.0, 0.97, 0.92), smoothstep(0.78, 1.0, h));            // white-hot
 }
 
+// Dark overcast: charcoal / bruised purple at the zenith, a dull red-orange
+// glow at the horizon, turning redder (uRed) as smoke and dust spread.
 vec3 skyColour(vec3 rd) {
   float up = sat(rd.y);
-  vec3 sky = mix(vec3(0.78, 0.82, 0.86), vec3(0.22, 0.42, 0.78), pow(up, 0.55));
-  float sun = pow(sat(dot(rd, uSunDir)), 800.0) * 40.0 + pow(sat(dot(rd, uSunDir)), 8.0) * 0.25;
-  return sky * 0.72 + vec3(1.0, 0.95, 0.85) * sun;
+  vec3 horizon = mix(vec3(0.42, 0.17, 0.07), vec3(0.5, 0.1, 0.03), uRed);
+  vec3 mid = mix(vec3(0.12, 0.065, 0.09), vec3(0.15, 0.05, 0.06), uRed);
+  vec3 zenith = mix(vec3(0.03, 0.04, 0.07), vec3(0.04, 0.03, 0.06), uRed); // cool slate: a foil for the orange
+  vec3 sky = mix(horizon, mid, smoothstep(0.0, 0.18, up));
+  sky = mix(sky, zenith, smoothstep(0.12, 0.75, up));
+  // Overcast: the sun is only a faint brighter patch behind the cloud deck.
+  sky += vec3(0.25, 0.12, 0.06) * pow(sat(dot(rd, uSunDir)), 6.0) * 0.4;
+  return sky;
 }
 
 // Ray vs. the blast's bounding box (radius 9 km, up to 13 km high).
@@ -275,14 +313,17 @@ void main() {
   if (tGround < 1e8) {
     vec3 gp = ro + rd * tGround;
     float n = texture(uNoise, vec3(gp.xz * 0.35, 0.5)).r * 0.6 + texture(uNoise, vec3(gp.xz * 1.7, 0.2)).r * 0.4;
-    vec3 ground = mix(vec3(0.42, 0.34, 0.24), vec3(0.58, 0.49, 0.36), n) * 0.55;
+    vec3 ground = mix(vec3(0.16, 0.12, 0.1), vec3(0.3, 0.22, 0.16), n) * 0.55; // scorched, dark
     // Lit by the sun and by the fireball (hugely bright early on).
     vec3 toBall = uBall.xyz - gp;
     float glow = uGlowI / (1.0 + dot(toBall, toBall) * 0.25);
-    vec3 lit = ground * (vec3(1.0, 0.96, 0.9) * max(uSunDir.y, 0.0) * 1.2 + uGlowCol * glow);
+    vec3 lit = ground * (vec3(0.5, 0.36, 0.32) * max(uSunDir.y, 0.0) * 0.7 + uGlowCol * glow * 1.6);
     // The shock front kicks up a bright line of dust as it races outwards.
     float ring = exp(-pow((length(gp.xz) - uShock.x) / 0.12, 2.0)) * step(0.05, uShock.x) * (1.0 - smoothstep(6.0, 14.0, uShock.x));
-    lit += vec3(0.9, 0.8, 0.65) * ring * 0.6;
+    lit += vec3(0.9, 0.55, 0.3) * ring * 0.6;
+    // The title's ripple: a thin glowing line racing out from where it rises.
+    float ring2 = exp(-pow((length(gp.xz - uTextRing.xy) - uTextRing.z) / 0.08, 2.0)) * uTextRing.w;
+    lit += vec3(1.0, 0.4, 0.08) * ring2 * 1.5;
     float fog = 1.0 - exp(-tGround * 0.035);
     bg = mix(lit, skyColour(normalize(vec3(rd.x, 0.02, rd.z))), fog);
   } else {
@@ -302,6 +343,11 @@ void main() {
   hit.y = min(hit.y, tGround);
   vec3 col = vec3(0.0);
   float trans = 1.0;
+  // Where the ray crosses the title's plane: the smoke's transparency there
+  // goes out in alpha, so the composite can hide the letters behind dust.
+  float nd = dot(uTextPlane.xyz, rd);
+  float tText = abs(nd) > 1e-4 ? -(dot(uTextPlane.xyz, ro) + uTextPlane.w) / nd : -1.0;
+  float transText = -1.0;
   if (hit.x < hit.y) {
     float len = hit.y - hit.x;
     float dt = len / float(uSteps);
@@ -310,42 +356,60 @@ void main() {
     for (int i = 0; i < 160; i++) {
       if (i >= uSteps || trans < 0.015) break;
       vec3 p = ro + rd * t;
-      float heat, dust;
-      float d = field(p, heat, dust);
+      if (transText < 0.0 && t > tText) transText = trans;
+      float heat, dust, vap;
+      float d = field(p, heat, dust, vap);
       if (d > 0.002) {
         // Self-shadowing toward the sun: two density samples along the light.
-        float h2, d2;
-        float s1 = field(p + uSunDir * 0.35, h2, d2);
-        float s2 = field(p + uSunDir * 1.1, h2, d2);
-        float sunVis = exp(-(s1 * 0.9 + s2 * 0.7) * 3.6);
+        float h2, d2, v2;
+        float s1 = field(p + uSunDir * 0.35, h2, d2, v2);
+        float s2 = field(p + uSunDir * 1.1, h2, d2, v2);
+        float sunVis = exp(-(s1 * 0.9 + s2 * 0.7) * 4.5); // deeper self-shadow: more form
         // Light from the fireball itself (warm, falls off with distance).
         vec3 toBall = uBall.xyz - p;
         // Hot gas shows its own colour (emission); the fireball's light is
         // for the cooler smoke around it, so it fades where the gas is hot.
         float glow = uGlowI / (1.0 + dot(toBall, toBall) * 0.6) / (1.0 + heat * 10.0);
+        // In the first instant there is no smoke yet: the ball is all
+        // emission, so don't light its outer layer with its own glow.
+        float young = smoothstep(0.75, 0.95, uHeat.x);
+        glow *= 1.0 - 0.85 * young;
         float dustMix = sat(dust / max(d, 1e-3));
-        vec3 albedo = mix(vec3(0.66, 0.63, 0.6), vec3(0.46, 0.34, 0.23), dustMix) * (1.0 - 0.18 * uHeat.w);
-        // Smoke next to hot gas is sooty (dark brown), so the glow reads as
-        // fire seen through smoke instead of pink-tinted white cloud.
-        albedo *= mix(vec3(1.0), vec3(0.42, 0.34, 0.28), sat(heat * 5.0) * uTorus.z);
+        float vapMix = sat(vap / max(d, 1e-3));
+        // Charcoal smoke and dark brown dust.
+        vec3 albedo = mix(vec3(0.27, 0.25, 0.25), vec3(0.3, 0.2, 0.13), dustMix) * (1.0 - 0.18 * uHeat.w);
+        // Soot: smoke right next to hot gas is near black, so the fire's
+        // edges go white > yellow > orange > red > black.
+        albedo *= mix(1.0, 0.35, sat(heat * 5.0) * smoothstep(0.85, 0.6, uHeat.x)); // only once it has cooled
         sunVis = mix(sunVis, 0.55 + 0.45 * sunVis, uHeat.w * 0.6); // flatter light as it thins
         float ambientUp = 0.18 + 0.17 * sat((p.y - 1.0) / 6.0);
         // A second warm light at the cap's hot core while it is still hot.
         vec3 toCore = uBall.xyz - p;
         float coreGlow = uHeat.y * uTorus.z * 1.2 / (1.0 + dot(toCore, toCore) * 1.4);
-        vec3 lightIn = vec3(1.0, 0.94, 0.85) * sunVis * 1.05 + vec3(0.4, 0.5, 0.7) * ambientUp + uGlowCol * (glow + coreGlow);
+        // Weak, dull sunlight through the overcast; a dim purple sky
+        // ambient; an orange bounce from the burning ground below; and the
+        // fireball, which is now the main light, decaying slowly.
+        float below = sat(1.0 - p.y / 4.0);
+        vec3 lightIn = vec3(0.66, 0.44, 0.36) * sunVis * 0.95 + vec3(0.2, 0.13, 0.18) * ambientUp
+          + vec3(0.6, 0.22, 0.06) * below * (uGlowI * 0.25 + uHeat.y * 0.8) * (1.0 - 0.85 * young) + uGlowCol * (glow + coreGlow) * 1.4;
+        // The glowing cap is a big light, not a point: a broad, soft term
+        // that reaches the stem and the dust skirt far below it.
+        lightIn += uGlowCol * uHeat.y * 0.9 / (1.0 + dot(toBall, toBall) * 0.05) * sat((uBall.y - p.y) / 3.0 + 0.3);
         // Low dust: darker toward the ground (light can't get in under the
         // rolling surge) and patchy in colour (different soils and debris).
         float low = dustMix * (1.0 - smoothstep(0.0, 1.6, p.y));
         float soil = texture(uNoise, p * vec3(0.35, 0.9, 0.35) + vec3(0.2, 0.0, 0.5)).r;
         lightIn *= mix(1.0, 0.45 + 0.55 * smoothstep(0.0, 1.0, p.y), low);
         albedo *= mix(vec3(1.0), mix(vec3(0.78, 0.72, 0.66), vec3(1.12, 1.05, 0.95), soil), low);
-        vec3 emit = blackbody(heat) * pow(heat, 1.7) * 38.0;
+        vec3 emit = blackbody(heat) * pow(heat, 1.7) * 38.0 * (1.0 + 4.0 * young); // the first instant: white-hot
         float sigma = d * 2.4;
         float a = 1.0 - exp(-sigma * dt);
         // Aerial perspective: far smoke fades toward the haze colour.
         float haze = 1.0 - exp(-t * 0.022);
-        vec3 c = mix(albedo * lightIn, skyColour(normalize(vec3(rd.x, 0.05, rd.z))), haze * 0.35) + emit;
+        vec3 c = mix(albedo * lightIn, skyColour(normalize(vec3(rd.x, max(rd.y, 0.02), rd.z))), haze * 0.3) + emit;
+        // Condensation stays bright white for contrast: lit by the flash's
+        // afterglow and whatever sun gets through, barely shadowed.
+        c = mix(c, vec3(0.92, 0.9, 0.9) * (0.32 + 0.3 * sunVis) + uGlowCol * glow * 0.25, vapMix);
         col += trans * a * c;
         trans *= 1.0 - a;
       }
@@ -353,7 +417,8 @@ void main() {
     }
   }
   col += trans * bg;
-  fragColor = vec4(col, 1.0);
+  if (transText < 0.0) transText = tText < hit.x ? 1.0 : trans;
+  fragColor = vec4(col, transText);
 }`;
 
 // Upscale + heat shimmer: near the fireball, hot air bends light, so the image
@@ -372,6 +437,12 @@ uniform float uShimmer;
 uniform vec3 uShockScreen; // xy: burst point in UV, z: shock radius in UV
 uniform float uShockRipple;
 uniform float uAspect;
+uniform sampler2D tTitle;  // the 3D title, HDR, premultiplied alpha
+uniform float uTitleOn;
+uniform vec2 uTexel;       // one full-resolution pixel in UV
+uniform vec4 uRipple2;     // the title's ripple: centre xy (UV), radius (UV), strength
+
+float sat(float x) { return clamp(x, 0.0, 1.0); }
 
 void main() {
   vec2 d = (vUv - uBallScreen.xy) * vec2(uAspect, 1.0);
@@ -388,5 +459,78 @@ void main() {
   float rs = length(ds);
   float band = exp(-pow((rs - uShockScreen.z) / 0.012, 2.0)) * uShockRipple;
   uv += normalize(ds + 1e-5) / vec2(uAspect, 1.0) * band * 0.006;
-  fragColor = vec4(texture(tVolume, uv).rgb, 1.0);
+  // The title's own small ripple, the same trick, smaller and quicker.
+  vec2 d2 = (vUv - uRipple2.xy) * vec2(uAspect, 1.0);
+  float band2 = exp(-pow((length(d2) - uRipple2.z) / 0.008, 2.0)) * uRipple2.w;
+  uv += normalize(d2 + 1e-5) / vec2(uAspect, 1.0) * band2 * 0.005;
+  vec4 vol = texture(tVolume, uv);
+  vec3 col = vol.rgb;
+  if (uTitleOn > 0.5) {
+    // vol.a = how much light gets through the smoke between the camera and
+    // the title. Text behind thick dust fades out; in clear air it's whole.
+    vec4 title = texture(tTitle, vUv + (uv - vUv) * 0.5);
+    // Soft limit on the brightest glints, so bloom gives a gentle halo on
+    // the edges rather than star-like flares.
+    float peak = max(title.r, max(title.g, title.b));
+    title.rgb *= min(1.0, 2.2 / max(peak, 1e-3));
+    float T = vol.a;
+    // Subtle dark outline: the title's coverage, spread a few pixels
+    // outward, darkens the background just around the letters, so they
+    // separate from a bright cloud behind them.
+    float spread = 0.0;
+    for (int i = 0; i < 8; i++) {
+      float a = float(i) * 0.785398;
+      spread = max(spread, texture(tTitle, vUv + vec2(cos(a), sin(a)) * uTexel * 3.5).a);
+    }
+    float outline = sat(spread - title.a);
+    col *= 1.0 - 0.6 * outline * T;
+    col = col * (1.0 - title.a * T) + title.rgb * T;
+  }
+  fragColor = vec4(col, 1.0);
+}`;
+
+// Final grade, after ACES tone mapping (so it works on display colours, as a
+// colourist's grade would): crushed blacks and more contrast, a teal-orange
+// split (cool shadows, warm highlights; the classic blockbuster look), a
+// vignette and fine film grain. Near-white stays white, so the condensation
+// rings keep their contrast.
+export const gradeFrag = /* glsl */ `
+precision highp float;
+in vec2 vUv;
+out vec4 fragColor;
+uniform sampler2D tDiffuse;
+uniform float uTime;
+uniform float uAspect;
+uniform float uCrush;      // how much of the darkest range goes to black
+uniform float uSplit;      // teal-orange strength
+uniform float uVignette;
+uniform float uGrain;
+
+float sat(float x) { return clamp(x, 0.0, 1.0); }
+float hash(vec2 p) {
+  vec3 p3 = fract(vec3(p.xyx) * 0.1031);
+  p3 += dot(p3, p3.yzx + 33.33);
+  return fract((p3.x + p3.y) * p3.z);
+}
+
+void main() {
+  vec3 c = texture(tDiffuse, vUv).rgb;
+  // Crush the blacks: everything below uCrush goes to black, the rest is
+  // stretched back to full range, with a gentle S-curve for contrast.
+  c = max(c - uCrush, 0.0) / (1.0 - uCrush);
+  c = mix(c, c * c * (3.0 - 2.0 * c), 0.35);
+  float luma = dot(c, vec3(0.2126, 0.7152, 0.0722));
+  // Teal-orange: push shadows toward teal and mids/highlights toward orange,
+  // fading out at near-white (keeps white things white).
+  vec3 teal = vec3(-0.05, 0.02, 0.05), orange = vec3(0.07, 0.015, -0.06);
+  float w = smoothstep(0.0, 0.55, luma);
+  float keepWhite = 1.0 - smoothstep(0.75, 0.95, luma) * (1.0 - smoothstep(0.05, 0.25, length(c - luma)));
+  c += mix(teal * (1.0 - luma * 1.5), orange, w) * uSplit * keepWhite;
+  // Vignette: darker toward the corners (round, whatever the aspect).
+  vec2 v = (vUv - 0.5) * vec2(uAspect, 1.0) / max(uAspect, 1.0);
+  c *= 1.0 - uVignette * smoothstep(0.25, 0.8, length(v) * 1.25);
+  // Film grain: fresh every frame, strongest in the mid-tones.
+  float g = hash(vUv * vec2(1913.0, 1087.0) + fract(uTime * 13.7) * 91.0) - 0.5;
+  c += g * uGrain * (0.4 + 0.6 * (1.0 - abs(luma - 0.45) * 2.0));
+  fragColor = vec4(max(c, 0.0), 1.0);
 }`;
