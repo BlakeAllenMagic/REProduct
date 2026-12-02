@@ -12,6 +12,8 @@ import { showError } from '../ui/errors.js';
 import { getTheme, setTheme, THEMES } from '../ui/theme.js';
 import { BRANCH, IS_TEST_BUILD } from '../build-info.js';
 import { getForceLandscape, setForceLandscape } from '../ui/landscape.js';
+import { hasSavedOrders, resetAllOrders } from '../table-columns.js';
+import { loadNewProducts, markNewsSeen, stillMissing } from '../new-products.js';
 import {
   canPromptInstall,
   installInstructions,
@@ -60,6 +62,7 @@ class SettingsScreen {
       datasheets: el('section', { class: 'card', 'aria-labelledby': 'h-datasheets' }),
       progress: el('div', { class: 'download-progress', 'aria-live': 'polite' }),
       sheet: el('section', { class: 'card', 'aria-labelledby': 'h-sheet' }),
+      news: el('section', { class: 'card', 'aria-labelledby': 'h-news' }),
       storage: el('section', { class: 'card', 'aria-labelledby': 'h-storage' }),
       install: el('section', { class: 'card', 'aria-labelledby': 'h-install', hidden: true }),
       appearance: el('section', { class: 'card', 'aria-labelledby': 'h-appearance' }),
@@ -67,6 +70,13 @@ class SettingsScreen {
     };
     container.append(el('div', { class: 'settings' }, ...Object.values(this.sections)));
     this.renderAppearance();
+    // Once per visit (refresh() runs often during downloads, and redrawing
+    // this would close the lists the rep opened).
+    loadNewProducts()
+      .then((report) => {
+        if (!this.destroyed) this.renderNews(report);
+      })
+      .catch((error) => showError(error, "Couldn't read the new-product scan"));
   }
 
   /**
@@ -110,6 +120,18 @@ class SettingsScreen {
         'p',
         { class: 'message-note' },
         'Force landscape: on an upright screen, full screen turns the table or diagram sideways, so turning the iPad to the left shows it the wide way, even with Rotation Lock on.',
+      ),
+      el('h3', { id: 'h-columns', class: 'settings-subhead' }, 'Table columns'),
+      button('Reset all column orders', () => {
+        resetAllOrders();
+        this.renderAppearance();
+      }, { disabled: !hasSavedOrders() }),
+      el(
+        'p',
+        { class: 'message-note' },
+        hasSavedOrders()
+          ? 'Puts every table back in its default column order. To reset just one table, use "Reset columns" above that table.'
+          : 'Every table is in its default column order. Press and hold a column heading, then drag it, to move a column.',
       ),
     );
   }
@@ -330,6 +352,88 @@ class SettingsScreen {
       );
     }
     this.sections.sheet.replaceChildren(...children);
+  }
+
+  /**
+   * The monthly scan of manufacturers' websites (src/new-products.js): what
+   * they sell that isn't on the line card. Showing it here clears the dot on
+   * the gear icon.
+   */
+  renderNews(raw) {
+    const children = [el('h2', { id: 'h-news' }, "New on manufacturers' sites")];
+    if (!raw) {
+      children.push(
+        el('p', { class: 'muted' }, "No scan yet. Once a month the manufacturers' websites are checked for products that aren't on the line card."),
+      );
+      this.sections.news.replaceChildren(...children);
+      return;
+    }
+    const report = stillMissing(raw, this.ctx.linecard.parts);
+    const date = new Date(report.scanned);
+    children.push(
+      el(
+        'p',
+        { class: 'muted' },
+        `Last scan: ${Number.isNaN(date.getTime()) ? report.scanned : date.toLocaleDateString()}. `,
+        'Products on these sites that are not on the line card. To add one, add it to the Google Sheet.',
+      ),
+    );
+    const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
+    for (const m of report.manufacturers) {
+      if (m.status !== 'ok') {
+        children.push(
+          el('details', { class: 'news-maker' }, el('summary', {}, el('span', { class: 'news-name' }, m.name), el('span', { class: 'error-text' }, ' Not checked this time')), el('p', { class: 'muted' }, m.error ?? '')),
+        );
+        continue;
+      }
+      const newParts = m.newParts.filter((p) => p.new).length;
+      const newTypes = m.newTypes.filter((t) => t.new).length;
+      const counts = [];
+      if (m.newTypes.length) counts.push(plural(m.newTypes.length, 'product type'));
+      if (m.newParts.length) counts.push(plural(m.newParts.length, 'part'));
+      const fresh = newParts + newTypes;
+      const summary = el(
+        'summary',
+        {},
+        el('span', { class: 'news-name' }, m.name),
+        ' ',
+        counts.length ? counts.join(', ') : 'Everything is on the line card',
+        fresh ? el('span', { class: 'news-badge' }, `${fresh} new`) : null,
+      );
+      const body = [];
+      if (m.baseline && counts.length) {
+        body.push(el('p', { class: 'muted' }, 'First scan of this site: these are the starting point, not marked new. Later scans mark what appears after today.'));
+      }
+      if (m.newTypes.length) {
+        body.push(
+          el('p', { class: 'settings-subhead' }, 'Product types the line card has no category for'),
+          el(
+            'ul',
+            { class: 'news-list' },
+            m.newTypes.map((t) =>
+              el('li', {}, el('strong', {}, t.name), t.new ? el('span', { class: 'news-badge' }, 'New') : null, el('span', { class: 'muted' }, ` ${plural(t.count, 'product')}, e.g. ${t.examples.join(', ')}`)),
+            ),
+          ),
+        );
+      }
+      if (m.newParts.length) {
+        body.push(
+          el('p', { class: 'settings-subhead' }, 'Parts not on the line card'),
+          el(
+            'ul',
+            { class: 'news-list' },
+            m.newParts.map((p) => {
+              // Only web addresses become links (the report is data).
+              const name = /^https?:\/\//.test(p.url ?? '') ? el('a', { href: p.url, target: '_blank', rel: 'noopener' }, p.mpn) : el('strong', {}, p.mpn);
+              return el('li', {}, name, p.new ? el('span', { class: 'news-badge' }, 'New') : null, el('span', { class: 'muted' }, ` ${p.categoryName}${p.description ? `: ${p.description}` : ''}`));
+            }),
+          ),
+        );
+      }
+      children.push(el('details', { class: 'news-maker', ...(fresh ? { open: '' } : {}) }, summary, ...body));
+    }
+    this.sections.news.replaceChildren(...children);
+    markNewsSeen(raw);
   }
 
   renderStorage(estimate, persisted) {

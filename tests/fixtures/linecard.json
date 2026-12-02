@@ -195,7 +195,8 @@
         "bytes": 6947,
         "updated": "2026-10-02",
         "changed": null
-      }
+      },
+      "added": "2026-11-18T00:00:00Z"
     },
     {
       "id": "acme-alm2280",
@@ -220,7 +221,8 @@
         "bytes": null,
         "updated": null,
         "changed": null
-      }
+      },
+      "added": "2026-11-18T00:00:00Z"
     },
     {
       "id": "kestrel-kln4020",
@@ -244,7 +246,8 @@
         "bytes": null,
         "updated": null,
         "changed": null
-      }
+      },
+      "added": "2026-11-18T00:00:00Z"
     },
     {
       "id": "northwind-nla0310",
@@ -269,7 +272,8 @@
         "bytes": 3848,
         "updated": "2026-11-10",
         "changed": null
-      }
+      },
+      "added": "2026-11-18T00:00:00Z"
     },
     {
       "id": "acme-amx0750",
@@ -296,7 +300,8 @@
         "bytes": 4640,
         "updated": "2025-06-18",
         "changed": null
-      }
+      },
+      "added": "2026-11-18T00:00:00Z"
     },
     {
       "id": "kestrel-kmx1100",
@@ -323,7 +328,8 @@
         "bytes": null,
         "updated": null,
         "changed": null
-      }
+      },
+      "added": "2026-11-18T00:00:00Z"
     },
     {
       "id": "northwind-nmx2600",
@@ -350,7 +356,8 @@
         "bytes": null,
         "updated": null,
         "changed": null
-      }
+      },
+      "added": "2026-11-18T00:00:00Z"
     },
     {
       "id": "acme-afb2450",
@@ -375,7 +382,8 @@
         "bytes": 3809,
         "updated": "2026-11-24",
         "changed": null
-      }
+      },
+      "added": "2026-11-18T00:00:00Z"
     },
     {
       "id": "acme-afh1000",
@@ -400,7 +408,8 @@
         "bytes": null,
         "updated": null,
         "changed": null
-      }
+      },
+      "added": "2026-11-18T00:00:00Z"
     },
     {
       "id": "kestrel-ksf1575",
@@ -425,7 +434,8 @@
         "bytes": 4640,
         "updated": "2026-11-12",
         "changed": null
-      }
+      },
+      "added": "2026-11-18T00:00:00Z"
     },
     {
       "id": "northwind-nfl6000",
@@ -450,7 +460,8 @@
         "bytes": null,
         "updated": null,
         "changed": null
-      }
+      },
+      "added": "2026-11-18T00:00:00Z"
     }
   ]
 }

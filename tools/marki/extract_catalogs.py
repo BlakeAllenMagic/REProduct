@@ -293,12 +293,15 @@ def write_sheet(data: Path, sheet: Path, review: list[list[str]]) -> None:
     for line in READ_ME_EXTRA:
         readme.append([line])
     tab = book.create_sheet("_Review")
-    tab.append(["Tab", "Part number", "Where in the catalog", "What to check"])
+    from review_category import categorize  # tools/ is on the path (export_sheet_template above)
+
+    # Category first: it's the column to sort and filter by (tools/review_category.py).
+    tab.append(["Category", "Tab", "Part number", "Where in the catalog", "What to check"])
     for cell in tab[1]:
         cell.font = Font(bold=True)
     for row in review:
-        tab.append(row)
-    for letter, width in zip("ABCD", (26, 22, 24, 110)):
+        tab.append([categorize(row[-1])] + list(row))
+    for letter, width in zip("ABCDE", (18, 26, 22, 24, 110)):
         tab.column_dimensions[letter].width = width
     tab.freeze_panes = "A2"
     book.save(sheet)

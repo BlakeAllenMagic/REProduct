@@ -37,6 +37,12 @@ const SELF_EXPLAINING = new Set(['configuration', 'kind', 'topology', 'technolog
  * "0.3–10.6 GHz", "IL 0.4 dB", "SPDT reflective". In table-column order; a
  * Min / Max pair becomes one range; short text values are kept, long ones
  * and make-up specs (package, ECCN...) are left to the full list.
+ *
+ * Each chip also says which parts are "like it" (src/chip-filter.js turns
+ * that into a table filter): a range finds parts covering the same range; a
+ * number with a better direction finds parts at or better than it (lower
+ * is better: at most; higher is better: at least); a number without one,
+ * and text, find the same value.
  */
 export function keySpecs(part, category, max = 6) {
   const specs = category?.specs ?? [];
@@ -57,15 +63,24 @@ export function keySpecs(part, category, max = 6) {
       const lo = specValue(spec, part.specs[spec.key]);
       const hi = specValue(byKey.get(maxKey), part.specs[maxKey]);
       const name = spec.label.replace(/\s*min$/i, '');
-      chips.push({ label: name, text: `${lo === hi ? lo : `${lo}–${hi}`}${spec.unit ? ` ${spec.unit}` : ''}` });
+      const text = `${lo === hi ? lo : `${lo}–${hi}`}${spec.unit ? ` ${spec.unit}` : ''}`;
+      chips.push({
+        label: name,
+        text,
+        like: { kind: 'range', id: `range:${range[1]}`, value: { from: part.specs[spec.key], to: part.specs[maxKey] }, says: `cover ${text}` },
+      });
       continue;
     }
-    const value = specValue(spec, part.specs[spec.key]);
+    const raw = part.specs[spec.key];
+    const value = specValue(spec, raw);
     if (spec.type === 'number') {
-      chips.push({ label: spec.label, text: `${spec.label} ${value}${spec.unit ? ` ${spec.unit}` : ''}` });
+      const text = `${spec.label} ${value}${spec.unit ? ` ${spec.unit}` : ''}`;
+      const bound = spec.sort === 'asc' ? { max: raw } : spec.sort === 'desc' ? { min: raw } : { min: raw, max: raw };
+      const says = spec.sort === 'asc' ? `${text} or less` : spec.sort === 'desc' ? `${text} or more` : text;
+      chips.push({ label: spec.label, text, like: { kind: 'number', id: `number:${spec.key}`, value: bound, says } });
     } else {
       const text = SELF_EXPLAINING.has(spec.key) ? value : `${spec.label} ${value}`;
-      if (text.length <= 32) chips.push({ label: spec.label, text });
+      if (text.length <= 32) chips.push({ label: spec.label, text, like: { kind: 'text', key: spec.key, value: String(raw), says: text } });
     }
   }
   return chips;

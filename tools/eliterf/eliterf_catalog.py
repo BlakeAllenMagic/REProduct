@@ -35,6 +35,7 @@ import math
 import re
 import sys
 import time
+import urllib.parse
 import urllib.request
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
@@ -292,6 +293,9 @@ def convert(pages: dict[str, str]) -> tuple[dict[str, list[dict[str, str]]], lis
 
 
 def get(url: str) -> str:
+    # Links read from pages can hold non-ASCII letters (e.g. "ω"): send them
+    # percent-encoded, as a browser does (characters already encoded stay).
+    url = urllib.parse.quote(url, safe=":/?#[]@!$&'()*+,;=%~")
     request = urllib.request.Request(url, headers={"User-Agent": UA})
     with urllib.request.urlopen(request, timeout=90) as resp:
         return resp.read().decode("utf-8", errors="replace")
@@ -343,7 +347,11 @@ def main(argv: list[str] | None = None) -> int:
     pages = fetch() if a.fetch else saved(a.pages)
     rows, review = convert(pages)
     write(rows, a.out, a.categories)
-    (a.out / "eliterf-review.json").write_text(json.dumps(review, indent=1), encoding="utf-8")
+    # Each row gets its category (tools/review_category.py) for the Sheet's _Review tab.
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from review_category import with_category
+
+    (a.out / "eliterf-review.json").write_text(json.dumps(with_category(review), indent=1), encoding="utf-8")
     for cid, items in sorted(rows.items()):
         print(f"{cid}: {len(items)} parts")
     print(f"{len(review)} rows to review")

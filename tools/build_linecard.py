@@ -593,6 +593,14 @@ def build(data_dir: Path, data_version: str) -> tuple[dict[str, Any] | None, Rep
     for stale in sorted(set(records) - set(seen_ids)):
         report.warn(display(data_dir / "datasheets.json"), f"record for unknown part {stale!r}")
 
+    # When each part first joined the line card (data/part-history.json,
+    # filled from git history by tools/part_history.py): published as
+    # "added", for the app's NPI carousel. A part not seen before gets this
+    # build's time; main() saves the history back.
+    history = load_history(data_dir / "part-history.json", report)
+    for part in parts:
+        part["added"] = history.setdefault(part["id"], data_version)
+
     if report.errors:
         return None, report
 
@@ -601,12 +609,28 @@ def build(data_dir: Path, data_version: str) -> tuple[dict[str, Any] | None, Rep
         key=lambda p: (order[p["category"]], p["manufacturer"].casefold(), natural_key(p["mpn"]))
     )
     linecard = {
+        "_history": history,  # taken out by main() before writing; saved to part-history.json
         "dataVersion": data_version,
         **({"groups": categories[0]["groups"]} if categories and categories[0].get("groups") else {}),
         "categories": [_category_output(c) for c in categories],
         "parts": parts,
     }
     return linecard, report
+
+
+def load_history(path: Path, report: Report) -> dict[str, str]:
+    """{part id: first-seen time}, or {} if there's no history yet."""
+    if not path.exists():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as e:
+        report.error(display(path), f"not valid JSON: {e}")
+        return {}
+    if not isinstance(data, dict):
+        report.error(display(path), "should be an object: part id -> first-seen time")
+        return {}
+    return {str(k): str(v) for k, v in data.items()}
 
 
 def _category_output(category: dict[str, Any]) -> dict[str, Any]:
@@ -681,10 +705,15 @@ def main(argv: list[str] | None = None) -> int:
     summary = ", ".join(f"{c['id']} {counts.get(c['id'], 0)}" for c in linecard["categories"])
     total = len(linecard["parts"])
 
+    history = linecard.pop("_history")
     if args.check:
         print(f"OK: {total} parts ({summary}). Nothing written (--check).")
         return 0
     write_atomic(args.out, json.dumps(linecard, indent=2, ensure_ascii=False) + "\n")
+    history_path = args.data / "part-history.json"
+    new_history = json.dumps(dict(sorted(history.items())), indent=0) + "\n"
+    if not history_path.exists() or history_path.read_text(encoding="utf-8") != new_history:
+        write_atomic(history_path, new_history)
     print(f"Wrote {display(args.out)}: {total} parts ({summary}), dataVersion {args.data_version}")
     return 0
 

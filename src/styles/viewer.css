@@ -190,7 +190,6 @@
   scrollbar-width: none;
   background: var(--surface);
   border-bottom: 1px solid var(--border);
-  cursor: pointer;
   -webkit-overflow-scrolling: touch;
 }
 
@@ -200,14 +199,45 @@
 
 .key-spec {
   flex: none;
+  position: relative;
+  margin: 0;
   padding: 6px 12px;
+  border: 1px solid transparent;
   border-radius: 999px;
   background: var(--accent-soft);
   color: var(--accent);
+  font: inherit;
   font-size: 16px;
   font-weight: 700;
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
+}
+
+/* A chip that finds similar parts (src/chip-filter.js), and "All specs". */
+.key-spec-link,
+.key-spec-all {
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.key-spec-link:active,
+.key-spec-all:active {
+  filter: brightness(0.92);
+}
+
+/* Looks small; an invisible strip above and below keeps the tap area 44 px tall. */
+.key-spec-link::before,
+.key-spec-all::before {
+  content: '';
+  position: absolute;
+  inset: -8px 0;
+}
+
+.key-spec-all {
+  background: transparent;
+  border-color: var(--accent);
+  font-weight: 600;
 }
 
 @media (max-width: 700px), (max-height: 500px) {

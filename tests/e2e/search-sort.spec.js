@@ -196,3 +196,52 @@ test.describe('parts sheet status', () => {
     test.info().problems = test.info().problems.filter((p) => !/404|Failed to load resource/.test(p));
   });
 });
+
+// Settings > "New on manufacturers' sites", from public/new-products.json
+// (the monthly scan, tools/scan_new_products.py), and the dot on the gear.
+test.describe("new on manufacturers' sites", () => {
+  const report = {
+    scanned: '2027-01-03T04:30:00Z',
+    manufacturers: [
+      {
+        name: 'Acme RF',
+        status: 'ok',
+        checked: 40,
+        baseline: false,
+        newParts: [
+          { mpn: 'ALM-9000', category: 'lna', categoryName: 'Low Noise Amplifiers', description: '2 to 18 GHz LNA', url: 'https://acme.example/ALM-9000', firstReported: '2027-01-03', new: true },
+          { mpn: 'alm-1234 ', category: 'lna', categoryName: 'Low Noise Amplifiers', description: 'on the card by now', url: '', firstReported: '2026-12-03', new: true },
+          { mpn: 'AFX-1', category: 'filter', categoryName: 'Filters', description: '', url: 'javascript:alert(1)', firstReported: '2026-12-03', new: false },
+        ],
+        newTypes: [{ name: 'Doublers', count: 2, examples: ['ADB-1', 'ADB-2'], firstReported: '2027-01-03', new: true }],
+      },
+      { name: 'Kestrel', status: 'failed', error: 'HTTP 503' },
+    ],
+  };
+
+  test('the gear shows a dot until Settings has shown the scan', async ({ page }) => {
+    await page.route('**/new-products.json', (route) => route.fulfill({ json: report }));
+    await page.goto('#/');
+    await expect(page.locator('#settings-link')).toHaveClass(/has-news/);
+    await page.locator('#settings-link').click();
+    const card = page.locator('section[aria-labelledby="h-news"]');
+    const acme = card.locator('details', { hasText: 'Acme RF' });
+    // ALM-1234 is on the line card now, so it's left out.
+    await expect(acme.locator('summary')).toContainText('1 product type, 2 parts');
+    await expect(acme.locator('summary .news-badge')).toHaveText('2 new');
+    await expect(acme).toHaveAttribute('open', '');
+    await expect(acme.getByRole('link', { name: 'ALM-9000' })).toHaveAttribute('href', 'https://acme.example/ALM-9000');
+    await expect(acme.getByRole('link', { name: 'AFX-1' })).toHaveCount(0); // not a web address: no link
+    await expect(acme).toContainText('Doublers');
+    await expect(card.locator('details', { hasText: 'Kestrel' })).toContainText('Not checked this time');
+    await expect(page.locator('#settings-link')).not.toHaveClass(/has-news/);
+    await page.reload();
+    await expect(page.locator('#settings-link')).not.toHaveClass(/has-news/); // stays seen
+  });
+
+  test('no scan yet', async ({ page }) => {
+    await page.goto('#/settings');
+    await expect(page.locator('section[aria-labelledby="h-news"]')).toContainText('No scan yet');
+    await expect(page.locator('#settings-link')).not.toHaveClass(/has-news/);
+  });
+});

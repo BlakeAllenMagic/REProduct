@@ -288,10 +288,10 @@ test('a part page lists its specs, with or without a datasheet', async ({ page }
   await expect(page.locator('.viewer-label').first()).toHaveText('1 / 7');
   const panel = page.locator('.viewer-specs');
   await expect(panel).toBeHidden();
-  await press(page, page.getByRole('button', { name: 'Specs' }));
+  await press(page, page.getByRole('button', { name: 'Specs', exact: true }));
   await expect(panel).toBeVisible();
   await expect(panel).toContainText('NF (dB)');
-  await press(page, page.getByRole('button', { name: 'Specs' }));
+  await press(page, page.getByRole('button', { name: 'Specs', exact: true }));
   await expect(panel).toBeHidden();
 });
 
@@ -564,6 +564,95 @@ test('table: the header row stays put on an iPad too, and a short table keeps th
   const footer = await page.locator('.table-footer').boundingBox();
   expect(Math.round(footer.y + footer.height)).toBeGreaterThanOrEqual(1180 - 1);
   expect(await page.evaluate(() => document.documentElement.scrollHeight)).toBeLessThanOrEqual(1180 + 1);
+});
+
+/** The movable column headings' texts, in order. */
+const headings = (page) => page.locator('.parts-table thead th[data-col]').allTextContents();
+
+test('columns: drag a heading to a new place; it stays there; Reset columns puts it back', async ({ page }) => {
+  await page.setViewportSize({ width: 1180, height: 820 });
+  await page.goto('#/category/filter');
+  await expect(page.locator('.part-row').first()).toBeVisible();
+  const before = await headings(page);
+  const moving = before[2];
+  // The first row's cell under the third movable heading, to check the cells move too.
+  const cellText = (i) => page.locator('.part-row').first().locator('td').nth(1 + i).textContent(); // td 0 is Datasheet
+  const movingCell = await cellText(2);
+
+  // Drag the third movable heading onto the first one (mouse: press, move, release).
+  const from = await page.locator('.parts-table thead th[data-col]').nth(2).boundingBox();
+  const to = await page.locator('.parts-table thead th[data-col]').nth(0).boundingBox();
+  await page.mouse.move(from.x + from.width / 2, from.y + from.height / 2);
+  await page.mouse.down();
+  for (let i = 1; i <= 8; i++) await page.mouse.move(from.x + from.width / 2 + ((to.x + 4 - from.x - from.width / 2) * i) / 8, from.y + from.height / 2);
+  await expect(page.locator('.col-drop-marker')).toBeVisible();
+  await page.mouse.up();
+
+  const after = await headings(page);
+  expect(after[0]).toBe(moving);
+  expect(after.slice().sort()).toEqual(before.slice().sort()); // nothing lost
+  expect(await cellText(0)).toBe(movingCell); // the cells moved with the heading
+  await expect(page.locator('.col-drag-ghost')).toHaveCount(0);
+  const reset = page.getByRole('button', { name: 'Reset columns' });
+  await expect(reset).toBeVisible();
+
+  // Kept on this device.
+  await page.reload();
+  await expect(page.locator('.part-row').first()).toBeVisible();
+  expect(await headings(page)).toEqual(after);
+
+  // Reset columns: back to the default, and the button goes away.
+  await press(page, page.getByRole('button', { name: 'Reset columns' }));
+  expect(await headings(page)).toEqual(before);
+  await expect(page.getByRole('button', { name: 'Reset columns' })).toBeHidden();
+});
+
+test('columns: on touch, press and hold a heading to drag it; a quick swipe only scrolls', async ({ page, browserName, context }) => {
+  test.skip(browserName !== 'chromium', 'touch simulation is Chromium-only');
+  await page.setViewportSize({ width: 820, height: 1180 });
+  await page.goto('#/category/filter');
+  await expect(page.locator('.part-row').first()).toBeVisible();
+  const before = await headings(page);
+  const cdp = await context.newCDPSession(page);
+  const touch = (type, points) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: points.map(([x, y], id) => ({ x, y, id })) });
+  const from = await page.locator('.parts-table thead th[data-col]').nth(1).boundingBox();
+  const to = await page.locator('.parts-table thead th[data-col]').nth(0).boundingBox();
+  const y = from.y + from.height / 2;
+
+  // A quick swipe (no hold): not a drag.
+  await touch('touchStart', [[from.x + from.width / 2, y]]);
+  for (let i = 1; i <= 5; i++) await touch('touchMove', [[from.x + from.width / 2 - i * 20, y]]);
+  await touch('touchEnd', []);
+  expect(await headings(page)).toEqual(before);
+  await page.waitForTimeout(1200); // let the swipe's momentum scroll finish (a scroll in progress keeps the finger)
+  await page.locator('.table-scroll').evaluate((e) => (e.scrollLeft = 0)); // the swipe scrolled it: back to the start
+
+  // Press and hold, then drag onto the first heading.
+  await touch('touchStart', [[from.x + from.width / 2, y]]);
+  await page.waitForTimeout(500);
+  await expect(page.locator('.col-drag-ghost')).toBeVisible(); // lifted
+  const steps = 8;
+  for (let i = 1; i <= steps; i++) await touch('touchMove', [[from.x + from.width / 2 + ((to.x + 4 - from.x - from.width / 2) * i) / steps, y]]);
+  await touch('touchEnd', []);
+  const after = await headings(page);
+  expect(after[0]).toBe(before[1]);
+  expect(after[1]).toBe(before[0]);
+});
+
+test('Settings: Reset all column orders', async ({ page }) => {
+  await page.goto('#/category/filter');
+  await expect(page.locator('.part-row').first()).toBeVisible();
+  const before = await headings(page);
+  await page.evaluate((keys) => localStorage.setItem('linecard.columns', JSON.stringify({ filter: keys })),
+    await page.locator('.parts-table thead th[data-col]').evaluateAll((ths) => ths.map((t) => t.dataset.col).reverse()));
+  await page.goto('#/settings');
+  const resetAll = page.getByRole('button', { name: 'Reset all column orders' });
+  await expect(resetAll).toBeEnabled();
+  await press(page, resetAll);
+  await expect(resetAll).toBeDisabled();
+  await page.goto('#/category/filter');
+  await expect(page.locator('.part-row').first()).toBeVisible();
+  expect(await headings(page)).toEqual(before);
 });
 
 test('full-screen table: hides the top bar, toolbar and footer for more rows; the corner button brings them back', async ({ page }) => {
@@ -872,7 +961,7 @@ test('intro: a late start still plays to the end (the 5 s safety net is cancelle
 });
 
 
-test('part page: key specs as chips above the datasheet; a tap opens the full list', async ({ page }) => {
+test('part page: key specs as chips above the datasheet; "All specs" opens the full list', async ({ page }) => {
   await page.goto('#/settings');
   await page.getByRole('button', { name: 'Download all' }).click();
   await expect(page.locator('.big-stat')).toContainText('5 of 5');
@@ -881,13 +970,32 @@ test('part page: key specs as chips above the datasheet; a tap opens the full li
   await expect(strip).toBeVisible();
   await expect(strip.locator('.key-spec').first()).toContainText('GHz'); // a frequency range first
   await expect(page.locator('.viewer-specs')).toBeHidden();
-  await strip.click();
+  await press(page, strip.getByRole('button', { name: 'All specs' }));
   await expect(page.locator('.viewer-specs')).toBeVisible();
 
   // A part with no datasheet in the app shows the strip too.
   await page.goto('#/part/kestrel-kln4020');
   await expect(page.getByRole('heading', { name: 'No datasheet in the app' })).toBeVisible();
   await expect(page.locator('.key-specs .key-spec').first()).toBeVisible();
+});
+
+test('part page: a key-spec chip opens the table filtered to similar parts', async ({ page }) => {
+  await page.goto('#/part/acme-alm1234'); // ALM-1234: 0.5–6 GHz, NF 0.6 dB, gain 18 dB
+  const strip = page.locator('.key-specs');
+  // Gain: higher is better, so "18 dB or more": ALM-1234 (18), ALM-2280 (22), KLN-4020 (21); not NLA-0310 (17).
+  await press(page, strip.getByRole('button', { name: 'Gain 18 dB' }));
+  await expect(page).toHaveURL(/#\/category\/lna$/);
+  await expect(page.locator('.table-count')).toHaveText('3 of 4 parts');
+  await expect(page.getByRole('textbox', { name: /Gain.*at least/ })).toHaveValue('18');
+  await expect(page.locator('.part-row:visible')).toHaveCount(3);
+
+  // Back to the part; a range chip finds parts covering the same band.
+  await page.goBack();
+  await expect(page).toHaveURL(/#\/part\/acme-alm1234/);
+  await press(page, page.locator('.key-specs').getByRole('button', { name: '0.5–6 GHz' }));
+  await expect(page.locator('.table-count')).toHaveText('1 of 4 parts');
+  // The chip's filter replaced the earlier one.
+  await expect(page.getByRole('button', { name: 'Filter (1)' })).toBeVisible();
 });
 
 test('screen transitions: forward into a table, back out of it (Reduce Motion off)', async ({ page }) => {
@@ -998,3 +1106,50 @@ async function canvasHasInk(page, pageNumber) {
     return false;
   });
 }
+
+test('NPI: the top bar button shows the newest parts as cards that loop; a card opens its part page', async ({ page }) => {
+  await page.goto('#/');
+  await press(page, page.locator('#npi-link'));
+  await expect(page).toHaveURL(/#\/npi$/);
+  const real = page.locator('.npi-card:not(.npi-copy)');
+  await expect(real).toHaveCount(11);
+  await expect(page.locator('.npi-counter')).toHaveText('1 / 11');
+  // The fixture parts were all added in one build, so they keep line card order.
+  await expect(page.locator('.npi-card.is-current .npi-mpn')).toHaveText('ALM-1234');
+  const next = page.getByRole('button', { name: 'Next part' });
+  const prev = page.getByRole('button', { name: 'Previous part' });
+  // Before the first comes the last, and after the last the first again.
+  await press(page, prev);
+  await expect(page.locator('.npi-counter')).toHaveText('11 / 11');
+  await expect(page.locator('.npi-card.is-current:not(.npi-copy)')).toHaveCount(1); // settled on the real card
+  await press(page, next);
+  await expect(page.locator('.npi-counter')).toHaveText('1 / 11');
+  await expect(page.locator('.npi-card.is-current:not(.npi-copy)')).toHaveCount(1);
+  await press(page, next);
+  await expect(page.locator('.npi-counter')).toHaveText('2 / 11');
+  await press(page, page.locator('.npi-card.is-current'));
+  await expect(page).toHaveURL(/#\/part\//);
+});
+
+test('the full-screen button sits top right on the diagram and covers no block', async ({ page }) => {
+  for (const [width, height] of [[1180, 820], [820, 1180], [1024, 768], [390, 844], [844, 390]]) {
+    await page.setViewportSize({ width, height });
+    for (const tab of ['rf', 'digital', 'power']) {
+      await page.goto(`#/${tab}`);
+      await expect(page.locator('.diagram-svg [data-block]').first()).toBeVisible();
+      const result = await page.evaluate(() => {
+        const btn = document.querySelector('.diagram-fullscreen-enter').getBoundingClientRect();
+        const card = document.querySelector('.diagram').getBoundingClientRect();
+        const covered = [...document.querySelectorAll('.diagram-svg [data-block]')]
+          .filter((b) => {
+            const r = b.getBoundingClientRect();
+            return !(r.right <= btn.left || r.left >= btn.right || r.bottom <= btn.top || r.top >= btn.bottom);
+          })
+          .map((b) => b.dataset.block);
+        return { covered, topRight: btn.top - card.top < 20 && card.right - btn.right < 20 };
+      });
+      expect(result.covered, `${tab} @${width}x${height}`).toEqual([]);
+      expect(result.topRight, `${tab} @${width}x${height}: top right`).toBe(true);
+    }
+  }
+});

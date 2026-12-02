@@ -13,6 +13,17 @@ export const config = {
     env.VITE_DATASHEET_BASE ??
     (env.DEV ? './datasheets/' : 'https://rf-datasheets.pages.dev/datasheets/'),
 
+  // NPI (new product introductions), the top bar's "NPI" button: a carousel
+  // of the parts added to the line card most recently (by the "added" time
+  // in linecard.json, from data/part-history.json).
+  //   latest: how many of the newest parts to show.
+  //   days:   null, or a number of days (e.g. 30): then every part added in
+  //           that many days is shown, topped up to `latest` with the next
+  //           newest if there are fewer (set latest to 0 for exactly those).
+  // While the line card is new almost everything is "new", so it shows the
+  // latest 25; switch to days: 30 once it has settled.
+  npi: { latest: 25, days: null },
+
   // The app's data file, relative to the page.
   linecardUrl: './linecard.json',
 

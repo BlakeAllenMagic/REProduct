@@ -439,18 +439,30 @@ a.product-type:active {
 /* ---- Full-screen diagram (src/ui/fullscreen.js): only the drawing, filling
    the screen; a corner button brings the rest back. ---- */
 
-/* The enter button sits in the card's bottom-right corner, small like Reset
+/* The enter button sits in the card's top-right corner, small like Reset
    zoom, with an invisible margin that keeps the tap area 44 px. */
 .diagram-fullscreen-enter {
   position: absolute;
+  top: 10px;
   right: 10px;
-  bottom: 10px;
   z-index: 2;
   min-width: 34px;
   min-height: 34px;
   padding: 0;
   background: var(--surface);
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+}
+
+/* On an upright or squarish screen the drawing fills the card's width, so
+   its top-right block would sit under the button: a strip at the top of the
+   card keeps the button clear of every block. On wider screens (an iPad Air
+   or Pro 11 held sideways, phones held sideways) the drawing is narrower
+   than the card and the corner is already empty. 4:3 iPads get the strip
+   too: some 4:3 windows come within a few pixels. */
+@media (max-aspect-ratio: 7/5) {
+  html:not(.diagram-fullscreen) .diagram {
+    padding-top: 50px;
+  }
 }
 
 .diagram-fullscreen-enter::before {

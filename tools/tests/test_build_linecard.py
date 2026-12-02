@@ -76,6 +76,23 @@ class GoodDataTests(BuildTestCase):
             count = sum(p["category"] == category["id"] for p in card["parts"])
             self.assertTrue(3 <= count <= 5, f"{category['id']} has {count} parts")
 
+    def test_added_times_kept_and_new_parts_get_this_build(self) -> None:
+        # One part already known; the rest are new to the history.
+        code, _, err = self.run_tool()
+        self.assertEqual(code, 0, err)
+        card = json.loads(self.out.read_text(encoding="utf-8"))
+        first = card["parts"][0]["id"]
+        (self.data / "part-history.json").write_text(json.dumps({first: "2026-01-02T03:04:05Z"}), encoding="utf-8")
+        code, _, err = self.run_tool()
+        self.assertEqual(code, 0, err)
+        card = json.loads(self.out.read_text(encoding="utf-8"))
+        added = {p["id"]: p["added"] for p in card["parts"]}
+        self.assertEqual(added[first], "2026-01-02T03:04:05Z")  # kept
+        self.assertTrue(all(v == VERSION for k, v in added.items() if k != first))  # new: this build
+        history = json.loads((self.data / "part-history.json").read_text(encoding="utf-8"))
+        self.assertEqual(history, added)  # saved back for next time
+        self.assertNotIn("_history", card)
+
     def test_part_shape_matches_claude_md(self) -> None:
         self.run_tool()
         card = json.loads(self.out.read_text(encoding="utf-8"))

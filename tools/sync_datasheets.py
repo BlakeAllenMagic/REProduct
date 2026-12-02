@@ -485,8 +485,12 @@ def report_markdown(outcomes: list[Outcome], data_changed: bool) -> str:
 
 
 def visible(linecard: dict[str, Any]) -> str:
-    """linecard.json without its dataVersion, for "did anything change?"."""
-    return json.dumps({k: v for k, v in linecard.items() if k != "dataVersion"}, sort_keys=True)
+    """linecard.json without its dataVersion, for "did anything change?".
+
+    Keys starting with "_" (build_linecard's "_history") are build-only and
+    never written to linecard.json, so they're left out too."""
+    return json.dumps({k: v for k, v in linecard.items() if k != "dataVersion" and not k.startswith("_")},
+                      sort_keys=True)
 
 
 def main(argv: list[str] | None = None) -> int:

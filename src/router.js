@@ -1,4 +1,4 @@
-// Hash-based routing: #/  #/shortlist  #/rf  #/digital  #/power  #/category/<id>
+// Hash-based routing: #/  #/shortlist  #/npi  #/rf  #/digital  #/power  #/category/<id>
 // #/category/<id>/<manufacturer> (one manufacturer's parts)  #/part/<id>
 //
 // Why the hash: the part after # never goes to a server, so a static host
@@ -21,6 +21,7 @@ export function parseHash(hash) {
   const [kind, rawId, ...rest] = path.split('/');
   if (kind === 'settings' && !rawId) return { name: 'settings' };
   if (kind === 'shortlist' && !rawId) return { name: 'shortlist' };
+  if (kind === 'npi' && !rawId) return { name: 'npi' };
   // The home screen with a chosen diagram. Plain #/ shows the last one used.
   if (diagramName(kind) && !rawId) return { name: 'home', diagram: diagramName(kind) };
   // One manufacturer's parts of a category ("By Manufacturer" on the home screen).
@@ -40,6 +41,7 @@ export function hrefFor(name, id, manufacturer) {
   if (name === 'home') return id ? `#/${id}` : '#/';
   if (name === 'settings') return '#/settings';
   if (name === 'shortlist') return '#/shortlist';
+  if (name === 'npi') return '#/npi';
   const base = `#/${name}/${encodeURIComponent(id)}`;
   return manufacturer ? `${base}/${encodeURIComponent(manufacturer)}` : base;
 }
