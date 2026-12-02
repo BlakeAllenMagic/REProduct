@@ -239,13 +239,15 @@ def lo_chain(prefix):
 
 # ---------------- RF: one superheterodyne transceiver ----------------
 # Receive runs left to right along row 0, transmit right to left along row 2,
-# both from and back to one antenna (row 0, column 0) through the switch /
-# diplexer below it (row 1, column 0). The shared LO sits in the middle: the synthesizer feeds the LO
+# both through the switch / diplexer (row 1, column 1), which sits between
+# them: receive goes straight up from it into the limiter, transmit comes
+# straight up into it from the coupler, mirror images of each other. The
+# antenna is a standard block to its left (row 1, column 0). The shared LO sits in the middle: the synthesizer feeds the LO
 # divider, which feeds the RX mixer above it and the TX mixer below it. The
 # ADC / DAC (row 1, column 6) joins the two IF stages to the digital side.
 rf_body = [
-    block("rf_antenna", "Antenna", "antenna", 0, 0),
-    block("fe_switch", "Switch /|Diplexer", "diplexer", 0, 1),
+    block("rf_antenna", "Antenna", "antenna", 0, 1),
+    block("fe_switch", "Switch /|Diplexer", "diplexer", 1, 1),
     block("rx_limiter", "Limiter /|Bias Tee", "limiter", 1, 0),
     block("rf_filter", "RF Filter", "filter", 2, 0),
     block("lna", "LNA", "amp", 3, 0),
@@ -262,24 +264,24 @@ rf_body = [
     block("tx_isolator", "Isolator /|Load", "isolator", 2, 2),
     block("tx_coupler", "Coupler /|Detector", "coupler", 1, 2),
 ]
-c0 = bx(0) + W // 2
+c1 = bx(1) + W // 2
 c6 = bx(6) + W // 2
 rf_wires = (
-    [both(f"M{c0} {by(0) + H + 2} V{by(1) - 2}")]                                         # antenna <-> switch
-    + [arrow(f"M{right(0)} {mid(1)} H{bx(1) + W // 2} V{by(0) + H + 2}")]                  # switch into receive
+    [both(f"M{right(0) + 2} {mid(1)} H{bx(1) - 2}")]                                      # antenna <-> switch
+    + [arrow(f"M{c1} {by(1)} V{by(0) + H + 2}")]                                          # switch up into receive
     + chain(0, [1, 2, 3, 4, 5, 6])
     + [arrow(f"M{c6} {by(0) + H} V{by(1) - 2}")]                                          # IF amp down to the ADC
     + [arrow(f"M{c6} {by(1) + H} V{by(2) - 2}")]                                          # DAC down to the TX IF amp
     + [arrow(f"M{bx(a)} {mid(2)} H{right(b) + 2}") for a, b in [(6, 5), (5, 4), (4, 3), (3, 2), (2, 1)]]
-    + [arrow(f"M{bx(1)} {mid(2)} H{c0} V{by(1) + H + 2}")]                                # transmit back to the switch
+    + [arrow(f"M{c1} {by(2)} V{by(1) + H + 2}")]                                          # transmit up into the switch
     + [arrow(f"M{right(4)} {mid(1)} H{bx(5) - 2}")]                                       # synthesizer to the LO divider
     + [arrow(f"M{bx(5) + W // 2} {by(1)} V{by(0) + H + 2}")]                              # LO up into the RX mixer
     + [arrow(f"M{bx(5) + W // 2} {by(1) + H} V{by(2) - 2}")]                              # LO down into the TX mixer
     + [both(f"M{right(6) + 2} {mid(1)} H{right(6) + 52}")]                                # to and from the digital side
 )
 rf_notes = [
-    note(bx(1) + W // 2 + 10, mid(1) - 14, "Receive", "start"),
-    note((c0 + bx(1)) // 2 + 6, mid(2) + 22, "Transmit"),
+    note(c1 + 10, (by(0) + H + by(1)) // 2 + 4, "Receive", "start"),
+    note(c1 + 10, (by(1) + H + by(2)) // 2 + 4, "Transmit", "start"),
     note(bx(4) + W // 2, by(1) + H + 20, "Shared LO"),
     note(right(6) + 34, mid(1) + 26, "Digital"),
 ]
