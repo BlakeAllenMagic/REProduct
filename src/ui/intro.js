@@ -34,6 +34,7 @@ export function playIntro() {
   const plate = document.createElement('div');
   plate.className = 'intro-plate';
   plate.innerHTML = logoSvg; // our own file, shipped with the app
+  box.append(plate);
 
   let done = false;
   const leave = () => {
@@ -44,28 +45,31 @@ export function playIntro() {
     setTimeout(() => box.remove(), FADE_MS);
   };
   const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-  // DEMO ONLY: the detonation instead of the logo intro (src/demo/nuke/); the
-  // logo forms in its fallout at the end. Set to false (or delete these
-  // lines) to go back to the plain intro. The detonation ends the intro
-  // itself; 22 s is only a safety net. ?debug in the address plays it even
-  // under automation, and measures it (src/demo/nuke/debug.js).
+  const timer = setTimeout(leave, reduce ? QUICK_MS : PLAY_MS);
+  // DEMO-START: dev branch only. The explosion intro (src/demo/) replaces the
+  // logo animation; the logo forms in its fallout at the end. This block,
+  // src/demo/, demo/ and the "three" package never go to main:
+  // demo/release-to-main.sh removes them in every release. To turn it off on
+  // dev, set DEMO_NUKE to false. ?debug in the address plays it even under
+  // automation, and measures it (src/demo/nuke/debug.js).
   const DEMO_NUKE = !reduce && (!navigator.webdriver || location.search.includes('debug'));
-  if (!DEMO_NUKE) box.append(plate);
-  let timer = setTimeout(leave, reduce ? QUICK_MS : DEMO_NUKE ? 22000 : PLAY_MS);
   if (DEMO_NUKE) {
+    clearTimeout(timer);
+    plate.remove(); // not shown: the detonation starts on a dark screen
+    setTimeout(leave, 22000); // the detonation ends the intro itself; this is only a safety net
     performance.mark('intro-start');
-    box.style.background = '#000'; // dark while it loads: the detonation starts from a dark frame
+    box.style.background = '#000';
     const plainIntro = () => {
       // No WebGL 2 (or the code didn't load): the plain logo intro instead.
       box.style.background = '';
-      box.append(plate);
-      clearTimeout(timer);
-      timer = setTimeout(leave, PLAY_MS);
+      box.append(plate); // re-inserted, so its animation starts from the beginning
+      setTimeout(leave, PLAY_MS);
     };
     import('../demo/nuke/intro-hook.js')
       .then((m) => m.playNuke(box, leave, plainIntro))
       .catch(plainIntro);
   }
+  // DEMO-END
   box.addEventListener('click', () => {
     clearTimeout(timer);
     leave();
