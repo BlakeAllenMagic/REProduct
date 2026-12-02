@@ -23,6 +23,7 @@
     <path d="M550 92 H600" marker-start="url(#arrow)" marker-end="url(#arrow)" />
     <path d="M118 184 V130" marker-end="url(#arrow)" />
     <path d="M374 130 V182" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+    <path d="M502 182 V156 H398 V130" marker-end="url(#arrow)" />
   </g>
   <text x="20" y="78" class="diagram-note" text-anchor="start">RF</text>
   <text x="606" y="97" class="diagram-note" text-anchor="start">Host</text>
@@ -62,5 +63,10 @@
     <rect x="328" y="184" width="92" height="72" rx="10" class="block-bg" />
     <path class="block-symbol" d="M356 202 h36 v16 h-36 Z M360 205 h7 v8 h-7 Z M371 205 h7 v8 h-7 Z M382 205 h7 v8 h-7 Z M359 218 v4 M365 218 v4 M371 218 v4 M377 218 v4 M383 218 v4 M389 218 v4" />
     <text x="374" y="247" class="block-label">Memory</text>
+  </g>
+  <g data-block="dg_image_sensor" class="block">
+    <rect x="456" y="184" width="92" height="72" rx="10" class="block-bg" />
+    <path class="block-symbol" d="M488 194 h28 v24 h-28 Z M493 199 h18 v14 h-18 Z M499 199 v14 M505 199 v14 M493 206 h18" />
+    <text x="502" y="236" class="block-label block-label-2"><tspan x="502">Image</tspan><tspan x="502" dy="13">Sensor</tspan></text>
   </g>
 </svg>

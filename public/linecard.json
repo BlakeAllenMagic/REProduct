@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-12-02T04:05:46Z",
+  "dataVersion": "2026-12-02T04:10:39Z",
   "groups": [
     "RF",
     "Power",
@@ -3896,6 +3896,105 @@
         {
           "key": "status",
           "label": "Status",
+          "type": "text"
+        },
+        {
+          "key": "notes",
+          "label": "Notes",
+          "type": "text"
+        },
+        {
+          "key": "eccn",
+          "label": "ECCN",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "image_sensor",
+      "name": "Image Sensors",
+      "group": "Optical",
+      "blocks": [
+        "dg_image_sensor"
+      ],
+      "specs": [
+        {
+          "key": "family",
+          "label": "Type",
+          "type": "text"
+        },
+        {
+          "key": "resolution_mp",
+          "label": "Resolution",
+          "unit": "MP",
+          "type": "number",
+          "sort": "desc"
+        },
+        {
+          "key": "pixels",
+          "label": "Pixels",
+          "type": "text"
+        },
+        {
+          "key": "pixel_um",
+          "label": "Pixel Size",
+          "unit": "µm",
+          "type": "number"
+        },
+        {
+          "key": "optical_format",
+          "label": "Optical Format",
+          "type": "text"
+        },
+        {
+          "key": "frame_rate_fps",
+          "label": "Frame Rate",
+          "unit": "fps",
+          "type": "number",
+          "sort": "desc"
+        },
+        {
+          "key": "bit_depth",
+          "label": "Bit Depth",
+          "type": "text"
+        },
+        {
+          "key": "output",
+          "label": "Output",
+          "type": "text"
+        },
+        {
+          "key": "power_w",
+          "label": "Power",
+          "unit": "W",
+          "type": "number",
+          "sort": "asc"
+        },
+        {
+          "key": "temp_range",
+          "label": "Temp Range",
+          "type": "text"
+        },
+        {
+          "key": "grade",
+          "label": "Grade",
+          "type": "text"
+        },
+        {
+          "key": "tid_krad",
+          "label": "TID",
+          "unit": "krad",
+          "type": "number",
+          "sort": "desc"
+        },
+        {
+          "key": "see",
+          "label": "SEE",
+          "type": "text"
+        },
+        {
+          "key": "package",
+          "label": "Package",
           "type": "text"
         },
         {
@@ -114493,6 +114592,101 @@
         "sha256": "912091f64988b12ee252ddd659f1e2ba6fd5cc6ea407469bf25a36ca6cf53912",
         "bytes": 2395376,
         "updated": "2026-12-02",
+        "changed": null
+      }
+    },
+    {
+      "id": "teledyne-emerald67musv",
+      "category": "image_sensor",
+      "manufacturer": "Teledyne e2v",
+      "mpn": "Emerald 67M USV",
+      "description": "67 MP (8K x 8K) global-shutter CMOS image sensor upscreened for space",
+      "specs": {
+        "family": "CMOS, global shutter",
+        "resolution_mp": 67,
+        "pixels": "8192 x 8192",
+        "pixel_um": 2.5,
+        "optical_format": "APS-C",
+        "frame_rate_fps": 65,
+        "bit_depth": "8/10/12-bit",
+        "output": "LVDS, up to 34 channels",
+        "power_w": 3.5,
+        "grade": "ECSS 9020-like or NASA INST-002 Class 3",
+        "package": "Ceramic µPGA, 37 x 42 mm",
+        "notes": "Mono or color; 2.5 e- noise; up to 64 ROIs; ≤ 3.5 W",
+        "eccn": "Uncontrolled"
+      },
+      "productUrl": "https://www.teledynespaceimaging.com/en-us/products/industrial-image-sensors-upscreened-for-space",
+      "datasheet": {
+        "sourceUrl": "https://www.teledynespaceimaging.com/en-us/Products_/Documents/Industrial%20Image%20Sensors%20Upscreened%20for%20Space/Emerald%2067M%20USV%20flyer.pdf",
+        "file": null,
+        "sha256": null,
+        "bytes": null,
+        "updated": null,
+        "changed": null
+      }
+    },
+    {
+      "id": "teledyne-emeraldgen212musv",
+      "category": "image_sensor",
+      "manufacturer": "Teledyne e2v",
+      "mpn": "Emerald Gen2 12M USV",
+      "description": "12 MP global-shutter CMOS image sensor upscreened for space",
+      "specs": {
+        "family": "CMOS, global shutter",
+        "resolution_mp": 12,
+        "pixels": "4096 x 3072",
+        "pixel_um": 2.8,
+        "optical_format": "1\"",
+        "frame_rate_fps": 70,
+        "bit_depth": "8/10/12-bit",
+        "output": "LVDS, MIPI CSI-2",
+        "power_w": 1.2,
+        "grade": "ECSS 9020-like or NASA INST-002 Class 3",
+        "package": "CLGA, 20 x 21 mm",
+        "notes": "Mono or color; < 3 e- noise; < 1.2 W",
+        "eccn": "Uncontrolled"
+      },
+      "productUrl": "https://www.teledynespaceimaging.com/en-us/products/industrial-image-sensors-upscreened-for-space",
+      "datasheet": {
+        "sourceUrl": "https://www.teledynespaceimaging.com/en-us/Products_/Documents/Industrial%20Image%20Sensors%20Upscreened%20for%20Space/Emerald%20Gen2%2012M%20USV%20flyer.pdf",
+        "file": null,
+        "sha256": null,
+        "bytes": null,
+        "updated": null,
+        "changed": null
+      }
+    },
+    {
+      "id": "teledyne-ruby13musv",
+      "category": "image_sensor",
+      "manufacturer": "Teledyne e2v",
+      "mpn": "Ruby 1.3M USV",
+      "description": "1.3 MP rad-tolerant CMOS image sensor for star trackers and monitoring cameras",
+      "specs": {
+        "family": "CMOS, global or rolling shutter",
+        "resolution_mp": 1.3,
+        "pixels": "1280 x 1024",
+        "pixel_um": 5.3,
+        "optical_format": "1/1.8\"",
+        "frame_rate_fps": 60,
+        "bit_depth": "10-bit",
+        "output": "Parallel",
+        "power_w": 0.2,
+        "grade": "ECSS 9020-like or NASA INST-002 Class 3",
+        "tid_krad": 20,
+        "see": "SEL-free below 40 MeV·cm²/mg",
+        "package": "CLCC, 12.7 x 12.7 mm",
+        "notes": "Mono or color; HDR; < 200 mW",
+        "eccn": "Uncontrolled"
+      },
+      "productUrl": "https://www.teledynespaceimaging.com/en-us/products/industrial-image-sensors-upscreened-for-space",
+      "datasheet": {
+        "sourceUrl": "https://www.teledynespaceimaging.com/en-us/Products_/Documents/Industrial%20Image%20Sensors%20Upscreened%20for%20Space/Ruby%201.3M%20USV%20flyer.pdf",
+        "file": null,
+        "sha256": null,
+        "bytes": null,
+        "updated": null,
         "changed": null
       }
     }

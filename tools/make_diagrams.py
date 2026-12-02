@@ -92,6 +92,10 @@ def symbol(kind, cx, cy):
     elif kind == "antenna":
         # a dipole-style antenna: a triangle on a mast
         p(f"M{cx-12} {cy-12} H{cx+12} L{cx} {cy+2} Z M{cx} {cy+2} V{cy+14}")
+    elif kind == "sensor":
+        # an image sensor: a chip with a pixel grid
+        p(f"M{cx-14} {cy-12} h28 v24 h-28 Z M{cx-9} {cy-7} h18 v14 h-18 Z "
+          f"M{cx-3} {cy-7} v14 M{cx+3} {cy-7} v14 M{cx-9} {cy} h18")
     elif kind == "cpu":
         # a chip: a square with pins on every side
         p(f"M{cx-10} {cy-10} h20 v20 h-20 Z M{cx-4} {cy-4} h8 v8 h-8 Z")
@@ -281,7 +285,7 @@ rf_notes = [
 ]
 rf = svg("RF", by(2) + H + 20, rf_body, rf_wires, rf_notes)
 
-# ---------------- Digital: RF <-> ADC / DAC <-> DMUX <-> processor <-> fiber <-> host; memory; clock ----------------
+# ---------------- Digital: RF <-> ADC / DAC <-> DMUX <-> processor <-> fiber <-> host; memory, image sensor; clock ----------------
 dg_body = [
     block("dg_converter", "ADC / DAC", "adc", 0, 0),
     block("dg_dmux", "DMUX", "dmux", 1, 0),
@@ -289,6 +293,7 @@ dg_body = [
     block("dg_fiber", "Fiber Optic", "fiber", 3, 0),
     block("dg_clock", "Clock", "osc", 0, 1),
     block("dg_memory", "Memory", "memory", 2, 1),
+    block("dg_image_sensor", "Image|Sensor", "sensor", 3, 1),
 ]
 dg_wires = (
     [both(f"M20 {mid(0)} H{bx(0) - 2}")]
@@ -296,6 +301,9 @@ dg_wires = (
     + [both(f"M{right(3) + 2} {mid(0)} H{right(3) + 52}")]
     + [arrow(f"M{bx(0) + W // 2} {by(1)} V{by(0) + H + 2}")]                              # sample clock
     + [both(f"M{bx(2) + W // 2} {by(0) + H + 2} V{by(1) - 2}")]                           # processor <-> memory
+    # image sensor -> processor: up from the sensor, left, then up into the
+    # processor beside the memory link
+    + [arrow(f"M{bx(3) + W // 2} {by(1) - 2} V{by(0) + H + 28} H{bx(2) + W // 2 + 24} V{by(0) + H + 2}")]
 )
 dg_notes = [
     note(20, mid(0) - 14, "RF", "start"),

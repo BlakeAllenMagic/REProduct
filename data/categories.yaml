@@ -918,3 +918,27 @@ categories:
       - { key: status, label: "Status", type: text }
       - { key: notes, label: "Notes", type: text }
       - { key: eccn, label: "ECCN", type: text }
+
+  # CMOS image sensors (Teledyne e2v, upscreened for space). Filled in by hand.
+  # On the Digital tab: the Image Sensor block, feeding the Processor.
+  - id: image_sensor
+    name: "Image Sensors"
+    group: Optical
+    blocks: [dg_image_sensor]
+    specs:
+      - { key: family, label: "Type", type: text }
+      - { key: resolution_mp, label: "Resolution", unit: "MP", type: number, sort: desc }
+      - { key: pixels, label: "Pixels", type: text }
+      - { key: pixel_um, label: "Pixel Size", unit: "µm", type: number }
+      - { key: optical_format, label: "Optical Format", type: text }
+      - { key: frame_rate_fps, label: "Frame Rate", unit: "fps", type: number, sort: desc }
+      - { key: bit_depth, label: "Bit Depth", type: text }
+      - { key: output, label: "Output", type: text }
+      - { key: power_w, label: "Power", unit: "W", type: number, sort: asc }
+      - { key: temp_range, label: "Temp Range", type: text }
+      - { key: grade, label: "Grade", type: text }
+      - { key: tid_krad, label: "TID", unit: "krad", type: number, sort: desc }
+      - { key: see, label: "SEE", type: text }
+      - { key: package, label: "Package", type: text }
+      - { key: notes, label: "Notes", type: text }
+      - { key: eccn, label: "ECCN", type: text }
