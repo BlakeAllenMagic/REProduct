@@ -53,46 +53,40 @@ const stats = (ms) => ({
   over20: ms.filter((m) => m > 20).length,
 });
 const t0 = data.t0 ?? 0;
-const handover = data.events.find((e) => e.kind === 'handover')?.ts ?? Infinity;
-const frames = data.sampler.map((f) => ({ ts: +(f.t - t0).toFixed(1), ms: +f.ms.toFixed(1), heap: f.heap })).filter((f) => f.ts >= 0);
-const logoStart = data.events.find((e) => e.kind === 'logo-start')?.ts ?? 0;
-const held = frames.filter((f) => f.ts < logoStart);
-const logo = frames.filter((f) => f.ts >= logoStart && f.ts < handover);
-const trans = frames.filter((f) => f.ts >= handover && f.ts < handover + 600);
-const boom = frames.filter((f) => f.ts >= handover + 600 && f.ts < handover + 1600);
-console.log('KHR_parallel_shader_compile:', data.glParallel);
-console.log('\nFrame times (rAF intervals; software GPU):');
-if (held.length) console.log('  held card (0 .. logo start)   ', stats(held.slice(1).map((f) => f.ms)), '(logo not moving yet)');
-console.log('  logo animating (.. handover)  ', stats(logo.slice(1).map((f) => f.ms)));
-console.log('  transition (handover .. +0.6 s)', stats(trans.map((f) => f.ms)));
-console.log('  explosion  (first 1 s)         ', stats(boom.map((f) => f.ms)));
-console.log('\nFrames over 16.7 ms while the logo animates (timestamp from intro start):');
-for (const f of logo.slice(1)) if (f.ms > 16.7) console.log(`  ${f.ts} ms: ${f.ms} ms`);
-console.log('\nSetup steps and events (main thread):');
-for (const e of data.events.filter((e) => !e.kind.startsWith('gl:') && e.kind !== 'longtask')) console.log(`  ${e.ts} ms  ${e.kind}${e.ms !== '' ? `  ${e.ms} ms` : ''}`);
-const gl = data.events.filter((e) => e.kind.startsWith('gl:'));
-const glMs = gl.reduce((a, e) => a + e.ms, 0);
-console.log(`\nShader compile/link stalls: ${gl.length} calls, ${glMs.toFixed(0)} ms total`);
-const buckets = {};
-for (const e of gl) {
-  const k = e.ts < handover ? 'during logo' : e.ts < handover + 600 ? 'during transition' : 'after detonation';
-  buckets[k] = (buckets[k] ?? 0) + e.ms;
-}
-console.log('  by phase (ms):', Object.fromEntries(Object.entries(buckets).map(([k, v]) => [k, +v.toFixed(0)])));
-for (const e of gl.filter((e) => e.ts >= handover)) console.log(`  after load: ${e.ts} ms ${e.kind} ${e.ms} ms`);
-console.log('\nLong tasks (>50 ms):');
-for (const e of data.events.filter((e) => e.kind === 'longtask')) console.log(`  ${e.ts} ms: ${e.ms} ms`);
-const nf = data.frames.filter((f) => f.js !== '');
-const byPhase = (p) => nf.filter((f) => f.phase === p);
-for (const p of ['transition', 'explosion']) {
-  const f = byPhase(p);
-  if (!f.length) continue;
-  console.log(`\nDrawn frames, ${p}: ${f.length}; JS per frame avg ${(f.reduce((a, x) => a + x.js, 0) / f.length).toFixed(2)} ms, p95 ${pct(f.map((x) => x.js), 0.95).toFixed(2)} ms; draw calls ${[...new Set(f.map((x) => x.calls))].join('/')}; programs ${[...new Set(f.map((x) => x.programs))].join('/')}; volume samples/frame ${[...new Set(f.map((x) => x.samples))].slice(0, 3).join('/')}`);
-}
-const heapGrowth = (fr) => {
-  let g = 0;
-  for (let i = 1; i < fr.length; i++) if (fr[i].heap > fr[i - 1].heap) g += fr[i].heap - fr[i - 1].heap;
-  return fr.length > 1 ? Math.round(g / (fr.length - 1)) : 0;
+const det = data.events.find((e) => e.kind === 'detonation')?.ts ?? 0;
+// rAF frame times by phase (the debug log's phase for each frame).
+const phaseOf = (ts) => {
+  const f = data.frames.filter((x) => x.ts <= ts).pop();
+  return f ? f.phase : 'loading';
 };
-console.log(`\nJS heap growth per frame (allocation proxy): logo ${heapGrowth(logo)} B, transition ${heapGrowth(trans)} B, explosion ${heapGrowth(boom)} B`);
+const frames = data.sampler.map((f) => ({ ts: +(f.t - t0).toFixed(1), ms: +f.ms.toFixed(1) })).filter((f) => f.ts >= 0);
+for (const f of frames) f.phase = f.ts < det ? 'loading' : phaseOf(f.ts);
+console.log('KHR_parallel_shader_compile:', data.glParallel);
+console.log(`\nDetonation starts at ${det} ms (dark screen before that, while loading).`);
+console.log('\nFrame times by phase (rAF intervals; software GPU, so GPU-bound frames are slow here):');
+for (const ph of ['loading', 'explosion', 'logo-forming', 'text-rising', 'hold']) {
+  const ms = frames.filter((f) => f.phase === ph).map((f) => f.ms);
+  if (ms.length) console.log(`  ${ph.padEnd(13)}`, stats(ms));
+}
+console.log('\nSetup steps and events (main thread):');
+for (const e of data.events.filter((e) => !e.kind.startsWith('gl:') && e.kind !== 'longtask')) console.log(`  ${e.ts} ms  ${e.kind}${e.ms !== '' ? `  ${e.ms} ms` : ''}${e.detail ? '  ' + e.detail : ''}`);
+const gl = data.events.filter((e) => e.kind.startsWith('gl:') && e.ts > det);
+console.log(`\nShader compile/link stalls after the start: ${gl.length}`);
+const drawn = data.frames.filter((f) => f.js !== '');
+const after = drawn.filter((f) => f.ts > det);
+console.log(`Shader programs after the start: ${[...new Set(after.map((f) => f.programs))].join('/')} (one value = nothing compiled mid-sequence)`);
+console.log('\nPer phase (main thread, hardware-independent):');
+for (const ph of ['explosion', 'logo-forming', 'text-rising', 'hold']) {
+  const f = drawn.filter((x) => x.phase === ph);
+  if (!f.length) continue;
+  const js = f.map((x) => x.js);
+  console.log(`  ${ph.padEnd(13)} frames ${f.length}; JS avg ${(js.reduce((a, b) => a + b, 0) / js.length).toFixed(2)} ms, p95 ${pct(js, 0.95).toFixed(2)}, max ${Math.max(...js).toFixed(2)}; draw calls ${[...new Set(f.map((x) => x.calls))].join('/')}`);
+}
+const lf = drawn.filter((x) => x.phase === 'logo-forming');
+const spikes = lf.filter((x) => x.js > 4 || x.ms > 20);
+console.log(`\nLogo forming (step 3): ${spikes.length} frames with JS > 4 ms or frame > 20 ms`);
+for (const x of spikes.slice(0, 15)) console.log(`  ${x.ts} ms: frame ${x.ms} ms, JS ${x.js} ms, ${x.calls} draw calls`);
+const lt = data.events.filter((e) => e.kind === 'longtask');
+console.log('\nLong tasks (>50 ms):');
+for (const e of lt) console.log(`  ${e.ts} ms (${phaseOf(e.ts)}): ${e.ms} ms`);
 if (errors.length) console.log('\nPage errors:', errors);

@@ -769,3 +769,68 @@ counter on a real device: `demo/nuke.html` shows it.
 - **"Over 16.7 ms" frames on the logo:** the remaining ones are 16.8 ms, which is the test browser's timer granularity, not dropped frames.
 - **One transition frame still runs 33 to 50 ms here:** a Chrome trace shows it's the headless software compositor reading the WebGL canvas back (`GLES2::ReadPixels` on every commit, 66 ms the first time). Hardware-composited browsers don't do that readback.
 - **Explosion frames (150 to 230 ms here):** the software GPU running the raymarch. This is what the `?debug` run on real hardware needs to show.
+
+---
+
+# Part 5: logo born from the fallout (new timeline)
+
+**Brief:**
+- **New order:** the detonation starts immediately, with no logo first. The full explosion plays. At about 8 to 9 s the logo forms in the fallout above where the text will sit. The text rises in below it, then logo and text hold as one lockup for about 3 s.
+- **Removed:** the logo-to-detonation handover (part 3) is deleted: `handoff.js`, its shader and passes, and `demo/handoff-frames.mjs`.
+- **Scoring:** "logo integration" and "legibility", from frames at 8, 9, 10 and 12 s.
+- **Debug:** keep `?debug` working and flag spikes while the logo forms.
+
+**What was kept:** the opening camera move (centred on the detonation point, then tilting up as the fireball rises). It works without the logo.
+
+## How it's built (`title.js`)
+
+**Logo geometry:** SVGLoader turns the logo's own SVG paths into shapes. The stroked frame becomes a rectangle with a rectangular hole. ExtrudeGeometry gives them the text's depth and bevel in the same world units: the settings are divided by the SVG-to-text scale. `scale.y = -1` turns SVG's y-down coordinates upright, and Three.js flips the face winding for mirrored objects by itself.
+
+**Materials:** the same ember-metal materials and lights as the letters. The logo's grey parts glow a little yellower, so its two tones still read. The texture coordinates are scaled so the hot-metal grain matches the letters'.
+
+**Forming:**
+- About 2,400 embers and 450 soft smoke puffs fly from the fallout (behind and above, toward the cap) to random points on the logo's front faces. Each follows a curved path with its own delay, computed on the GPU from time alone.
+- They fade in as they approach and vanish as they land, while the solid logo fades in white-hot (8.5 to 9.1 s) and cools to ember orange.
+
+**Lockup:**
+- Logo above (60% of the text's width), a gap of half a letter height, then the two lines.
+- The whole block is sized together to fit the screen and floats together.
+- The text rises in from the ground at 9.35 s.
+
+**Legibility:** a soft, dark, rounded backing haze behind the logo, plus the existing dark outline.
+
+**Timeline:**
+- **Loading:** about 0.5 to 1 s on a dark screen (noise worker, shader warm-up at 1 x 1 px, buffer allocation).
+- **Detonation:** at 0 s.
+- **Logo:** forms from 8 s.
+- **Text:** rises at 9.35 s.
+- **End:** 13.8 s.
+
+## Iterations
+
+| Item | L1 | L2 | L3 |
+|---|---|---|---|
+| Logo integration | 6 | 6 | 8 |
+| Legibility | 8 | 8 | 9 |
+
+- **L1:** the lockup works.
+  - **Problem:** the smoke read as hard black dots over the whole cap, and particles appeared at full strength at once.
+  - **Problem:** the white-hot moment blew out.
+- **L2:** smoke made larger and softer, embers start closer and fade in on approach, peak heat halved. Black dots remained.
+- **L3:** the cause wasn't the smoke at all. Three.js's AdditiveBlending also adds to the alpha channel, so every ember marked its pixel as covering the scene, and the composite darkened behind it. The embers now use custom blending that adds light but leaves alpha alone.
+  - **Result:** embers rise out of the cap at 8.3 s, swarm into the logo's outline at 8.6 s, and the logo is forged white-hot at 9 s, then cools.
+
+## Performance (`?debug` / `demo/perf-intro.mjs`)
+
+**Flagged while forming:** draw calls rose from 19 to 44 while the logo formed, and to 84 with the text. Extruded geometry has a face group and a side group per letter and per logo piece. `mergeGroups` brings that to 2 draws per mesh, after sampling the ember targets.
+
+| Phase | JS per frame (avg / max) | Draw calls |
+|---|---|---|
+| Explosion | 1.5 / 7.5 ms | 19 |
+| Logo forming | 1.3 / 2.2 ms | 26 to 30 (was 44) |
+| Text rising | 0.95 / 1.1 ms | 28 to 30 (was 84) |
+| Hold | 0.84 / 1.7 ms | 28 (was 82) |
+
+**Main thread:** no shaders compile after the start (18 programs throughout), and no main-thread spikes while the logo forms.
+
+**Frame times here:** 300 to 400 ms, but that's the software GPU and the same in every phase. The `volume_samples`, `draw_calls` and `phase` columns in `frametimes.csv` from real hardware will show whether step 3 adds GPU cost (the title pass's multisampled target and the particles).

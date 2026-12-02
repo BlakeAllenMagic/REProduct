@@ -505,7 +505,6 @@ uniform float uCrush;      // how much of the darkest range goes to black
 uniform float uSplit;      // teal-orange strength
 uniform float uVignette;
 uniform float uGrain;
-uniform float uStrength;   // 0: untouched (the logo intro's own colours), 1: full grade
 
 float sat(float x) { return clamp(x, 0.0, 1.0); }
 float hash(vec2 p) {
@@ -515,8 +514,7 @@ float hash(vec2 p) {
 }
 
 void main() {
-  vec3 c0 = clamp(texture(tDiffuse, vUv).rgb, 0.0, 1.0); // additive embers can exceed 1; the curves below assume 0..1
-  vec3 c = c0;
+  vec3 c = clamp(texture(tDiffuse, vUv).rgb, 0.0, 1.0); // additive embers can exceed 1; the curves below assume 0..1
   // Crush the blacks: everything below uCrush goes to black, the rest is
   // stretched back to full range, with a gentle S-curve for contrast.
   c = max(c - uCrush, 0.0) / (1.0 - uCrush);
@@ -534,77 +532,5 @@ void main() {
   // Film grain: fresh every frame, strongest in the mid-tones.
   float g = hash(vUv * vec2(1913.0, 1087.0) + fract(uTime * 13.7) * 91.0) - 0.5;
   c += g * uGrain * (0.4 + 0.6 * (1.0 - abs(luma - 0.45) * 2.0));
-  fragColor = vec4(mix(c0, max(c, 0.0), uStrength), 1.0);
-}`;
-
-// The logo-to-detonation handover (src/demo/nuke/handoff.js), in display
-// space after tone mapping, so its first frame is exactly the intro's
-// colours. Layers: the intro as drawn (background, card, logo), the logo's
-// ink heating up and glowing, the camera stopping down (everything else
-// darkens), light flaring behind the logo from its centre, the logo washing
-// out to white, then that white fading to reveal the explosion, which at
-// that moment is a fireball at exactly the logo's spot.
-export const handoffFrag = /* glsl */ `
-precision highp float;
-precision highp sampler3D;
-in vec2 vUv;
-out vec4 fragColor;
-uniform sampler2D tDiffuse;  // the explosion, tone-mapped
-uniform sampler2D tPlate;    // the intro as the page showed it
-uniform sampler2D tInk;      // the logo alone, with a margin
-uniform sampler3D uNoise;
-uniform vec4 uInkRect;       // the ink texture's rectangle in screen UV
-uniform vec2 uCenter;        // the logo's centre in screen UV
-uniform float uAspect, uTime;
-uniform float uHeat, uDim, uShimmer, uFlash, uFlashR, uWash, uCover, uAfter;
-
-float sat(float x) { return clamp(x, 0.0, 1.0); }
-
-// The ink's emission colour as it heats: its own colour -> deep red ->
-// orange -> yellow -> white-hot (the same blackbody order as the fireball).
-vec3 heatRamp(float h, vec3 own) {
-  vec3 c = mix(own, vec3(0.5, 0.05, 0.02), smoothstep(0.0, 0.3, h));
-  c = mix(c, vec3(1.0, 0.4, 0.06), smoothstep(0.25, 0.55, h));
-  c = mix(c, vec3(1.0, 0.8, 0.4), smoothstep(0.5, 0.8, h));
-  return mix(c, vec3(1.0, 0.98, 0.94), smoothstep(0.78, 1.0, h));
-}
-
-void main() {
-  vec3 scene = texture(tDiffuse, vUv).rgb;
-  vec2 d = (vUv - uCenter) * vec2(uAspect, 1.0);
-  float r2 = dot(d, d);
-  // Heat shimmer: hot air over the glowing logo bends the light, so the
-  // lookup wobbles a little near it (the same trick as the fireball's).
-  vec2 n = vec2(
-    texture(uNoise, vec3(vUv * 8.0, uTime * 0.9)).r,
-    texture(uNoise, vec3(vUv * 8.0 + 0.5, uTime * 0.9 + 0.3)).r
-  ) - 0.5;
-  vec2 uv = vUv + n * 0.007 * uShimmer * exp(-r2 * 5.0);
-  vec3 base = texture(tPlate, uv).rgb;
-  vec2 iuv = (uv - uInkRect.xy) / (uInkRect.zw - uInkRect.xy);
-  vec4 ink = texture(tInk, iuv);
-  float glow = textureLod(tInk, iuv, 4.5).a; // a blurred copy: the glow around it
-
-  // 1. Heat. Not-glowing things dim (the camera stopping down); the ink
-  //    glows with its heat colour, plus a soft halo once it's hot.
-  vec3 hot = heatRamp(uHeat, ink.a > 0.0 ? ink.rgb : vec3(0.1, 0.16, 0.36));
-  vec3 layer = base * (1.0 - 0.93 * uDim);
-  layer = mix(layer, hot, ink.a * smoothstep(0.0, 0.05, uHeat));
-  layer += hot * glow * 0.9 * smoothstep(0.3, 0.9, uHeat) * (1.0 - ink.a);
-
-  // 2. Flash from the logo's centre, behind it: lights the dark card and
-  //    background first, so the glowing letters stand out against it
-  //    (backlit), then the letters themselves wash out to white.
-  float f = uFlash * exp(-r2 / max(uFlashR * uFlashR, 1e-4));
-  layer += vec3(1.0, 0.95, 0.88) * f * 1.6 * (1.0 - 0.7 * ink.a * (1.0 - uWash));
-  layer = mix(layer, vec3(1.0, 0.98, 0.95), uWash * sat(f * 1.5 + uWash));
-
-  // The layer fades away to show the explosion behind it.
-  vec3 c = mix(scene, min(layer, vec3(1.0)), uCover);
-
-  // 4. Afterimage: the logo's shape burned into the flash for a few frames,
-  //    a faint darker, warm silhouette (like the dark spot left after
-  //    looking at something very bright), then gone.
-  c *= 1.0 - uAfter * 0.38 * textureLod(tInk, iuv, 1.5).a * vec3(0.75, 0.85, 1.0);
-  fragColor = vec4(c, 1.0);
+  fragColor = vec4(max(c, 0.0), 1.0);
 }`;

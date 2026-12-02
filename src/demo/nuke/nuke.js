@@ -17,13 +17,23 @@ import { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPa
 import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
 import { RenderPass } from 'three/examples/jsm/postprocessing/RenderPass.js';
 import { makeNoiseTexture } from './noise.js';
-import { compositeFrag, fullscreenVert, gradeFrag, handoffFrag, volumeFrag } from './shaders.js';
-import { createTitle } from './title.js';
+import { compositeFrag, fullscreenVert, gradeFrag, volumeFrag } from './shaders.js';
+import { createTitle, LOCKUP_END, LOGO_START, TITLE_START } from './title.js';
 import { createParticles } from './particles.js';
-import { createFragments, handoffParams } from './handoff.js';
 import { noteFrame, setGLInfo, setPhase, timed } from './debug.js';
 
-export const DURATION = 14; // the title rises at 10 s and holds for 3 s
+export const DURATION = LOCKUP_END; // logo forms at 8 s, text rises at 9.35 s, a 3 s hold, then the end
+
+// Phases, for the ?debug frame log: the logo forming over the heavy cloud is
+// the part to watch.
+function phaseAt(t) {
+  if (t < LOGO_START) return 'explosion';
+  if (t < TITLE_START) return 'logo-forming';
+  if (t < TITLE_START + 1.4) return 'text-rising';
+  return 'hold';
+}
+// One frame of each kind for warmUp(): explosion, logo forming, lockup.
+const WARM_UP_TIMES = [0.2, LOGO_START + 0.6, TITLE_START + 1.2];
 
 const smooth = (a, b, x) => {
   const t = Math.min(Math.max((x - a) / (b - a), 0), 1);
@@ -173,49 +183,12 @@ export function createNuke(canvas, { pixelCap = 1920, noiseData } = {}) {
         uSplit: { value: 1.3 },
         uVignette: { value: 0.45 },
         uGrain: { value: 0.045 },
-        uStrength: { value: 1 },
       },
     }),
   );
-  // The logo-to-detonation handover (handoff.js): display space, after tone
-  // mapping, then the logo's fragments, then the grade over everything.
-  const handoffPass = new ShaderPass(
-    new THREE.ShaderMaterial({
-      glslVersion: THREE.GLSL3,
-      vertexShader: fullscreenVert,
-      fragmentShader: handoffFrag,
-      uniforms: {
-        tDiffuse: { value: null },
-        tPlate: { value: null },
-        tInk: { value: null },
-        uNoise: { value: noise },
-        uInkRect: { value: new THREE.Vector4() },
-        uCenter: { value: new THREE.Vector2(0.5, 0.5) },
-        uAspect: { value: 16 / 9 },
-        uTime: { value: 0 },
-        uHeat: { value: 0 },
-        uDim: { value: 0 },
-        uShimmer: { value: 0 },
-        uFlash: { value: 0 },
-        uFlashR: { value: 0 },
-        uWash: { value: 0 },
-        uCover: { value: 0 },
-        uAfter: { value: 0 },
-      },
-    }),
-  );
-  handoffPass.enabled = false;
-  composer.addPass(handoffPass);
-  const fragPass = new RenderPass(new THREE.Scene(), camera);
-  fragPass.clear = false;
-  fragPass.enabled = false;
-  composer.addPass(fragPass);
   composer.addPass(grade);
-  let handoff = null; // set by setHandoff()
-  let warming = false; // warmUp(): draw everything, hidden or not
-  let fragments = null;
-  // Where the detonation point sits on screen in the opening shot (UV, y
-  // up): the logo's centre when coming from the intro, else the middle.
+  // Opening shot: the detonation point in the middle of the screen (UV),
+  // then the camera tilts up to the main framing as the fireball rises.
   const opening = new THREE.Vector2(0.5, 0.5);
 
   let width = 1, height = 1, scale = 0.5, sized = false;
@@ -255,9 +228,7 @@ export function createNuke(canvas, { pixelCap = 1920, noiseData } = {}) {
   function renderAt(clock, seed = clock) {
     const js0 = performance.now();
     renderer.info.reset();
-    setPhase(clock < 0 ? 'transition' : 'explosion');
-    // clock < 0: the handover before the detonation; the explosion itself
-    // starts at 0 (and is hidden under the logo layer until then).
+    setPhase(phaseAt(clock));
     const t = Math.max(clock, 0);
     const p = params(t);
     const u = volumeMat.uniforms;
@@ -328,7 +299,7 @@ export function createNuke(canvas, { pixelCap = 1920, noiseData } = {}) {
     grade.uniforms.uTime.value = t;
 
     // Title: placed and animated, its plane and ripple passed to the shaders.
-    const tp = title.update(t, base, u.uAspect.value, p.heat[1]);
+    const tp = title.update(t, base, u.uAspect.value, p.heat[1], height);
     composite.uniforms.uTitleOn.value = tp.on ? 1 : 0;
     if (tp.on) {
       u.uTextPlane.value.copy(title.plane);
@@ -344,49 +315,18 @@ export function createNuke(canvas, { pixelCap = 1920, noiseData } = {}) {
     }
     particles.update(t, height / (2 * tanHalf));
 
-    // The handover from the logo (only when coming from the intro).
-    const hp = handoffParams(clock);
-    handoffPass.enabled = !!handoff && hp.on;
-    // While the logo layer still covers the whole frame, the explosion
-    // behind it can't be seen: skip it (the ray-march, title and every pass
-    // before the handover). Only the logo layer and the grade are drawn.
-    const hidden = handoffPass.enabled && hp.cover >= 0.999 && !warming;
-    for (const pass of [composite, sparks, bloom, outputPass]) pass.enabled = !hidden;
-    fragPass.enabled = !!fragments && clock >= 0 && clock < 0.8;
-    grade.uniforms.uStrength.value = handoff ? hp.grade : 1;
-    if (handoffPass.enabled) {
-      const hu = handoffPass.uniforms;
-      hu.uAspect.value = aspect;
-      hu.uTime.value = clock;
-      hu.uHeat.value = hp.heat;
-      hu.uDim.value = hp.dim;
-      hu.uShimmer.value = hp.shimmer;
-      hu.uFlash.value = hp.flash;
-      hu.uFlashR.value = hp.flashR;
-      hu.uWash.value = hp.wash;
-      hu.uCover.value = hp.cover;
-      hu.uAfter.value = hp.after;
-    }
-    if (fragPass.enabled) {
-      const fu = fragments.material.uniforms;
-      fu.uT.value = clock;
-      fu.uAspect.value = aspect;
-      fu.uPx.value = Math.max(2, height / 240);
-    }
 
-    if (!hidden) {
-      renderer.setRenderTarget(volumeTarget);
-      renderer.render(volumeScene, camera);
-      title.render(view);
-      renderer.setRenderTarget(null);
-    }
+    renderer.setRenderTarget(volumeTarget);
+    renderer.render(volumeScene, camera);
+    title.render(view);
+    renderer.setRenderTarget(null);
     composer.render();
     noteFrame({
       js: performance.now() - js0,
       calls: renderer.info.render.calls,
       programs: renderer.info.programs?.length ?? 0,
       // GPU load stand-in: volume pixels x ray-march steps
-      samples: hidden ? 0 : volumeTarget.width * volumeTarget.height * volumeMat.uniforms.uSteps.value,
+      samples: volumeTarget.width * volumeTarget.height * volumeMat.uniforms.uSteps.value,
     });
   }
 
@@ -422,33 +362,16 @@ export function createNuke(canvas, { pixelCap = 1920, noiseData } = {}) {
       resize();
       renderAt(t);
     },
-    /** The canvas's size in pixels (what prepareHandoff draws at). */
-    pixelSize() {
-      resize();
-      return [width, height];
-    },
-    /** The pixel size a canvas of this CSS size will get (same rule as resize). */
-    pixelSizeFor(cssWidth, cssHeight) {
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
-      const w = Math.max(1, Math.round(cssWidth * dpr)), h = Math.max(1, Math.round(cssHeight * dpr));
-      const k = Math.min(1, pixelCap / Math.max(w, h));
-      return [Math.round(w * k), Math.round(h * k)];
-    },
     /**
      * Compile every shader and upload every texture now, by drawing one
-     * frame of each kind (handover, explosion with embers, title) while the
-     * canvas is still off the page, so only 1 x 1 pixel: the shaders and
-     * the GPU's pipeline state get built, but there's almost no drawing
-     * work queued on the GPU. Called while the intro's logo is held still.
+     * frame of each kind (explosion, logo forming, logo and title) while
+     * the canvas is still off the page, so only 1 x 1 pixel: the shaders
+     * and the GPU's pipeline state get built, but there's almost no drawing
+     * work queued on the GPU. Called on the dark screen before it starts.
      */
     warmUp() {
       resize();
-      warming = true;
-      try {
-        for (const t of handoff ? [-0.5, 0.2, 10.5] : [0.2, 10.5]) renderAt(t);
-      } finally {
-        warming = false;
-      }
+      for (const t of WARM_UP_TIMES) renderAt(t);
     },
     /**
      * Once the (hidden) canvas is on the page: size everything for the
@@ -460,22 +383,6 @@ export function createNuke(canvas, { pixelCap = 1920, noiseData } = {}) {
       for (const t of [volumeTarget, title.target, composer.renderTarget1, composer.renderTarget2, bloom.renderTargetBright, ...bloom.renderTargetsHorizontal, ...bloom.renderTargetsVertical]) {
         renderer.initRenderTarget(t);
       }
-    },
-    /** h: from prepareHandoff (handoff.js), or null for no handover. */
-    setHandoff(h) {
-      handoff = h;
-      fragments?.dispose();
-      fragments = null;
-      if (!h) return;
-      const hu = handoffPass.uniforms;
-      hu.tPlate.value = h.plate;
-      hu.tInk.value = h.ink;
-      hu.uInkRect.value.fromArray(h.inkRect);
-      hu.uCenter.value.fromArray(h.center);
-      opening.fromArray(h.center);
-      fragments = createFragments(h.points);
-      fragments.material.uniforms.uCenter.value.fromArray(h.center);
-      fragPass.scene = fragments.scene;
     },
     play,
     stop() {
@@ -494,9 +401,6 @@ export function createNuke(canvas, { pixelCap = 1920, noiseData } = {}) {
       volumeMat.dispose();
       title.dispose();
       particles.dispose();
-      fragments?.dispose();
-      handoff?.plate.dispose();
-      handoff?.ink.dispose();
       composer.dispose();
       renderer.dispose();
     },

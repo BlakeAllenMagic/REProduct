@@ -34,7 +34,6 @@ export function playIntro() {
   const plate = document.createElement('div');
   plate.className = 'intro-plate';
   plate.innerHTML = logoSvg; // our own file, shipped with the app
-  box.append(plate);
 
   let done = false;
   const leave = () => {
@@ -45,35 +44,27 @@ export function playIntro() {
     setTimeout(() => box.remove(), FADE_MS);
   };
   const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-  // DEMO ONLY: after the logo, the detonation (src/demo/nuke/). Set to false
-  // (or delete these lines) to go back to the plain intro.
-  // The detonation ends the intro itself; 22 s is only a safety net.
-  // ?debug in the address plays it even under automation, and measures it
-  // (src/demo/nuke/debug.js).
+  // DEMO ONLY: the detonation instead of the logo intro (src/demo/nuke/); the
+  // logo forms in its fallout at the end. Set to false (or delete these
+  // lines) to go back to the plain intro. The detonation ends the intro
+  // itself; 22 s is only a safety net. ?debug in the address plays it even
+  // under automation, and measures it (src/demo/nuke/debug.js).
   const DEMO_NUKE = !reduce && (!navigator.webdriver || location.search.includes('debug'));
+  if (!DEMO_NUKE) box.append(plate);
   let timer = setTimeout(leave, reduce ? QUICK_MS : DEMO_NUKE ? 22000 : PLAY_MS);
   if (DEMO_NUKE) {
     performance.mark('intro-start');
-    // The detonation loads and compiles before the logo moves (see
-    // intro-hook.js), so the logo's animation waits at its first frame (an
-    // empty card) until it's ready, or 3 s at most.
-    const pieces = plate.getAnimations?.({ subtree: true }) ?? [];
-    for (const a of pieces) a.pause();
-    let held = true;
-    const startLogo = () => {
-      if (!held) return;
-      held = false;
-      clearTimeout(hold);
-      for (const a of pieces) a.play();
+    box.style.background = '#000'; // dark while it loads: the detonation starts from a dark frame
+    const plainIntro = () => {
+      // No WebGL 2 (or the code didn't load): the plain logo intro instead.
+      box.style.background = '';
+      box.append(plate);
+      clearTimeout(timer);
+      timer = setTimeout(leave, PLAY_MS);
     };
-    const hold = setTimeout(startLogo, 3000);
     import('../demo/nuke/intro-hook.js')
-      .then((m) => m.playNuke(box, 2200, leave, startLogo))
-      .catch(() => {
-        startLogo();
-        clearTimeout(timer);
-        timer = setTimeout(leave, PLAY_MS);
-      });
+      .then((m) => m.playNuke(box, leave, plainIntro))
+      .catch(plainIntro);
   }
   box.addEventListener('click', () => {
     clearTimeout(timer);
