@@ -333,13 +333,21 @@ export function createNuke(canvas, { pixelCap = 1920, noiseData } = {}) {
   // Dynamic resolution: if frames take longer than a 60 fps budget, render the
   // volume (the expensive part) at a lower resolution, and raise it again when
   // there is time to spare. Bloom and shimmer hide the softer image well.
-  let raf = 0, last = 0, avg = 16;
+  // Changes are at least half a second apart: each one frees and allocates
+  // the volume's GPU buffer, which on a struggling device could otherwise
+  // happen almost every frame.
+  let raf = 0, last = 0, avg = 16, sinceChange = 0;
   function adapt(ms) {
     avg = avg * 0.9 + ms * 0.1;
+    sinceChange += ms;
+    if (sinceChange < 500) return;
     const before = scale;
-    if (avg > 17.5 && scale > 0.28) scale = Math.max(0.28, scale - 0.04);
-    else if (avg < 12 && scale < 0.6) scale = Math.min(0.6, scale + 0.02);
-    if (scale !== before) volumeTarget.setSize(Math.max(1, Math.round(width * scale)), Math.max(1, Math.round(height * scale)));
+    if (avg > 17.5 && scale > 0.28) scale = Math.max(0.28, scale - 0.06);
+    else if (avg < 12 && scale < 0.6) scale = Math.min(0.6, scale + 0.04);
+    if (scale !== before) {
+      sinceChange = 0;
+      volumeTarget.setSize(Math.max(1, Math.round(width * scale)), Math.max(1, Math.round(height * scale)));
+    }
   }
 
   /** Real time from `from` seconds (negative: start with the handover). */

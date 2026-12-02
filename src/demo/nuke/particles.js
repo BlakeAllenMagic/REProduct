@@ -78,7 +78,7 @@ void main() {
   vec4 mv = modelViewMatrix * vec4(p, 1.0);
   gl_Position = projectionMatrix * mv;
   gl_PointSize = max(1.2, (0.025 + 0.035 * seed.z) * uPixel / -mv.z);
-  vA = 0.8 * uAmount * smoothstep(0.0, 0.08, ph) * smoothstep(1.0, 0.9, ph);
+  vA = 0.8 * uAmount * smoothstep(0.0, 0.08, ph) * (1.0 - smoothstep(0.9, 1.0, ph)); // (smoothstep needs its edges in order)
   vGlow = step(0.93, fract(seed.z * 13.7)) * uAmount; // a few still smoulder
 }`;
 
@@ -87,7 +87,7 @@ varying float vA;
 varying float vGlow;
 void main() {
   vec2 d = gl_PointCoord - 0.5;
-  float a = smoothstep(0.25, 0.12, length(d * vec2(1.0, 1.6))) * vA; // a flake, not a dot
+  float a = (1.0 - smoothstep(0.12, 0.25, length(d * vec2(1.0, 1.6)))) * vA; // a flake, not a dot
   gl_FragColor = vec4(vec3(0.05, 0.045, 0.045) + vec3(1.2, 0.3, 0.04) * vGlow, a);
 }`;
 

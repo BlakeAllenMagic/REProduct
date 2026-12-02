@@ -93,7 +93,7 @@ function makeEnvironment(renderer) {
       void main() {
         float up = vDir.y;
         vec3 c = mix(vec3(0.5, 0.16, 0.05), vec3(0.05, 0.03, 0.06), smoothstep(-0.05, 0.6, up));
-        c = mix(c, vec3(0.16, 0.06, 0.03), smoothstep(0.0, -0.4, up)); // scorched ground
+        c = mix(c, vec3(0.16, 0.06, 0.03), 1.0 - smoothstep(-0.4, 0.0, up)); // scorched ground
         // The fireball: up and behind the text (toward -z).
         float g = max(dot(vDir, normalize(vec3(0.0, 0.55, -1.0))), 0.0);
         c += vec3(1.0, 0.38, 0.08) * (pow(g, 8.0) * 1.6 + pow(g, 60.0) * 3.0);

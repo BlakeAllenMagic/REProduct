@@ -53,6 +53,13 @@ uniform vec4 uTextPlane;   // the title's plane (normal xyz, offset w)
 uniform vec4 uTextRing;    // the title's ground ripple: centre x, z, radius, strength
 
 float sat(float x) { return clamp(x, 0.0, 1.0); }
+// x squared. (pow(x, 2.0) is undefined in GLSL for negative x: many GPUs
+// compute it as exp2(2 log2 x), which is NaN, and one NaN pixel blurred by
+// the bloom pass turns the whole frame black.)
+float sq(float x) { return x * x; }
+// smoothstep from 1 at a down to 0 at b (a > b). smoothstep itself is
+// undefined in GLSL when its first edge is the larger one.
+float rsmooth(float a, float b, float x) { return 1.0 - smoothstep(b, a, x); }
 
 // Two noise channels, sampled at two scales ("octaves") for detail.
 // .g (billows) gives the round cauliflower puffs, .r (gradient) softens them.
@@ -112,7 +119,7 @@ float field(vec3 p, out float heat, out float dust, out float vap) {
     float push = (big - 0.5) * (0.9 + 1.3 * uHeat.w) * min(1.0, uBall.w + uTorus.x * 0.5);
     float cov = sat(-(sdCap - push) / max(0.35, uBall.w * 0.35) + 0.55);
     // Hollow underside: cut away below the middle of the ring.
-    float hollow = smoothstep(uTorus.x * 0.75, uTorus.x * 0.2, rxz) * smoothstep(-uTorus.y * 0.1, -uTorus.y * 0.7, q.y);
+    float hollow = rsmooth(uTorus.x * 0.75, uTorus.x * 0.2, rxz) * rsmooth(-uTorus.y * 0.1, -uTorus.y * 0.7, q.y);
     cov *= 1.0 - 0.85 * hollow * uTorus.z;
     // Dissolve: as it dissipates the threshold rises, so thin parts go first.
     float d = erode(cov - uHeat.w * 0.35, n, mix(0.25, 0.6, uHeat.w));
@@ -122,7 +129,7 @@ float field(vec3 p, out float heat, out float dust, out float vap) {
     float capCore = pow(sat(-sdTorus / max(uTorus.y, 0.1)), 1.8) * uTorus.z; // deep inside the roll
     // ...and mostly on the underside, which keeps glowing longest (the top
     // has cooled to soot, the inside of the roll is still fed hot gas).
-    capCore *= 0.35 + 1.1 * smoothstep(0.4, -0.6, fromTube.y / max(uTorus.y, 0.1));
+    capCore *= 0.35 + 1.1 * rsmooth(0.4, -0.6, fromTube.y / max(uTorus.y, 0.1));
     // Mottled glow: hot and cooler patches across the whole ball, hottest in
     // the middle (flatter profile than before, so the surface glows too).
     float mottle = 0.55 + 0.9 * (n - 0.5) + 0.25 * (big - 0.5);
@@ -132,7 +139,7 @@ float field(vec3 p, out float heat, out float dust, out float vap) {
     // high-speed photos. Fades out as the ball cools below white heat.
     float early = smoothstep(0.5, 0.9, uHeat.x);
     float grain = texture(uNoise, q * (1.0 + 1.6 / max(uBall.w, 0.3)) + vec3(0.3, 0.1, -uTime * 0.12)).g;
-    float limb = smoothstep(1.02, 0.55, length(q) / max(uBall.w, 0.05));
+    float limb = rsmooth(1.02, 0.55, length(q) / max(uBall.w, 0.05));
     float cells = smoothstep(0.35, 0.75, grain);
     ballHeat *= mix(1.0, (0.3 + 0.7 * cells) * (0.75 + 0.25 * limb), early);
     heat = max(heat, d * (ballHeat + uHeat.y * capCore * sat(mottle + 0.2)));
@@ -174,7 +181,7 @@ float field(vec3 p, out float heat, out float dust, out float vap) {
     if (r < uSkirt.x + 0.8) {
       // Height profile: tall base surge near the centre, a rolling bulge at
       // the front, thinning behind it; billowy top from domain distortion.
-      float front = exp(-pow((r - uSkirt.w) / 0.9, 2.0));
+      float front = exp(-sq((r - uSkirt.w) / 0.9));
       float centre = exp(-r * 0.4);
       float h = uSkirt.y * (0.35 + 1.6 * front + 0.5 * centre) * (1.0 - smoothstep(uSkirt.x - 2.0, uSkirt.x + 0.6, r));
       float big = texture(uNoise, vec3(p.xz * 0.28, 0.37)).g;
@@ -213,7 +220,7 @@ float field(vec3 p, out float heat, out float dust, out float vap) {
   // Shock front at the ground: a wall of dust kicked up where it passes.
   if (uShock.x > 0.05 && p.y < 0.7) {
     float r = length(p.xz);
-    float wall = exp(-pow((r - uShock.x) / 0.28, 2.0));
+    float wall = exp(-sq((r - uShock.x) / 0.28));
     if (wall > 0.02) {
       float fade = 1.0 - smoothstep(5.0, 12.0, uShock.x);
       float n = cloudNoise(p * 2.4 + vec3(uShock.x));
@@ -232,7 +239,8 @@ float field(vec3 p, out float heat, out float dust, out float vap) {
       // Puffy, patchy rings: a fatter tube whose height wobbles around the
       // stem, broken into arcs by low-frequency noise, so it reads as a
       // ring of cloud rather than a flat disc.
-      float ang = atan(p.z, p.x);
+      // Angle around the stem; atan(0, 0) is undefined, so never ask for it.
+      float ang = atan(p.z, abs(p.x) + abs(p.z) < 1e-5 ? 1.0 : p.x);
       float wob = texture(uNoise, vec3(cos(ang), sin(ang), float(k)) * 0.35).r - 0.5;
       vec2 rq = vec2(length(p.xz) - (1.45 + 0.3 * float(k)), p.y - hk - wob * 0.35);
       float sd = length(rq * vec2(1.0, 1.9)) - 0.42;
@@ -249,7 +257,7 @@ float field(vec3 p, out float heat, out float dust, out float vap) {
   // The title breaking through the ground: a small ring of dust kicked up.
   if (uTextRing.w > 0.001 && p.y < 0.6) {
     float r = length(p.xz - uTextRing.xy);
-    float wall = exp(-pow((r - uTextRing.z) / 0.22, 2.0));
+    float wall = exp(-sq((r - uTextRing.z) / 0.22));
     if (wall > 0.02) {
       float n = cloudNoise(p * 2.6 + vec3(uTextRing.z));
       float h = 0.32 * (0.6 + n);
@@ -319,10 +327,10 @@ void main() {
     float glow = uGlowI / (1.0 + dot(toBall, toBall) * 0.25);
     vec3 lit = ground * (vec3(0.5, 0.36, 0.32) * max(uSunDir.y, 0.0) * 0.7 + uGlowCol * glow * 1.6);
     // The shock front kicks up a bright line of dust as it races outwards.
-    float ring = exp(-pow((length(gp.xz) - uShock.x) / 0.12, 2.0)) * step(0.05, uShock.x) * (1.0 - smoothstep(6.0, 14.0, uShock.x));
+    float ring = exp(-sq((length(gp.xz) - uShock.x) / 0.12)) * step(0.05, uShock.x) * (1.0 - smoothstep(6.0, 14.0, uShock.x));
     lit += vec3(0.9, 0.55, 0.3) * ring * 0.6;
     // The title's ripple: a thin glowing line racing out from where it rises.
-    float ring2 = exp(-pow((length(gp.xz - uTextRing.xy) - uTextRing.z) / 0.08, 2.0)) * uTextRing.w;
+    float ring2 = exp(-sq((length(gp.xz - uTextRing.xy) - uTextRing.z) / 0.08)) * uTextRing.w;
     lit += vec3(1.0, 0.4, 0.08) * ring2 * 1.5;
     float fog = 1.0 - exp(-tGround * 0.035);
     bg = mix(lit, skyColour(normalize(vec3(rd.x, 0.02, rd.z))), fog);
@@ -380,7 +388,7 @@ void main() {
         vec3 albedo = mix(vec3(0.27, 0.25, 0.25), vec3(0.3, 0.2, 0.13), dustMix) * (1.0 - 0.18 * uHeat.w);
         // Soot: smoke right next to hot gas is near black, so the fire's
         // edges go white > yellow > orange > red > black.
-        albedo *= mix(1.0, 0.35, sat(heat * 5.0) * smoothstep(0.85, 0.6, uHeat.x)); // only once it has cooled
+        albedo *= mix(1.0, 0.35, sat(heat * 5.0) * rsmooth(0.85, 0.6, uHeat.x)); // only once it has cooled
         sunVis = mix(sunVis, 0.55 + 0.45 * sunVis, uHeat.w * 0.6); // flatter light as it thins
         float ambientUp = 0.18 + 0.17 * sat((p.y - 1.0) / 6.0);
         // A second warm light at the cap's hot core while it is still hot.
@@ -443,11 +451,19 @@ uniform vec2 uTexel;       // one full-resolution pixel in UV
 uniform vec4 uRipple2;     // the title's ripple: centre xy (UV), radius (UV), strength
 
 float sat(float x) { return clamp(x, 0.0, 1.0); }
+float sq(float x) { return x * x; }
+// A pixel that isn't a finite number (NaN or infinity) becomes black here,
+// before bloom: otherwise the blur spreads it over the whole frame, which
+// shows as the entire screen flashing black for a frame.
+vec3 finite(vec3 c) {
+  bvec3 bad = bvec3(isnan(c.x) || isinf(c.x), isnan(c.y) || isinf(c.y), isnan(c.z) || isinf(c.z));
+  return any(bad) ? vec3(0.0) : min(c, vec3(6.0e4));
+}
 
 void main() {
   vec2 d = (vUv - uBallScreen.xy) * vec2(uAspect, 1.0);
   float r = length(d) / max(uBallScreen.z, 1e-3);
-  float mask = exp(-pow(max(r - 0.6, 0.0) * 0.9, 2.0)) * uShimmer;
+  float mask = exp(-sq(max(r - 0.6, 0.0) * 0.9)) * uShimmer;
   vec2 n = vec2(
     texture(uNoise, vec3(vUv * 9.0, uTime * 0.6)).r,
     texture(uNoise, vec3(vUv * 9.0 + 0.5, uTime * 0.6 + 0.3)).r
@@ -457,18 +473,20 @@ void main() {
   // the image outward a little, so the front shows as moving wobble.
   vec2 ds = (vUv - uShockScreen.xy) * vec2(uAspect, 1.0);
   float rs = length(ds);
-  float band = exp(-pow((rs - uShockScreen.z) / 0.012, 2.0)) * uShockRipple;
+  float band = exp(-sq((rs - uShockScreen.z) / 0.012)) * uShockRipple;
   uv += normalize(ds + 1e-5) / vec2(uAspect, 1.0) * band * 0.006;
   // The title's own small ripple, the same trick, smaller and quicker.
   vec2 d2 = (vUv - uRipple2.xy) * vec2(uAspect, 1.0);
-  float band2 = exp(-pow((length(d2) - uRipple2.z) / 0.008, 2.0)) * uRipple2.w;
+  float band2 = exp(-sq((length(d2) - uRipple2.z) / 0.008)) * uRipple2.w;
   uv += normalize(d2 + 1e-5) / vec2(uAspect, 1.0) * band2 * 0.005;
   vec4 vol = texture(tVolume, uv);
-  vec3 col = vol.rgb;
+  vec3 col = finite(vol.rgb);
+  vol.a = isnan(vol.a) ? 1.0 : vol.a;
   if (uTitleOn > 0.5) {
     // vol.a = how much light gets through the smoke between the camera and
     // the title. Text behind thick dust fades out; in clear air it's whole.
     vec4 title = texture(tTitle, vUv + (uv - vUv) * 0.5);
+    title.rgb = finite(title.rgb);
     // Soft limit on the brightest glints, so bloom gives a gentle halo on
     // the edges rather than star-like flares.
     float peak = max(title.r, max(title.g, title.b));
@@ -486,7 +504,7 @@ void main() {
     col *= 1.0 - 0.6 * outline * T;
     col = col * (1.0 - title.a * T) + title.rgb * T;
   }
-  fragColor = vec4(col, 1.0);
+  fragColor = vec4(finite(col), 1.0);
 }`;
 
 // Final grade, after ACES tone mapping (so it works on display colours, as a
