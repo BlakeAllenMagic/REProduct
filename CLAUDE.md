@@ -178,6 +178,12 @@ Use two separate caches with different lifecycles:
 - Send a real browser User-Agent, rate limit requests, and check that each response is actually a PDF (magic bytes `%PDF`) and not an HTML error page.
 - Browsers can't fetch manufacturer PDFs directly because of CORS. That is why this happens at build time.
 
+### New-product scan (monthly)
+
+- The "Scan manufacturers" GitHub Action (`.github/workflows/scan-manufacturers.yml`) runs on the 3rd of each month and on manual dispatch. One job per manufacturer, in parallel, runs that manufacturer's catalog tool with `--fetch` (the same tools listed under Data source of truth, at each site's own pace). A tool that fails or finds no products is reported as not checked, and its earlier findings are kept. Teledyne e2v (bot check) and Marki (PDF catalogs) aren't scanned.
+- `tools/scan_new_products.py` compares the results with `public/linecard.json`: parts not on the line card (same manufacturer; letter case and spaces ignored), and product types a tool left out because no category fits (its review note says "not mapped", "unknown product type" and the like). It writes `public/new-products.json` and `data/scan-seen.json` (when each item was first reported) and commits them to `main`. An item is "new" in the scan that first reports it; a manufacturer's first scan only sets the baseline, so parts left out on purpose never count as new.
+- The app (`src/new-products.js`) shows the report under Settings > "New on manufacturers' sites", one expandable row per manufacturer with product types first, then parts (linked to the product page), and "New" badges. Parts added to the Sheet since the scan drop off. A dot on the gear icon shows while a scan has something new that Settings hasn't shown yet. The report isn't in the service worker's caches (like `import-status.json`); the last copy read is kept in localStorage, so the list still shows offline. Nothing is added to the line card automatically: the rep adds parts in the Sheet, and a new product type still needs a category in `categories.yaml` first.
+
 ## Hosting
 
 - **App:** Cloudflare Pages, free tier, connected to GitHub. Two branches:

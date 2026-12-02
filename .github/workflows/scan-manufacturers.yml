@@ -1,0 +1,117 @@
+# Once a month: look on each manufacturer's website for products that aren't
+# on the line card yet. See "New-product scan" in CLAUDE.md.
+#
+#   One job per manufacturer, all at once: each runs that manufacturer's
+#     catalog tool with --fetch (the same tool that loaded its line; it keeps
+#     to the site's own pace and robots.txt). A site that fails or has changed
+#     doesn't stop the others.
+#   Then one job compares what they found with public/linecard.json
+#     (tools/scan_new_products.py) and commits public/new-products.json, which
+#     the app shows under Settings > "New on manufacturers' sites" (a dot on
+#     the gear when there's something new), and data/scan-seen.json.
+#
+# Nothing here changes the Google Sheet or the line card: adding a part is
+# still done in the Sheet. Teledyne e2v (bot check) and Marki (PDF catalogs)
+# aren't scanned.
+#
+# Run it by hand: GitHub > Actions > Scan manufacturers > Run workflow.
+
+name: Scan manufacturers
+
+on:
+  schedule:
+    - cron: '23 4 3 * *' # the 3rd of each month, 04:23 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write # to commit the scan report
+
+jobs:
+  scan:
+    name: Scan ${{ matrix.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: psemi, script: tools/power/psemi.py }
+          - { name: micropac, script: tools/power/micropac.py }
+          - { name: hirel, script: tools/power/hirel.py }
+          - { name: jfw, script: tools/jfw/jfw_catalog.py }
+          - { name: ums, script: tools/ums/ums_catalog.py }
+          - { name: eliterf, script: tools/eliterf/eliterf_catalog.py }
+          - { name: nuvotronics, script: tools/nuvotronics/nuvotronics_catalog.py }
+          - { name: mpd, script: tools/micropowerdirect/mpd_catalog.py }
+    steps:
+      - name: Check out
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install the data tools' requirements
+        run: pip install -r tools/requirements.txt
+
+      # A failure is written to FAILED (the end of the log) instead of failing
+      # the job, so the report says "not checked" for this one site.
+      - name: Read ${{ matrix.name }}'s catalog
+        env:
+          NAME: ${{ matrix.name }}
+          SCRIPT: ${{ matrix.script }}
+        run: |
+          mkdir -p "scan/$NAME"
+          if ! python "$SCRIPT" --fetch --out "scan/$NAME" > "scan/$NAME/log.txt" 2>&1; then
+            tail -n 3 "scan/$NAME/log.txt" > "scan/$NAME/FAILED"
+          fi
+          tail -n 20 "scan/$NAME/log.txt"
+
+      - name: Keep the results for the report
+        uses: actions/upload-artifact@v4
+        with:
+          name: scan-${{ matrix.name }}
+          path: scan/${{ matrix.name }}
+          retention-days: 30
+
+  report:
+    needs: scan
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Collect the scans
+        uses: actions/download-artifact@v4
+        with:
+          pattern: scan-*
+          path: scan
+
+      # A job that didn't even upload (cancelled, timed out) has no folder:
+      # the report says "not checked" for it.
+      - name: Compare with the line card
+        run: |
+          for d in scan/scan-*; do [ -d "$d" ] && mv "$d" "scan/${d#scan/scan-}"; done
+          python tools/scan_new_products.py --scan scan | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit the report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/new-products.json data/scan-seen.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "Monthly scan of manufacturers' sites"
+          # The line card workflow may have pushed meanwhile; put this on top.
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main

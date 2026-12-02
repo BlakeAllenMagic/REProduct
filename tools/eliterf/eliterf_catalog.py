@@ -35,6 +35,7 @@ import math
 import re
 import sys
 import time
+import urllib.parse
 import urllib.request
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
@@ -292,6 +293,9 @@ def convert(pages: dict[str, str]) -> tuple[dict[str, list[dict[str, str]]], lis
 
 
 def get(url: str) -> str:
+    # Links read from pages can hold non-ASCII letters (e.g. "ω"): send them
+    # percent-encoded, as a browser does (characters already encoded stay).
+    url = urllib.parse.quote(url, safe=":/?#[]@!$&'()*+,;=%~")
     request = urllib.request.Request(url, headers={"User-Agent": UA})
     with urllib.request.urlopen(request, timeout=90) as resp:
         return resp.read().decode("utf-8", errors="replace")

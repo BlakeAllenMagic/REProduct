@@ -411,3 +411,80 @@
     min-height: 32px;
   }
 }
+
+/* ---- New on manufacturers' sites (src/new-products.js) ---- */
+
+/* A dot on the gear icon while the monthly scan has something not yet seen. */
+#settings-link.has-news {
+  position: relative;
+}
+
+#settings-link.has-news::after {
+  content: '';
+  position: absolute;
+  top: 8px;
+  right: 6px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--danger, #d92d20);
+  box-shadow: 0 0 0 2px var(--surface);
+}
+
+.news-maker {
+  border-top: 1px solid var(--border);
+}
+
+.news-maker > summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  min-height: var(--tap);
+  padding: 6px 0;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+/* The open / closed marker (a flex summary loses the browser's own). */
+.news-maker > summary {
+  list-style: none;
+}
+
+.news-maker > summary::-webkit-details-marker {
+  display: none;
+}
+
+.news-maker > summary::before {
+  content: '▸';
+  width: 1em;
+  color: var(--accent);
+}
+
+.news-maker[open] > summary::before {
+  content: '▾';
+}
+
+.news-name {
+  font-weight: 600;
+}
+
+.news-badge {
+  margin-left: 6px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.news-list {
+  margin: 0 0 12px;
+  padding-left: 20px;
+}
+
+.news-list li {
+  margin: 4px 0;
+  overflow-wrap: anywhere;
+}

@@ -19,6 +19,7 @@ import { renderPartsTable } from './views/parts-table.js';
 import { renderSettings } from './views/settings.js';
 import { renderShortlist } from './views/shortlist.js';
 import { renderNpi } from './views/npi.js';
+import { installNewsDot } from './new-products.js';
 import { installShortlistChip } from './ui/shortlist-chip.js';
 import { shortlist } from './shortlist.js';
 import { renderViewer } from './views/viewer.js';
@@ -140,6 +141,8 @@ async function start() {
   startRouter((route) => show(ctx, route));
   // Quietly fetch updated datasheets when online (src/offline/updates.js).
   installUpdates(ctx, document.getElementById('banners'));
+  // A dot on the gear when the monthly scan found new products (src/new-products.js).
+  installNewsDot(els.settingsLink, ctx).catch((error) => showError(error, "Couldn't read the new-product scan"));
 }
 
 start();
