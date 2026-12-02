@@ -89,6 +89,9 @@ def symbol(kind, cx, cy):
         p(f"M{cx-20} {cy-4} h12 M{cx-20} {cy+3} h3 m2 0 h3 m2 0 h2 "
           f"M{cx-4} {cy} h8 M{cx+1} {cy-3} l3 3 l-3 3 "
           f"M{cx+8} {cy-4} h12 M{cx+8} {cy+3} h3 m2 0 h3 m2 0 h2")
+    elif kind == "antenna":
+        # a dipole-style antenna: a triangle on a mast
+        p(f"M{cx-12} {cy-12} H{cx+12} L{cx} {cy+2} Z M{cx} {cy+2} V{cy+14}")
     elif kind == "cpu":
         # a chip: a square with pins on every side
         p(f"M{cx-10} {cy-10} h20 v20 h-20 Z M{cx-4} {cy-4} h8 v8 h-8 Z")
@@ -200,20 +203,6 @@ def svg(name, height, body, wires, notes, extra="", width=1000):
 '''
 
 
-def antenna_block(block_id, row):
-    """The antenna as a narrow block left of column 0: as tall as the others,
-    60 wide (still at least 44 pt on an upright iPad). The label sits at the
-    bottom, clear of the part-count badge; the mast meets the wire to the
-    switch at the row's middle."""
-    x, w, y = 2, 60, by(row)
-    cx, cy = x + w // 2, mid(row)
-    return f'''  <g data-block="{block_id}" class="block">
-    <rect x="{x}" y="{y}" width="{w}" height="{H}" rx="10" class="block-bg" />
-    <path class="block-symbol" d="M{cx-11} {y+9} H{cx+11} L{cx} {y+25} Z M{cx} {y+25} V{cy} H{x+w}" />
-    <text x="{cx}" y="{y + 63}" class="block-label">Antenna</text>
-  </g>'''
-
-
 def note(x, y, text, anchor="middle"):
     return f'  <text x="{x}" y="{y}" class="diagram-note" text-anchor="{anchor}">{text}</text>'
 
@@ -246,12 +235,12 @@ def lo_chain(prefix):
 
 # ---------------- RF: one superheterodyne transceiver ----------------
 # Receive runs left to right along row 0, transmit right to left along row 2,
-# both from and back to one antenna through the switch / diplexer (row 1,
-# column 0). The shared LO sits in the middle: the synthesizer feeds the LO
+# both from and back to one antenna (row 0, column 0) through the switch /
+# diplexer below it (row 1, column 0). The shared LO sits in the middle: the synthesizer feeds the LO
 # divider, which feeds the RX mixer above it and the TX mixer below it. The
 # ADC / DAC (row 1, column 6) joins the two IF stages to the digital side.
 rf_body = [
-    antenna_block("rf_antenna", 1),
+    block("rf_antenna", "Antenna", "antenna", 0, 0),
     block("fe_switch", "Switch /|Diplexer", "diplexer", 0, 1),
     block("rx_limiter", "Limiter /|Bias Tee", "limiter", 1, 0),
     block("rf_filter", "RF Filter", "filter", 2, 0),
@@ -272,8 +261,8 @@ rf_body = [
 c0 = bx(0) + W // 2
 c6 = bx(6) + W // 2
 rf_wires = (
-    [f'    <path d="M62 {mid(1)} H{X0 - 2}" />']                                           # antenna to the switch
-    + [arrow(f"M{c0} {by(1)} V{mid(0)} H{bx(1) - 2}")]                                    # switch up into receive
+    [both(f"M{c0} {by(0) + H + 2} V{by(1) - 2}")]                                         # antenna <-> switch
+    + [arrow(f"M{right(0)} {mid(1)} H{bx(1) + W // 2} V{by(0) + H + 2}")]                  # switch into receive
     + chain(0, [1, 2, 3, 4, 5, 6])
     + [arrow(f"M{c6} {by(0) + H} V{by(1) - 2}")]                                          # IF amp down to the ADC
     + [arrow(f"M{c6} {by(1) + H} V{by(2) - 2}")]                                          # DAC down to the TX IF amp
@@ -285,7 +274,7 @@ rf_wires = (
     + [both(f"M{right(6) + 2} {mid(1)} H{right(6) + 52}")]                                # to and from the digital side
 )
 rf_notes = [
-    note((c0 + bx(1)) // 2 + 6, mid(0) - 10, "Receive"),
+    note(bx(1) + W // 2 + 10, mid(1) - 14, "Receive", "start"),
     note((c0 + bx(1)) // 2 + 6, mid(2) + 22, "Transmit"),
     note(bx(4) + W // 2, by(1) + H + 20, "Shared LO"),
     note(right(6) + 34, mid(1) + 26, "Digital"),

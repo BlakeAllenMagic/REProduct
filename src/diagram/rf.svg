@@ -16,8 +16,8 @@
   <text x="20" y="36" class="diagram-title">RF</text>
 
   <g class="diagram-wires">
-    <path d="M62 220 H70" />
-    <path d="M118 184 V92 H198" marker-end="url(#arrow)" />
+    <path d="M118 130 V182" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+    <path d="M164 220 H246 V130" marker-end="url(#arrow)" />
     <path d="M292 92 H326" marker-end="url(#arrow)" />
     <path d="M420 92 H454" marker-end="url(#arrow)" />
     <path d="M548 92 H582" marker-end="url(#arrow)" />
@@ -36,15 +36,15 @@
     <path d="M758 256 V310" marker-end="url(#arrow)" />
     <path d="M934 220 H984" marker-start="url(#arrow)" marker-end="url(#arrow)" />
   </g>
-  <text x="165" y="82" class="diagram-note" text-anchor="middle">Receive</text>
+  <text x="256" y="206" class="diagram-note" text-anchor="start">Receive</text>
   <text x="165" y="370" class="diagram-note" text-anchor="middle">Transmit</text>
   <text x="630" y="276" class="diagram-note" text-anchor="middle">Shared LO</text>
   <text x="966" y="246" class="diagram-note" text-anchor="middle">Digital</text>
 
   <g data-block="rf_antenna" class="block">
-    <rect x="2" y="184" width="60" height="72" rx="10" class="block-bg" />
-    <path class="block-symbol" d="M21 193 H43 L32 209 Z M32 209 V220 H62" />
-    <text x="32" y="247" class="block-label">Antenna</text>
+    <rect x="72" y="56" width="92" height="72" rx="10" class="block-bg" />
+    <path class="block-symbol" d="M106 71 H130 L118 85 Z M118 85 V97" />
+    <text x="118" y="119" class="block-label">Antenna</text>
   </g>
   <g data-block="fe_switch" class="block">
     <rect x="72" y="184" width="92" height="72" rx="10" class="block-bg" />
