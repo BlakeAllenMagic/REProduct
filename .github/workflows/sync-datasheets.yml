@@ -149,7 +149,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # Add each file only if it exists: one missing path would make a
           # single `git add` stage nothing at all.
-          for path in data/parts data/datasheets.json data/datasheet-links.json public/linecard.json public/import-status.json; do
+          for path in data/parts data/datasheets.json data/datasheet-links.json data/part-history.json public/linecard.json public/import-status.json; do
             if [ -e "$path" ]; then git add "$path"; fi
           done
           # Added when a run runs out of time, removed when one finishes:

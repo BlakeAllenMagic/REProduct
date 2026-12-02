@@ -1106,3 +1106,42 @@ async function canvasHasInk(page, pageNumber) {
     return false;
   });
 }
+
+test('NPI: the top bar button shows the newest parts as cards; a card opens its part page', async ({ page }) => {
+  await page.goto('#/');
+  await press(page, page.locator('#npi-link'));
+  await expect(page).toHaveURL(/#\/npi$/);
+  await expect(page.locator('.npi-card')).toHaveCount(11);
+  await expect(page.locator('.npi-counter')).toHaveText('1 / 11');
+  // The fixture parts were all added in one build, so they keep line card order.
+  await expect(page.locator('.npi-card').first().locator('.npi-mpn')).toHaveText('ALM-1234');
+  const next = page.getByRole('button', { name: 'Next part' });
+  await expect(page.getByRole('button', { name: 'Previous part' })).toBeDisabled();
+  await press(page, next);
+  await expect(page.locator('.npi-counter')).toHaveText('2 / 11');
+  await press(page, page.locator('.npi-card.is-current'));
+  await expect(page).toHaveURL(/#\/part\//);
+});
+
+test('the full-screen button sits top right on the diagram and covers no block', async ({ page }) => {
+  for (const [width, height] of [[1180, 820], [820, 1180], [1024, 768], [390, 844], [844, 390]]) {
+    await page.setViewportSize({ width, height });
+    for (const tab of ['rf', 'digital', 'power']) {
+      await page.goto(`#/${tab}`);
+      await expect(page.locator('.diagram-svg [data-block]').first()).toBeVisible();
+      const result = await page.evaluate(() => {
+        const btn = document.querySelector('.diagram-fullscreen-enter').getBoundingClientRect();
+        const card = document.querySelector('.diagram').getBoundingClientRect();
+        const covered = [...document.querySelectorAll('.diagram-svg [data-block]')]
+          .filter((b) => {
+            const r = b.getBoundingClientRect();
+            return !(r.right <= btn.left || r.left >= btn.right || r.bottom <= btn.top || r.top >= btn.bottom);
+          })
+          .map((b) => b.dataset.block);
+        return { covered, topRight: btn.top - card.top < 20 && card.right - btn.right < 20 };
+      });
+      expect(result.covered, `${tab} @${width}x${height}`).toEqual([]);
+      expect(result.topRight, `${tab} @${width}x${height}: top right`).toBe(true);
+    }
+  }
+});

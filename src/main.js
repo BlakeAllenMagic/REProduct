@@ -18,6 +18,7 @@ import { renderDiagram } from './views/diagram.js';
 import { renderPartsTable } from './views/parts-table.js';
 import { renderSettings } from './views/settings.js';
 import { renderShortlist } from './views/shortlist.js';
+import { renderNpi } from './views/npi.js';
 import { installShortlistChip } from './ui/shortlist-chip.js';
 import { shortlist } from './shortlist.js';
 import { renderViewer } from './views/viewer.js';
@@ -37,6 +38,7 @@ const views = {
   part: renderViewer,
   settings: renderSettings,
   shortlist: renderShortlist,
+  npi: renderNpi,
 };
 
 let current = null; // { destroy } of the view on screen

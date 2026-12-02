@@ -6,7 +6,7 @@
 // Uses the browser's View Transitions (Safari 18, Chrome). Where they're
 // missing, or Reduce Motion is on, screens change instantly as before.
 
-const DEPTH = { home: 0, category: 1, shortlist: 1, settings: 1, part: 2 };
+const DEPTH = { home: 0, category: 1, shortlist: 1, npi: 1, settings: 1, part: 2 };
 
 /** 'forward', 'back' or 'fade' for a move between two routes. */
 export function directionFor(from, to) {
