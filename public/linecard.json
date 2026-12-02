@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-12-02T04:38:50Z",
+  "dataVersion": "2026-12-02T04:43:17Z",
   "groups": [
     "RF",
     "Power",
@@ -114304,10 +114304,10 @@
       "productUrl": "https://semiconductors.teledyne-e2v.com/products/qorlq-layerscape-series/?model=LS1046-Space",
       "datasheet": {
         "sourceUrl": "https://flir.netx.net/file/asset/68944/original/attachment/",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/00d870b25a7d1c6b0604c472f68d403e862ff20429cb283f3949ef5d20497ed3.pdf",
+        "sha256": "00d870b25a7d1c6b0604c472f68d403e862ff20429cb283f3949ef5d20497ed3",
+        "bytes": 1081821,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -114332,10 +114332,10 @@
       "productUrl": "https://semiconductors.teledyne-e2v.com/products/qorlq-layerscape-series/?model=LS1046A",
       "datasheet": {
         "sourceUrl": "https://flir.netx.net/file/asset/68945/original/attachment/",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/6b7eb00ba012e69d751bfd48ee4e115301b48e70057da80ea38ce9e1b3adc14f.pdf",
+        "sha256": "6b7eb00ba012e69d751bfd48ee4e115301b48e70057da80ea38ce9e1b3adc14f",
+        "bytes": 4390809,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -114390,10 +114390,10 @@
       "productUrl": "https://semiconductors.teledyne-e2v.com/products/qorlq-layerscape-series/?model=LX2160",
       "datasheet": {
         "sourceUrl": "https://flir.netx.net/file/asset/68933/original/attachment/",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/dc81ebbc4e0bc7e53e1dcc8be6dca230520bf227b0a28d755fde792378838cee.pdf",
+        "sha256": "dc81ebbc4e0bc7e53e1dcc8be6dca230520bf227b0a28d755fde792378838cee",
+        "bytes": 7381969,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -114420,10 +114420,10 @@
       "productUrl": "https://semiconductors.teledyne-e2v.com/products/qormino/?model=QLS1046-Space",
       "datasheet": {
         "sourceUrl": "https://flir.netx.net/file/asset/75011/original/attachment/",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/1382cf1196a24ffc65d188bcce173ac93f7877a52b8315e139ee84071b99521a.pdf",
+        "sha256": "1382cf1196a24ffc65d188bcce173ac93f7877a52b8315e139ee84071b99521a",
+        "bytes": 1066401,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -114675,10 +114675,10 @@
       "productUrl": "https://www.teledynespaceimaging.com/en-us/products/industrial-image-sensors-upscreened-for-space",
       "datasheet": {
         "sourceUrl": "https://www.teledynespaceimaging.com/en-us/Products_/Documents/Industrial%20Image%20Sensors%20Upscreened%20for%20Space/Emerald%2067M%20USV%20flyer.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/1e90b0d244fffa100c2eeb30bc52a537fe47cd1b13c98afabf1e6b282a4c81ea.pdf",
+        "sha256": "1e90b0d244fffa100c2eeb30bc52a537fe47cd1b13c98afabf1e6b282a4c81ea",
+        "bytes": 725171,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -114706,10 +114706,10 @@
       "productUrl": "https://www.teledynespaceimaging.com/en-us/products/industrial-image-sensors-upscreened-for-space",
       "datasheet": {
         "sourceUrl": "https://www.teledynespaceimaging.com/en-us/Products_/Documents/Industrial%20Image%20Sensors%20Upscreened%20for%20Space/Emerald%20Gen2%2012M%20USV%20flyer.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/0a301833caef5327c47029fe4f998fe6d36c7412659a82410c681e7bbc5563cb.pdf",
+        "sha256": "0a301833caef5327c47029fe4f998fe6d36c7412659a82410c681e7bbc5563cb",
+        "bytes": 708886,
+        "updated": "2026-12-02",
         "changed": null
       }
     },
@@ -114739,10 +114739,10 @@
       "productUrl": "https://www.teledynespaceimaging.com/en-us/products/industrial-image-sensors-upscreened-for-space",
       "datasheet": {
         "sourceUrl": "https://www.teledynespaceimaging.com/en-us/Products_/Documents/Industrial%20Image%20Sensors%20Upscreened%20for%20Space/Ruby%201.3M%20USV%20flyer.pdf",
-        "file": null,
-        "sha256": null,
-        "bytes": null,
-        "updated": null,
+        "file": "datasheets/8af91487373c5a3194cab6eb91cc3cad7cfe307d75e8dbf2383faf7432b54f1f.pdf",
+        "sha256": "8af91487373c5a3194cab6eb91cc3cad7cfe307d75e8dbf2383faf7432b54f1f",
+        "bytes": 1120302,
+        "updated": "2026-12-02",
         "changed": null
       }
     }
