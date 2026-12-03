@@ -1,4 +1,5 @@
 PyYAML>=6.0
 openpyxl>=3.1
 Pillow>=10.0  # tools/find_thumbnails.py: shrinks product photos to WebP thumbnails
+pypdfium2>=4.30  # tools/find_thumbnails.py: takes product photos out of datasheets (also used by pdfplumber)
 pdfplumber>=0.11  # tools/marki only: reads the catalog PDFs

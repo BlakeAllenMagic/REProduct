@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-12-02T20:41:47Z",
+  "dataVersion": "2026-12-02T21:09:14Z",
   "groups": [
     "RF",
     "Digital",
@@ -118553,7 +118553,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-02T04:28:19Z"
+      "added": "2026-12-02T04:28:19Z",
+      "thumb": {
+        "file": "thumbs/3bc04247b074dd3e2d663acb32431a9a0eb5934d9c475babfd92274170c8043d.webp",
+        "sha256": "3bc04247b074dd3e2d663acb32431a9a0eb5934d9c475babfd92274170c8043d",
+        "bytes": 7308
+      }
     },
     {
       "id": "teledyne-lx2160a",
@@ -118582,7 +118587,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-02T04:01:36Z"
+      "added": "2026-12-02T04:01:36Z",
+      "thumb": {
+        "file": "thumbs/59aa3efddf4fe7da1e54203a0255bde95e3b10d89b08e214d5efac9fa88b746f.webp",
+        "sha256": "59aa3efddf4fe7da1e54203a0255bde95e3b10d89b08e214d5efac9fa88b746f",
+        "bytes": 6544
+      }
     },
     {
       "id": "teledyne-qls10464gb",
@@ -118613,7 +118623,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-02T05:04:18Z"
+      "added": "2026-12-02T05:04:18Z",
+      "thumb": {
+        "file": "thumbs/b173970a9e70bfc8680eeb81f6bdd95f6845165d4a1f32b65c323f85c4be15fd.webp",
+        "sha256": "b173970a9e70bfc8680eeb81f6bdd95f6845165d4a1f32b65c323f85c4be15fd",
+        "bytes": 2968
+      }
     },
     {
       "id": "teledyne-qls10468gb",
@@ -118642,7 +118657,12 @@
         "updated": null,
         "changed": null
       },
-      "added": "2026-12-02T04:15:17Z"
+      "added": "2026-12-02T04:15:17Z",
+      "thumb": {
+        "file": "thumbs/b173970a9e70bfc8680eeb81f6bdd95f6845165d4a1f32b65c323f85c4be15fd.webp",
+        "sha256": "b173970a9e70bfc8680eeb81f6bdd95f6845165d4a1f32b65c323f85c4be15fd",
+        "bytes": 2968
+      }
     },
     {
       "id": "teledyne-qls104616gb",
@@ -118671,7 +118691,12 @@
         "updated": null,
         "changed": null
       },
-      "added": "2026-12-02T04:15:17Z"
+      "added": "2026-12-02T04:15:17Z",
+      "thumb": {
+        "file": "thumbs/b173970a9e70bfc8680eeb81f6bdd95f6845165d4a1f32b65c323f85c4be15fd.webp",
+        "sha256": "b173970a9e70bfc8680eeb81f6bdd95f6845165d4a1f32b65c323f85c4be15fd",
+        "bytes": 2968
+      }
     },
     {
       "id": "teledyne-ddr4t04g72azr2x",
@@ -118700,7 +118725,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-02T01:05:21Z"
+      "added": "2026-12-02T01:05:21Z",
+      "thumb": {
+        "file": "thumbs/c09386b39714a7b4bcb3b3aee7d220324bf17f1c506fd4e55b3556bc4b572044.webp",
+        "sha256": "c09386b39714a7b4bcb3b3aee7d220324bf17f1c506fd4e55b3556bc4b572044",
+        "bytes": 7656
+      }
     },
     {
       "id": "teledyne-ddr4t04g72mzr2x",
@@ -118729,7 +118759,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-02T01:05:21Z"
+      "added": "2026-12-02T01:05:21Z",
+      "thumb": {
+        "file": "thumbs/c09386b39714a7b4bcb3b3aee7d220324bf17f1c506fd4e55b3556bc4b572044.webp",
+        "sha256": "c09386b39714a7b4bcb3b3aee7d220324bf17f1c506fd4e55b3556bc4b572044",
+        "bytes": 7656
+      }
     },
     {
       "id": "teledyne-ddr4t08g72azr2x",
@@ -118758,7 +118793,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-02T01:05:21Z"
+      "added": "2026-12-02T01:05:21Z",
+      "thumb": {
+        "file": "thumbs/8e341c09786d06f8c10ef594a37518ed121c144fbf76a88badeb3f33777b3df7.webp",
+        "sha256": "8e341c09786d06f8c10ef594a37518ed121c144fbf76a88badeb3f33777b3df7",
+        "bytes": 4930
+      }
     },
     {
       "id": "teledyne-ddr4t08g72mzr2x",
@@ -118787,7 +118827,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-02T01:05:21Z"
+      "added": "2026-12-02T01:05:21Z",
+      "thumb": {
+        "file": "thumbs/8e341c09786d06f8c10ef594a37518ed121c144fbf76a88badeb3f33777b3df7.webp",
+        "sha256": "8e341c09786d06f8c10ef594a37518ed121c144fbf76a88badeb3f33777b3df7",
+        "bytes": 4930
+      }
     },
     {
       "id": "teledyne-ddr4t16g72azr2x",
@@ -118816,7 +118861,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-02T01:05:21Z"
+      "added": "2026-12-02T01:05:21Z",
+      "thumb": {
+        "file": "thumbs/f6ca9dbbaf5c1233d40bb2ff0e66c5f1e61c61a75974a793a6e38392c22e9d9e.webp",
+        "sha256": "f6ca9dbbaf5c1233d40bb2ff0e66c5f1e61c61a75974a793a6e38392c22e9d9e",
+        "bytes": 4888
+      }
     },
     {
       "id": "teledyne-ddr4t16g72mzr2x",
@@ -118845,7 +118895,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-02T01:05:21Z"
+      "added": "2026-12-02T01:05:21Z",
+      "thumb": {
+        "file": "thumbs/f6ca9dbbaf5c1233d40bb2ff0e66c5f1e61c61a75974a793a6e38392c22e9d9e.webp",
+        "sha256": "f6ca9dbbaf5c1233d40bb2ff0e66c5f1e61c61a75974a793a6e38392c22e9d9e",
+        "bytes": 4888
+      }
     },
     {
       "id": "teledyne-emerald67musv",
@@ -118877,7 +118932,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-02T04:12:30Z"
+      "added": "2026-12-02T04:12:30Z",
+      "thumb": {
+        "file": "thumbs/940b6dc1a17e3c8117fb818244d6da071c2b0ee1b69dfad333d9713b66f178f1.webp",
+        "sha256": "940b6dc1a17e3c8117fb818244d6da071c2b0ee1b69dfad333d9713b66f178f1",
+        "bytes": 7644
+      }
     },
     {
       "id": "teledyne-emeraldgen212musv",
@@ -118909,7 +118969,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-02T04:12:30Z"
+      "added": "2026-12-02T04:12:30Z",
+      "thumb": {
+        "file": "thumbs/e04c9d9d82606895c2fc2ffba5fa65290c874f4488f69f960086123ab21b89ba.webp",
+        "sha256": "e04c9d9d82606895c2fc2ffba5fa65290c874f4488f69f960086123ab21b89ba",
+        "bytes": 6254
+      }
     },
     {
       "id": "teledyne-ruby13musv",
@@ -118943,7 +119008,12 @@
         "updated": "2026-12-02",
         "changed": null
       },
-      "added": "2026-12-02T04:12:30Z"
+      "added": "2026-12-02T04:12:30Z",
+      "thumb": {
+        "file": "thumbs/68fad0d2d0268c56386d28238a77d48b3e04817d980469487315c284acb87303.webp",
+        "sha256": "68fad0d2d0268c56386d28238a77d48b3e04817d980469487315c284acb87303",
+        "bytes": 9238
+      }
     }
   ]
 }

@@ -23,6 +23,32 @@ def png(width: int = 400, height: int = 300) -> bytes:
     return out.getvalue()
 
 
+def datasheet_pdf(with_photo: bool = True) -> bytes:
+    """A one-page PDF like a datasheet's front: a logo, a scene photo and a product cutout."""
+    import pypdfium2 as pdfium
+    from PIL import Image, ImageDraw
+
+    logo = Image.new("RGB", (560, 80), "white")
+    ImageDraw.Draw(logo).rectangle((10, 10, 200, 70), fill=(0, 80, 160))
+    scene = Image.new("RGB", (400, 260), (10, 20, 60))  # fills its frame: not a cutout
+    cutout = Image.new("RGBA", (300, 300), (0, 0, 0, 0))
+    ImageDraw.Draw(cutout).rectangle((80, 80, 220, 220), fill=(200, 30, 30, 255))
+    images = [(logo, 40, 760, 280, 40), (scene, 40, 500, 200, 130)]
+    if with_photo:
+        images.append((cutout, 300, 450, 150, 150))
+    doc = pdfium.PdfDocument.new()
+    page = doc.new_page(595, 842)
+    for img, x, y, w, h in images:
+        obj = pdfium.PdfImage.new(doc)
+        obj.set_bitmap(pdfium.PdfBitmap.from_pil(img))
+        obj.set_matrix(pdfium.PdfMatrix().scale(w, h).translate(x, y))
+        page.insert_obj(obj)
+    page.gen_content()
+    out = io.BytesIO()
+    doc.save(out)
+    return out.getvalue()
+
+
 PAGE = '<html><head><meta property="og:image" content="/img/part.png"></head></html>'
 
 
@@ -66,6 +92,20 @@ class HelpersTests(unittest.TestCase):
     def test_newest_parts(self) -> None:
         c = card(("a", "", "2026-01-01T00:00:00Z"), ("b", "", "2026-03-01T00:00:00Z"), ("c", "", "2026-03-01T00:00:00Z"))
         self.assertEqual([p["id"] for p in ft.newest_parts(c, 2)], ["b", "c"])
+
+    def test_datasheet_photo_picks_the_product_cutout(self) -> None:
+        from PIL import Image
+
+        photo = ft.datasheet_photo(datasheet_pdf())
+        self.assertTrue(ft.is_image(photo))
+        with Image.open(io.BytesIO(photo)) as img:
+            # The cutout, trimmed to the red square (plus a small margin).
+            w, h = img.size
+            self.assertLess(abs(w - h), 3)
+            self.assertLess(w, 300)
+            self.assertEqual(img.convert("RGB").getpixel((w // 2, h // 2)), (200, 30, 30))
+        # Only a logo and a scene: no photo.
+        self.assertIsNone(ft.datasheet_photo(datasheet_pdf(with_photo=False)))
 
     def test_saved_page_photos_from_an_mht(self) -> None:
         msg = EmailMessage()
@@ -116,11 +156,48 @@ class FindTests(unittest.TestCase):
         fetcher = FakeFetcher({})
         records = self.run_find(c, {}, fetcher)
         self.assertEqual(fetcher.asked, [])
-        self.assertIn("save the product page", records["q"]["note"])
+        self.assertIn("no datasheet", records["q"]["note"])
         records = self.run_find(c, {}, fetcher, saved={"semiconductors.teledyne-e2v.com/products/qormino": png()})
         self.assertEqual(records["q"]["source"], "saved page")
         # The saved page deleted later: the photo stays.
         self.assertEqual(self.run_find(c, records, fetcher, today="2027-06-01")["q"], records["q"])
+
+    def test_bot_check_sites_get_the_photo_from_the_datasheet_site(self) -> None:
+        site = "https://rf-datasheets.pages.dev/datasheets"
+        c = card(("q1", "https://semiconductors.teledyne-e2v.com/products/a/", "2027-01-01T00:00:00Z"),
+                 ("q2", "https://semiconductors.teledyne-e2v.com/products/b/", "2027-01-02T00:00:00Z"),
+                 ("q3", "https://semiconductors.teledyne-e2v.com/products/c/", "2027-01-03T00:00:00Z"))
+        for part, sha in zip(c["parts"], ["a" * 64, "a" * 64, "b" * 64]):
+            part["datasheet"] = {"sha256": sha}
+        fetcher = FakeFetcher({f"{site}/{'a' * 64}.pdf": datasheet_pdf(),
+                               f"{site}/{'b' * 64}.pdf": datasheet_pdf(with_photo=False)})
+        records = self.run_find(c, {}, fetcher)
+        # Only our datasheet site is asked, once per datasheet (q1 and q2 share one).
+        self.assertEqual(sorted(fetcher.asked), [f"{site}/{'a' * 64}.pdf", f"{site}/{'b' * 64}.pdf"])
+        self.assertEqual(records["q1"]["source"], "datasheet")
+        self.assertEqual(records["q1"]["sha256"], records["q2"]["sha256"])
+        self.assertEqual(records["q3"]["note"], "no product photo on the datasheet's first page")
+        # Not asked again while the datasheets stay the same, even months later.
+        fetcher.asked.clear()
+        self.assertEqual(self.run_find(c, records, fetcher, today="2027-09-01"), records)
+        self.assertEqual(fetcher.asked, [])
+        # A new datasheet is read again.
+        c["parts"][2]["datasheet"] = {"sha256": "a" * 64}
+        later = self.run_find(c, records, fetcher, today="2027-09-01")
+        self.assertEqual(later["q3"]["sha256"], records["q1"]["sha256"])
+        # A part with no datasheet borrows the photo of one on the same product page.
+        twin = card(("q4", "https://semiconductors.teledyne-e2v.com/products/a/", "2027-01-04T00:00:00Z"))["parts"][0]
+        c["parts"].append(twin)
+        shared = self.run_find(c, later, fetcher, today="2027-09-02")
+        self.assertEqual(shared["q4"]["sha256"], records["q1"]["sha256"])
+        self.assertEqual(shared["q4"]["source"], "same product page as Q1")
+        # A failed download is tried again next run.
+        c["parts"][2]["datasheet"] = {"sha256": "c" * 64}
+        failed = self.run_find(c, {}, fetcher)
+        self.assertNotIn("datasheet", failed["q3"])
+        fetcher.asked.clear()
+        self.run_find(c, failed, fetcher)
+        self.assertEqual(fetcher.asked, [f"{site}/{'c' * 64}.pdf"])
 
     def test_a_failure_keeps_the_last_thumbnail(self) -> None:
         c = card(("a", "https://acme.example/p/a/", "2027-01-01T00:00:00Z"))
