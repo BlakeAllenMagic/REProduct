@@ -63,10 +63,21 @@ html.no-page-zoom {
   -webkit-user-select: none;
 }
 
-.diagram-title {
-  font-size: 22px;
+/* The drawing's name (RF, Digital, Power), in the card's top-left corner
+   whatever the drawing does (src/views/diagram.js). It sits in the empty
+   band each drawing keeps above its top row; the size follows the screen, as
+   the drawing's own text does (about 11 px on a phone, 22 px on a big iPad). */
+.diagram-name {
+  position: absolute;
+  top: 12px;
+  left: 14px;
+  z-index: 1;
+  margin: 0;
+  font-size: clamp(11px, 2vw, 22px);
   font-weight: 600;
-  fill: var(--text);
+  line-height: 1;
+  color: var(--text);
+  pointer-events: none;
 }
 
 .diagram-note {
@@ -512,6 +523,11 @@ html.diagram-fullscreen .diagram {
 html.diagram-fullscreen .diagram-svg {
   flex: none;
   margin: auto;
+}
+
+html.diagram-fullscreen .diagram-name {
+  top: calc(16px + var(--safe-top));
+  left: calc(16px + var(--safe-left, 0px));
 }
 
 /* Reset zoom moves left of the exit button. */

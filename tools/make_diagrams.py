@@ -197,6 +197,10 @@ def svg(name, height, body, wires, notes, extra="", width=1000, left=0):
     # show it at the same scale as the others (same block size on every tab).
     # left: units cut off the empty left edge (the drawing moves left by that
     # much), leaving room on the right for the full-screen button.
+    # The drawing's name (RF, Digital, Power) isn't drawn here: the app pins
+    # it to the card's top-left corner (src/views/diagram.js), so it stays put
+    # however the drawing is placed or zoomed. The empty band above the top
+    # row (y 0 to 56) is where it sits.
     # data-first-row: where the top row's middle is, as a share of the height;
     # the full-screen button lines up with it (src/views/diagram.js).
     style = f' style="--diagram-w: {width / 1000:g}"' if width != 1000 else ""
@@ -215,7 +219,6 @@ def svg(name, height, body, wires, notes, extra="", width=1000, left=0):
     </marker>
   </defs>
 
-  <text x="{left + 20}" y="36" class="diagram-title">{name}</text>
 {extra}
   <g class="diagram-wires">
 {chr(10).join(wires)}

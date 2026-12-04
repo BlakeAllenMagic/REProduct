@@ -52,7 +52,14 @@ export function renderDiagram(container, ctx, route = {}) {
     enterLabel: 'Full-screen diagram',
     onChange: () => detachZoom?.refit(),
   });
-  frame.append(wrap, reset, fullscreen.enter, fullscreen.exit);
+  // The drawing's name, pinned to the card's top-left corner (not drawn in the
+  // SVG, which moves: narrower drawings are centred, and pinching zooms it).
+  // The tabs already say which drawing this is to a screen reader.
+  const name = document.createElement('p');
+  name.className = 'diagram-name';
+  name.setAttribute('aria-hidden', 'true');
+  name.textContent = TAB_NAMES[which];
+  frame.append(wrap, name, reset, fullscreen.enter, fullscreen.exit);
   // The full-screen button sits on the right, level with the drawing's top row.
   const firstRow = Number(wrap.querySelector('svg')?.dataset.firstRow);
   if (firstRow) frame.style.setProperty('--diagram-first-row', String(firstRow));

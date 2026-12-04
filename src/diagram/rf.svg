@@ -13,7 +13,6 @@
     </marker>
   </defs>
 
-  <text x="84" y="36" class="diagram-title">RF</text>
 
   <g class="diagram-wires">
     <path d="M166 220 H198" marker-start="url(#arrow)" marker-end="url(#arrow)" />

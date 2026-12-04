@@ -1131,7 +1131,7 @@ test('NPI: the top bar button shows the newest parts as cards that loop; a card 
   await expect(page).toHaveURL(/#\/part\//);
 });
 
-test('the full-screen button sits on the right, level with the top row, and covers no block', async ({ page }) => {
+test('the full-screen button sits on the right, level with the top row, the name stays top left, and neither covers a block', async ({ page }) => {
   for (const [width, height] of [[1180, 820], [820, 1180], [1024, 768], [390, 844], [844, 390], [320, 560]]) {
     await page.setViewportSize({ width, height });
     for (const tab of ['rf', 'digital', 'power']) {
@@ -1151,12 +1151,26 @@ test('the full-screen button sits on the right, level with the top row, and cove
         const topRow = Math.min(...rects.map((r) => r.top));
         const row = rects.find((r) => r.top - topRow < 1);
         const middle = (btn.top + btn.bottom) / 2;
+        // The drawing's name stays in the card's top-left corner and covers no block either.
+        const name = document.querySelector('.diagram-name').getBoundingClientRect();
+        const nameCovers = [...document.querySelectorAll('.diagram-svg [data-block]')]
+          .filter((b) => {
+            const r = b.getBoundingClientRect();
+            return !(r.right <= name.left || r.left >= name.right || r.bottom <= name.top || r.top >= name.bottom);
+          })
+          .map((b) => b.dataset.block);
         return {
           covered,
           right: card.right - btn.right < 20,
           level: middle > row.top && middle < row.bottom,
+          nameCovers,
+          nameTopLeft: name.left - card.left < 20 && name.top - card.top < 20,
+          nameText: document.querySelector('.diagram-name').textContent,
         };
       });
+      expect(result.nameCovers, `${tab} @${width}x${height}: name`).toEqual([]);
+      expect(result.nameTopLeft, `${tab} @${width}x${height}: name top left`).toBe(true);
+      expect(result.nameText.toLowerCase()).toBe(tab);
       expect(result.covered, `${tab} @${width}x${height}`).toEqual([]);
       expect(result.right, `${tab} @${width}x${height}: right edge`).toBe(true);
       expect(result.level, `${tab} @${width}x${height}: level with the top row`).toBe(true);
