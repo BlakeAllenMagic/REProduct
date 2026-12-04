@@ -1131,7 +1131,7 @@ test('NPI: the top bar button shows the newest parts as cards that loop; a card 
   await expect(page).toHaveURL(/#\/part\//);
 });
 
-test('the full-screen button sits top right on the diagram and covers no block', async ({ page }) => {
+test('the full-screen button sits on the right, level with the top row, and covers no block', async ({ page }) => {
   for (const [width, height] of [[1180, 820], [820, 1180], [1024, 768], [390, 844], [844, 390], [320, 560]]) {
     await page.setViewportSize({ width, height });
     for (const tab of ['rf', 'digital', 'power']) {
@@ -1146,10 +1146,20 @@ test('the full-screen button sits top right on the diagram and covers no block',
             return !(r.right <= btn.left || r.left >= btn.right || r.bottom <= btn.top || r.top >= btn.bottom);
           })
           .map((b) => b.dataset.block);
-        return { covered, topRight: btn.top - card.top < 20 && card.right - btn.right < 20 };
+        // The top row: the blocks nearest the top of the drawing.
+        const rects = [...document.querySelectorAll('.diagram-svg .block-bg')].map((b) => b.getBoundingClientRect());
+        const topRow = Math.min(...rects.map((r) => r.top));
+        const row = rects.find((r) => r.top - topRow < 1);
+        const middle = (btn.top + btn.bottom) / 2;
+        return {
+          covered,
+          right: card.right - btn.right < 20,
+          level: middle > row.top && middle < row.bottom,
+        };
       });
       expect(result.covered, `${tab} @${width}x${height}`).toEqual([]);
-      expect(result.topRight, `${tab} @${width}x${height}: top right`).toBe(true);
+      expect(result.right, `${tab} @${width}x${height}: right edge`).toBe(true);
+      expect(result.level, `${tab} @${width}x${height}: level with the top row`).toBe(true);
     }
   }
 });

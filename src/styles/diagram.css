@@ -451,9 +451,14 @@ a.product-type:active {
 
 /* The enter button sits in the card's top-right corner, small like Reset
    zoom, with an invisible margin that keeps the tap area 44 px. */
+/* On the right edge, level with the drawing's top row (its middle is
+   --diagram-first-row of the drawing's height; the card adds 8 px of padding
+   and 1 px of border on each side). Each drawing leaves that spot clear:
+   RF is moved left for it (tools/make_diagrams.py), Digital and Power are
+   narrower than the card. */
 .diagram-fullscreen-enter {
   position: absolute;
-  top: 6px;
+  top: calc(9px + (100% - 18px) * var(--diagram-first-row, 0.23) - 16px);
   right: 6px;
   z-index: 2;
   min-width: 32px;
@@ -461,18 +466,6 @@ a.product-type:active {
   padding: 0;
   background: var(--surface);
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
-}
-
-/* On an upright or squarish screen the drawing fills the card's width, so
-   its top-right block would sit under the button: a strip at the top of the
-   card keeps the button clear of every block. On wider screens (an iPad Air
-   or Pro 11 held sideways, phones held sideways) the drawing is narrower
-   than the card and the corner is already empty. 4:3 iPads get the strip
-   too: some 4:3 windows come within a few pixels. */
-@media (max-aspect-ratio: 7/5) {
-  html:not(.diagram-fullscreen) .diagram {
-    padding-top: 30px; /* the smallest strip that clears every block (checked down to a 320 px phone) */
-  }
 }
 
 .diagram-fullscreen-enter::before {

@@ -53,6 +53,9 @@ export function renderDiagram(container, ctx, route = {}) {
     onChange: () => detachZoom?.refit(),
   });
   frame.append(wrap, reset, fullscreen.enter, fullscreen.exit);
+  // The full-screen button sits on the right, level with the drawing's top row.
+  const firstRow = Number(wrap.querySelector('svg')?.dataset.firstRow);
+  if (firstRow) frame.style.setProperty('--diagram-first-row', String(firstRow));
   container.append(frame);
   const detachZoom = attachDiagramZoom(wrap, reset);
   const detachPagePinch = blockPinch(document);
