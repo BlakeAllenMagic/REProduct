@@ -23,9 +23,13 @@ def mid(row): return by(row) + 36
 def symbol(kind, cx, cy):
     s = []
     p = lambda d: s.append(f'<path class="block-symbol" d="{d}" />')
+    solid = lambda d: s.append(f'<path class="block-symbol block-symbol-solid" d="{d}" />')
+    # A square frame, like the catalog icons (limiter, filter, switch, coupler).
+    frame = lambda: p(f"M{cx-14} {cy-14} h28 v28 h-28 Z")
     if kind == "filter":
-        for dy in (-10, 0, 10):
-            p(f"M{cx-18} {cy+dy+2} q4.5 -7 9 0 t9 0 t9 0 t9 0")
+        # band-pass: a flat baseline with the pass band raised in the middle
+        frame()
+        p(f"M{cx-14} {cy+8} H{cx-8} L{cx-3} {cy-7} H{cx+3} L{cx+8} {cy+8} H{cx+14}")
     elif kind == "amp":
         p(f"M{cx-13} {cy-15} L{cx+16} {cy} L{cx-13} {cy+15} Z")
     elif kind == "amp_left":
@@ -39,8 +43,10 @@ def symbol(kind, cx, cy):
     elif kind == "mult":
         s.append(f'<text x="{cx}" y="{cy+7}" class="block-glyph">×N</text>')
     elif kind == "limiter":
-        p(f"M{cx-18} {cy-10} H{cx+18} M{cx} {cy-10} V{cy-2} M{cx-7} {cy-2} H{cx+7} L{cx} {cy+8} Z "
-          f"M{cx-7} {cy+8} H{cx+7} M{cx} {cy+8} V{cy+14} M{cx-6} {cy+14} H{cx+6}")
+        # output against input: rises, then flattens at the limit
+        frame()
+        p(f"M{cx-9} {cy+7} H{cx-5} Q{cx-3} {cy+7} {cx-2} {cy+4} L{cx+1} {cy-4} "
+          f"Q{cx+2} {cy-7} {cx+4} {cy-7} H{cx+9}")
     elif kind == "switch":
         p(f"M{cx-18} {cy} H{cx-8} L{cx+10} {cy-10} M{cx+12} {cy-10} H{cx+18} M{cx+12} {cy+10} H{cx+18}")
         s.append(f'<circle class="block-symbol" cx="{cx-8}" cy="{cy}" r="2" />')
@@ -57,10 +63,17 @@ def symbol(kind, cx, cy):
     elif kind == "divider":
         p(f"M{cx-18} {cy} H{cx-4} L{cx+16} {cy-12} M{cx-4} {cy} L{cx+16} {cy+12}")
     elif kind == "isolator":
+        # circulator-style: a circle with a curved arrow; the arrowhead is a
+        # solid triangle pointing along the curve where the arc ends
         s.append(f'<circle class="block-symbol" cx="{cx}" cy="{cy}" r="14" />')
-        p(f"M{cx-7} {cy+4} A8 8 0 1 1 {cx+7} {cy+4} M{cx+7} {cy+4} l-1 -6 M{cx+7} {cy+4} l-6 -1")
+        p(f"M{cx-6.9} {cy+4} A8 8 0 1 1 {cx+7.7} {cy+2.1}")
+        solid(f"M{cx+10.6} {cy+2.8} L{cx+6.4} {cy+6.9} L{cx+4.8} {cy+1.3} Z")
     elif kind == "coupler":
-        p(f"M{cx-18} {cy-6} H{cx+18} M{cx-12} {cy+6} H{cx+12}")
+        # directional coupler: the through line along the bottom, the coupled
+        # line above it, ending in its terminated (coiled) port
+        frame()
+        p(f"M{cx-14} {cy+8} H{cx+14} M{cx-7} {cy-14} V{cy+1} H{cx+5} V{cy-1} "
+          f"q3 -1 0 -2.5 q-3 -1.5 0 -2.5 q3 -1.5 0 -2.5 q-3 -1.5 0 -2.5 V{cy-14}")
     elif kind == "detector":
         p(f"M{cx-18} {cy} H{cx-6} M{cx-6} {cy-9} L{cx+6} {cy} L{cx-6} {cy+9} Z M{cx+6} {cy-9} V{cy+9} M{cx+6} {cy} H{cx+18}")
     elif kind == "ssr":
@@ -73,8 +86,11 @@ def symbol(kind, cx, cy):
     elif kind == "prescaler":
         s.append(f'<text x="{cx}" y="{cy+7}" class="block-glyph">÷N</text>')
     elif kind == "diplexer":
-        p(f"M{cx-20} {cy} H{cx-8} M{cx-8} {cy} L{cx} {cy-10} H{cx+4} M{cx-8} {cy} L{cx} {cy+10} H{cx+4} "
-          f"M{cx+6} {cy-10} q2.5 -4 5 0 t5 0 M{cx+6} {cy+10} q2.5 -4 5 0 t5 0")
+        # SPDT switch: the common port on the left, an arrow-tipped blade
+        # set to the upper of the two throws on the right
+        frame()
+        p(f"M{cx-14} {cy+2} H{cx-6} L{cx+3.1} {cy-3.7} M{cx+14} {cy-6} H{cx+9} M{cx+14} {cy+6} H{cx+9}")
+        solid(f"M{cx+7} {cy-6} L{cx+4.4} {cy-1.5} L{cx+1.8} {cy-6} Z")
     elif kind == "termination":
         p(f"M{cx} {cy-16} V{cy-10} l-6 2 l12 4 l-12 4 l12 4 l-6 2 V{cy+10} M{cx-9} {cy+10} H{cx+9} M{cx-5} {cy+14} H{cx+5}")
     elif kind == "opto":
