@@ -1,4 +1,149 @@
 {
- "scanned": null,
- "manufacturers": []
+ "scanned": "2026-12-04T05:31:01Z",
+ "manufacturers": [
+  {
+   "name": "pSemi",
+   "status": "ok",
+   "checked": 122,
+   "baseline": true,
+   "newParts": [],
+   "newTypes": [
+    {
+     "name": "https://psemi.com/products/5-7-ghz-soi-wi-fi-front-end-module/",
+     "examples": [
+      "5\u20137 GHz SOI Wi-Fi Front-end Module"
+     ],
+     "count": 1,
+     "firstReported": "2026-12-04",
+     "new": false
+    },
+    {
+     "name": "https://psemi.com/products/pe561221/",
+     "examples": [
+      "2400 MHz SOI Wi-Fi Front-end Module"
+     ],
+     "count": 1,
+     "firstReported": "2026-12-04",
+     "new": false
+    }
+   ]
+  },
+  {
+   "name": "Teledyne Micropac",
+   "status": "ok",
+   "checked": 367,
+   "baseline": true,
+   "newParts": [],
+   "newTypes": []
+  },
+  {
+   "name": "Teledyne HiRel",
+   "status": "ok",
+   "checked": 71,
+   "baseline": true,
+   "newParts": [],
+   "newTypes": []
+  },
+  {
+   "name": "JFW Industries",
+   "status": "ok",
+   "checked": 988,
+   "baseline": true,
+   "newParts": [
+    {
+     "mpn": "50MS-4345",
+     "category": "test_system",
+     "categoryName": "Test Systems",
+     "description": "4\u00d78 Blocking Matrix Switch DC-18 GHz",
+     "url": "https://www.jfwindustries.com/product/4x8-blocking-matrix-switch-dc-18-ghz-50ms-4345/",
+     "firstReported": "2026-12-04",
+     "new": false
+    },
+    {
+     "mpn": "50MS-4367",
+     "category": "test_system",
+     "categoryName": "Test Systems",
+     "description": "4\u00d74 Blocking Matrix Switch DC-40 GHz",
+     "url": "https://www.jfwindustries.com/product/4x4-blocking-matrix-switch-dc-40-ghz-50ms-4367/",
+     "firstReported": "2026-12-04",
+     "new": false
+    },
+    {
+     "mpn": "50MS-4380",
+     "category": "test_system",
+     "categoryName": "Test Systems",
+     "description": "4\u00d74 Blocking Matrix Switch DC-18 GHz",
+     "url": "https://www.jfwindustries.com/product/4x4-blocking-matrix-switch-dc-18-ghz-50ms-4380/",
+     "firstReported": "2026-12-04",
+     "new": false
+    },
+    {
+     "mpn": "50MS-4382",
+     "category": "test_system",
+     "categoryName": "Test Systems",
+     "description": "6\u00d76 Blocking Matrix Switch DC-18 GHz",
+     "url": "https://www.jfwindustries.com/product/6x6-blocking-matrix-switch-dc-18-ghz-50ms-4382/",
+     "firstReported": "2026-12-04",
+     "new": false
+    },
+    {
+     "mpn": "50MS-4404",
+     "category": "test_system",
+     "categoryName": "Test Systems",
+     "description": "8\u00d78 Blocking Matrix Switch DC-18 GHz",
+     "url": "https://www.jfwindustries.com/product/8x8-blocking-matrix-switch-dc-18-ghz-50ms-4404/",
+     "firstReported": "2026-12-04",
+     "new": false
+    },
+    {
+     "mpn": "50MS-4466",
+     "category": "test_system",
+     "categoryName": "Test Systems",
+     "description": "2\u00d76 Blocking Matrix Switch DC-18 GHz",
+     "url": "https://www.jfwindustries.com/product/2x6-blocking-matrix-switch-dc-18-ghz-50ms-4466/",
+     "firstReported": "2026-12-04",
+     "new": false
+    },
+    {
+     "mpn": "50MS-4467",
+     "category": "test_system",
+     "categoryName": "Test Systems",
+     "description": "4\u00d76 Blocking Matrix Switch DC-18 GHz",
+     "url": "https://www.jfwindustries.com/product/4x6-blocking-matrix-switch-dc-18-ghz-50ms-4467/",
+     "firstReported": "2026-12-04",
+     "new": false
+    }
+   ],
+   "newTypes": []
+  },
+  {
+   "name": "UMS",
+   "status": "ok",
+   "checked": 286,
+   "baseline": true,
+   "newParts": [],
+   "newTypes": []
+  },
+  {
+   "name": "eliteRF",
+   "status": "ok",
+   "checked": 291,
+   "baseline": true,
+   "newParts": [],
+   "newTypes": []
+  },
+  {
+   "name": "Nuvotronics",
+   "status": "ok",
+   "checked": 61,
+   "baseline": true,
+   "newParts": [],
+   "newTypes": []
+  },
+  {
+   "name": "MicroPower Direct",
+   "status": "failed",
+   "error": "File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py\", line 633, in _read_chunked\n    raise IncompleteRead(b''.join(value)) from exc\nhttp.client.IncompleteRead: IncompleteRead(104790 bytes read)"
+  }
+ ]
 }
