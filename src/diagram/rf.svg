@@ -48,19 +48,21 @@
   </g>
   <g data-block="fe_switch" class="block">
     <rect x="200" y="184" width="92" height="72" rx="10" class="block-bg" />
-    <path class="block-symbol" d="M226 206 H238 M238 206 L246 196 H250 M238 206 L246 216 H250 M252 196 q2.5 -4 5 0 t5 0 M252 216 q2.5 -4 5 0 t5 0" />
+    <path class="block-symbol" d="M232 192 h28 v28 h-28 Z" />
+    <path class="block-symbol" d="M232 208 H240 L249.1 202.3 M260 200 H255 M260 212 H255" />
+    <path class="block-symbol block-symbol-solid" d="M253 200 L250.4 204.5 L247.8 200 Z" />
     <text x="246" y="236" class="block-label block-label-2"><tspan x="246">Switch /</tspan><tspan x="246" dy="13">Diplexer</tspan></text>
   </g>
   <g data-block="rx_limiter" class="block">
     <rect x="200" y="56" width="92" height="72" rx="10" class="block-bg" />
-    <path class="block-symbol" d="M228 68 H264 M246 68 V76 M239 76 H253 L246 86 Z M239 86 H253 M246 86 V92 M240 92 H252" />
+    <path class="block-symbol" d="M232 64 h28 v28 h-28 Z" />
+    <path class="block-symbol" d="M237 85 H241 Q243 85 244 82 L247 74 Q248 71 250 71 H255" />
     <text x="246" y="108" class="block-label block-label-2"><tspan x="246">Limiter /</tspan><tspan x="246" dy="13">Bias Tee</tspan></text>
   </g>
   <g data-block="rf_filter" class="block">
     <rect x="328" y="56" width="92" height="72" rx="10" class="block-bg" />
-    <path class="block-symbol" d="M356 75 q4.5 -7 9 0 t9 0 t9 0 t9 0" />
-    <path class="block-symbol" d="M356 85 q4.5 -7 9 0 t9 0 t9 0 t9 0" />
-    <path class="block-symbol" d="M356 95 q4.5 -7 9 0 t9 0 t9 0 t9 0" />
+    <path class="block-symbol" d="M360 69 h28 v28 h-28 Z" />
+    <path class="block-symbol" d="M360 91 H366 L371 76 H377 L382 91 H388" />
     <text x="374" y="119" class="block-label">RF Filter</text>
   </g>
   <g data-block="lna" class="block">
@@ -124,12 +126,14 @@
   <g data-block="tx_isolator" class="block">
     <rect x="328" y="312" width="92" height="72" rx="10" class="block-bg" />
     <circle class="block-symbol" cx="374" cy="334" r="14" />
-    <path class="block-symbol" d="M367 338 A8 8 0 1 1 381 338 M381 338 l-1 -6 M381 338 l-6 -1" />
+    <path class="block-symbol" d="M367.1 338 A8 8 0 1 1 381.7 336.1" />
+    <path class="block-symbol block-symbol-solid" d="M384.6 336.8 L380.4 340.9 L378.8 335.3 Z" />
     <text x="374" y="364" class="block-label block-label-2"><tspan x="374">Isolator /</tspan><tspan x="374" dy="13">Load</tspan></text>
   </g>
   <g data-block="tx_coupler" class="block">
     <rect x="200" y="312" width="92" height="72" rx="10" class="block-bg" />
-    <path class="block-symbol" d="M228 328 H264 M234 340 H258" />
+    <path class="block-symbol" d="M232 320 h28 v28 h-28 Z" />
+    <path class="block-symbol" d="M232 342 H260 M239 320 V335 H251 V333 q3 -1 0 -2.5 q-3 -1.5 0 -2.5 q3 -1.5 0 -2.5 q-3 -1.5 0 -2.5 V320" />
     <text x="246" y="364" class="block-label block-label-2"><tspan x="246">Coupler /</tspan><tspan x="246" dy="13">Detector</tspan></text>
   </g>
 </svg>

@@ -108,6 +108,12 @@ html.no-page-zoom {
   stroke-linejoin: round;
 }
 
+/* Arrowheads drawn as solid triangles (switch blade, isolator arrow). */
+.block-symbol-solid {
+  fill: var(--accent);
+  stroke-width: 1;
+}
+
 .block-label {
   font-size: 14px;
   font-weight: 600;
@@ -156,6 +162,10 @@ html.no-page-zoom {
 
 .block.is-disabled .block-symbol {
   stroke: var(--disabled);
+}
+
+.block.is-disabled .block-symbol-solid {
+  fill: var(--disabled);
 }
 
 .block.is-disabled .block-label {
