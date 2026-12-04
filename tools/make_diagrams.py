@@ -192,11 +192,17 @@ def wrap(row_from, col_from, row_to):
     return arrow(f"M{right(col_from)} {mid(row_from)} H968 V{gap} H36 V{mid(row_to)} H{X0 - 2}")
 
 
-def svg(name, height, body, wires, notes, extra="", width=1000):
+def svg(name, height, body, wires, notes, extra="", width=1000, left=0):
     # A drawing narrower than 1000 units says so in --diagram-w, so CSS can
     # show it at the same scale as the others (same block size on every tab).
+    # left: units cut off the empty left edge (the drawing moves left by that
+    # much), leaving room on the right for the full-screen button.
+    # The drawing's name (RF, Digital, Power) isn't drawn here: the app pins
+    # it to the card's top-left corner (src/views/diagram.js), so it stays put
+    # however the drawing is placed or zoomed. The empty band above the top
+    # row (y 0 to 56) is where it sits.
     style = f' style="--diagram-w: {width / 1000:g}"' if width != 1000 else ""
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" class="diagram-svg"{style} role="group" aria-label="{name} block diagram">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="{left} 0 {width} {height}" class="diagram-svg"{style} role="group" aria-label="{name} block diagram">
   <!--
     {name} block diagram. Each tappable block is a g element with a
     data-block attribute (its block id).
@@ -211,7 +217,6 @@ def svg(name, height, body, wires, notes, extra="", width=1000):
     </marker>
   </defs>
 
-  <text x="20" y="36" class="diagram-title">{name}</text>
 {extra}
   <g class="diagram-wires">
 {chr(10).join(wires)}
@@ -301,7 +306,9 @@ rf_notes = [
     note(bx(4) + W // 2, by(1) + H + 20, "Shared LO"),
     note(right(6) + 34, mid(1) + 26, "Digital"),
 ]
-rf = svg("RF", by(2) + H + 20, rf_body, rf_wires, rf_notes)
+# The RF drawing has nothing left of the antenna column but its title, so it
+# moves 64 units left: the full-screen button then fits beside the IF Amp.
+rf = svg("RF", by(2) + H + 20, rf_body, rf_wires, rf_notes, left=64)
 
 # ---------------- Digital: RF <-> ADC / DAC <-> DMUX <-> processor <-> fiber <-> host; memory, image sensor; clock ----------------
 dg_body = [
