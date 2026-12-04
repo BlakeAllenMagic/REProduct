@@ -1131,7 +1131,7 @@ test('NPI: the top bar button shows the newest parts as cards that loop; a card 
   await expect(page).toHaveURL(/#\/part\//);
 });
 
-test('the full-screen button sits on the right, level with the top row, the name stays top left, and neither covers a block', async ({ page }) => {
+test('the full-screen button sits top right, level with the name in the top left, and neither covers a block', async ({ page }) => {
   for (const [width, height] of [[1180, 820], [820, 1180], [1024, 768], [390, 844], [844, 390], [320, 560]]) {
     await page.setViewportSize({ width, height });
     for (const tab of ['rf', 'digital', 'power']) {
@@ -1146,10 +1146,6 @@ test('the full-screen button sits on the right, level with the top row, the name
             return !(r.right <= btn.left || r.left >= btn.right || r.bottom <= btn.top || r.top >= btn.bottom);
           })
           .map((b) => b.dataset.block);
-        // The top row: the blocks nearest the top of the drawing.
-        const rects = [...document.querySelectorAll('.diagram-svg .block-bg')].map((b) => b.getBoundingClientRect());
-        const topRow = Math.min(...rects.map((r) => r.top));
-        const row = rects.find((r) => r.top - topRow < 1);
         const middle = (btn.top + btn.bottom) / 2;
         // The drawing's name stays in the card's top-left corner and covers no block either.
         const name = document.querySelector('.diagram-name').getBoundingClientRect();
@@ -1162,7 +1158,7 @@ test('the full-screen button sits on the right, level with the top row, the name
         return {
           covered,
           right: card.right - btn.right < 20,
-          level: middle > row.top && middle < row.bottom,
+          level: Math.abs(middle - (name.top + name.bottom) / 2) <= 2,
           nameCovers,
           nameTopLeft: name.left - card.left < 20 && name.top - card.top < 20,
           nameText: document.querySelector('.diagram-name').textContent,
@@ -1173,7 +1169,7 @@ test('the full-screen button sits on the right, level with the top row, the name
       expect(result.nameText.toLowerCase()).toBe(tab);
       expect(result.covered, `${tab} @${width}x${height}`).toEqual([]);
       expect(result.right, `${tab} @${width}x${height}: right edge`).toBe(true);
-      expect(result.level, `${tab} @${width}x${height}: level with the top row`).toBe(true);
+      expect(result.level, `${tab} @${width}x${height}: level with the name`).toBe(true);
     }
   }
 });

@@ -67,13 +67,17 @@ html.no-page-zoom {
    whatever the drawing does (src/views/diagram.js). It sits in the empty
    band each drawing keeps above its top row; the size follows the screen, as
    the drawing's own text does (about 11 px on a phone, 22 px on a big iPad). */
+.diagram-frame {
+  --diagram-name-size: clamp(11px, 2vw, 22px);
+}
+
 .diagram-name {
   position: absolute;
   top: 12px;
   left: 14px;
   z-index: 1;
   margin: 0;
-  font-size: clamp(11px, 2vw, 22px);
+  font-size: var(--diagram-name-size);
   font-weight: 600;
   line-height: 1;
   color: var(--text);
@@ -462,14 +466,14 @@ a.product-type:active {
 
 /* The enter button sits in the card's top-right corner, small like Reset
    zoom, with an invisible margin that keeps the tap area 44 px. */
-/* On the right edge, level with the drawing's top row (its middle is
-   --diagram-first-row of the drawing's height; the card adds 8 px of padding
-   and 1 px of border on each side). Each drawing leaves that spot clear:
-   RF is moved left for it (tools/make_diagrams.py), Digital and Power are
-   narrower than the card. */
+/* In the top-right corner, its middle level with the drawing's name in the
+   top-left corner (the name's top is 12 px, its size --diagram-name-size,
+   the button 32 px tall). It sits in the empty band above each drawing's top
+   row and beside it: RF is moved left to make room (tools/make_diagrams.py),
+   Digital and Power are narrower than the card. */
 .diagram-fullscreen-enter {
   position: absolute;
-  top: calc(9px + (100% - 18px) * var(--diagram-first-row, 0.23) - 16px);
+  top: calc(12px + var(--diagram-name-size) / 2 - 16px);
   right: 6px;
   z-index: 2;
   min-width: 32px;

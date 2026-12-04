@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="64 0 1000 404" class="diagram-svg" data-first-row="0.2277" role="group" aria-label="RF block diagram">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="64 0 1000 404" class="diagram-svg" role="group" aria-label="RF block diagram">
   <!--
     RF block diagram. Each tappable block is a g element with a
     data-block attribute (its block id).

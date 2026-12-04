@@ -201,10 +201,8 @@ def svg(name, height, body, wires, notes, extra="", width=1000, left=0):
     # it to the card's top-left corner (src/views/diagram.js), so it stays put
     # however the drawing is placed or zoomed. The empty band above the top
     # row (y 0 to 56) is where it sits.
-    # data-first-row: where the top row's middle is, as a share of the height;
-    # the full-screen button lines up with it (src/views/diagram.js).
     style = f' style="--diagram-w: {width / 1000:g}"' if width != 1000 else ""
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="{left} 0 {width} {height}" class="diagram-svg"{style} data-first-row="{mid(0) / height:.4f}" role="group" aria-label="{name} block diagram">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="{left} 0 {width} {height}" class="diagram-svg"{style} role="group" aria-label="{name} block diagram">
   <!--
     {name} block diagram. Each tappable block is a g element with a
     data-block attribute (its block id).
